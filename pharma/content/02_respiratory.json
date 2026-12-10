@@ -1,0 +1,585 @@
+{
+  "chapter_no": 2,
+  "part": "A",
+  "title": "Respiratory System & Allergy",
+  "hindi_title": "श्वसन तंत्र एवं एलर्जी (Respiratory system & allergy)",
+  "classification": [
+    "**Beta-2 agonists**: SABA - Salbutamol, Levosalbutamol, Terbutaline; LABA - Formoterol (fast onset), Salmeterol (slow onset); ultra-LABA - Indacaterol, Olodaterol, Vilanterol",
+    "**Anticholinergics (muscarinic antagonists)**: SAMA - Ipratropium; LAMA - Tiotropium, Glycopyrronium, Umeclidinium, Aclidinium",
+    "**Methylxanthines**: Theophylline, Aminophylline, Doxofylline, Etofylline",
+    "**Inhaled corticosteroids (ICS)**: Budesonide, Fluticasone (propionate/furoate), Beclomethasone, Ciclesonide, Mometasone; **Systemic**: Prednisolone, Methylprednisolone, Hydrocortisone",
+    "**Leukotriene modifiers**: receptor antagonists - Montelukast, Zafirlukast; 5-LOX inhibitor - Zileuton",
+    "**Mast-cell stabilisers**: Sodium cromoglycate, Nedocromil, Ketotifen (also H1 blocker)",
+    "**Biologics (severe asthma)**: anti-IgE Omalizumab; anti-IL-5 Mepolizumab, Reslizumab; anti-IL-5R Benralizumab; anti-IL-4R-alpha Dupilumab; anti-TSLP Tezepelumab",
+    "**Cough**: antitussives - Dextromethorphan, Codeine, Noscapine (Pholcodine withdrawn); mucolytics - Bromhexine, Ambroxol, N-acetylcysteine, Carbocisteine; expectorant - Guaifenesin",
+    "**H1 antihistamines**: 1st generation (sedating) - Chlorpheniramine, Diphenhydramine, Promethazine, Hydroxyzine; 2nd generation (non-sedating) - Cetirizine, Levocetirizine, Fexofenadine, Loratadine, Desloratadine, Bilastine, Rupatadine",
+    "**Nasal agents**: decongestants - Oxymetazoline, Xylometazoline; intranasal steroids - Fluticasone, Mometasone, Budesonide; intranasal antihistamine - Azelastine; saline",
+    "**Anaphylaxis**: Adrenaline IM (first-line); adjuncts - O2, IV fluids, salbutamol, antihistamines, glucagon"
+  ],
+  "sections": [
+    {
+      "title": "Bronchodilators for Bronchial Asthma & COPD",
+      "disease": "Bronchial asthma (reliever and controller add-on), COPD (maintenance), acute exacerbations",
+      "intro": "Bronchial smooth muscle tone is increased by **parasympathetic (M3, ACh)** and relaxed by **beta-2 -> Gs -> adenylyl cyclase -> cAMP -> PKA** signalling. Three bronchodilator groups: **beta-2 agonists** (raise cAMP), **muscarinic antagonists** (block M3-mediated constriction; most useful in COPD) and **methylxanthines** (PDE inhibition + adenosine antagonism). Inhaled route is preferred: rapid action, low dose, fewer systemic effects. Correct inhaler technique and spacer use are part of therapy.",
+      "hindi": "अस्थमा में तुरंत राहत = SABA (सालबुटामोल); COPD की रोज़ की दवा = LAMA (टियोट्रोपियम)। LABA (सालमेटेरॉल/फॉर्मोटेरॉल) को कभी अकेले अस्थमा में न दें - हमेशा ICS के साथ।",
+      "drugs": [
+        {
+          "generic": "Salbutamol (Albuterol)",
+          "class_form": "selective short-acting beta-2 agonist (SABA); MDI 100 mcg/puff, rotacap, respules/nebuliser solution, tablet, syrup, injection",
+          "brands": "Asthalin (Cipla); many generics",
+          "dose": "MDI 100-200 mcg (1-2 puffs) PRN, up to QID. Nebulised 2.5-5 mg. **Acute severe asthma**: 4-10 puffs via spacer or 2.5-5 mg nebulised every 20 min for 1 h, then as needed. Oral 2-4 mg TDS (not preferred). Onset 5 min, lasts 4-6 h",
+          "indications": "Quick relief of acute bronchospasm (asthma, COPD), exercise-induced bronchospasm, acute severe asthma; hyperkalaemia (nebulised, adjunct); premature labour (historical)",
+          "contraindications": "Hypersensitivity. Caution: tachyarrhythmia, IHD, hyperthyroidism, uncontrolled diabetes, hypokalaemia (with steroids, diuretics, theophylline). Non-selective beta-blockers antagonise effect",
+          "moa": "Beta-2 agonist -> Gs -> increased cAMP -> PKA -> decreased intracellular Ca2+ and MLCK inactivation -> bronchial smooth muscle relaxation; also inhibits mast-cell mediator release and enhances mucociliary clearance. Drives K+ into cells (Na+/K+ ATPase)",
+          "adverse": "Fine tremor (commonest), palpitation, tachycardia, hypokalaemia, hyperglycaemia, headache, muscle cramps; lactic acidosis with high-dose nebulisation; tolerance with overuse",
+          "pregnancy": "Safe; continue in pregnancy and lactation (uncontrolled asthma is a bigger risk)",
+          "exam": "Drug of choice for **acute bronchospasm**. Using SABA > 2 times/week or > 3 canisters/year = poor control and higher risk of death; GINA no longer recommends **SABA-only** therapy in adults/adolescents. Tremor = beta-2 effect on skeletal muscle"
+        },
+        {
+          "generic": "Levosalbutamol (Levalbuterol)",
+          "class_form": "R-enantiomer of salbutamol; SABA; MDI 50 mcg/puff, respules, tablet, syrup",
+          "brands": "Levolin (Cipla); Duolin (with ipratropium)",
+          "dose": "MDI 50-100 mcg (1-2 puffs) every 4-6 h PRN. Nebulised 0.63-1.25 mg every 6-8 h. Oral 1-2 mg TDS",
+          "indications": "Same as salbutamol: acute relief of bronchospasm in asthma and COPD",
+          "contraindications": "As salbutamol: caution in arrhythmia, IHD, hyperthyroidism, diabetes; non-selective beta-blockers",
+          "moa": "Active R-isomer is responsible for beta-2 agonism; S-isomer of racemic salbutamol is inactive (claimed to increase airway reactivity)",
+          "adverse": "Tremor, tachycardia, hypokalaemia (claimed less than racemate, but clinical advantage not proven)",
+          "pregnancy": "Considered safe, as salbutamol",
+          "exam": "Half the dose of racemic salbutamol gives same effect. **Chiral switch** example (like levocetirizine, escitalopram, esomeprazole)"
+        },
+        {
+          "generic": "Terbutaline",
+          "class_form": "SABA (resorcinol derivative); tablet, syrup, MDI/turbuhaler, injection",
+          "brands": "Bricanyl; in Ascoril (with bromhexine + guaifenesin)",
+          "dose": "Oral 2.5-5 mg TDS. Inhaled 250-500 mcg PRN up to QID. SC 0.25 mg, may repeat once after 15-30 min (acute asthma, rarely used)",
+          "indications": "Asthma and COPD (reliever); SC in acute asthma when inhalation not possible; previously used as tocolytic",
+          "contraindications": "Arrhythmia, IHD, hyperthyroidism, uncontrolled diabetes. **Not for prolonged tocolysis** (maternal arrhythmia, pulmonary oedema, MI - USFDA boxed warning)",
+          "moa": "Selective beta-2 agonist -> cAMP increase -> bronchodilation; relaxes uterine smooth muscle",
+          "adverse": "Tremor, palpitation, tachycardia, hypokalaemia, hyperglycaemia; maternal pulmonary oedema with tocolytic use",
+          "pregnancy": "Inhaled use safe; avoid injectable/oral tocolysis beyond 48-72 h",
+          "exam": "Terbutaline is the beta-2 agonist that can be given **SC**. Oral beta-2 agonists cause more side effects than inhaled - avoid as routine"
+        },
+        {
+          "generic": "Formoterol",
+          "class_form": "long-acting beta-2 agonist (LABA) with **fast onset**; rotacap, MDI, respules; usually with budesonide/fluticasone",
+          "brands": "Foracort (budesonide + formoterol, Cipla); many combinations",
+          "dose": "6-12 mcg BD inhaled (max 24 mcg BD as maintenance). As ICS-formoterol reliever/MART (budesonide-formoterol 200/6): 1 inhalation PRN; max 12 inhalations (72 mcg formoterol)/day per GINA. Onset 2-3 min, lasts 12 h",
+          "indications": "Asthma: as **ICS-formoterol** reliever and maintenance (GINA Track 1); COPD maintenance (with LAMA or ICS)",
+          "contraindications": "**Never as monotherapy in asthma** (increased asthma deaths with LABA alone). Caution: arrhythmia, QT prolongation, hypokalaemia, hyperthyroidism",
+          "moa": "Lipophilic beta-2 agonist retained in membrane (long action) but enough aqueous solubility to reach receptor quickly -> rapid and sustained cAMP rise -> bronchodilation",
+          "adverse": "Tremor, palpitation, headache, cramps, hypokalaemia, tachyarrhythmia at high doses",
+          "pregnancy": "Acceptable (budesonide-formoterol preferred combination in pregnancy)",
+          "exam": "Formoterol = **fast onset LABA** -> can be used as reliever (with budesonide); salmeterol = slow onset, cannot. Basis of **SMART/MART** regimen"
+        },
+        {
+          "generic": "Salmeterol",
+          "class_form": "LABA with **slow onset**; rotacap/DPI, MDI 25 mcg/puff; combined with fluticasone",
+          "brands": "Seroflo (with fluticasone, Cipla); Seretide",
+          "dose": "50 mcg BD (DPI) or 2 puffs of 25 mcg BD (MDI). Onset 15-30 min; lasts 12 h. Not used PRN",
+          "indications": "Maintenance in persistent asthma (only with ICS), COPD maintenance, nocturnal asthma",
+          "contraindications": "**Asthma monotherapy contraindicated**; acute attack (not a reliever). Strong CYP3A4 inhibitors (ketoconazole, ritonavir) increase levels and QT prolongation",
+          "moa": "Highly lipophilic long side-chain anchors to exosite near beta-2 receptor -> repeated receptor activation -> 12 h bronchodilation",
+          "adverse": "Tremor, palpitation, headache, hypokalaemia, paradoxical bronchospasm (rare); SMART trial: more asthma deaths without ICS",
+          "pregnancy": "Acceptable if needed",
+          "exam": "Salmeterol is **not for acute attack** (slow onset). LABA must always be combined with ICS in asthma (USFDA boxed warning, later removed only for ICS-LABA combinations)"
+        },
+        {
+          "generic": "Ipratropium bromide",
+          "class_form": "short-acting muscarinic antagonist (SAMA), quaternary ammonium; MDI 20 mcg/puff, respules 250/500 mcg; with levosalbutamol/salbutamol",
+          "brands": "Ipravent (Cipla); Duolin (with levosalbutamol)",
+          "dose": "MDI 40 mcg (2 puffs) TDS-QID. Nebulised 250-500 mcg TDS-QID. **Acute severe asthma**: 500 mcg nebulised with salbutamol every 20 min for 3 doses (children 250 mcg). Onset 15-30 min, lasts 4-6 h",
+          "indications": "COPD (reliever/maintenance), acute severe asthma (add-on to SABA in ED), rhinorrhoea of common cold/allergic rhinitis (nasal spray)",
+          "contraindications": "Hypersensitivity to atropine derivatives. Caution: **narrow-angle glaucoma** (nebuliser mist into eyes - use mouthpiece), BPH / bladder outflow obstruction",
+          "moa": "Competitive antagonist at M1, M2, M3 receptors in airway -> blocks vagal (ACh) bronchoconstriction and mucus secretion. Quaternary -> poorly absorbed, no CNS effects",
+          "adverse": "Dry mouth, bitter taste, cough, urinary retention, acute angle-closure glaucoma if sprayed in eye; does not impair mucociliary clearance (unlike atropine)",
+          "pregnancy": "Considered safe (minimal absorption)",
+          "exam": "Anticholinergics are **more effective in COPD than asthma** (vagal tone is the main reversible component in COPD). Ipratropium + salbutamol in **acute severe asthma**"
+        },
+        {
+          "generic": "Tiotropium bromide",
+          "class_form": "long-acting muscarinic antagonist (LAMA); DPI rotacap 18 mcg, soft-mist inhaler (Respimat) 2.5 mcg/puff",
+          "brands": "Tiova (Cipla); Spiriva",
+          "dose": "18 mcg inhaled OD (DPI) or 5 mcg (2 puffs of 2.5 mcg) OD via Respimat. Lasts > 24 h",
+          "indications": "**COPD maintenance (first-line LAMA)**; add-on in severe asthma (GINA Step 5, age >= 6 y via Respimat)",
+          "contraindications": "Hypersensitivity to atropine derivatives. Caution: narrow-angle glaucoma, BPH, urinary retention, renal impairment (CrCl < 60 mL/min - monitor). Not for acute relief",
+          "moa": "Kinetic selectivity: dissociates very slowly from M3 (and M1) but fast from M2 -> prolonged block of ACh bronchoconstriction (once daily)",
+          "adverse": "Dry mouth (commonest), constipation, urinary retention, pharyngitis, blurred vision; tachycardia rare",
+          "pregnancy": "Limited data; use only if benefit outweighs risk",
+          "exam": "LAMA (tiotropium) reduces **COPD exacerbations** more than LABA (POET-COPD). Once daily due to slow M3 dissociation"
+        },
+        {
+          "generic": "Glycopyrronium (Glycopyrrolate)",
+          "class_form": "LAMA, quaternary ammonium; DPI 50 mcg capsule; combinations with formoterol/indacaterol; injection 0.2 mg/mL (anaesthesia)",
+          "brands": "Seebri Breezhaler; many combination generics",
+          "dose": "Inhaled 50 mcg OD (COPD). Injection (pre-anaesthetic antisialagogue): 0.2-0.4 mg IM/IV (4-5 mcg/kg); with neostigmine 0.2 mg per 1 mg neostigmine for reversal",
+          "indications": "COPD maintenance (alone or LAMA-LABA); pre-anaesthetic medication (reduce secretions, prevent bradycardia); with neostigmine in NM block reversal; sialorrhoea, hyperhidrosis",
+          "contraindications": "Narrow-angle glaucoma, BPH/urinary retention, paralytic ileus; caution in severe renal impairment (renally excreted), arrhythmia",
+          "moa": "Competitive muscarinic (M3 > M2) antagonist -> bronchodilation and reduced secretions. Quaternary -> does not cross BBB",
+          "adverse": "Dry mouth, urinary retention, constipation, nasopharyngitis, tachycardia, blurred vision",
+          "pregnancy": "Limited data; injection used in obstetric anaesthesia (minimal placental transfer)",
+          "exam": "Glycopyrrolate does **not cross BBB** - preferred over atropine as antisialagogue (no central effects). Inhaled form = once-daily LAMA"
+        },
+        {
+          "generic": "Theophylline (and Aminophylline)",
+          "class_form": "methylxanthine; SR tablet 100/200/300/400 mg; aminophylline (theophylline + ethylenediamine) injection 25 mg/mL; etofylline + theophylline combination",
+          "brands": "Deriphyllin (etofylline + theophylline); Phyllocontin (aminophylline SR); many generics",
+          "dose": "Oral SR 200-400 mg/day in 1-2 doses, adjust by level. **Target plasma level 5-15 mcg/mL** (narrow). Aminophylline IV (not routine): loading 5 mg/kg over 20-30 min (omit if already on theophylline), then 0.5 mg/kg/h infusion with level monitoring",
+          "indications": "Add-on in COPD and asthma when inhaled therapy not available/insufficient (now low priority); apnoea of prematurity (caffeine preferred)",
+          "contraindications": "Arrhythmia, seizure disorder, acute porphyria, peptic ulcer. **Levels increased** by CYP1A2 inhibitors: ciprofloxacin, erythromycin/clarithromycin, cimetidine, fluvoxamine, allopurinol, CHF, liver disease, old age. **Levels decreased** by smoking, rifampicin, phenytoin, carbamazepine",
+          "moa": "Non-selective **phosphodiesterase (PDE3/4) inhibition** -> increased cAMP -> bronchodilation; **adenosine (A1/A2) receptor antagonism**; HDAC2 activation (restores steroid sensitivity); increases diaphragm contractility and respiratory drive",
+          "adverse": "Dose related: nausea, vomiting, headache, insomnia, tremor (> 20 mcg/mL); **arrhythmias, seizures** (> 35-40 mcg/mL), hypokalaemia, diuresis. Rapid IV aminophylline -> sudden death",
+          "pregnancy": "Can be used with level monitoring; clearance changes in 3rd trimester; irritability in breastfed infant",
+          "exam": "**Narrow therapeutic index -> TDM**. Smokers need higher dose (CYP1A2 induction). Ciprofloxacin/erythromycin + theophylline -> toxicity. Not recommended routinely in acute asthma"
+        },
+        {
+          "generic": "Doxofylline",
+          "class_form": "newer methylxanthine (dioxolane derivative); tablet 400 mg, syrup, injection",
+          "brands": "Synasma; many generics",
+          "dose": "400 mg BD-TDS orally (per label). Elderly/hepatic impairment: 400 mg OD-BD",
+          "indications": "Add-on bronchodilator in asthma and COPD (popular in India; less global guideline support)",
+          "contraindications": "Acute MI, hypotension, lactation, hypersensitivity to xanthines. Caution with CYP1A2 inhibitors (ciprofloxacin, erythromycin), hepatic impairment",
+          "moa": "PDE inhibition -> cAMP increase -> bronchodilation; **very low affinity for adenosine A1/A2 receptors** -> fewer cardiac and CNS effects",
+          "adverse": "Nausea, headache, insomnia, palpitation (less than theophylline)",
+          "pregnancy": "Avoid unless essential (limited data); contraindicated in lactation per label",
+          "exam": "Doxofylline vs theophylline: lacks adenosine antagonism -> **less cardiac stimulation, seizures, drug interactions**; routine TDM not required"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "SABA = reliever; LABA never alone in asthma; LAMA = first-line maintenance in COPD (GOLD: LAMA + LABA for most symptomatic patients; add ICS only if eosinophils >= 300/microL or exacerbations). **Formoterol** (fast) vs **salmeterol** (slow). Theophylline: TDM 5-15 mcg/mL; smokers clear faster; ciprofloxacin/erythromycin/cimetidine increase levels. Anticholinergic inhalers: quaternary, no CNS effects; caution glaucoma/BPH."
+    },
+    {
+      "title": "Inhaled & Systemic Corticosteroids for Asthma",
+      "disease": "Persistent bronchial asthma (controller), acute exacerbation / acute severe asthma, COPD with frequent exacerbations and eosinophilia",
+      "intro": "Corticosteroids are the **most effective anti-inflammatory controllers** in asthma. Common mechanism: bind cytoplasmic glucocorticoid receptor -> nucleus -> **transrepression** of NF-kB/AP-1 (decreased cytokines IL-4, IL-5, IL-13, TNF; decreased eosinophils, mast cells, mucus, airway hyper-responsiveness) and **transactivation** (lipocortin/annexin-1 -> PLA2 inhibition; up-regulates beta-2 receptors). They do **not** bronchodilate directly; effect begins over hours-days. ICS doses (GINA, adults, daily total, DPI/HFA): low - budesonide 200-400 mcg, fluticasone propionate 100-250 mcg, beclomethasone (HFA) 100-200 mcg; high - budesonide > 800, fluticasone propionate > 500, beclomethasone > 400 mcg.",
+      "hindi": "ICS (बुडेसोनाइड) अस्थमा की जड़ (सूजन) पर काम करता है; हर इनहेलर के बाद कुल्ला करें ताकि मुँह में फंगस (oral thrush) न हो। अटैक में 5-7 दिन प्रेडनिसोलोन की गोली दी जाती है, घटाकर बंद करने की ज़रूरत नहीं।",
+      "drugs": [
+        {
+          "generic": "Budesonide",
+          "class_form": "inhaled corticosteroid (ICS); DPI rotacap/turbuhaler, MDI, respules 0.5/1 mg; nasal spray; oral controlled-release (Crohn's)",
+          "brands": "Budecort (Cipla), Pulmicort; Foracort (with formoterol)",
+          "dose": "Inhaled 200-400 mcg/day (low) to > 800 mcg/day (high) in 2 divided doses. With formoterol (200/6): 1 inhalation PRN (Steps 1-2) or 1-2 inhalations BD + PRN (MART). Nebulised 0.5-1 mg BD (children, exacerbations)",
+          "indications": "Persistent asthma (controller, all ages), **ICS-formoterol reliever (GINA Track 1)**, COPD with eosinophilia/exacerbations (with LABA), croup (nebulised), allergic rhinitis (nasal)",
+          "contraindications": "Hypersensitivity; untreated fungal/TB infection of respiratory tract (caution). Not for immediate relief alone. Strong CYP3A4 inhibitors (ritonavir, itraconazole) -> Cushing's syndrome",
+          "moa": "Glucocorticoid receptor agonist -> anti-inflammatory gene transrepression; high first-pass hepatic metabolism (~90%) -> low systemic bioavailability",
+          "adverse": "**Oral candidiasis**, dysphonia (hoarseness), cough; high doses: adrenal suppression, osteoporosis, cataract, glaucoma, growth slowing in children (~1 cm, not cumulative), skin bruising; pneumonia risk in COPD",
+          "pregnancy": "**ICS of choice in pregnancy** (most safety data); continue in lactation",
+          "exam": "Rinse mouth and use spacer to prevent **oral thrush and dysphonia**. Budesonide-formoterol is the preferred reliever in GINA (reduces severe exacerbations vs SABA)"
+        },
+        {
+          "generic": "Fluticasone propionate (and furoate)",
+          "class_form": "potent ICS; MDI, DPI rotacap; nasal spray; furoate - once-daily (with vilanterol)",
+          "brands": "Flohale (Cipla), Seroflo (with salmeterol), Flixotide",
+          "dose": "Propionate: 100-250 mcg/day (low), > 250-500 (medium), > 500 mcg/day (high) in 2 divided doses (max 1000 mcg/day). Furoate 100-200 mcg OD (with vilanterol 25 mcg)",
+          "indications": "Persistent asthma (controller), COPD with exacerbations (with LABA), allergic rhinitis (nasal)",
+          "contraindications": "Hypersensitivity; **ritonavir/cobicistat, ketoconazole** (CYP3A4 inhibition -> Cushing's syndrome and adrenal suppression); caution: TB, ocular herpes",
+          "moa": "High-affinity glucocorticoid receptor agonist; ~99% first-pass metabolism -> negligible oral bioavailability",
+          "adverse": "Oral thrush, hoarseness, adrenal suppression at high doses; **pneumonia** in COPD; iatrogenic Cushing's with ritonavir",
+          "pregnancy": "Acceptable (budesonide preferred if starting new)",
+          "exam": "**Ritonavir + fluticasone -> Cushing's syndrome** (classic interaction). Fluticasone is about twice as potent as beclomethasone per microgram"
+        },
+        {
+          "generic": "Beclomethasone dipropionate",
+          "class_form": "ICS (prodrug -> beclomethasone-17-monopropionate); MDI, rotacap, nasal spray, topical cream",
+          "brands": "Beclate (Cipla), Beconase (nasal)",
+          "dose": "Inhaled HFA (extra-fine): 100-200 mcg/day (low), > 200-400 (medium), > 400 mcg/day (high) in 2 doses. Nasal: 50 mcg/spray, 2 sprays each nostril BD",
+          "indications": "Persistent asthma, allergic rhinitis, nasal polyps; topical dermatoses",
+          "contraindications": "Hypersensitivity; caution in respiratory TB, untreated fungal or viral infections",
+          "moa": "Glucocorticoid receptor agonist; activated by esterases in lung to active monopropionate",
+          "adverse": "Oral candidiasis, dysphonia, adrenal suppression at high doses, growth retardation in children at high doses",
+          "pregnancy": "Acceptable",
+          "exam": "First ICS introduced (1972). ICS converts asthma from a fatal to a controllable disease; regular ICS **reduces asthma deaths**"
+        },
+        {
+          "generic": "Prednisolone (short course) / Hydrocortisone IV",
+          "class_form": "systemic glucocorticoid; tablet 5/10/20/40 mg, dispersible, syrup; hydrocortisone sodium succinate injection 100 mg",
+          "brands": "Wysolone, Omnacortil (prednisolone); Efcorlin (hydrocortisone)",
+          "dose": "**Acute exacerbation**: prednisolone 40-50 mg OD orally for 5-7 days (children 1-2 mg/kg/day, max 40 mg, 3-5 days); **no tapering needed if < 2 weeks**. If oral not possible: hydrocortisone 100 mg IV 6-8 hourly (or methylprednisolone 40-60 mg IV). COPD exacerbation: prednisolone 40 mg OD x 5 days",
+          "indications": "Moderate-severe asthma exacerbation, acute severe asthma, COPD exacerbation; maintenance OCS in severe asthma only as last resort",
+          "contraindications": "Systemic fungal infection, live vaccines (high dose). Caution: diabetes, hypertension, peptic ulcer, TB, psychosis, osteoporosis, glaucoma. CYP3A4 inducers (rifampicin) decrease effect",
+          "moa": "Glucocorticoid receptor agonist -> suppresses airway inflammation, up-regulates beta-2 receptors (restores response to beta-agonists); onset of benefit in 4-6 h",
+          "adverse": "Short course: hyperglycaemia, mood change, insomnia, dyspepsia, fluid retention. Repeated/long courses: Cushingoid features, osteoporosis, cataract, HPA suppression, infections, growth suppression",
+          "pregnancy": "Prednisolone preferred (inactivated by placental 11-beta-HSD2); safe in lactation",
+          "exam": "Give systemic steroid **within 1 h** in acute severe asthma; oral = IV in efficacy if patient can swallow. >= 4 OCS courses lifetime increases cumulative toxicity - aim to minimise"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "GINA 2024 stepwise approach - adults and adolescents (simplified)",
+          "headers": ["Step", "Track 1 (PREFERRED): reliever = as-needed low-dose ICS-formoterol", "Track 2 (alternative): reliever = SABA", "Notes"],
+          "rows": [
+            ["Steps 1-2 (symptoms < 4-5 days/week)", "**As-needed low-dose ICS-formoterol** only (budesonide-formoterol 200/6, 1 inhalation PRN)", "Step 1: take ICS whenever SABA is taken; Step 2: daily low-dose ICS + PRN SABA", "**SABA-only treatment no longer recommended**; anti-inflammatory reliever (AIR) reduces severe exacerbations"],
+            ["Step 3 (symptoms most days / night waking weekly)", "**Low-dose maintenance ICS-formoterol (MART)** - same inhaler for maintenance and relief", "Low-dose ICS-LABA maintenance + PRN SABA", "Check technique, adherence, comorbidities before stepping up"],
+            ["Step 4 (daily symptoms, low lung function)", "**Medium-dose maintenance ICS-formoterol (MART)**", "Medium/high-dose ICS-LABA + PRN SABA", "Short course OCS may be needed to start if severely uncontrolled"],
+            ["Step 5", "Add-on **LAMA**; refer for phenotypic assessment -> biologics (anti-IgE, anti-IL-5/5R, anti-IL-4R-alpha, anti-TSLP); consider high-dose ICS-formoterol", "Same add-ons; high-dose ICS-LABA", "Low-dose OCS only as last resort (long-term toxicity)"],
+            ["Other controller options", "LTRA (montelukast - note neuropsychiatric warning), add-on azithromycin (adults, Step 5), sublingual HDM immunotherapy", "Same", "Review every 1-3 months; step down after 3 months of good control (do not stop ICS completely)"]
+          ]
+        },
+        {
+          "caption": "Management of acute severe asthma (adults) - emergency department",
+          "headers": ["Step", "Drug / action", "Dose", "Notes"],
+          "rows": [
+            ["Assess severity", "Talks in words, sits hunched, agitated, RR > 30/min, HR > 120/min, SpO2 < 90%, PEF <= 50% predicted", "-", "**Life-threatening**: drowsy, confused, silent chest, cyanosis, bradycardia, normal/raised PaCO2 -> ICU"],
+            ["1. Oxygen", "Controlled O2 by mask/nasal cannula", "Target **SpO2 93-95%** (children 94-98%)", "Avoid over-oxygenation"],
+            ["2. SABA (inhaled)", "Salbutamol via MDI + spacer or nebuliser", "4-10 puffs or 2.5-5 mg nebulised **every 20 min for 1 h**, then as needed (continuous nebulisation if severe)", "Mainstay; repeat as needed"],
+            ["3. SAMA", "Ipratropium bromide nebulised", "500 mcg every 20 min x 3 doses (with salbutamol)", "Reduces hospital admission in severe attacks"],
+            ["4. Systemic corticosteroid", "Prednisolone oral or hydrocortisone IV", "Prednisolone 40-50 mg OD (5-7 d) or hydrocortisone 100 mg IV 6-8 h", "Give within first hour"],
+            ["5. If no response", "**IV magnesium sulphate**", "2 g IV over 20 min (single dose)", "Bronchodilator (Ca2+ channel block); for severe exacerbation not responding to initial treatment"],
+            ["6. Not routine", "Aminophylline IV, IV/SC beta-agonists, antibiotics (only if evidence of bacterial infection), sedatives (**contraindicated**)", "-", "Aminophylline: poor efficacy, high toxicity; sedatives worsen hypoventilation"],
+            ["7. Refractory", "ICU: non-invasive or invasive ventilation (permissive hypercapnia)", "-", "Consider heliox / ketamine in specialist settings"],
+            ["8. Discharge", "Start/step up ICS-containing controller; OCS course 5-7 d; check inhaler technique; written action plan; review within 2-7 days", "-", "Every exacerbation = treatment failure; review cause"]
+          ]
+        }
+      ],
+      "exam_points": "ICS = cornerstone of asthma control and reduce mortality; **budesonide** preferred ICS in pregnancy; rinse mouth after ICS (thrush, dysphonia); ritonavir + fluticasone -> Cushing's. Acute severe asthma = **O2 + salbutamol + ipratropium + systemic steroid +/- IV MgSO4**; no sedatives. GINA Track 1 reliever = ICS-formoterol."
+    },
+    {
+      "title": "Leukotriene Modifiers, Mast-Cell Stabilisers & Biologics",
+      "disease": "Mild/moderate persistent asthma (add-on), exercise-induced and aspirin-exacerbated asthma, allergic rhinitis, severe allergic asthma, chronic spontaneous urticaria",
+      "intro": "Cysteinyl leukotrienes (LTC4, LTD4, LTE4) from the 5-lipoxygenase pathway cause bronchoconstriction, mucus secretion, oedema and eosinophil recruitment via **CysLT1 receptors**. Montelukast/zafirlukast block CysLT1; zileuton inhibits 5-LOX. Mast-cell stabilisers prevent degranulation (prophylactic only). Biologics are monoclonal antibodies targeting type-2 inflammation in severe asthma (GINA Step 5).",
+      "hindi": "मोंटेलुकास्ट गोली है, इनहेलर से कम असरदार; व्यायाम और एस्पिरिन से होने वाले अस्थमा में उपयोगी। क्रोमोग्लाइकेट केवल बचाव (prevention) के लिए है, अटैक में बेकार। ओमालिज़ुमैब IgE के विरुद्ध इंजेक्शन है - गंभीर एलर्जिक अस्थमा में।",
+      "drugs": [
+        {
+          "generic": "Montelukast",
+          "class_form": "leukotriene receptor antagonist (LTRA), CysLT1 blocker; tablet 10 mg, chewable 4/5 mg, granules",
+          "brands": "Montair (Cipla); Montek LC (with levocetirizine, Sun)",
+          "dose": "Adults and >= 15 y: 10 mg OD in the evening. 6-14 y: 5 mg chewable OD; 2-5 y: 4 mg OD. Exercise-induced: 10 mg at least 2 h before exercise",
+          "indications": "Add-on/alternative controller in mild persistent asthma, **exercise-induced bronchoconstriction**, **aspirin-exacerbated respiratory disease (AERD)**, allergic rhinitis (when other options inappropriate)",
+          "contraindications": "Hypersensitivity; history of depression/suicidal ideation (caution). Phenobarbitone/rifampicin decrease levels. Not for acute attack",
+          "moa": "Competitive antagonist of **CysLT1 receptor** -> blocks LTD4-induced bronchoconstriction, mucus secretion, vascular permeability and eosinophil recruitment",
+          "adverse": "**Neuropsychiatric events (USFDA boxed warning 2020)**: agitation, sleep disturbance, nightmares, depression, suicidal thoughts; headache, abdominal pain; rare **Churg-Strauss syndrome (EGPA)** unmasked on steroid withdrawal",
+          "pregnancy": "Can be continued if needed (reassuring data); compatible with lactation",
+          "exam": "Oral once-daily, useful in children, AERD and exercise-induced asthma, but **less effective than ICS**. Montelukast + levocetirizine FDC widely prescribed in India (limited evidence). Zafirlukast: hepatotoxic, warfarin interaction; zileuton (5-LOX inhibitor): LFT monitoring"
+        },
+        {
+          "generic": "Sodium cromoglycate (Cromolyn sodium)",
+          "class_form": "mast-cell stabiliser; inhaler (MDI/rotacap), nasal spray, 2% eye drops, oral capsule",
+          "brands": "Ifiral (Cipla); eye drops - many generics",
+          "dose": "Inhaled: 10-20 mg QID (MDI 5 mg x 2 puffs QID); prophylaxis 15-30 min before exercise/allergen. Eye drops 2%: 1-2 drops QID. Nasal 4%: 1 spray each nostril QID. Oral (mastocytosis/food allergy): 200 mg QID before meals",
+          "indications": "**Prophylaxis** of allergic and exercise-induced asthma (mainly children; now rarely used), allergic conjunctivitis (vernal keratoconjunctivitis), allergic rhinitis, systemic mastocytosis",
+          "contraindications": "Hypersensitivity; **useless in acute attack** (no bronchodilator action)",
+          "moa": "Stabilises mast-cell membrane (probably via chloride channel inhibition) -> prevents degranulation and release of histamine, leukotrienes; also inhibits sensory nerve activation. Must be given before exposure",
+          "adverse": "Very safe: throat irritation, cough, transient bronchospasm (dry powder), bad taste; rare hypersensitivity",
+          "pregnancy": "Safe (negligible absorption)",
+          "exam": "Only prophylactic; **< 1% absorbed orally**. Needs 2-4 weeks for full effect. Ketotifen = oral mast-cell stabiliser + H1 blocker (sedation, weight gain)"
+        },
+        {
+          "generic": "Omalizumab",
+          "class_form": "humanised anti-IgE monoclonal antibody (biologic); SC injection 75/150 mg prefilled syringe",
+          "brands": "Xolair (Novartis)",
+          "dose": "Allergic asthma: **75-600 mg SC every 2 or 4 weeks** per dosing table based on baseline serum IgE (30-1500 IU/mL) and body weight. Chronic spontaneous urticaria: 150-300 mg SC every 4 weeks (independent of IgE). Trial for at least 16 weeks",
+          "indications": "Moderate-severe persistent **allergic asthma** (>= 6 y) uncontrolled on high-dose ICS-LABA (GINA Step 5), **chronic spontaneous urticaria** refractory to H1 antihistamines, nasal polyps, IgE-mediated food allergy (USFDA 2024)",
+          "contraindications": "Hypersensitivity/previous anaphylaxis to omalizumab; not for acute bronchospasm. Caution: parasitic (helminth) infection risk in endemic areas",
+          "moa": "Binds Fc (C epsilon 3) domain of **free IgE** -> prevents IgE binding to FcepsilonRI on mast cells and basophils -> reduces mediator release; down-regulates FcepsilonRI expression",
+          "adverse": "Injection-site reactions, headache; **anaphylaxis (~0.1-0.2%; may be delayed)** -> observe after injection, carry adrenaline; serum sickness, helminth infections",
+          "pregnancy": "IgG crosses placenta (especially 3rd trimester); registry data reassuring - use if clearly needed",
+          "exam": "First biologic for asthma (anti-IgE). Other Step-5 biologics: **mepolizumab/reslizumab** (anti-IL-5), **benralizumab** (anti-IL-5R-alpha, depletes eosinophils), **dupilumab** (anti-IL-4R-alpha), **tezepelumab** (anti-TSLP, works in non-type-2 too). Very costly in India"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Montelukast: CysLT1 blocker, evening dose, boxed warning for neuropsychiatric events, drug of choice add-on in AERD/exercise-induced asthma. Cromoglycate: prophylactic only. Omalizumab: anti-IgE, dose by IgE and weight, risk of anaphylaxis."
+    },
+    {
+      "title": "Drugs for Cough (Antitussives, Mucolytics, Expectorants)",
+      "disease": "Dry irritating cough, productive cough with thick sputum, chronic bronchitis/COPD, bronchiectasis; NAC as paracetamol antidote",
+      "intro": "Cough is a protective reflex - **treat the cause** (asthma, GERD, post-nasal drip, ACE inhibitor, TB, infection). **Antitussives** (central cough suppressants) are only for dry, distressing cough; never in productive cough. **Mucolytics** reduce sputum viscosity; **expectorants** increase volume of bronchial secretion (weak evidence). Combining an antitussive with an expectorant is **irrational**. Most OTC cough syrups are fixed-dose combinations (FDCs) of little proven benefit.",
+      "hindi": "सूखी खांसी में दबाने वाली दवा (डेक्सट्रोमेथॉर्फन), बलगम वाली खांसी में बलगम पतला करने वाली दवा (एम्ब्रोक्सोल)। दोनों को साथ देना गलत है। 2 साल से छोटे बच्चों को खांसी-जुकाम की सिरप नहीं देनी चाहिए।",
+      "drugs": [
+        {
+          "generic": "Dextromethorphan",
+          "class_form": "non-opioid (d-isomer of levorphanol analogue) central antitussive; syrup, tablet; mostly in FDCs",
+          "brands": "Mostly FDC syrups, e.g. Alex (with chlorpheniramine + phenylephrine); many generics",
+          "dose": "Adults: 10-20 mg every 4 h or 30 mg every 6-8 h; **max 120 mg/day**. Children 6-12 y: 5-10 mg every 4 h (max 60 mg/day). Not for children < 4 y",
+          "indications": "Dry, non-productive, distressing cough",
+          "contraindications": "Productive cough, children < 4 y (< 2 y absolute), **MAO inhibitors (within 14 days)**, SSRIs/SNRIs, linezolid (serotonin syndrome); CYP2D6 inhibitors (fluoxetine, quinidine) raise levels; respiratory failure",
+          "moa": "Raises cough threshold in medullary cough centre; **NMDA receptor antagonist** and sigma-1 agonist; no action on mu opioid receptors at antitussive dose -> **no analgesia, no dependence, no constipation** at therapeutic dose",
+          "adverse": "Dizziness, drowsiness, nausea; high doses -> dissociative euphoria/hallucinations (abuse - 'robo-tripping'), **serotonin syndrome** with serotonergic drugs",
+          "pregnancy": "Generally considered safe at standard doses; acceptable in lactation (short term)",
+          "exam": "Most commonly used antitussive; **NMDA antagonist**, not an analgesic. Dextromethorphan + quinidine used for pseudobulbar affect. DEG/EG-contaminated cough syrups have caused child deaths (Gambia, Uzbekistan 2022; Madhya Pradesh 2025)"
+        },
+        {
+          "generic": "Codeine",
+          "class_form": "opioid (methylmorphine) antitussive and weak analgesic; linctus/syrup, tablet 15/30 mg; Schedule H1 / narcotic-controlled",
+          "brands": "Codeine phosphate linctus; many generics (combination syrups widely misused)",
+          "dose": "Antitussive: 10-20 mg every 4-6 h, **max 120 mg/day** (adults). Analgesic: 30-60 mg every 4-6 h (max 240 mg/day)",
+          "indications": "Severe dry cough (short term), mild-moderate pain, diarrhoea (historical)",
+          "contraindications": "**Children < 12 y; < 18 y after tonsillectomy/adenoidectomy; CYP2D6 ultra-rapid metabolisers; breastfeeding**; productive cough, asthma attack, respiratory depression, head injury, paralytic ileus. CNS depressants/benzodiazepines/alcohol -> respiratory depression",
+          "moa": "Prodrug: ~10% O-demethylated by **CYP2D6 -> morphine**; acts on mu receptors and directly suppresses medullary cough centre (antitussive effect at lower doses than analgesia)",
+          "adverse": "**Constipation**, sedation, nausea, respiratory depression (fatal in ultra-rapid metabolisers), dependence and abuse (cough syrup addiction), dryness of secretions",
+          "pregnancy": "Avoid near term (neonatal withdrawal/respiratory depression); **contraindicated in lactation** (infant morphine toxicity)",
+          "exam": "Codeine = standard antitussive against which others are compared. **Pharmacogenetics: CYP2D6** poor metabolisers - no effect; ultra-rapid - toxicity. Chlorpheniramine + codeine syrup FDC banned in India (2023)"
+        },
+        {
+          "generic": "Ambroxol",
+          "class_form": "mucolytic (active metabolite of bromhexine); tablet 30 mg, SR 75 mg, syrup 15/30 mg per 5 mL, lozenges",
+          "brands": "Mucolite, Ambrodil; many generics and FDCs",
+          "dose": "Adults: 30 mg TDS for 2-3 days, then 30 mg BD; or 75 mg SR OD. Children: about 1.2-1.6 mg/kg/day in divided doses (per label)",
+          "indications": "Acute and chronic bronchopulmonary disease with thick, tenacious sputum (bronchitis, COPD); sore throat (lozenges); neonatal RDS prevention (historical)",
+          "contraindications": "Hypersensitivity, previous SJS/TEN; caution in peptic ulcer, severe renal/hepatic impairment. Avoid with antitussives (impair clearance of loosened mucus)",
+          "moa": "Depolymerises mucopolysaccharide fibres, **stimulates surfactant secretion** by type II pneumocytes and increases mucociliary clearance; local anaesthetic (Na+ channel block) effect in throat",
+          "adverse": "Nausea, GI upset, taste change, rash; rare **anaphylaxis and severe cutaneous reactions (SJS/TEN)** - EMA 2015 warning",
+          "pregnancy": "Avoid in 1st trimester; avoid in lactation (excreted in milk)",
+          "exam": "Ambroxol = metabolite of bromhexine; **surfactant-stimulating** mucolytic. Antibiotic penetration into sputum claimed to increase"
+        },
+        {
+          "generic": "Bromhexine",
+          "class_form": "mucolytic (vasicine derivative from Adhatoda vasica); tablet 8 mg, syrup 4 mg/5 mL",
+          "brands": "Bisolvon; in Ascoril (with terbutaline + guaifenesin)",
+          "dose": "Adults: 8-16 mg TDS. Children 6-12 y: 4 mg TDS; 2-6 y: 4 mg BD (per label)",
+          "indications": "Productive cough with viscid sputum (bronchitis, COPD, bronchiectasis)",
+          "contraindications": "Hypersensitivity; caution in peptic ulcer (gastric mucosal irritation), severe hepatic/renal impairment",
+          "moa": "Depolymerises mucopolysaccharides by releasing lysosomal enzymes -> breaks network of sputum fibres; increases serous secretion; converted to ambroxol in liver",
+          "adverse": "GI upset, rhinorrhoea, lacrimation, transient rise in liver enzymes; rare hypersensitivity/severe skin reactions",
+          "pregnancy": "Avoid in 1st trimester unless needed; avoid in lactation",
+          "exam": "Derived from **Vasaka (Adhatoda vasica)** alkaloid vasicine. Salbutamol + bromhexine FDC banned in India (2023)"
+        },
+        {
+          "generic": "N-acetylcysteine (NAC)",
+          "class_form": "mucolytic (free -SH group) and glutathione precursor; effervescent tablet 600 mg, granules, nebulisation 20%, IV injection 200 mg/mL",
+          "brands": "Mucinac (Cipla), Mucomix (injection); Fluimucil",
+          "dose": "Mucolytic: 600 mg OD or 200 mg TDS orally. **Paracetamol poisoning (IV 21-h regimen)**: 150 mg/kg over 1 h, then 50 mg/kg over 4 h, then 100 mg/kg over 16 h (total 300 mg/kg); oral 140 mg/kg load then 70 mg/kg every 4 h x 17 doses",
+          "indications": "Productive cough with thick sputum, COPD exacerbation prevention, bronchiectasis; **antidote for paracetamol poisoning** (best within 8-10 h); contrast nephropathy prevention (no proven benefit)",
+          "contraindications": "Hypersensitivity (but in paracetamol overdose, benefit outweighs risk). Caution: **asthma (inhaled NAC -> bronchospasm)**, peptic ulcer. Do not mix with antibiotics in nebuliser",
+          "moa": "Free sulfhydryl group **breaks disulfide (S-S) bonds** of mucoproteins -> reduces viscosity. As antidote: replenishes **glutathione** -> detoxifies NAPQI (toxic paracetamol metabolite)",
+          "adverse": "Nausea, vomiting, rotten-egg smell; inhaled - bronchospasm, rhinorrhoea; IV - **anaphylactoid reaction** (flushing, rash, bronchospasm; non-IgE, rate related)",
+          "pregnancy": "Safe; use antidote in pregnancy without hesitation",
+          "exam": "**NAC = antidote for paracetamol (NAPQI)**; give regardless of time if hepatotoxicity present. Inhaled NAC can cause bronchospasm in asthmatics - pretreat with salbutamol"
+        },
+        {
+          "generic": "Guaifenesin (Guaiphenesin)",
+          "class_form": "expectorant; syrup, tablet; mostly in FDCs",
+          "brands": "In FDCs, e.g. Ascoril (with terbutaline + bromhexine); many generics",
+          "dose": "Adults: 200-400 mg every 4 h; **max 2.4 g/day** (ER 600-1200 mg every 12 h). Children per label; avoid < 4 y",
+          "indications": "Productive cough with thick sputum (symptomatic, evidence weak)",
+          "contraindications": "Hypersensitivity; children < 4 y (in OTC combinations); **combination with antitussive** is irrational",
+          "moa": "Irritates gastric mucosa -> vagal reflex increases watery bronchial secretion (**stimulant/reflex expectorant**) -> thins sputum, eases expectoration",
+          "adverse": "Nausea, vomiting, dizziness; renal stones with chronic high-dose use",
+          "pregnancy": "Avoid in 1st trimester (limited data); use with caution in lactation",
+          "exam": "Reflex expectorant (like ammonium chloride, ipecac in low dose). **Antitussive + expectorant FDC is irrational** - one suppresses the cough needed to clear the secretions that the other increases"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Banned / withdrawn cough-cold products in India (high-yield)",
+          "headers": ["Year / action", "Examples", "Reason", "Exam note"],
+          "rows": [
+            ["2016 (Govt of India, Sec 26A, Drugs & Cosmetics Act)", "344 FDCs banned incl. many cough-cold syrups; Supreme Court referred to DTAB -> **328 FDCs re-banned in 2018**", "No therapeutic justification (irrational FDCs; Kokate committee review)", "Prescribe single ingredients wherever possible"],
+            ["June 2023", "14 FDCs banned, e.g. **chlorpheniramine + codeine syrup**, **pholcodine + promethazine**, **salbutamol + bromhexine**, ammonium chloride + bromhexine + dextromethorphan, paracetamol + bromhexine + phenylephrine + chlorpheniramine + guaifenesin", "Irrational, risk without benefit", "Antitussive + expectorant / mucolytic combinations are irrational"],
+            ["August 2024", "156 FDCs banned, many cold/allergy combinations (e.g. cetirizine/levocetirizine + paracetamol + phenylephrine)", "Irrational combinations, risk to patients", "Many 'cold' tablets in pharmacies are FDCs - check current CDSCO list"],
+            ["Pholcodine", "Withdrawn (EMA 2022/2023)", "Cross-sensitisation -> **anaphylaxis with neuromuscular blockers** during anaesthesia", "Classic exam MCQ"],
+            ["Paediatric advisory (DGHS, Oct 2025) and labelling", "Cough-cold medicines **not to be given to children < 2 y**; generally not recommended < 5 y; chlorpheniramine + phenylephrine FDC labelled 'not for < 4 y' (CDSCO 2023)", "Toxicity, no benefit; DEG-contaminated syrup deaths", "Use honey (> 1 y), saline drops, fluids"]
+          ]
+        }
+      ],
+      "exam_points": "Treat the cause of cough; antitussives for dry cough only. Dextromethorphan = NMDA antagonist, no analgesia; serotonin syndrome with MAOI/SSRI. Codeine = CYP2D6 prodrug -> morphine; contraindicated < 12 y and lactation. NAC breaks disulfide bonds; antidote for paracetamol. Pholcodine withdrawn (anaphylaxis with NMBAs). Many cough FDCs banned in India (2016/2018, 2023, 2024)."
+    },
+    {
+      "title": "Allergic Rhinitis & Urticaria - Antihistamines and Nasal Preparations",
+      "disease": "Allergic rhinitis (seasonal/perennial), acute and chronic urticaria, allergic conjunctivitis, pruritus, common cold (symptomatic), motion sickness (1st generation)",
+      "intro": "H1 antihistamines are **inverse agonists** at H1 receptors (stabilise inactive conformation). **1st generation**: lipophilic, cross BBB -> sedation, anticholinergic effects (dry mouth, urinary retention). **2nd generation**: P-glycoprotein substrates, poorly cross BBB, minimal anticholinergic effect, once daily -> preferred. For allergic rhinitis, **intranasal corticosteroid is the most effective single drug**; for urticaria, 2nd-generation antihistamine is first-line (EAACI/WAO: can up-dose up to 4 times; then omalizumab; then ciclosporin).",
+      "hindi": "पुरानी एंटीहिस्टामिन (क्लोरफेनिरामिन) से नींद आती है - गाड़ी चलाने वाले न लें। नई दवाएँ (सेटिरिज़िन, फेक्सोफेनाडिन) दिन में एक बार, कम नींद। नाक खोलने वाले ड्रॉप (ऑक्सीमेटाज़ोलिन) 5 दिन से ज़्यादा न डालें, वरना rebound बंद नाक होती है।",
+      "drugs": [
+        {
+          "generic": "Chlorpheniramine maleate (Chlorphenamine)",
+          "class_form": "1st-generation H1 antihistamine (alkylamine); tablet 4 mg, syrup 2 mg/5 mL, injection 10 mg/mL",
+          "brands": "Piriton; in many cold FDCs; many generics",
+          "dose": "Oral 4 mg every 4-6 h, **max 24 mg/day**. Children 6-12 y: 2 mg every 4-6 h (max 12 mg/day). Inj 10 mg IM/slow IV (adjunct in anaphylaxis, after adrenaline)",
+          "indications": "Allergic rhinitis, urticaria, pruritus, allergic reactions, adjunct in anaphylaxis (skin symptoms), common cold (with decongestant)",
+          "contraindications": "Neonates/children < 2 y, narrow-angle glaucoma, BPH/urinary retention, MAOIs; CNS depressants and alcohol (additive sedation); operating machinery/driving",
+          "moa": "H1 receptor inverse agonist -> blocks histamine-induced vasodilation, increased permeability, itching, bronchoconstriction; crosses BBB (sedation); weak antimuscarinic action",
+          "adverse": "**Sedation**, impaired psychomotor performance, dry mouth, blurred vision, urinary retention, constipation; paradoxical excitation in children; overdose - seizures",
+          "pregnancy": "Long experience - acceptable if needed; avoid in lactation (infant drowsiness; may reduce milk)",
+          "exam": "Least sedating among 1st-generation agents; inexpensive, injectable. Sedating antihistamines also used for motion sickness (promethazine, dimenhydrinate), sleep (diphenhydramine), anxiety/itch (hydroxyzine)"
+        },
+        {
+          "generic": "Cetirizine",
+          "class_form": "2nd-generation H1 antihistamine (carboxylated metabolite of hydroxyzine, piperazine); tablet 10 mg, syrup 5 mg/5 mL",
+          "brands": "Cetzine, Alerid, Okacet",
+          "dose": "Adults: **10 mg OD** (5 mg OD in moderate renal impairment). Children 2-6 y: 2.5 mg BD (or 5 mg OD); 6-12 y: 5 mg BD or 10 mg OD",
+          "indications": "Allergic rhinitis, **urticaria** (acute and chronic), allergic conjunctivitis, atopic dermatitis itch",
+          "contraindications": "Hypersensitivity (incl. hydroxyzine), **end-stage renal disease (CrCl < 10)**; caution with alcohol/CNS depressants, epilepsy",
+          "moa": "Selective peripheral H1 inverse agonist; little BBB penetration; also inhibits eosinophil migration (mild anti-allergic effect)",
+          "adverse": "**Mild sedation (most sedating of 2nd generation, ~10%)**, headache, dry mouth, fatigue; no QT prolongation",
+          "pregnancy": "Acceptable (preferred 2nd-gen with loratadine); compatible with lactation",
+          "exam": "Rapid onset (1 h), mainly renal excretion unchanged -> **reduce dose in renal failure**. No cardiotoxicity (unlike terfenadine/astemizole - withdrawn for torsades)"
+        },
+        {
+          "generic": "Levocetirizine",
+          "class_form": "R-enantiomer of cetirizine; 2nd-generation H1 antihistamine; tablet 5 mg, syrup 2.5 mg/5 mL",
+          "brands": "Xyzal, Levocet; Montek LC (with montelukast)",
+          "dose": "Adults and > 12 y: **5 mg OD** (evening). 6-12 y: 2.5 mg OD; 2-6 y: 1.25 mg BD. Renal: CrCl 30-49 -> 5 mg alternate days; 10-29 -> twice weekly; < 10 contraindicated",
+          "indications": "Allergic rhinitis, chronic idiopathic urticaria",
+          "contraindications": "ESRD (CrCl < 10 mL/min), children < 6 mo; caution with alcohol, CNS depressants, urinary retention",
+          "moa": "Active enantiomer of cetirizine; ~2 times higher H1 affinity -> half dose gives equal effect",
+          "adverse": "Somnolence, dry mouth, fatigue, headache; rare urinary retention, pruritus on stopping after long use",
+          "pregnancy": "Limited data; cetirizine/loratadine preferred; avoid in lactation if possible",
+          "exam": "Chiral switch of cetirizine (5 mg = cetirizine 10 mg). Montelukast + levocetirizine is one of the most prescribed FDCs in India for rhinitis"
+        },
+        {
+          "generic": "Fexofenadine",
+          "class_form": "2nd-generation H1 antihistamine (active metabolite of terfenadine); tablet 120/180 mg, suspension",
+          "brands": "Allegra (Sanofi); many generics",
+          "dose": "Allergic rhinitis: **120 mg OD** (or 60 mg BD). Chronic urticaria: **180 mg OD**. Children 6-11 y: 30 mg BD. Take with water, not with fruit juice",
+          "indications": "Seasonal allergic rhinitis, chronic idiopathic urticaria; preferred in pilots/drivers (non-sedating)",
+          "contraindications": "Hypersensitivity. **Fruit juices (grapefruit, orange, apple) reduce absorption** (OATP1A2 inhibition); **Al/Mg antacids** within 15 min reduce absorption. Erythromycin/ketoconazole increase levels (P-gp) - not dangerous",
+          "moa": "Selective peripheral H1 inverse agonist; P-glycoprotein substrate -> virtually no CNS entry; no hERG K+ channel block",
+          "adverse": "Headache, nausea, dizziness; **truly non-sedating** even at higher doses; no QT effect",
+          "pregnancy": "Limited data - loratadine/cetirizine preferred; acceptable in lactation",
+          "exam": "**Least sedating** antihistamine (no CNS penetration). Terfenadine (parent drug) withdrawn - torsades de pointes with CYP3A4 inhibitors; fexofenadine is its safe metabolite"
+        },
+        {
+          "generic": "Loratadine / Desloratadine",
+          "class_form": "2nd-generation H1 antihistamines (tricyclic, piperidine); desloratadine = active metabolite of loratadine; tablets 10 mg / 5 mg, syrup",
+          "brands": "Lorfast (loratadine); desloratadine - many generics (Aerius internationally)",
+          "dose": "Loratadine **10 mg OD** (hepatic/severe renal impairment: 10 mg alternate days); children 2-12 y (< 30 kg): 5 mg OD. Desloratadine **5 mg OD**; children 6-11 y: 2.5 mg OD",
+          "indications": "Allergic rhinitis, chronic urticaria",
+          "contraindications": "Hypersensitivity; caution in severe hepatic impairment. CYP3A4/2D6 inhibitors raise loratadine levels (no cardiac toxicity)",
+          "moa": "Long-acting selective peripheral H1 inverse agonist; loratadine is metabolised (CYP3A4, 2D6) to desloratadine (long t1/2 ~27 h)",
+          "adverse": "Headache, fatigue, dry mouth; minimal sedation; no QT effect at standard doses",
+          "pregnancy": "**Loratadine is a preferred antihistamine in pregnancy** (with cetirizine); compatible with lactation",
+          "exam": "Loratadine = prodrug-like (desloratadine is the active metabolite). Pregnancy choice: loratadine/cetirizine; chlorpheniramine if 1st generation needed"
+        },
+        {
+          "generic": "Bilastine",
+          "class_form": "newer 2nd-generation H1 antihistamine (piperidine); tablet 20 mg, oral solution (children)",
+          "brands": "Bilaxten (Menarini); many generics",
+          "dose": "Adults and >= 12 y: **20 mg OD on empty stomach** (1 h before or 2 h after food/fruit juice). Children 6-11 y (>= 20 kg): 10 mg OD. No renal/hepatic dose adjustment",
+          "indications": "Allergic rhinoconjunctivitis, urticaria",
+          "contraindications": "Hypersensitivity. Food and **grapefruit/fruit juice** reduce absorption; P-gp inhibitors (ketoconazole, erythromycin, ciclosporin, diltiazem) increase levels (avoid in renal impairment with these)",
+          "moa": "Highly selective peripheral H1 inverse agonist; P-gp substrate -> no CNS penetration; not metabolised (excreted unchanged)",
+          "adverse": "Headache, somnolence (rare), dizziness; no QT prolongation at therapeutic dose",
+          "pregnancy": "Avoid (insufficient data)",
+          "exam": "Must be taken on **empty stomach**; not metabolised by CYP -> few interactions. Non-sedating, no psychomotor impairment"
+        },
+        {
+          "generic": "Oxymetazoline / Xylometazoline",
+          "class_form": "topical nasal decongestants (imidazoline alpha-adrenergic agonists); nasal drops/spray - oxymetazoline 0.05% adult, 0.025%/0.01% paediatric; xylometazoline 0.1% adult, 0.05% paediatric",
+          "brands": "Nasivion (oxymetazoline), Otrivin (xylometazoline)",
+          "dose": "Oxymetazoline 0.05%: 2-3 drops/sprays each nostril every 10-12 h (max 2 times/day). Xylometazoline 0.1%: 1-2 sprays each nostril up to TDS. **Do not use > 3-5 (max 7) days**",
+          "indications": "Nasal congestion in common cold, acute sinusitis, allergic rhinitis (short term); before nasal endoscopy/surgery; eustachian tube block (otitis media, air travel)",
+          "contraindications": "Infants (adult strength), **MAOIs/TCAs**, atrophic rhinitis, narrow-angle glaucoma; caution: hypertension, IHD, hyperthyroidism, diabetes, BPH. Not after trans-sphenoidal surgery",
+          "moa": "Direct alpha-1 and alpha-2A agonism on nasal mucosal blood vessels -> vasoconstriction -> shrinks engorged mucosa, opens airway and sinus ostia. Oxymetazoline longer acting (up to 12 h)",
+          "adverse": "Burning, stinging, dryness, sneezing; **rebound congestion - rhinitis medicamentosa** with prolonged use; systemic absorption -> hypertension, palpitation; infants -> CNS depression, bradycardia, hypothermia (imidazoline toxicity)",
+          "pregnancy": "Short-term use acceptable; avoid prolonged use",
+          "exam": "**Rhinitis medicamentosa** = rebound congestion after > 5 days use (treat: stop drug, intranasal steroid). Oral decongestant: phenylephrine/pseudoephedrine (pseudoephedrine - hypertension, restricted; phenylpropanolamine banned - haemorrhagic stroke)"
+        },
+        {
+          "generic": "Fluticasone nasal (propionate / furoate)",
+          "class_form": "intranasal corticosteroid (INCS); aqueous nasal spray - propionate 50 mcg/spray, furoate 27.5 mcg/spray",
+          "brands": "Flomist (propionate, Cipla), Avamys (furoate)",
+          "dose": "Propionate: **2 sprays (100 mcg) each nostril OD** (200 mcg/day), reduce to 1 spray each nostril for maintenance. Furoate: 2 sprays each nostril OD (110 mcg/day). Children (4-11 y): 1 spray each nostril OD",
+          "indications": "**Allergic rhinitis (most effective single drug; first-line for moderate-severe/persistent)**, nasal polyps, non-allergic rhinitis, adjunct in acute sinusitis, adenoid hypertrophy",
+          "contraindications": "Hypersensitivity, untreated nasal infection, recent nasal surgery/trauma (until healed). Ritonavir/cobicistat -> systemic steroid effects (Cushing's)",
+          "moa": "Local glucocorticoid -> reduces mucosal inflammation, eosinophil and mast-cell influx, cytokine release -> relieves congestion, sneezing, rhinorrhoea, itching (also eye symptoms)",
+          "adverse": "Epistaxis, nasal dryness/irritation, headache; rare septal perforation, raised IOP/cataract; minimal systemic absorption",
+          "pregnancy": "Acceptable (budesonide nasal has most data)",
+          "exam": "INCS best for **nasal congestion** and overall AR control; onset 12 h, full effect in 1-2 weeks -> use regularly, not PRN. Aim spray away from septum"
+        },
+        {
+          "generic": "Azelastine",
+          "class_form": "2nd-generation H1 antihistamine (phthalazinone) with mast-cell stabilising action; nasal spray 0.1% (137 mcg/spray), eye drops 0.05%; fixed combination with fluticasone",
+          "brands": "Azep (nasal spray); combinations with fluticasone available",
+          "dose": "1-2 sprays each nostril BD (adults and > 6 y; per label). Eye drops: 1 drop BD. Azelastine-fluticasone (137/50 mcg): 1 spray each nostril BD",
+          "indications": "Seasonal and perennial allergic rhinitis, vasomotor rhinitis; allergic conjunctivitis (eye drops)",
+          "contraindications": "Hypersensitivity; caution with alcohol and CNS depressants (systemic absorption), driving",
+          "moa": "H1 receptor antagonist + mast-cell stabilisation + inhibition of leukotriene/cytokine release; rapid onset (15-30 min)",
+          "adverse": "**Bitter taste (dysgeusia)** - commonest, somnolence, nasal irritation, epistaxis, headache",
+          "pregnancy": "Avoid in 1st trimester (limited data); use with caution in lactation",
+          "exam": "Fastest-acting nasal agent for AR; **INCS + intranasal antihistamine** combination more effective than either alone. Bitter taste is characteristic"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "1st vs 2nd generation H1 antihistamines",
+          "headers": ["Feature", "1st generation (e.g. chlorpheniramine, diphenhydramine, promethazine)", "2nd generation (e.g. cetirizine, fexofenadine, loratadine, bilastine)", "Exam note"],
+          "rows": [
+            ["CNS penetration", "High (lipophilic) -> sedation", "Low (P-gp substrates) -> minimal sedation", "Fexofenadine, bilastine least sedating"],
+            ["Anticholinergic effect", "Present (dry mouth, urinary retention)", "Absent/negligible", "1st gen used in motion sickness, as hypnotic"],
+            ["Dosing", "3-4 times daily", "Once daily", "Better adherence"],
+            ["Cardiac toxicity", "Overdose - arrhythmia, seizures", "Terfenadine, astemizole withdrawn (QT); current agents safe", "Fexofenadine = metabolite of terfenadine"],
+            ["Use", "Anaphylaxis adjunct (inj), pruritus at night, motion sickness, vomiting of pregnancy (doxylamine)", "Allergic rhinitis, urticaria (first-line; up-dose to 4x in chronic urticaria)", "Antihistamines do not treat anaphylaxis - adrenaline does"]
+          ]
+        }
+      ],
+      "exam_points": "Intranasal steroid = most effective for allergic rhinitis; 2nd-gen antihistamine = first-line for urticaria. Pregnancy: loratadine/cetirizine. Fexofenadine: no fruit juice; bilastine: empty stomach. Cetirizine/levocetirizine: dose reduction in renal failure. Nasal decongestants > 5 days -> rhinitis medicamentosa. Terfenadine/astemizole withdrawn (torsades)."
+    },
+    {
+      "title": "Respiratory Tract Infections - Drug of Choice (Cross-reference)",
+      "disease": "Common cold, influenza, pharyngitis, sinusitis, community-acquired pneumonia, whooping cough, diphtheria, tuberculosis",
+      "intro": "Most upper respiratory infections are **viral - antibiotics are not indicated** (ICMR AMR stewardship). Detailed pharmacology of each antimicrobial is given in the Part B (infections by organism type) chapters; this table is a quick disease-wise guide. Doses are standard adult doses unless stated.",
+      "hindi": "सर्दी-जुकाम वायरल है - एंटीबायोटिक की ज़रूरत नहीं। गले के बैक्टीरियल संक्रमण (स्ट्रेप) में 10 दिन पेनिसिलिन/अमोक्सिसिलिन ताकि रूमेटिक फीवर न हो। टीबी की दवाएँ NTEP के अनुसार - बैक्टीरियल/माइकोबैक्टीरियल अध्याय देखें।",
+      "drugs": [],
+      "extra_tables": [
+        {
+          "caption": "Respiratory infections - drug of choice (quick reference)",
+          "headers": ["Infection (usual organism)", "Drug of choice and dose", "Alternatives / penicillin allergy", "Key notes"],
+          "rows": [
+            ["Common cold (rhinovirus, coronavirus)", "**No antibiotic**. Symptomatic: paracetamol 500-1000 mg every 6 h, saline drops, steam, fluids; short-term decongestant +/- 1st-gen antihistamine in adults", "Honey for cough (> 1 y)", "Cough-cold medicines not for children < 2 y; antibiotics do not prevent complications"],
+            ["Influenza (influenza A/B)", "**Oseltamivir 75 mg BD x 5 days** (start within 48 h; any time in high-risk/severe)", "Zanamivir inhaled 10 mg BD x 5 d; baloxavir single dose", "Treat high-risk groups (pregnancy, elderly, comorbid); annual vaccine"],
+            ["Acute pharyngitis / tonsillitis (Group A Streptococcus)", "**Penicillin V 500 mg BD (or 250 mg QID) x 10 days** or amoxicillin 500 mg BD x 10 d (children 50 mg/kg OD, max 1 g); or benzathine penicillin G 1.2 MU deep IM single dose (< 27 kg: 0.6 MU)", "Cephalexin 500 mg BD x 10 d (non-anaphylactic allergy); azithromycin 500 mg OD x 5 d (children 12 mg/kg); clindamycin", "Full 10 days to prevent **rheumatic fever**; most sore throats are viral (Centor/McIsaac score)"],
+            ["Acute bacterial sinusitis (S. pneumoniae, H. influenzae, M. catarrhalis)", "**Amoxicillin-clavulanate 625 mg TDS (or 1 g BD) x 5-7 days** (children 10-14 d)", "Doxycycline 100 mg BD; levofloxacin 500-750 mg OD (reserve)", "Antibiotics only if symptoms > 10 days, severe, or 'double worsening'; INCS + saline irrigation"],
+            ["Community-acquired pneumonia - OPD (S. pneumoniae, atypicals)", "**Amoxicillin 1 g TDS x 5 days**; add/consider azithromycin 500 mg OD x 3-5 d (atypicals)", "Doxycycline 100 mg BD x 5 d; amoxicillin-clavulanate if comorbid", "Use CURB-65 to decide admission. Avoid fluoroquinolones empirically in India (**masks TB**, resistance)"],
+            ["CAP - admitted (non-ICU / ICU)", "**Ceftriaxone 1-2 g IV OD (or amoxicillin-clavulanate 1.2 g IV TDS) + azithromycin 500 mg OD**; duration 5-7 days", "Respiratory FQ (levofloxacin 750 mg OD / moxifloxacin 400 mg OD) in beta-lactam allergy; add anti-pseudomonal (piperacillin-tazobactam) or MRSA cover (vancomycin/linezolid) only if risk factors", "Send sputum AFB/CBNAAT to exclude TB; switch IV to oral when stable"],
+            ["Whooping cough (Bordetella pertussis)", "**Azithromycin 500 mg day 1, then 250 mg days 2-5** (infants/children 10 mg/kg day 1, 5 mg/kg days 2-5; < 1 month: 10 mg/kg OD x 5 d)", "Clarithromycin 7 d; erythromycin 14 d (avoid < 1 month - **IHPS**); cotrimoxazole x 14 d (> 2 months)", "Antibiotic in catarrhal stage shortens illness; in paroxysmal stage only reduces spread. **Same regimen for close contacts**; DTwP/DTaP vaccination"],
+            ["Diphtheria (Corynebacterium diphtheriae)", "**Diphtheria antitoxin (DAT)** 20,000-100,000 IU IV/IM by severity, as early as possible (after sensitivity test) **+ penicillin** (aqueous penicillin G IV or procaine penicillin 6 lakh IU IM daily) x 14 days", "Erythromycin 500 mg QID (children 10-15 mg/kg QID) x 14 days; azithromycin", "Antitoxin neutralises only unbound toxin -> give early. Contacts: erythromycin x 7-10 d or benzathine penicillin + booster vaccine; confirm eradication by culture"],
+            ["Tuberculosis (Mycobacterium tuberculosis)", "**NTEP: 2HRZE + 4HRE** (daily weight-band FDCs) for drug-sensitive TB", "DR-TB: BPaLM (bedaquiline, pretomanid, linezolid, moxifloxacin) 6 months / longer oral regimens per NTEP", "**Refer to the Mycobacterial (TB) chapter, Part B** for drugs, doses, adverse effects; universal DST (CBNAAT/Truenat)"]
+          ]
+        }
+      ],
+      "exam_points": "Antibiotics are not indicated for common cold or most sore throats. Streptococcal pharyngitis: penicillin/amoxicillin 10 days (prevents rheumatic fever). CAP OPD: amoxicillin; inpatient: ceftriaxone + azithromycin. Pertussis: azithromycin (contacts too). Diphtheria: antitoxin + penicillin/erythromycin. Avoid empirical fluoroquinolones (masks TB)."
+    },
+    {
+      "title": "Anaphylaxis",
+      "disease": "Anaphylaxis and anaphylactic shock (drugs - penicillin, NSAIDs, contrast, NMBAs; foods; insect stings; latex), severe angioedema with airway compromise",
+      "intro": "Anaphylaxis = severe, life-threatening, generalised hypersensitivity reaction with **airway, breathing or circulation** problems, usually with skin/mucosal changes. Mediators (histamine, tryptase, leukotrienes, PAF) cause vasodilation, capillary leak, bronchospasm and laryngeal oedema. **Adrenaline IM is the first and most important drug**; antihistamines and steroids are NOT first-line and must never delay adrenaline.",
+      "hindi": "एनाफिलैक्सिस में सबसे पहले एड्रेनालिन 0.5 mg (1 mg/mL की 0.5 mL) जांघ की बाहरी तरफ मांसपेशी में; 5 मिनट में सुधार न हो तो दोहराएँ। एंटीहिस्टामिन और स्टेरॉइड केवल सहायक हैं।",
+      "drugs": [
+        {
+          "generic": "Adrenaline (Epinephrine)",
+          "class_form": "endogenous catecholamine, non-selective alpha + beta agonist; injection 1 mg/mL (1:1000) for IM; 0.1 mg/mL (1:10,000) for IV in cardiac arrest; auto-injectors 0.15/0.3/0.5 mg",
+          "brands": "Adrenaline injection 1 mg/mL ampoule - many generics; auto-injectors (EpiPen) mostly imported",
+          "dose": "**Anaphylaxis: 0.5 mg IM (0.5 mL of 1 mg/mL) in anterolateral thigh** (adults and > 12 y); 6-12 y: 0.3 mg; 6 mo-6 y: 0.15 mg; < 6 mo: 0.1-0.15 mg (or 0.01 mg/kg, max 0.5 mg). **Repeat every 5 min** if no improvement. Refractory: IV infusion (0.05-0.1 mcg/kg/min) by experienced staff. Cardiac arrest: 1 mg IV every 3-5 min",
+          "indications": "**Anaphylaxis (drug of choice)**, cardiac arrest, severe acute asthma (when nothing else available), with local anaesthetics (vasoconstrictor), croup (nebulised), topical haemostasis",
+          "contraindications": "**No absolute contraindication in anaphylaxis**. Otherwise caution: IHD, hypertension, arrhythmias, hyperthyroidism, elderly. Not with LA in end-arteries (fingers, toes, penis, nose, ear). **Beta-blockers** -> resistant anaphylaxis + unopposed alpha (give glucagon); TCAs/MAOIs, cocaine potentiate",
+          "moa": "**Alpha-1**: vasoconstriction -> raises BP, reduces mucosal oedema/airway swelling; **Beta-1**: increased heart rate and contractility; **Beta-2**: bronchodilation and **inhibits mast-cell/basophil mediator release** -> physiological antagonist of histamine",
+          "adverse": "Anxiety, tremor, palpitation, pallor, headache, hypertension, tachyarrhythmias, myocardial ischaemia, pulmonary oedema; **IV bolus of 1:1000 can be fatal**; local necrosis (accidental digital injection)",
+          "pregnancy": "Use without hesitation in maternal anaphylaxis (benefit >> risk); compatible with lactation",
+          "exam": "**IM (thigh) preferred over SC** (faster, higher peak). Concentration for IM = **1:1000 (1 mg/mL)**; IV only 1:10,000 or dilute infusion. Physiological antagonist of histamine. Patients on beta-blockers: **glucagon 1-5 mg IV** over 5 min"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Emergency management of anaphylaxis (adults; Resuscitation Council UK 2021 / WAO-based)",
+          "headers": ["Step", "Action", "Drug and dose", "Notes"],
+          "rows": [
+            ["1. Recognise and call for help", "Sudden onset; Airway (stridor, hoarseness), Breathing (wheeze, SpO2 < 92%), Circulation (hypotension, shock) problems +/- skin changes", "-", "Use ABCDE approach; skin features may be absent in up to 20%"],
+            ["2. Remove trigger", "Stop IV drug/infusion (antibiotic, contrast, blood); remove sting", "-", "Do not delay adrenaline to remove trigger"],
+            ["3. Position", "Lie flat with legs raised; sit up if breathing difficulty; left lateral in pregnancy; recovery position if unconscious", "-", "**Never make the patient stand or walk suddenly** (empty ventricle - cardiac arrest)"],
+            ["4. Adrenaline IM (FIRST DRUG)", "Anterolateral mid-thigh", "**0.5 mg (0.5 mL of 1:1000)** adults; 0.3 mg 6-12 y; 0.15 mg < 6 y; repeat after **5 min** if no improvement", "Most important life-saving step"],
+            ["5. Airway and oxygen", "High-flow oxygen (15 L/min via non-rebreather mask); early intubation/surgical airway if laryngeal oedema", "Nebulised adrenaline may help upper airway oedema (adjunct)", "Call anaesthetist early for stridor"],
+            ["6. IV fluids", "Establish IV access; rapid crystalloid bolus", "**500-1000 mL** (adults) or **20 mL/kg** (children) normal saline/Ringer's; repeat as needed", "Large volumes may be needed (capillary leak)"],
+            ["7. Refractory anaphylaxis (no response after 2 IM doses)", "Adrenaline IV infusion (low dose, monitored) + fluids; consult critical care", "Glucagon 1-5 mg IV if on beta-blockers; vasopressors (noradrenaline/vasopressin) as needed", "ICU monitoring"],
+            ["8. Adjuncts (after adrenaline only)", "Bronchospasm: salbutamol 5 mg neb (+ ipratropium). Skin symptoms: non-sedating oral antihistamine (cetirizine 10 mg) or chlorpheniramine 10 mg IM/IV. Hydrocortisone 200 mg IV - **not routine** (consider in refractory shock/asthma)", "-", "Antihistamines do not treat airway or circulatory problems; steroids do not prevent biphasic reaction reliably"],
+            ["9. Investigations", "**Serum mast-cell tryptase**: ASAP after treatment, at 1-2 h (no later than 4 h), and baseline at >= 24 h", "-", "Raised tryptase confirms mast-cell degranulation"],
+            ["10. Observation and discharge", "Observe at least **6-12 h** (biphasic reaction in ~5%); longer if severe or adrenaline needed > 1 dose", "Prescribe **2 adrenaline auto-injectors**, training, written action plan, allergy referral, medical alert", "Document allergy in records; avoid trigger and cross-reacting drugs"]
+          ]
+        }
+      ],
+      "exam_points": "Adrenaline 0.5 mg IM (1:1000) in anterolateral thigh, repeat every 5 min - drug of choice. IV adrenaline only by experienced staff (1:10,000/infusion). Glucagon for patients on beta-blockers. Antihistamines/steroids are adjuncts only. Observe 6-12 h for biphasic reaction; measure mast-cell tryptase."
+    }
+  ],
+  "summary": [
+    "**SABA (salbutamol)** = reliever; GINA 2024 prefers **as-needed low-dose ICS-formoterol** (Track 1) - SABA-only therapy not recommended in adults/adolescents.",
+    "**LABA never as monotherapy in asthma**; formoterol = fast onset (can be reliever with budesonide, MART), salmeterol = slow onset.",
+    "**LAMA (tiotropium)** = first-line maintenance in COPD; ipratropium is added to salbutamol in acute severe asthma. Quaternary anticholinergics: no CNS effects; caution glaucoma/BPH.",
+    "**Theophylline**: narrow therapeutic index (5-15 mcg/mL); PDE inhibition + adenosine antagonism; smokers clear faster; ciprofloxacin, erythromycin, cimetidine raise levels -> seizures/arrhythmia. Doxofylline lacks adenosine antagonism.",
+    "**ICS** = most effective controller; rinse mouth (oral thrush, dysphonia); budesonide = ICS of choice in pregnancy; ritonavir + fluticasone -> Cushing's.",
+    "**Acute severe asthma**: O2 (SpO2 93-95%) + salbutamol every 20 min + ipratropium + prednisolone 40-50 mg (or hydrocortisone IV) +/- IV MgSO4 2 g; no sedatives; aminophylline not routine.",
+    "**Montelukast**: CysLT1 antagonist; useful in exercise-induced and aspirin-exacerbated asthma; USFDA boxed warning for neuropsychiatric events.",
+    "**Sodium cromoglycate** = prophylactic mast-cell stabiliser only. **Omalizumab** = anti-IgE (dose by IgE and weight); other biologics: mepolizumab, benralizumab, dupilumab, tezepelumab.",
+    "**Cough**: dextromethorphan (NMDA antagonist, serotonin syndrome with MAOI/SSRI); codeine (CYP2D6 -> morphine; contraindicated < 12 y and in lactation); NAC breaks S-S bonds and is the paracetamol antidote; antitussive + expectorant FDC is irrational; pholcodine withdrawn; many cough FDCs banned in India.",
+    "**Antihistamines**: 1st generation sedating/anticholinergic; 2nd generation once daily; fexofenadine least sedating (avoid fruit juice); bilastine on empty stomach; loratadine/cetirizine preferred in pregnancy; cetirizine dose reduction in renal failure.",
+    "**Allergic rhinitis**: intranasal steroid (fluticasone) is most effective; azelastine nasal = fast, bitter taste; nasal decongestants > 5 days -> rhinitis medicamentosa.",
+    "**Respiratory infections**: no antibiotics for common cold; strep throat - penicillin/amoxicillin 10 days; CAP OPD - amoxicillin; pertussis - azithromycin (treat contacts); diphtheria - antitoxin + penicillin/erythromycin; TB - NTEP 2HRZE/4HRE (see TB chapter).",
+    "**Anaphylaxis**: adrenaline **0.5 mg IM (1:1000)** anterolateral thigh, repeat every 5 min; lie flat with legs raised; O2 + IV fluids; glucagon if on beta-blockers; observe 6-12 h; discharge with 2 auto-injectors."
+  ]
+}
