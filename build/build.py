@@ -71,6 +71,35 @@ IMAGES = [im for im in IMAGES if os.path.exists(os.path.join(ROOT, im.get("file"
 FIGS = figs_abd.build() + figs_pelvis.build() + figs_small.build() + diagrams.build()
 FIG_BY_KEY = {f["key"]: f for f in FIGS}
 
+
+def rasterize_panels():
+    """Pre-render speckle-filtered schematic panels to JPEG (keeps PDFs small)."""
+    import hashlib
+    pdir = os.path.join(TMP, "panels")
+    os.makedirs(pdir, exist_ok=True)
+    jobs = []
+    for f in FIGS:
+        new = []
+        for p in f["panels"]:
+            if "feTurbulence" not in p:
+                new.append(p)
+                continue
+            h = hashlib.md5(p.encode()).hexdigest()[:16]
+            jpg = os.path.join(pdir, h + ".jpg")
+            if not os.path.exists(jpg):
+                sp = os.path.join(pdir, h + ".svg")
+                open(sp, "w", encoding="utf-8").write(p)
+                jobs.append({"svg": sp, "out": jpg})
+            new.append(f'<img class="sono-img" src="file://{jpg}"/>')
+        f["panels"] = new
+    if jobs:
+        jp = os.path.join(pdir, "jobs.json")
+        json.dump(jobs, open(jp, "w"))
+        subprocess.run(["node", os.path.join(ROOT, "build", "rasterize.js"), jp], check=True)
+
+
+rasterize_panels()
+
 PREFIX_CH = {"liv": "liver", "gb": "gallbladder", "bil": "gallbladder", "pan": "pancreas", "spl": "spleen", "adr": "spleen",
              "rp": "spleen", "kid": "kidney", "uri": "kidney", "gi": "gi", "per": "gi", "aw": "gi", "mal": "male",
              "gyn": "gynae", "ob": "obstetrics", "vas": "vascular", "thy": "neck", "neck": "neck", "br": "breast",
