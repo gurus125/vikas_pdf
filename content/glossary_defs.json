@@ -1,0 +1,2387 @@
+{
+ "liv-hepatomegaly": {
+  "full_form": "",
+  "definition": "Enlargement of the liver beyond normal size, usually taken as a craniocaudal span above about 15.5–16 cm in the mid-clavicular line in adults.",
+  "significance": "A non-specific sign of many disorders (fatty liver, hepatitis, congestion, infiltration, tumours); the underlying cause must be sought clinically and with further tests."
+ },
+ "liv-fatty-liver": {
+  "full_form": "",
+  "definition": "Abnormal accumulation of triglyceride within hepatocytes (steatosis), most often metabolic (MASLD, formerly NAFLD) or alcohol-related.",
+  "significance": "Very common; can progress to steatohepatitis, fibrosis, cirrhosis and HCC, and is a marker of metabolic syndrome and cardiovascular risk."
+ },
+ "liv-acute-hepatitis": {
+  "full_form": "",
+  "definition": "Acute inflammation of the liver with hepatocyte injury, usually from viruses (A–E), drugs, toxins or alcohol, lasting less than six months.",
+  "significance": "Diagnosis is clinical and serological; imaging excludes biliary obstruction, and fulminant cases may progress to acute liver failure."
+ },
+ "liv-chronic-liver-disease": {
+  "full_form": "",
+  "definition": "Persistent liver injury of more than six months' duration from any cause, producing progressive inflammation and fibrosis of the hepatic parenchyma.",
+  "significance": "May progress silently to cirrhosis, portal hypertension and HCC; aetiology and fibrosis stage need laboratory tests and elastography."
+ },
+ "liv-cirrhosis": {
+  "full_form": "",
+  "definition": "End-stage diffuse liver disease in which normal architecture is replaced by fibrous septa and regenerative nodules.",
+  "significance": "Leads to portal hypertension, varices, ascites, liver failure and a markedly increased HCC risk, so patients need regular surveillance."
+ },
+ "liv-congestive-hepatopathy": {
+  "full_form": "",
+  "definition": "Passive venous congestion of the liver caused by raised central venous pressure, typically right heart failure, constrictive pericarditis or tricuspid regurgitation.",
+  "significance": "Indicates significant cardiac disease; long-standing congestion can cause cardiac fibrosis and cirrhosis."
+ },
+ "liv-periportal-fibrosis": {
+  "full_form": "",
+  "definition": "Fibrosis around the portal tracts caused by granulomatous reaction to Schistosoma eggs, producing pipe-stem (Symmers) fibrosis with preserved hepatocyte function.",
+  "significance": "Causes presinusoidal portal hypertension with variceal bleeding despite relatively normal liver function."
+ },
+ "liv-focal-lesion-approach": {
+  "full_form": "",
+  "definition": "Any localised area within the liver that differs in appearance from the surrounding parenchyma, whether cystic, solid, benign or malignant.",
+  "significance": "Systematic characterisation using clinical context, B-mode, Doppler and CEUS/CT/MRI separates incidental benign lesions from those needing biopsy or treatment."
+ },
+ "liv-cyst": {
+  "full_form": "",
+  "definition": "A benign, fluid-filled, non-communicating cyst of the liver lined by biliary-type epithelium.",
+  "significance": "Very common and usually incidental; needs no follow-up unless large, symptomatic or atypical (septa, nodules) features suggest another diagnosis."
+ },
+ "liv-hemangioma": {
+  "full_form": "",
+  "definition": "The commonest benign liver tumour, a vascular malformation composed of blood-filled endothelial-lined spaces.",
+  "significance": "Usually asymptomatic and incidental; must be differentiated from malignancy, especially in patients with cancer or cirrhosis."
+ },
+ "liv-focal-nodular-hyperplasia": {
+  "full_form": "",
+  "definition": "A benign hyperplastic liver lesion of normal hepatocytes arranged around a central fibrous scar, thought to be a response to an arterial malformation.",
+  "significance": "Second commonest benign liver tumour; has no malignant potential and needs no treatment once confidently distinguished from adenoma or HCC."
+ },
+ "liv-hepatic-adenoma": {
+  "full_form": "",
+  "definition": "A benign neoplasm of hepatocytes, most common in young women on oral contraceptives, anabolic steroids or with glycogen storage disease.",
+  "significance": "Risk of haemorrhage and rare malignant transformation, particularly in large or β-catenin-mutated adenomas."
+ },
+ "liv-focal-fat": {
+  "full_form": "",
+  "definition": "Non-uniform hepatic steatosis producing a localised area of fat deposition or of sparing, usually at typical sites near the gallbladder fossa or porta hepatis.",
+  "significance": "A common pseudolesion that can mimic a tumour; recognising typical location and absent mass effect avoids unnecessary work-up."
+ },
+ "liv-granuloma-calcification": {
+  "full_form": "",
+  "definition": "Small calcified foci in the liver, usually the healed residue of granulomatous infection (tuberculosis, histoplasmosis), old abscess or parasites.",
+  "significance": "Usually of no clinical consequence but must be distinguished from intrahepatic stones, pneumobilia and calcified tumours."
+ },
+ "liv-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus within the liver caused by bacterial infection, most often via the biliary tree or portal vein.",
+  "significance": "Potentially life-threatening sepsis; requires antibiotics and often image-guided aspiration or drainage."
+ },
+ "liv-amoebic-abscess": {
+  "full_form": "",
+  "definition": "A liver abscess caused by Entamoeba histolytica, which reaches the liver through the portal vein from amoebic colitis.",
+  "significance": "Common in India; usually responds to metronidazole, but large or left-lobe abscesses risk rupture into the peritoneum, pleura or pericardium."
+ },
+ "liv-hydatid-cyst": {
+  "full_form": "",
+  "definition": "A parasitic cyst of the liver caused by the larval stage of Echinococcus granulosus, with humans as accidental intermediate hosts.",
+  "significance": "Can rupture or become infected, causing anaphylaxis or biliary complications; WHO cyst stage guides treatment choice."
+ },
+ "liv-hcc": {
+  "full_form": "",
+  "definition": "The commonest primary malignant tumour of the liver, arising from hepatocytes, usually in a background of cirrhosis or chronic hepatitis B.",
+  "significance": "Highly lethal if late; six-monthly ultrasound surveillance of at-risk patients allows early detection and curative treatment."
+ },
+ "liv-metastasis": {
+  "full_form": "",
+  "definition": "Secondary malignant deposits in the liver from a primary tumour elsewhere, most commonly colorectal, breast, lung, pancreatic or gastric cancer.",
+  "significance": "The commonest malignant liver lesion; their presence usually upstages disease and changes management."
+ },
+ "liv-hepatoblastoma": {
+  "full_form": "",
+  "definition": "The commonest primary malignant liver tumour of early childhood, arising from embryonal hepatocyte precursors, typically before 3 years of age.",
+  "significance": "Usually presents with an abdominal mass and markedly raised AFP; prognosis is good with chemotherapy and complete resection."
+ },
+ "liv-portal-hypertension": {
+  "full_form": "",
+  "definition": "Pathologically raised pressure in the portal venous system, with a hepatic venous pressure gradient above 5 mmHg (clinically significant at 10 mmHg or more).",
+  "significance": "Causes varices with bleeding, ascites, splenomegaly and hepatic encephalopathy; cirrhosis is the commonest cause."
+ },
+ "liv-portal-vein-thrombosis": {
+  "full_form": "",
+  "definition": "Occlusion of the portal vein or its branches by bland thrombus or by tumour thrombus.",
+  "significance": "Worsens portal hypertension and may cause bowel ischaemia; tumour thrombus in cirrhosis strongly suggests HCC and changes staging."
+ },
+ "liv-budd-chiari": {
+  "full_form": "",
+  "definition": "Obstruction of hepatic venous outflow anywhere from the small hepatic veins to the IVC-right atrial junction, excluding cardiac causes.",
+  "significance": "Causes hepatomegaly, ascites and liver failure; early recognition allows anticoagulation, angioplasty, TIPS or transplantation."
+ },
+ "liv-tips-assessment": {
+  "full_form": "Transjugular intrahepatic portosystemic shunt",
+  "definition": "A transjugular stent placed through the liver between a hepatic vein and a portal vein branch to decompress portal hypertension.",
+  "significance": "Shunts can stenose or occlude; Doppler surveillance detects dysfunction early before recurrent bleeding or ascites."
+ },
+ "liv-hepatic-artery-thrombosis": {
+  "full_form": "",
+  "definition": "Thrombotic occlusion of the hepatic artery, most often after liver transplantation, causing hepatic and biliary ischaemia and infarction.",
+  "significance": "The most serious vascular complication after transplant; can cause graft loss and biliary necrosis, so prompt Doppler detection is vital."
+ },
+ "liv-ihbr-dilatation": {
+  "full_form": "",
+  "definition": "Abnormal widening of the bile ducts within the liver, usually due to obstruction of bile flow at a more distal level.",
+  "significance": "A key sign of obstructive (surgical) jaundice; the level and cause of obstruction must then be identified."
+ },
+ "liv-pneumobilia-portal-venous-gas": {
+  "full_form": "",
+  "definition": "Pneumobilia is gas within the bile ducts; portal venous gas is gas within the portal venous system of the liver.",
+  "significance": "Pneumobilia is usually benign after sphincterotomy or biliary surgery, whereas portal venous gas may indicate bowel ischaemia or necrotising enterocolitis."
+ },
+ "liv-trauma-laceration": {
+  "full_form": "",
+  "definition": "Injury to the liver from blunt or penetrating trauma, producing laceration, contusion, subcapsular or intraparenchymal haematoma.",
+  "significance": "The liver is commonly injured in blunt abdominal trauma; haemoperitoneum and haemodynamic status determine urgency, and CT grades the injury."
+ },
+ "gb-cholelithiasis": {
+  "full_form": "",
+  "definition": "Presence of calculi (cholesterol, pigment or mixed stones) within the gallbladder lumen.",
+  "significance": "Very common; may be silent or cause biliary colic, cholecystitis, choledocholithiasis, pancreatitis and, rarely, are associated with gallbladder carcinoma."
+ },
+ "gb-sludge": {
+  "full_form": "",
+  "definition": "Biliary sludge is a suspension of cholesterol crystals, calcium bilirubinate and mucin in bile; tumefactive sludge forms a mass-like ball.",
+  "significance": "Associated with fasting, pregnancy and parenteral nutrition; may cause colic, cholecystitis or pancreatitis, and tumefactive sludge can mimic a polyp or tumour."
+ },
+ "gb-wes-contracted": {
+  "full_form": "Wall-echo-shadow",
+  "definition": "A contracted gallbladder completely filled by stones, producing the wall-echo-shadow (WES) complex of gallbladder wall, stone echo and posterior acoustic shadow.",
+  "significance": "Confirms cholelithiasis when the gallbladder lumen cannot be seen; must be distinguished from bowel gas and porcelain gallbladder."
+ },
+ "gb-acute-cholecystitis": {
+  "full_form": "",
+  "definition": "Acute inflammation of the gallbladder, in about 90–95% of cases due to a stone obstructing the cystic duct or gallbladder neck.",
+  "significance": "A common surgical emergency; can progress to gangrene, empyema or perforation and usually requires antibiotics and cholecystectomy."
+ },
+ "gb-acalculous-cholecystitis": {
+  "full_form": "",
+  "definition": "Acute inflammation of the gallbladder without gallstones, typically in critically ill, post-operative, burn or septic patients, related to stasis and ischaemia.",
+  "significance": "Carries high morbidity and mortality with frequent gangrene and perforation; percutaneous cholecystostomy is often needed."
+ },
+ "gb-gangrenous-cholecystitis": {
+  "full_form": "",
+  "definition": "A severe form of acute cholecystitis with ischaemic necrosis of the gallbladder wall due to raised intraluminal pressure and vascular compromise.",
+  "significance": "High risk of perforation and sepsis; warrants urgent surgery or drainage, and Murphy sign may be absent due to denervation."
+ },
+ "gb-emphysematous-cholecystitis": {
+  "full_form": "",
+  "definition": "A rare severe form of acute cholecystitis with gas in the gallbladder wall or lumen produced by gas-forming organisms, often in diabetic elderly men.",
+  "significance": "High risk of gangrene and perforation; constitutes a surgical emergency."
+ },
+ "gb-empyema": {
+  "full_form": "",
+  "definition": "Acute suppurative cholecystitis in which the obstructed gallbladder lumen becomes filled with pus.",
+  "significance": "Causes severe sepsis with risk of perforation; requires urgent drainage or cholecystectomy."
+ },
+ "gb-perforation": {
+  "full_form": "",
+  "definition": "Breach of the gallbladder wall, usually complicating acute cholecystitis, resulting in bile leak, pericholecystic abscess or cholecystoenteric fistula.",
+  "significance": "Associated with substantial mortality; may lead to bile peritonitis, abscess or gallstone ileus."
+ },
+ "gb-mucocele": {
+  "full_form": "",
+  "definition": "Distension of the gallbladder with clear mucoid secretion (white bile) due to chronic obstruction of the cystic duct without infection.",
+  "significance": "Can become infected (empyema) or perforate; usually treated by cholecystectomy."
+ },
+ "gb-chronic-cholecystitis": {
+  "full_form": "",
+  "definition": "Chronic inflammation and fibrosis of the gallbladder wall, almost always associated with gallstones and recurrent episodes of obstruction.",
+  "significance": "Causes recurrent biliary pain; xanthogranulomatous variant can mimic gallbladder carcinoma."
+ },
+ "gb-porcelain": {
+  "full_form": "",
+  "definition": "Extensive calcification of the gallbladder wall, usually the end-result of chronic cholecystitis.",
+  "significance": "Historically linked to gallbladder carcinoma; current data show a lower risk, mainly with incomplete (selective mucosal) calcification, so surgical referral is considered."
+ },
+ "gb-adenomyomatosis": {
+  "full_form": "",
+  "definition": "A benign hyperplastic cholecystosis with mucosal and muscular proliferation and intramural diverticula (Rokitansky–Aschoff sinuses), diffuse, segmental or focal (fundal).",
+  "significance": "Benign with no proven premalignant potential, but segmental forms must be distinguished from gallbladder carcinoma."
+ },
+ "gb-cholesterolosis": {
+  "full_form": "",
+  "definition": "A hyperplastic cholecystosis characterised by deposition of cholesterol-laden macrophages in the lamina propria of the gallbladder mucosa, sometimes forming cholesterol polyps.",
+  "significance": "Benign and usually incidental; cholesterol polyps account for most small gallbladder polyps and need no treatment."
+ },
+ "gb-wall-thickening-nonbiliary": {
+  "full_form": "",
+  "definition": "Diffuse thickening of the gallbladder wall (above 3 mm) secondary to non-gallbladder disease such as hepatitis, ascites, hypoalbuminaemia, heart failure, renal failure or dengue.",
+  "significance": "An important mimic of acute cholecystitis; recognising systemic causes avoids unnecessary surgery."
+ },
+ "gb-polyp": {
+  "full_form": "",
+  "definition": "Any elevated lesion projecting from the gallbladder mucosa into the lumen, most commonly cholesterol polyps and less often adenomas or adenocarcinoma.",
+  "significance": "Size (commonly 10 mm or more) and growth are key malignancy risk factors guiding follow-up or cholecystectomy."
+ },
+ "gb-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour (usually adenocarcinoma) arising from the gallbladder mucosa, strongly associated with gallstones and chronic inflammation.",
+  "significance": "Particularly common in north and north-east India; usually presents late with poor prognosis, so early detection matters."
+ },
+ "bil-cbd-dilatation": {
+  "full_form": "Common bile duct",
+  "definition": "Widening of the common bile duct beyond normal calibre, commonly quoted as above 6 mm in adults, with allowances for older age and post-cholecystectomy status.",
+  "significance": "Suggests distal biliary obstruction (stones, stricture, tumour); the cause must be sought with ultrasound, MRCP or EUS."
+ },
+ "bil-obstruction-approach": {
+  "full_form": "",
+  "definition": "Impaired flow of bile into the duodenum due to mechanical obstruction in the intra- or extrahepatic bile ducts, causing obstructive (surgical) jaundice.",
+  "significance": "Ultrasound confirms obstruction and its level; cause determines need for ERCP, surgery or stenting, and delay risks cholangitis."
+ },
+ "bil-choledocholithiasis": {
+  "full_form": "",
+  "definition": "Presence of stones in the common bile duct, either migrated from the gallbladder (secondary) or formed within the ducts (primary).",
+  "significance": "Can cause obstructive jaundice, acute cholangitis and gallstone pancreatitis; usually needs ERCP clearance."
+ },
+ "bil-mirizzi-syndrome": {
+  "full_form": "",
+  "definition": "Obstruction of the common hepatic duct by extrinsic compression from a stone impacted in the cystic duct or gallbladder neck, sometimes with cholecystocholedochal fistula.",
+  "significance": "Important to recognise preoperatively, because it raises the risk of bile duct injury during cholecystectomy."
+ },
+ "bil-cholangiocarcinoma": {
+  "full_form": "",
+  "definition": "Malignant tumour (adenocarcinoma) arising from bile duct epithelium, classified as intrahepatic, perihilar (Klatskin) or distal.",
+  "significance": "Usually presents with painless progressive jaundice and has a poor prognosis; resectability depends on ductal and vascular extent."
+ },
+ "bil-acute-cholangitis": {
+  "full_form": "",
+  "definition": "Acute bacterial infection of the bile ducts occurring on a background of biliary obstruction, usually from stones, strictures or stents.",
+  "significance": "A life-threatening emergency (Charcot triad); needs antibiotics and urgent biliary drainage."
+ },
+ "bil-primary-sclerosing-cholangitis": {
+  "full_form": "",
+  "definition": "A chronic idiopathic inflammatory disease causing multifocal fibrotic strictures and dilatations of intra- and extrahepatic bile ducts, strongly associated with ulcerative colitis.",
+  "significance": "Progresses to biliary cirrhosis and increases risk of cholangiocarcinoma and gallbladder cancer; MRCP is the main imaging test."
+ },
+ "bil-biliary-ascariasis": {
+  "full_form": "",
+  "definition": "Invasion of the bile ducts or gallbladder by the roundworm Ascaris lumbricoides migrating from the duodenum.",
+  "significance": "Common in endemic areas; can cause biliary colic, cholangitis, pancreatitis or liver abscess."
+ },
+ "bil-choledochal-cyst": {
+  "full_form": "",
+  "definition": "Congenital cystic dilatation of the extrahepatic and/or intrahepatic bile ducts, classified by Todani into types I–V.",
+  "significance": "Risk of cholangitis, stones, pancreatitis and cholangiocarcinoma; surgical excision is usually advised."
+ },
+ "bil-caroli-disease": {
+  "full_form": "",
+  "definition": "A rare congenital disorder with multifocal saccular dilatation of the intrahepatic bile ducts (Todani type V); with congenital hepatic fibrosis it is termed Caroli syndrome.",
+  "significance": "Leads to recurrent cholangitis, intraductal stones, abscesses and increased cholangiocarcinoma risk; often associated with ARPKD."
+ },
+ "bil-biliary-atresia": {
+  "full_form": "",
+  "definition": "A progressive obliterative cholangiopathy of infancy causing fibrosis and obstruction of the extrahepatic bile ducts.",
+  "significance": "The commonest cause of neonatal surgical jaundice; Kasai portoenterostomy is most successful when done early, ideally before 60 days."
+ },
+ "pan-acute-pancreatitis": {
+  "full_form": "",
+  "definition": "Acute inflammation of the pancreas, diagnosed by two of three criteria: typical pain, serum amylase or lipase over three times normal, and characteristic imaging.",
+  "significance": "Gallstones and alcohol are the main causes; severe necrotising disease carries high mortality, and ultrasound mainly looks for gallstones and collections."
+ },
+ "pan-acute-necrotic-collection": {
+  "full_form": "Acute necrotic collection",
+  "definition": "A collection containing fluid and necrotic tissue arising in necrotising pancreatitis within the first four weeks, without a well-defined wall (revised Atlanta classification).",
+  "significance": "Indicates necrotising pancreatitis with higher morbidity; may become infected or mature into walled-off necrosis."
+ },
+ "pan-pseudocyst": {
+  "full_form": "",
+  "definition": "An encapsulated collection of fluid with a well-defined inflammatory wall and minimal or no necrotic material, occurring usually more than four weeks after interstitial oedematous pancreatitis.",
+  "significance": "May resolve spontaneously or cause pain, obstruction, infection, rupture or haemorrhage; persistent symptomatic ones need drainage."
+ },
+ "pan-walled-off-necrosis": {
+  "full_form": "Walled-off necrosis",
+  "definition": "A mature, encapsulated collection of pancreatic and/or peripancreatic necrosis with a well-defined wall, usually forming more than four weeks after necrotising pancreatitis.",
+  "significance": "Contains solid debris unlike a pseudocyst; can become infected and may need endoscopic or percutaneous necrosectomy."
+ },
+ "pan-infected-necrosis": {
+  "full_form": "",
+  "definition": "Secondary bacterial infection of an acute necrotic collection or walled-off necrosis; 'pancreatic abscess' is an obsolete term.",
+  "significance": "Major cause of late death in acute pancreatitis; suspected by gas or sepsis and managed with antibiotics and step-up drainage."
+ },
+ "pan-chronic-pancreatitis": {
+  "full_form": "",
+  "definition": "A progressive inflammatory disease causing irreversible fibrosis, ductal changes and calcification of the pancreas, with loss of exocrine and endocrine function.",
+  "significance": "Causes chronic pain, malabsorption and diabetes; tropical calcific pancreatitis is common in India and carries increased pancreatic cancer risk."
+ },
+ "pan-splenic-vein-thrombosis": {
+  "full_form": "",
+  "definition": "Thrombotic occlusion of the splenic vein, most often secondary to pancreatitis or pancreatic tumour.",
+  "significance": "Causes left-sided (sinistral) portal hypertension with isolated gastric varices and splenomegaly, despite normal liver function."
+ },
+ "pan-pseudoaneurysm": {
+  "full_form": "",
+  "definition": "A contained arterial rupture, usually of the splenic or gastroduodenal artery, caused by enzymatic erosion of the vessel wall in pancreatitis.",
+  "significance": "Can rupture causing life-threatening haemorrhage; requires urgent angiographic embolisation."
+ },
+ "pan-calcification": {
+  "full_form": "",
+  "definition": "Deposition of calcium within the pancreatic ducts (intraductal calculi) or parenchyma.",
+  "significance": "Usually indicates chronic (often alcoholic or tropical) pancreatitis; may also occur in some pancreatic neoplasms."
+ },
+ "pan-duct-dilatation": {
+  "full_form": "",
+  "definition": "Widening of the main pancreatic duct beyond normal calibre, commonly quoted as above 3 mm in the head/body.",
+  "significance": "Caused by chronic pancreatitis, ampullary or pancreatic tumours or IPMN; an obstructing mass must be excluded."
+ },
+ "pan-mass-approach": {
+  "full_form": "",
+  "definition": "Any focal solid or cystic lesion of the pancreas, ranging from inflammatory masses and cysts to benign and malignant neoplasms.",
+  "significance": "Pancreatic adenocarcinoma must be excluded; CT, MRI and EUS with biopsy characterise the lesion and assess resectability."
+ },
+ "pan-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour arising from pancreatic duct cells (ductal adenocarcinoma), most commonly in the head of the pancreas.",
+  "significance": "Highly lethal and often detected late; painless obstructive jaundice with double-duct sign is a classic presentation."
+ },
+ "pan-neuroendocrine-tumour": {
+  "full_form": "Pancreatic neuroendocrine tumour",
+  "definition": "A neoplasm arising from pancreatic neuroendocrine (islet) cells, either functioning (insulinoma, gastrinoma) or non-functioning.",
+  "significance": "Functioning tumours cause hormonal syndromes while small; non-functioning ones present large and may metastasise to the liver."
+ },
+ "pan-serous-cystadenoma": {
+  "full_form": "",
+  "definition": "A benign pancreatic cystic neoplasm composed of numerous small glycogen-rich serous cysts, often with a central scar, typically in elderly women.",
+  "significance": "Almost always benign; recognition avoids unnecessary surgery unless symptomatic or enlarging."
+ },
+ "pan-mucinous-cystic-neoplasm": {
+  "full_form": "Mucinous cystic neoplasm",
+  "definition": "A mucin-producing cystic neoplasm with ovarian-type stroma, usually in the body or tail of the pancreas in middle-aged women, not communicating with the duct.",
+  "significance": "Has malignant potential, so surgical resection is generally recommended."
+ },
+ "pan-ipmn": {
+  "full_form": "Intraductal papillary mucinous neoplasm",
+  "definition": "A mucin-producing neoplasm arising within the main pancreatic duct or its branches, causing cystic duct dilatation communicating with the ductal system.",
+  "significance": "Premalignant; main-duct type has high malignancy risk, while branch-duct type is followed with imaging using worrisome features."
+ },
+ "pan-solid-pseudopapillary-neoplasm": {
+  "full_form": "Solid pseudopapillary neoplasm",
+  "definition": "A rare low-grade malignant pancreatic neoplasm, typically in young women, with mixed solid and cystic-haemorrhagic components.",
+  "significance": "Usually curable by surgical resection, with excellent prognosis."
+ },
+ "pan-trauma": {
+  "full_form": "",
+  "definition": "Injury to the pancreas from blunt or penetrating abdominal trauma, ranging from contusion to laceration or transection with ductal disruption.",
+  "significance": "Often missed initially; main duct injury causes pancreatitis, fistula and pseudocyst, and CT/MRCP are needed for assessment."
+ },
+ "pan-fatty-pancreas": {
+  "full_form": "",
+  "definition": "Accumulation of fat within the pancreas (fatty infiltration or replacement), associated with ageing, obesity, metabolic syndrome, diabetes and cystic fibrosis.",
+  "significance": "Usually benign and incidental; increased echogenicity should not be mistaken for chronic pancreatitis."
+ },
+ "pan-annular-pancreas": {
+  "full_form": "",
+  "definition": "A congenital anomaly in which a ring of pancreatic tissue encircles the second part of the duodenum.",
+  "significance": "May cause duodenal obstruction in neonates (double bubble) or pancreatitis and peptic ulcer in adults."
+ },
+ "spl-splenomegaly": {
+  "full_form": "",
+  "definition": "Enlargement of the spleen, commonly taken as a length over about 12–13 cm in adults; massive splenomegaly usually means over 20 cm or extension into the pelvis/across the midline.",
+  "significance": "A sign of portal hypertension, infection (malaria, kala-azar), haemolysis, haematological malignancy or storage disease; large spleens are prone to rupture."
+ },
+ "spl-accessory-spleen": {
+  "full_form": "",
+  "definition": "A congenital focus of normal splenic tissue separate from the main spleen, most often near the splenic hilum.",
+  "significance": "Common and benign; can mimic lymph nodes or tumours (e.g. intrapancreatic) and may cause recurrence of disease after splenectomy."
+ },
+ "spl-wandering-spleen": {
+  "full_form": "",
+  "definition": "A spleen located away from its normal left upper quadrant position because of laxity or absence of its suspensory ligaments.",
+  "significance": "Prone to torsion and infarction, presenting as an acute abdomen or a mobile abdominal mass; splenopexy may be required."
+ },
+ "spl-asplenia-polysplenia": {
+  "full_form": "",
+  "definition": "Heterotaxy syndromes with abnormal left–right arrangement of organs: right isomerism with asplenia, or left isomerism with multiple small spleens.",
+  "significance": "Strongly associated with complex congenital heart disease and gut malrotation; asplenia causes susceptibility to overwhelming infection."
+ },
+ "spl-mass-approach": {
+  "full_form": "",
+  "definition": "Any focal lesion of the spleen, including cysts, abscesses, infarcts, haemangiomas, lymphoma and metastases.",
+  "significance": "Most are benign or infective; clinical context, Doppler, CEUS or CT help distinguish lesions needing treatment."
+ },
+ "spl-cyst": {
+  "full_form": "",
+  "definition": "A fluid-filled splenic cyst, either a true epithelial (epidermoid) cyst or a post-traumatic pseudocyst without epithelial lining; parasitic cysts are separate.",
+  "significance": "Usually incidental; large cysts may cause pain or rupture, and hydatid cyst must be excluded in endemic areas."
+ },
+ "spl-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus in the spleen, usually from haematogenous spread (endocarditis, sepsis); microabscesses are typical of fungal infection in immunocompromised patients.",
+  "significance": "Uncommon but carries high mortality; treated with antibiotics and drainage or splenectomy."
+ },
+ "spl-hydatid-cyst": {
+  "full_form": "",
+  "definition": "Cystic echinococcosis of the spleen caused by the larval stage of Echinococcus granulosus, usually accompanying hepatic involvement.",
+  "significance": "Risk of rupture and anaphylaxis; treated with albendazole and surgery, often splenectomy."
+ },
+ "spl-hemangioma": {
+  "full_form": "",
+  "definition": "The commonest benign primary tumour of the spleen, composed of vascular channels lined by endothelium.",
+  "significance": "Usually incidental and asymptomatic; large lesions rarely rupture or cause consumptive coagulopathy."
+ },
+ "spl-lymphoma": {
+  "full_form": "",
+  "definition": "Involvement of the spleen by Hodgkin or non-Hodgkin lymphoma, either diffuse, miliary or as focal masses; primary splenic lymphoma is rare.",
+  "significance": "The commonest malignancy of the spleen; splenic involvement affects staging and treatment."
+ },
+ "spl-calcification": {
+  "full_form": "",
+  "definition": "Calcific foci in the spleen, most often healed granulomas (tuberculosis, histoplasmosis); Gamna–Gandy bodies are iron/calcium siderotic nodules in portal hypertension.",
+  "significance": "Usually incidental; Gamna–Gandy bodies indicate portal hypertension and multiple calcifications may reflect old infection."
+ },
+ "spl-infarction": {
+  "full_form": "",
+  "definition": "Ischaemic necrosis of all or part of the spleen due to occlusion of the splenic artery or its branches.",
+  "significance": "Causes include emboli, sickle cell disease, haematological disorders and torsion; complications include abscess, haemorrhage and rupture."
+ },
+ "spl-trauma": {
+  "full_form": "",
+  "definition": "Injury to the spleen from blunt or penetrating trauma, producing subcapsular or intraparenchymal haematoma, laceration or rupture.",
+  "significance": "The spleen is the most commonly injured solid organ in blunt abdominal trauma and can cause life-threatening haemoperitoneum; CT grades injury."
+ },
+ "spl-artery-aneurysm": {
+  "full_form": "",
+  "definition": "Focal dilatation of the splenic artery (true aneurysm), the commonest visceral artery aneurysm, distinct from a pseudoaneurysm caused by pancreatitis or trauma.",
+  "significance": "Risk of rupture is increased in pregnancy and in larger aneurysms (commonly over 2 cm); rupture is life-threatening."
+ },
+ "adr-adrenal-mass": {
+  "full_form": "",
+  "definition": "Any focal adrenal lesion; an adrenal incidentaloma is one of 1 cm or more found on imaging done for another reason.",
+  "significance": "Most are benign non-functioning adenomas, but functional status, phaeochromocytoma, metastasis and carcinoma must be excluded with biochemistry and CT/MRI."
+ },
+ "adr-neonatal-adrenal-haemorrhage": {
+  "full_form": "",
+  "definition": "Bleeding into the adrenal gland in the newborn, associated with birth trauma, hypoxia, sepsis or large birth weight, more often on the right.",
+  "significance": "Usually resolves spontaneously; serial ultrasound distinguishes it from neuroblastoma, and bilateral cases may cause adrenal insufficiency."
+ },
+ "adr-neuroblastoma": {
+  "full_form": "",
+  "definition": "A malignant embryonal tumour of neural crest cells arising in the adrenal medulla or sympathetic chain, typically in children under 5 years.",
+  "significance": "The commonest extracranial solid malignancy of childhood; often presents with metastases, and urinary catecholamines and MIBG help diagnosis."
+ },
+ "adr-myelolipoma": {
+  "full_form": "",
+  "definition": "A benign adrenal tumour composed of mature fat and haematopoietic (bone marrow) elements.",
+  "significance": "Non-functioning and benign; the presence of macroscopic fat is diagnostic on CT, but large ones may haemorrhage."
+ },
+ "adr-adrenal-cyst": {
+  "full_form": "",
+  "definition": "A fluid-filled adrenal lesion, most often an endothelial (lymphangiomatous) cyst or a pseudocyst following previous haemorrhage.",
+  "significance": "Usually benign and incidental; atypical features or a cystic phaeochromocytoma must be excluded."
+ },
+ "rp-lymphadenopathy": {
+  "full_form": "",
+  "definition": "Enlargement of lymph nodes in the retroperitoneum (para-aortic, paracaval, aortocaval), commonly due to lymphoma, metastases or tuberculosis.",
+  "significance": "Important in staging lymphoma and testicular, renal and pelvic malignancy; CT is preferred for full assessment."
+ },
+ "rp-retroperitoneal-fibrosis": {
+  "full_form": "",
+  "definition": "A fibroinflammatory process encasing the abdominal aorta, IVC and ureters, which may be idiopathic (Ormond), IgG4-related or secondary to drugs, malignancy or radiation.",
+  "significance": "Commonly causes bilateral ureteric obstruction and renal failure; steroids and ureteric stenting are main treatments."
+ },
+ "rp-retroperitoneal-mass": {
+  "full_form": "",
+  "definition": "A tumour arising in the retroperitoneal space outside the major organs, most often a sarcoma (liposarcoma, leiomyosarcoma) or lymphoma.",
+  "significance": "Often reaches large size before diagnosis; CT/MRI and biopsy are needed, and complete surgical resection determines outcome."
+ },
+ "rp-psoas-abscess": {
+  "full_form": "",
+  "definition": "A collection of pus within the iliopsoas muscle compartment, primary (haematogenous) or secondary to spinal tuberculosis, Crohn disease or renal infection.",
+  "significance": "Tuberculous spondylitis is a common cause in India; needs drainage and treatment of the underlying source."
+ },
+ "rp-retroperitoneal-haematoma": {
+  "full_form": "",
+  "definition": "A collection of blood in the retroperitoneal space due to trauma, anticoagulation, ruptured aneurysm, tumour or iatrogenic injury.",
+  "significance": "May cause significant occult blood loss and haemodynamic instability; ruptured AAA must be excluded, and CT defines extent."
+ },
+ "kid-renal-agenesis": {
+  "full_form": "",
+  "definition": "Congenital absence of one or both kidneys due to failure of the ureteric bud to induce the metanephric blastema.",
+  "significance": "Unilateral agenesis is compatible with normal life but associated with genital tract anomalies; bilateral agenesis causes lethal pulmonary hypoplasia (Potter sequence)."
+ },
+ "kid-ectopic-kidney": {
+  "full_form": "",
+  "definition": "A kidney located outside the normal renal fossa due to abnormal ascent, most commonly in the pelvis; crossed ectopia lies on the opposite side.",
+  "significance": "Prone to obstruction, stones, infection and trauma, and can be mistaken for a pelvic mass or reported as absent kidney."
+ },
+ "kid-horseshoe-kidney": {
+  "full_form": "",
+  "definition": "The commonest renal fusion anomaly, in which the lower poles of both kidneys are joined across the midline by an isthmus anterior to the aorta.",
+  "significance": "Associated with PUJ obstruction, stones, infection, trauma and Wilms tumour; important to recognise before aortic or abdominal surgery."
+ },
+ "kid-duplex-collecting-system": {
+  "full_form": "",
+  "definition": "A congenital anomaly in which a kidney is drained by two separate pelvicalyceal systems, with either a bifid or two completely separate ureters.",
+  "significance": "In complete duplication the upper moiety tends to obstruct (ureterocele, ectopic ureter) and the lower moiety tends to reflux (Weigert–Meyer rule)."
+ },
+ "kid-puj-obstruction": {
+  "full_form": "Pelviureteric junction",
+  "definition": "Impaired urine flow from the renal pelvis into the ureter at the pelviureteric junction, usually congenital (intrinsic stenosis or crossing vessel).",
+  "significance": "The commonest cause of congenital hydronephrosis; diuretic renography assesses function and need for pyeloplasty."
+ },
+ "kid-hydronephrosis": {
+  "full_form": "",
+  "definition": "Dilatation of the renal pelvis and calyces, usually due to obstruction to urine flow, but sometimes from reflux or non-obstructive causes.",
+  "significance": "Prolonged obstruction causes loss of renal function; the cause and level must be identified, and infection makes it an emergency."
+ },
+ "kid-renal-calculus": {
+  "full_form": "",
+  "definition": "Formation of stones (most commonly calcium oxalate) within the renal collecting system.",
+  "significance": "Common cause of colic, haematuria, obstruction and infection; NCCT KUB is the most sensitive test for ureteric stones."
+ },
+ "kid-medullary-nephrocalcinosis": {
+  "full_form": "",
+  "definition": "Diffuse deposition of calcium salts within the renal medullary pyramids.",
+  "significance": "Causes include hyperparathyroidism, renal tubular acidosis, medullary sponge kidney and furosemide in neonates; the metabolic cause should be investigated."
+ },
+ "kid-cortical-nephrocalcinosis": {
+  "full_form": "",
+  "definition": "Deposition of calcium in the renal cortex, typically after acute cortical necrosis, chronic glomerulonephritis or chronic transplant rejection.",
+  "significance": "Uncommon; indicates previous severe cortical injury and usually impaired renal function."
+ },
+ "kid-pyelonephritis": {
+  "full_form": "",
+  "definition": "Acute bacterial infection of the renal pelvis and parenchyma, usually ascending from the lower urinary tract.",
+  "significance": "A clinical and laboratory diagnosis; imaging is used to detect obstruction, abscess or emphysematous change in severe or non-responding cases."
+ },
+ "kid-pyonephrosis": {
+  "full_form": "",
+  "definition": "Infection with pus in an obstructed, dilated pelvicalyceal system.",
+  "significance": "A urological emergency that can rapidly destroy the kidney and cause sepsis; urgent decompression (nephrostomy or stent) is required."
+ },
+ "kid-renal-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus within the renal parenchyma, usually complicating pyelonephritis or haematogenous spread.",
+  "significance": "Needs antibiotics and, for larger abscesses (commonly over 3 cm), percutaneous drainage; may rupture into the perinephric space."
+ },
+ "kid-emphysematous-pyelonephritis": {
+  "full_form": "",
+  "definition": "A severe necrotising renal infection with gas formation within the renal parenchyma or perinephric tissues, mostly in diabetics.",
+  "significance": "Life-threatening; CT confirms and classifies gas extent, and treatment ranges from drainage to emergency nephrectomy."
+ },
+ "kid-xanthogranulomatous-pyelonephritis": {
+  "full_form": "Xanthogranulomatous pyelonephritis",
+  "definition": "A chronic destructive granulomatous renal infection with lipid-laden macrophages, usually associated with a staghorn calculus and obstruction.",
+  "significance": "Typically causes a non-functioning kidney and can mimic renal tumour; nephrectomy is usually required."
+ },
+ "kid-renal-tuberculosis": {
+  "full_form": "",
+  "definition": "Infection of the kidney by Mycobacterium tuberculosis via haematogenous spread, causing papillary necrosis, cavitation, strictures, calcification and scarring.",
+  "significance": "Common in India; causes sterile pyuria and can progress to an autonephrectomised (putty) kidney and contracted bladder."
+ },
+ "kid-perinephric-collection": {
+  "full_form": "",
+  "definition": "Any fluid collection around the kidney, including abscess, haematoma, urinoma or lymphocele.",
+  "significance": "Nature and cause (infection, trauma, surgery, transplant) guide drainage or further imaging."
+ },
+ "kid-renal-cyst": {
+  "full_form": "",
+  "definition": "A benign, thin-walled, fluid-filled renal cyst lined by a single layer of epithelium, arising most often in the cortex (Bosniak I).",
+  "significance": "Very common with age; needs no follow-up when it meets strict simple-cyst criteria."
+ },
+ "kid-complex-renal-cyst": {
+  "full_form": "",
+  "definition": "A renal cyst with septations, wall thickening, calcification, internal echoes or solid components that does not meet simple-cyst criteria.",
+  "significance": "Malignancy risk rises with Bosniak category; CT, MRI or CEUS characterisation determines follow-up or surgery."
+ },
+ "kid-adpkd": {
+  "full_form": "Autosomal dominant polycystic kidney disease",
+  "definition": "An inherited disorder (PKD1/PKD2 genes) in which multiple cysts progressively enlarge both kidneys, often with liver cysts.",
+  "significance": "A leading genetic cause of end-stage renal disease; associated with hypertension and intracranial berry aneurysms."
+ },
+ "kid-arpkd": {
+  "full_form": "Autosomal recessive polycystic kidney disease",
+  "definition": "An inherited disorder (PKHD1 gene) of collecting-duct dilatation causing bilaterally enlarged echogenic kidneys, always with congenital hepatic fibrosis.",
+  "significance": "Severe forms cause oligohydramnios and fatal pulmonary hypoplasia; survivors develop renal failure and portal hypertension."
+ },
+ "kid-mcdk": {
+  "full_form": "Multicystic dysplastic kidney",
+  "definition": "A non-functioning dysplastic kidney replaced by multiple non-communicating cysts of varying size with little renal parenchyma, due to early in-utero obstruction or maldevelopment.",
+  "significance": "Usually involutes; the contralateral kidney must be checked for PUJ obstruction or reflux, and bilateral disease is lethal."
+ },
+ "kid-renal-mass": {
+  "full_form": "",
+  "definition": "Any focal solid or complex cystic lesion arising from the kidney.",
+  "significance": "Solid enhancing renal masses are malignant until proven otherwise; CT or MRI characterises and stages them."
+ },
+ "kid-renal-pseudotumour": {
+  "full_form": "",
+  "definition": "Normal anatomical variants of renal parenchyma (hypertrophied column of Bertin, dromedary hump, fetal lobulation) that can mimic a renal mass.",
+  "significance": "Recognition prevents unnecessary investigation; Doppler or CEUS shows normal vascular pattern identical to cortex."
+ },
+ "kid-rcc": {
+  "full_form": "Renal cell carcinoma",
+  "definition": "Malignant epithelial tumour arising from renal tubular cells, with clear cell, papillary and chromophobe being the main subtypes.",
+  "significance": "The commonest adult renal malignancy, often found incidentally; may invade the renal vein and IVC."
+ },
+ "kid-angiomyolipoma": {
+  "full_form": "Angiomyolipoma",
+  "definition": "A benign renal tumour composed of abnormal blood vessels, smooth muscle and mature fat, sporadic or associated with tuberous sclerosis.",
+  "significance": "Usually incidental; large lesions (commonly over 4 cm) risk spontaneous haemorrhage (Wunderlich syndrome), and macroscopic fat on CT confirms diagnosis."
+ },
+ "kid-urothelial-carcinoma-pelvis": {
+  "full_form": "",
+  "definition": "A malignant tumour arising from the urothelium lining the renal pelvis and calyces.",
+  "significance": "Presents with haematuria; often multifocal with bladder tumours, so the whole urinary tract needs evaluation with CT urography."
+ },
+ "kid-wilms-tumour": {
+  "full_form": "",
+  "definition": "A malignant embryonal renal tumour (nephroblastoma) of childhood, usually presenting between 2 and 5 years as an abdominal mass.",
+  "significance": "The commonest paediatric renal malignancy; may extend into the renal vein and IVC, and has a good prognosis with treatment."
+ },
+ "kid-increased-cortical-echogenicity": {
+  "full_form": "",
+  "definition": "Increased echogenicity of the renal cortex relative to the liver or spleen, reflecting diffuse renal parenchymal (medical) disease.",
+  "significance": "Indicates renal parenchymal disease but is non-specific; correlation with renal function tests and urine examination is essential."
+ },
+ "kid-ckd": {
+  "full_form": "Chronic kidney disease",
+  "definition": "Abnormal kidney structure or function persisting for more than three months, defined by reduced GFR (below 60 mL/min/1.73 m²) or markers of kidney damage.",
+  "significance": "Ultrasound helps by showing small echogenic kidneys (chronicity) and excluding obstruction; small kidneys suggest irreversible disease."
+ },
+ "kid-cortical-thinning": {
+  "full_form": "",
+  "definition": "Reduction in the thickness of renal cortex or parenchyma, either diffuse (chronic disease) or focal (scarring).",
+  "significance": "Indicates loss of functioning renal tissue; focal scars suggest reflux nephropathy or previous infection or infarction."
+ },
+ "kid-renal-atrophy": {
+  "full_form": "",
+  "definition": "A small kidney resulting from loss of renal parenchyma due to chronic ischaemia, infection, reflux, obstruction or chronic kidney disease.",
+  "significance": "Unilateral small kidney suggests renal artery stenosis, reflux nephropathy or hypoplasia; bilateral small kidneys suggest end-stage disease."
+ },
+ "kid-aki": {
+  "full_form": "Acute kidney injury",
+  "definition": "An abrupt decline in kidney function over hours to days, shown by rising serum creatinine and/or reduced urine output.",
+  "significance": "Ultrasound's main role is excluding obstruction (post-renal cause), which is rapidly reversible."
+ },
+ "kid-renal-vein-thrombosis": {
+  "full_form": "Renal vein thrombosis",
+  "definition": "Thrombosis of the main renal vein or its branches, associated with nephrotic syndrome, dehydration in neonates, hypercoagulable states or tumour extension.",
+  "significance": "Can cause acute renal enlargement, haematuria and loss of function, and may embolise to the lungs."
+ },
+ "kid-renal-infarction": {
+  "full_form": "",
+  "definition": "Ischaemic necrosis of part or all of the kidney due to occlusion of the renal artery or its branches, usually from emboli or dissection.",
+  "significance": "Often misdiagnosed as stone or pyelonephritis; CECT is the diagnostic test, and early detection may salvage renal function."
+ },
+ "kid-renal-trauma": {
+  "full_form": "",
+  "definition": "Injury to the kidney from blunt or penetrating trauma, ranging from contusion and subcapsular haematoma to laceration, vascular injury or shattered kidney.",
+  "significance": "CT grades the injury (AAST); most are managed conservatively, but vascular or collecting-system injuries may need intervention."
+ },
+ "kid-renal-transplant": {
+  "full_form": "",
+  "definition": "Imaging assessment of a transplanted kidney for perfusion, vascular complications, collections, obstruction and parenchymal dysfunction.",
+  "significance": "Doppler is first-line for detecting renal artery stenosis, vein thrombosis, hydronephrosis and collections, while rejection needs biopsy."
+ },
+ "uri-hydroureter": {
+  "full_form": "",
+  "definition": "Dilatation of the ureter, usually due to obstruction, vesicoureteric reflux or primary megaureter.",
+  "significance": "Indicates a distal ureteric, VUJ or bladder outlet abnormality; the level and cause must be identified."
+ },
+ "uri-ureteric-calculus": {
+  "full_form": "",
+  "definition": "A stone lodged within the ureter, usually at the narrowings: PUJ, pelvic brim or VUJ.",
+  "significance": "Causes renal colic and obstruction; with infection it is a urological emergency, and size predicts spontaneous passage."
+ },
+ "uri-vuj-obstruction": {
+  "full_form": "Vesicoureteric junction",
+  "definition": "Impaired urine flow at the junction of the ureter and bladder, due to stone, stricture, tumour, ureterocele or primary obstructive megaureter.",
+  "significance": "Causes hydroureteronephrosis; distinguishing obstruction from reflux needs MCU and diuretic renography in children."
+ },
+ "uri-ureterocele": {
+  "full_form": "",
+  "definition": "Cystic dilatation of the intravesical submucosal segment of the distal ureter, either orthotopic or ectopic (usually with the upper moiety of a duplex kidney).",
+  "significance": "May cause obstruction, infection, stones or bladder outlet obstruction, particularly ectopic ureteroceles in children."
+ },
+ "uri-bladder-calculus": {
+  "full_form": "",
+  "definition": "Stone within the urinary bladder, usually secondary to bladder outlet obstruction, foreign body, infection or migration from the upper tract.",
+  "significance": "Causes haematuria, pain and infection; indicates underlying stasis such as BPH or neurogenic bladder."
+ },
+ "uri-cystitis": {
+  "full_form": "",
+  "definition": "Inflammation of the urinary bladder, most commonly due to bacterial infection, but also radiation, drugs (cyclophosphamide) or tuberculosis.",
+  "significance": "A clinical and urine diagnosis; ultrasound is supportive and used for recurrent or complicated cases to find underlying causes."
+ },
+ "uri-bladder-wall-thickening": {
+  "full_form": "",
+  "definition": "Increase in bladder wall thickness, commonly quoted as above 3 mm distended or 5 mm undistended, which may be diffuse or focal.",
+  "significance": "Non-specific: causes include outlet obstruction, cystitis, neurogenic bladder and tumour; focal thickening needs cystoscopy."
+ },
+ "uri-bladder-tumour": {
+  "full_form": "",
+  "definition": "A neoplasm of the bladder, most commonly urothelial carcinoma, presenting usually with painless haematuria.",
+  "significance": "Cystoscopy and biopsy are diagnostic; ultrasound detects lesions but cannot reliably exclude small or flat tumours."
+ },
+ "uri-bladder-diverticulum": {
+  "full_form": "",
+  "definition": "Herniation of bladder mucosa through a weakness in the detrusor muscle, congenital (Hutch, near the ureteric orifice) or acquired from outlet obstruction.",
+  "significance": "Causes urinary stasis, infection, stones and reflux, and carries a risk of tumour arising within it."
+ },
+ "uri-urinary-retention": {
+  "full_form": "",
+  "definition": "Inability to empty the bladder completely or at all, which may be acute (painful) or chronic (often painless).",
+  "significance": "Acute retention needs urgent catheterisation; chronic retention can cause back-pressure upper tract dilatation and renal failure."
+ },
+ "uri-post-void-residual": {
+  "full_form": "Post-void residual",
+  "definition": "The volume of urine remaining in the bladder immediately after voiding, measured by ultrasound.",
+  "significance": "A raised residual (commonly over 50–100 mL in adults) indicates incomplete emptying from outlet obstruction or detrusor failure."
+ },
+ "uri-neurogenic-bladder": {
+  "full_form": "",
+  "definition": "Bladder dysfunction due to disease of the central or peripheral nervous system controlling micturition, often producing a trabeculated, thick-walled bladder.",
+  "significance": "Risk of upper tract damage, infection and stones; urodynamics guide management, often with intermittent catheterisation."
+ },
+ "uri-posterior-urethral-valves": {
+  "full_form": "Posterior urethral valves",
+  "definition": "Congenital obstructing membranous folds in the posterior (prostatic) urethra of boys.",
+  "significance": "The commonest cause of lower urinary tract obstruction in male infants; can cause renal failure and pulmonary hypoplasia."
+ },
+ "uri-urethral-stricture": {
+  "full_form": "",
+  "definition": "Narrowing of the urethral lumen due to fibrosis, usually from trauma, infection, instrumentation or lichen sclerosus.",
+  "significance": "Causes obstructive voiding and retention; retrograde urethrography is the standard imaging, with sonourethrography as an adjunct."
+ },
+ "uri-urethral-diverticulum": {
+  "full_form": "",
+  "definition": "A focal outpouching of the female urethra into the periurethral tissue, communicating with the urethral lumen.",
+  "significance": "Causes recurrent infections, dribbling and dyspareunia; can contain stones or, rarely, carcinoma."
+ },
+ "gi-appendicitis": {
+  "full_form": "",
+  "definition": "Acute inflammation of the vermiform appendix, usually initiated by luminal obstruction by an appendicolith, lymphoid hyperplasia or faecal matter.",
+  "significance": "The commonest surgical abdominal emergency; delay causes perforation, abscess and peritonitis."
+ },
+ "gi-intestinal-obstruction": {
+  "full_form": "",
+  "definition": "Mechanical blockage of the small or large bowel lumen preventing passage of contents, commonly from adhesions, hernias, tumours, volvulus or tuberculosis.",
+  "significance": "Can lead to strangulation, ischaemia and perforation; CT defines the level, cause and complications."
+ },
+ "gi-paralytic-ileus": {
+  "full_form": "",
+  "definition": "Functional failure of intestinal peristalsis without mechanical obstruction, typically after surgery, electrolyte imbalance, sepsis or drugs.",
+  "significance": "Must be distinguished from mechanical obstruction, which may need surgery; ileus is managed conservatively."
+ },
+ "gi-bowel-wall-thickening": {
+  "full_form": "",
+  "definition": "Increased thickness of the bowel wall, commonly quoted as above 3 mm in distended bowel, caused by inflammation, infection, ischaemia, oedema or tumour.",
+  "significance": "Pattern (length, symmetry, layering, vascularity) helps narrow the differential; endoscopy or CT often needed for confirmation."
+ },
+ "gi-crohns-disease": {
+  "full_form": "",
+  "definition": "A chronic, relapsing, transmural inflammatory bowel disease that can affect any part of the gut, most often the terminal ileum, with skip lesions.",
+  "significance": "Complications include strictures, fistulae and abscesses; ultrasound is useful for follow-up without radiation."
+ },
+ "gi-ileocaecal-tuberculosis": {
+  "full_form": "",
+  "definition": "Tuberculous infection of the intestine, most commonly involving the ileocaecal region, causing ulceration, wall thickening, strictures and lymphadenopathy.",
+  "significance": "Common in India and an important mimic of Crohn disease; may cause obstruction or perforation."
+ },
+ "gi-diverticulitis": {
+  "full_form": "",
+  "definition": "Inflammation, usually with micro-perforation, of a colonic diverticulum.",
+  "significance": "Common in older adults in the West; complications include abscess, perforation, fistula and obstruction, and CT is the standard imaging."
+ },
+ "gi-colorectal-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour (adenocarcinoma) arising from the colonic or rectal mucosa, usually from a pre-existing adenomatous polyp.",
+  "significance": "A common cancer; may present with obstruction, bleeding or intussusception, and colonoscopy with biopsy and CT staging are required."
+ },
+ "gi-gastric-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour (adenocarcinoma) of the stomach, including the diffusely infiltrating linitis plastica type.",
+  "significance": "Usually diagnosed late; endoscopy with biopsy confirms, and CT/EUS stage the disease."
+ },
+ "gi-gist": {
+  "full_form": "Gastrointestinal stromal tumour",
+  "definition": "A mesenchymal tumour of the gut wall arising from interstitial cells of Cajal, most commonly in the stomach, usually expressing KIT (CD117).",
+  "significance": "Malignant potential depends on size, site and mitotic rate; tumours respond to imatinib therapy."
+ },
+ "gi-gastric-outlet-obstruction": {
+  "full_form": "",
+  "definition": "Mechanical obstruction at the pylorus or proximal duodenum preventing gastric emptying, due to peptic ulcer scarring, malignancy or other causes.",
+  "significance": "Causes vomiting, dehydration and metabolic alkalosis; endoscopy identifies the cause, especially to exclude malignancy."
+ },
+ "gi-bezoar": {
+  "full_form": "",
+  "definition": "An intraluminal mass of accumulated indigestible material, such as hair (trichobezoar) or vegetable fibre (phytobezoar), in the stomach or bowel.",
+  "significance": "Can cause gastric outlet or small bowel obstruction, ulceration and perforation; trichobezoar suggests trichophagia."
+ },
+ "gi-ascariasis": {
+  "full_form": "",
+  "definition": "Intestinal infestation with the roundworm Ascaris lumbricoides, which may form a bolus of worms in the small bowel.",
+  "significance": "Common in children in India; worm bolus can cause obstruction, volvulus or intussusception, and worms may enter the bile duct."
+ },
+ "gi-intussusception": {
+  "full_form": "",
+  "definition": "Telescoping of a proximal bowel segment (intussusceptum) into an adjacent distal segment (intussuscipiens), most often ileocolic in young children.",
+  "significance": "A paediatric emergency causing obstruction and ischaemia; ileocolic cases are usually reduced by image-guided enema, while adult cases often have a lead point."
+ },
+ "gi-pyloric-stenosis": {
+  "full_form": "Infantile hypertrophic pyloric stenosis",
+  "definition": "Hypertrophy of the pyloric circular muscle causing gastric outlet obstruction in infants, typically at 2–8 weeks of age.",
+  "significance": "Presents with projectile non-bilious vomiting and hypochloraemic alkalosis; treated by pyloromyotomy after fluid correction."
+ },
+ "gi-malrotation-volvulus": {
+  "full_form": "",
+  "definition": "Abnormal embryonic rotation and fixation of the midgut with a narrow mesenteric base, allowing twisting of the bowel around the SMA.",
+  "significance": "A surgical emergency in neonates with bilious vomiting; delay leads to midgut infarction, and upper GI contrast study is the reference test."
+ },
+ "gi-necrotising-enterocolitis": {
+  "full_form": "Necrotising enterocolitis",
+  "definition": "An acquired inflammatory and ischaemic necrosis of the bowel wall, mainly affecting preterm neonates.",
+  "significance": "A leading cause of neonatal morbidity and mortality; perforation requires surgery, and staging uses clinical and radiographic (Bell) criteria."
+ },
+ "gi-meckel-diverticulum": {
+  "full_form": "",
+  "definition": "A true diverticulum of the distal ileum resulting from persistence of the omphalomesenteric (vitellointestinal) duct.",
+  "significance": "May contain ectopic gastric mucosa causing painless rectal bleeding in children, or cause obstruction, intussusception or diverticulitis; Tc-99m pertechnetate scan helps."
+ },
+ "gi-mesenteric-adenitis": {
+  "full_form": "",
+  "definition": "Inflammation of mesenteric lymph nodes, usually in the right lower quadrant, often viral and common in children and young adults.",
+  "significance": "A common mimic of appendicitis; diagnosis requires showing a normal appendix."
+ },
+ "per-ascites": {
+  "full_form": "",
+  "definition": "Pathological accumulation of fluid within the peritoneal cavity.",
+  "significance": "Causes include cirrhosis, heart failure, malignancy, tuberculosis and nephrotic syndrome; diagnostic tap and SAAG help identify the cause."
+ },
+ "per-peritonitis": {
+  "full_form": "",
+  "definition": "Inflammation of the peritoneum, usually from bacterial infection due to perforation (secondary) or spontaneous infection of ascites (primary).",
+  "significance": "A surgical emergency when secondary to perforation; the source must be identified, usually by CT."
+ },
+ "per-abdominal-abscess": {
+  "full_form": "",
+  "definition": "A walled-off collection of pus within the peritoneal cavity, commonly subphrenic, subhepatic, paracolic, pelvic or interloop.",
+  "significance": "Usually follows surgery, perforation or infection; image-guided percutaneous drainage is often curative."
+ },
+ "per-abdominal-lymphadenopathy": {
+  "full_form": "",
+  "definition": "Enlargement of lymph nodes in the mesentery, retroperitoneum or porta hepatis due to infection, inflammation, lymphoma or metastases.",
+  "significance": "Tuberculosis and lymphoma are important causes in India; node distribution, necrosis and calcification help narrow the cause."
+ },
+ "per-tuberculous-peritonitis": {
+  "full_form": "",
+  "definition": "Tuberculous infection of the peritoneum, presenting in wet (ascitic), fibrotic-fixed or dry (plastic) forms.",
+  "significance": "Common in India and mimics peritoneal carcinomatosis; ascitic ADA, cytology or peritoneal biopsy confirms the diagnosis."
+ },
+ "per-peritoneal-carcinomatosis": {
+  "full_form": "",
+  "definition": "Spread of malignant cells over peritoneal surfaces, often with omental infiltration (omental cake), most commonly from ovarian, gastric or colorectal cancer.",
+  "significance": "Indicates advanced (stage IV or ovarian stage III) disease; ascitic cytology or biopsy confirms it."
+ },
+ "per-mesenteric-cyst": {
+  "full_form": "",
+  "definition": "A benign cystic lesion of the mesentery or omentum, most often a lymphatic malformation (cystic lymphangioma).",
+  "significance": "Usually asymptomatic but may cause pain, volvulus, obstruction or haemorrhage; surgical excision is curative."
+ },
+ "per-epiploic-appendagitis": {
+  "full_form": "",
+  "definition": "Self-limiting ischaemic inflammation of an epiploic appendage of the colon due to torsion or venous thrombosis.",
+  "significance": "Mimics appendicitis or diverticulitis; correct diagnosis avoids unnecessary surgery as it resolves conservatively."
+ },
+ "per-omental-infarction": {
+  "full_form": "",
+  "definition": "Ischaemic necrosis of a segment of greater omentum, usually on the right, due to torsion or vascular compromise.",
+  "significance": "Mimics acute appendicitis or cholecystitis; usually self-limiting and managed conservatively."
+ },
+ "aw-abdominal-wall-hernia": {
+  "full_form": "",
+  "definition": "Protrusion of abdominal contents (fat or bowel) through a defect or weakness in the abdominal wall.",
+  "significance": "Risk of incarceration and strangulation; dynamic ultrasound shows defect size, content and reducibility."
+ },
+ "aw-inguinal-hernia": {
+  "full_form": "",
+  "definition": "Protrusion of abdominal contents through the inguinal canal: indirect through the deep ring lateral to the inferior epigastric vessels, direct through Hesselbach triangle medial to them.",
+  "significance": "The commonest abdominal wall hernia, especially in men; may become incarcerated or strangulated."
+ },
+ "aw-femoral-hernia": {
+  "full_form": "",
+  "definition": "Protrusion of abdominal contents through the femoral ring into the femoral canal, below the inguinal ligament and medial to the femoral vein.",
+  "significance": "Commoner in women; has the highest strangulation risk among groin hernias, so prompt surgical referral is advised."
+ },
+ "aw-umbilical-hernia": {
+  "full_form": "",
+  "definition": "Protrusion of abdominal contents through a defect at (umbilical) or adjacent to (paraumbilical) the umbilical ring.",
+  "significance": "Infant umbilical hernias usually close spontaneously; adult paraumbilical hernias are prone to incarceration."
+ },
+ "aw-incisional-hernia": {
+  "full_form": "",
+  "definition": "A hernia through a defect at the site of a previous surgical incision or laparoscopic port.",
+  "significance": "Common after laparotomy; risk factors include infection and obesity, and complications include incarceration and obstruction."
+ },
+ "aw-spigelian-hernia": {
+  "full_form": "",
+  "definition": "A hernia through the Spigelian aponeurosis along the semilunar line, usually below the arcuate line, often interparietal beneath the external oblique aponeurosis.",
+  "significance": "Clinically difficult to detect because it lies deep to an intact aponeurosis; has a high risk of incarceration."
+ },
+ "aw-epigastric-hernia": {
+  "full_form": "",
+  "definition": "A hernia through a defect in the linea alba between the xiphisternum and the umbilicus, usually containing preperitoneal fat.",
+  "significance": "Often small and painful; must be differentiated from divarication of recti, which is not a true hernia."
+ },
+ "aw-rectus-sheath-haematoma": {
+  "full_form": "",
+  "definition": "Bleeding within the rectus sheath due to rupture of the epigastric vessels or muscle tear, often with anticoagulation, cough or trauma.",
+  "significance": "Mimics an acute abdomen or abdominal wall tumour; below the arcuate line it may spread widely and cause significant blood loss."
+ },
+ "per-hemoperitoneum": {
+  "full_form": "Focused assessment with sonography in trauma",
+  "definition": "Haemoperitoneum is the presence of blood in the peritoneal cavity; FAST is a rapid bedside ultrasound protocol to detect free fluid in trauma.",
+  "significance": "In an unstable trauma patient, a positive FAST indicates the need for urgent laparotomy; a negative FAST does not exclude organ injury."
+ },
+ "per-pneumoperitoneum": {
+  "full_form": "",
+  "definition": "Presence of free gas within the peritoneal cavity, most commonly due to perforation of a hollow viscus or after recent surgery.",
+  "significance": "Spontaneous pneumoperitoneum usually indicates perforation requiring emergency surgery; erect chest X-ray or CT confirm."
+ },
+ "mal-prostatomegaly": {
+  "full_form": "",
+  "definition": "Enlargement of the prostate gland, commonly taken as a volume above about 25–30 mL in adults.",
+  "significance": "Usually due to BPH; may cause bladder outlet obstruction, so post-void residual and upper tracts should be assessed."
+ },
+ "mal-bph": {
+  "full_form": "",
+  "definition": "Non-malignant proliferation of stromal and glandular elements of the prostate, predominantly in the transition zone, in ageing men.",
+  "significance": "Common cause of lower urinary tract symptoms, retention, bladder trabeculation, stones and back-pressure changes."
+ },
+ "mal-prostate-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant tumour (usually adenocarcinoma) of the prostate, arising mostly in the peripheral zone.",
+  "significance": "A common male cancer; diagnosis relies on PSA, digital examination, multiparametric MRI (PI-RADS) and biopsy, not on transabdominal ultrasound."
+ },
+ "mal-prostatic-cyst": {
+  "full_form": "",
+  "definition": "A fluid-filled lesion in or near the prostate, such as utricle, Müllerian duct, ejaculatory duct or retention cysts.",
+  "significance": "Usually incidental; midline cysts may cause infertility from ejaculatory duct obstruction, haematospermia or infection."
+ },
+ "mal-prostatitis": {
+  "full_form": "",
+  "definition": "Inflammation of the prostate gland, acute or chronic, bacterial or non-bacterial (chronic pelvic pain syndrome).",
+  "significance": "Primarily a clinical diagnosis; imaging mainly excludes abscess or retention in acute cases."
+ },
+ "mal-prostatic-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus within the prostate, usually complicating acute bacterial prostatitis, especially in diabetic or immunocompromised men.",
+  "significance": "Requires drainage (often TRUS- or TURP-guided) in addition to antibiotics; untreated cases may cause sepsis."
+ },
+ "mal-prostatic-calcification": {
+  "full_form": "",
+  "definition": "Calcific deposits within the prostate, usually from calcified corpora amylacea or chronic inflammation, often along the surgical capsule.",
+  "significance": "Usually incidental and benign; may be associated with chronic prostatitis and lower urinary symptoms."
+ },
+ "mal-seminal-vesicle-cyst": {
+  "full_form": "",
+  "definition": "Cystic dilatation of a seminal vesicle (congenital or acquired) or dilatation from ejaculatory duct obstruction.",
+  "significance": "Congenital cysts are associated with ipsilateral renal agenesis (Zinner syndrome); obstruction may cause infertility."
+ },
+ "mal-hydrocele": {
+  "full_form": "",
+  "definition": "An abnormal collection of serous fluid between the visceral and parietal layers of the tunica vaginalis.",
+  "significance": "Commonest cause of painless scrotal swelling; secondary hydrocele may hide tumour, torsion or infection, so the testis must be examined."
+ },
+ "mal-pyocele": {
+  "full_form": "",
+  "definition": "Collection of pus within the tunica vaginalis, usually complicating epididymo-orchitis or an infected hydrocele.",
+  "significance": "A urological emergency requiring surgical drainage; may progress to testicular infarction or Fournier gangrene."
+ },
+ "mal-varicocele": {
+  "full_form": "",
+  "definition": "Abnormal dilatation and tortuosity of the pampiniform venous plexus, due to venous reflux, usually on the left side.",
+  "significance": "A common correctable cause of male infertility and testicular atrophy; new right-sided or non-decompressing varicocele should prompt a search for retroperitoneal mass."
+ },
+ "mal-spermatocele": {
+  "full_form": "",
+  "definition": "Fluid-filled cysts of the epididymis; spermatocele contains spermatozoa and arises from the efferent ductules, usually at the epididymal head.",
+  "significance": "Benign and common; important to distinguish from testicular masses, and usually needs no treatment."
+ },
+ "mal-scrotal-pearl": {
+  "full_form": "",
+  "definition": "A free-floating calcified loose body within the tunica vaginalis, usually from a detached torsed appendage or inflammation.",
+  "significance": "Benign and incidental; needs no treatment."
+ },
+ "mal-scrotal-hernia": {
+  "full_form": "",
+  "definition": "An indirect inguinal hernia extending through the inguinal canal into the scrotum, containing bowel or omentum.",
+  "significance": "Risk of incarceration and strangulation; must be differentiated from hydrocele and other scrotal masses."
+ },
+ "mal-testicular-torsion": {
+  "full_form": "",
+  "definition": "Twisting of the spermatic cord causing obstruction of venous and arterial flow to the testis, typically in adolescents.",
+  "significance": "A surgical emergency: testicular salvage rate falls sharply after about 6 hours, and clinical suspicion should prompt surgery even with equivocal ultrasound."
+ },
+ "mal-appendage-torsion": {
+  "full_form": "",
+  "definition": "Torsion of a vestigial testicular or epididymal appendage, most commonly the appendix testis.",
+  "significance": "The commonest cause of acute scrotal pain in prepubertal boys; it is self-limiting but must be distinguished from testicular torsion."
+ },
+ "mal-epididymitis": {
+  "full_form": "",
+  "definition": "Inflammation of the epididymis, usually bacterial (sexually transmitted in young men, coliform in older men).",
+  "significance": "The commonest cause of acute scrotal pain in adults; can spread to the testis, form abscess or cause infertility."
+ },
+ "mal-orchitis": {
+  "full_form": "",
+  "definition": "Inflammation of the testis, usually from spread of epididymitis or viral (mumps) infection.",
+  "significance": "May lead to abscess, infarction, testicular atrophy and subfertility."
+ },
+ "mal-tb-epididymo-orchitis": {
+  "full_form": "",
+  "definition": "Tuberculous infection of the epididymis and testis, usually secondary to genitourinary or haematogenous spread.",
+  "significance": "Common in India; mimics testicular tumour and may form abscess or scrotal sinus, so tissue diagnosis may be needed."
+ },
+ "mal-segmental-infarction": {
+  "full_form": "",
+  "definition": "Ischaemic necrosis of a portion of the testis, often idiopathic or associated with vasculitis, haematological disease, trauma or epididymo-orchitis.",
+  "significance": "An important mimic of testicular tumour; recognising avascular wedge-shaped lesion with follow-up may avoid orchidectomy."
+ },
+ "mal-fournier-gangrene": {
+  "full_form": "",
+  "definition": "Rapidly progressive necrotising fasciitis of the perineum, scrotum and genitalia caused by polymicrobial infection, often in diabetics.",
+  "significance": "A surgical emergency with high mortality requiring urgent debridement and antibiotics; imaging must not delay surgery."
+ },
+ "mal-testicular-rupture": {
+  "full_form": "",
+  "definition": "Disruption of the tunica albuginea with extrusion of testicular parenchyma, usually from blunt scrotal trauma.",
+  "significance": "Requires urgent surgical repair; early exploration (within about 72 hours) improves testicular salvage."
+ },
+ "mal-haematocele": {
+  "full_form": "",
+  "definition": "A collection of blood within the tunica vaginalis, usually after trauma or surgery, sometimes with tumour or torsion.",
+  "significance": "Large or expanding haematoceles may need surgical exploration; associated testicular rupture must be excluded."
+ },
+ "mal-testicular-tumour": {
+  "full_form": "",
+  "definition": "A neoplasm of the testis, over 90% being malignant germ cell tumours (seminoma and non-seminomatous types), typically in men aged 15–35.",
+  "significance": "Intratesticular solid mass is malignant until proven otherwise; tumour markers and radical inguinal orchidectomy are standard, and prognosis is excellent."
+ },
+ "mal-testicular-lymphoma": {
+  "full_form": "",
+  "definition": "Involvement of the testis by lymphoma, usually diffuse large B-cell non-Hodgkin lymphoma, often bilateral, in men over 60.",
+  "significance": "The commonest testicular tumour in older men; it requires systemic staging and treatment."
+ },
+ "mal-tunica-albuginea-cyst": {
+  "full_form": "",
+  "definition": "A small benign cyst arising within the tunica albuginea, usually at the upper anterior or lateral aspect of the testis.",
+  "significance": "Benign; recognition of its peripheral location prevents confusion with a testicular tumour."
+ },
+ "mal-intratesticular-cyst": {
+  "full_form": "",
+  "definition": "A simple fluid-filled cyst within the testicular parenchyma, often near the mediastinum testis.",
+  "significance": "Benign when strictly simple; any solid component or wall thickening warrants evaluation for cystic tumour."
+ },
+ "mal-tubular-ectasia": {
+  "full_form": "",
+  "definition": "Cystic dilatation of the tubules of the rete testis near the mediastinum, usually due to epididymal obstruction, often bilateral in older men.",
+  "significance": "Benign and needs no treatment; must be distinguished from a cystic testicular tumour."
+ },
+ "mal-microlithiasis": {
+  "full_form": "",
+  "definition": "Multiple small calcifications within the seminiferous tubules of the testis, classically defined as five or more microliths per sonographic image.",
+  "significance": "Associated with germ cell tumours mainly when risk factors exist, so self-examination or follow-up is advised in high-risk men."
+ },
+ "mal-undescended-testis": {
+  "full_form": "",
+  "definition": "Failure of one or both testes to descend into the scrotum, the testis being arrested along the normal path of descent (cryptorchidism).",
+  "significance": "Increases risk of infertility, torsion and malignancy; orchidopexy is advised in infancy (commonly by 6–18 months)."
+ },
+ "mal-testicular-atrophy": {
+  "full_form": "",
+  "definition": "Reduction in testicular size and function, often defined by volume below about 12 mL or asymmetry over 20%, due to varicocele, torsion, orchitis, cryptorchidism or hormonal causes.",
+  "significance": "Associated with subfertility and hypogonadism; the underlying cause should be investigated."
+ },
+ "mal-peyronie-disease": {
+  "full_form": "",
+  "definition": "Acquired localised fibrosis (plaque formation) of the tunica albuginea of the penis, causing penile curvature and painful erection.",
+  "significance": "May cause erectile dysfunction and difficulty with intercourse; ultrasound locates plaques and calcification."
+ },
+ "mal-penile-fracture": {
+  "full_form": "",
+  "definition": "Rupture of the tunica albuginea of the corpus cavernosum during erection, usually from forceful bending during intercourse.",
+  "significance": "A urological emergency; urgent surgical repair reduces erectile dysfunction and curvature, and urethral injury must be excluded."
+ },
+ "mal-priapism": {
+  "full_form": "",
+  "definition": "A persistent penile erection lasting more than four hours without sexual stimulation, classified as ischaemic (low-flow) or non-ischaemic (high-flow).",
+  "significance": "Ischaemic priapism is an emergency causing corporal fibrosis and impotence; Doppler distinguishes low-flow from high-flow types."
+ },
+ "mal-penile-doppler-ed": {
+  "full_form": "",
+  "definition": "Duplex Doppler ultrasound of the cavernosal arteries after intracavernosal vasoactive injection to evaluate vascular causes of erectile dysfunction.",
+  "significance": "Distinguishes arterial insufficiency from veno-occlusive dysfunction using PSV and EDV, guiding treatment."
+ },
+ "gyn-fibroid": {
+  "full_form": "",
+  "definition": "A benign smooth-muscle tumour of the myometrium, the commonest pelvic tumour in women, classified by location (FIGO types 0–8).",
+  "significance": "Causes menorrhagia, pain, pressure symptoms and infertility; location (especially submucosal) guides treatment."
+ },
+ "gyn-adenomyosis": {
+  "full_form": "",
+  "definition": "Presence of ectopic endometrial glands and stroma within the myometrium with surrounding smooth-muscle hypertrophy, diffuse or focal.",
+  "significance": "Causes dysmenorrhoea, menorrhagia and subfertility; often coexists with endometriosis and fibroids."
+ },
+ "gyn-uterine-sarcoma": {
+  "full_form": "",
+  "definition": "A rare malignant tumour of the uterine mesenchyme, including leiomyosarcoma and endometrial stromal sarcoma.",
+  "significance": "Aggressive with poor prognosis; can mimic a degenerating fibroid, which matters before morcellation or fibroid embolisation."
+ },
+ "gyn-caesarean-scar-niche": {
+  "full_form": "",
+  "definition": "An indentation or defect of the myometrium at the site of a previous caesarean section scar, communicating with the uterine cavity.",
+  "significance": "Associated with postmenstrual spotting, subfertility, caesarean scar ectopic pregnancy and uterine rupture."
+ },
+ "gyn-endometrial-hyperplasia": {
+  "full_form": "",
+  "definition": "Abnormal proliferation of endometrial glands relative to stroma, usually due to unopposed oestrogen, classified as without atypia or atypical.",
+  "significance": "Atypical hyperplasia is a precursor of endometrioid carcinoma; histology is required for diagnosis."
+ },
+ "gyn-endometrial-polyp": {
+  "full_form": "",
+  "definition": "A localised overgrowth of endometrial glands and stroma around a vascular core, projecting into the uterine cavity.",
+  "significance": "Common cause of abnormal or postmenopausal bleeding and subfertility; rarely harbours malignancy, especially in postmenopausal women."
+ },
+ "gyn-endometrial-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour of the endometrium, most commonly endometrioid adenocarcinoma, typically in postmenopausal women.",
+  "significance": "Usually presents early with postmenopausal bleeding; a thin endometrium (commonly 4 mm or less) makes cancer unlikely, but biopsy is diagnostic."
+ },
+ "gyn-tamoxifen-endometrium": {
+  "full_form": "",
+  "definition": "Endometrial and subendometrial changes caused by tamoxifen's partial oestrogenic effect, including cystic subendometrial change, polyps, hyperplasia and carcinoma.",
+  "significance": "Tamoxifen users have increased endometrial cancer risk; bleeding needs hysteroscopy or biopsy since thickness is unreliable."
+ },
+ "gyn-rpoc": {
+  "full_form": "Retained products of conception",
+  "definition": "Persistence of placental or fetal tissue within the uterus after miscarriage, termination or delivery.",
+  "significance": "Causes bleeding and infection; a vascular endometrial mass is the most useful sign, and management is expectant, medical or surgical evacuation."
+ },
+ "gyn-asherman-syndrome": {
+  "full_form": "",
+  "definition": "Formation of intrauterine adhesions (synechiae) after trauma to the basal endometrium, typically following curettage or infection.",
+  "significance": "Causes amenorrhoea or hypomenorrhoea, infertility and recurrent miscarriage; hysteroscopy is diagnostic and therapeutic."
+ },
+ "gyn-haematometra": {
+  "full_form": "",
+  "definition": "Accumulation of menstrual blood in the uterus (haematometra) and/or vagina (haematocolpos) due to outflow obstruction such as imperforate hymen or cervical stenosis.",
+  "significance": "Presents as primary amenorrhoea with cyclical pain in adolescents; surgical relief of obstruction is curative."
+ },
+ "gyn-iucd": {
+  "full_form": "Intrauterine contraceptive device",
+  "definition": "Assessment of an intrauterine contraceptive device, normally lying centrally within the endometrial cavity with its tip at the fundus.",
+  "significance": "Malposition (low lying, embedded, perforated, expelled) reduces efficacy and may cause pain, bleeding or perforation."
+ },
+ "gyn-nabothian-cyst": {
+  "full_form": "",
+  "definition": "A mucus retention cyst of the cervix formed when endocervical glands are covered by squamous metaplasia.",
+  "significance": "Very common and benign; needs no treatment and should not be confused with adenoma malignum."
+ },
+ "gyn-cervical-polyp-fibroid": {
+  "full_form": "",
+  "definition": "A cervical polyp is a benign localised overgrowth of endocervical tissue; a cervical fibroid is a leiomyoma arising in the cervix.",
+  "significance": "Polyps cause bleeding or discharge; cervical fibroids may cause obstruction, retention and surgical difficulty."
+ },
+ "gyn-cervical-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant tumour of the cervix, usually squamous cell carcinoma, strongly associated with persistent high-risk HPV infection.",
+  "significance": "A leading cancer in Indian women; diagnosis is by screening and biopsy, and MRI is preferred for local staging."
+ },
+ "gyn-gartner-duct-cyst": {
+  "full_form": "",
+  "definition": "A benign cyst arising from remnants of the mesonephric (Wolffian) duct in the anterolateral wall of the vagina.",
+  "significance": "Usually asymptomatic; may be associated with ipsilateral renal anomalies and ectopic ureter."
+ },
+ "gyn-mullerian-anomaly-approach": {
+  "full_form": "",
+  "definition": "Congenital malformations of the uterus, cervix and vagina from abnormal formation, fusion or resorption of the paired Müllerian ducts.",
+  "significance": "Associated with infertility, miscarriage, preterm birth, malpresentation and renal anomalies; 3D ultrasound and MRI classify them."
+ },
+ "gyn-septate-uterus": {
+  "full_form": "",
+  "definition": "A Müllerian anomaly due to failed resorption of the midline septum, with a normal (or minimally indented) external fundal contour.",
+  "significance": "The commonest uterine anomaly with the worst reproductive outcome (miscarriage); hysteroscopic septum resection may be considered."
+ },
+ "gyn-bicornuate-uterus": {
+  "full_form": "",
+  "definition": "A Müllerian fusion anomaly with two uterine horns separated by an external fundal cleft (indentation over about 1 cm), with one or two cervices.",
+  "significance": "Associated with miscarriage, preterm labour and malpresentation; must be distinguished from septate uterus as treatment differs."
+ },
+ "gyn-uterus-didelphys": {
+  "full_form": "",
+  "definition": "Complete failure of Müllerian duct fusion producing two separate uterine bodies and two cervices, often with a longitudinal vaginal septum.",
+  "significance": "Associated with obstructed hemivagina and ipsilateral renal agenesis (OHVIRA) and adverse pregnancy outcomes."
+ },
+ "gyn-unicornuate-uterus": {
+  "full_form": "",
+  "definition": "A uterus formed from one Müllerian duct only, with or without a rudimentary horn on the opposite side.",
+  "significance": "Associated with renal agenesis, preterm delivery and rupture of pregnancy in a rudimentary horn."
+ },
+ "gyn-arcuate-uterus": {
+  "full_form": "",
+  "definition": "A mild indentation of the uterine fundal endometrium with a normal external contour, now considered a normal variant.",
+  "significance": "Usually of no clinical significance for fertility; should not be over-reported as a septate uterus."
+ },
+ "gyn-simple-cyst": {
+  "full_form": "",
+  "definition": "A unilocular anechoic thin-walled ovarian cyst without solid parts, usually a functional follicular or corpus luteum cyst in premenopausal women.",
+  "significance": "Almost always benign (O-RADS 2); small cysts need no follow-up, and most resolve spontaneously."
+ },
+ "gyn-follicular-cyst": {
+  "full_form": "",
+  "definition": "A functional ovarian cyst formed when a dominant follicle fails to rupture, commonly taken as larger than about 3 cm.",
+  "significance": "Usually resolves within a few menstrual cycles; may undergo haemorrhage, rupture or torsion."
+ },
+ "gyn-corpus-luteum-cyst": {
+  "full_form": "",
+  "definition": "The corpus luteum is the post-ovulatory hormone-secreting structure; a corpus luteum cyst forms when it becomes cystic and enlarged.",
+  "significance": "Normal finding in early pregnancy; may bleed or rupture causing haemoperitoneum, mimicking ectopic pregnancy."
+ },
+ "gyn-hemorrhagic-cyst": {
+  "full_form": "",
+  "definition": "A functional ovarian cyst (usually corpus luteum) into which haemorrhage has occurred.",
+  "significance": "Common cause of acute pelvic pain; usually resolves in 6–12 weeks, and follow-up distinguishes it from endometrioma or neoplasm."
+ },
+ "gyn-pcom": {
+  "full_form": "Polycystic ovarian morphology",
+  "definition": "Ovaries with an increased number of follicles (commonly 20 or more per ovary on TVS) and/or volume of 10 mL or more, one Rotterdam criterion of PCOS.",
+  "significance": "PCOM alone does not diagnose PCOS, which also needs ovulatory dysfunction or hyperandrogenism; avoid in adolescents within 8 years of menarche."
+ },
+ "gyn-theca-lutein-cysts": {
+  "full_form": "",
+  "definition": "Multiple bilateral luteinised ovarian cysts caused by high levels of β-hCG, as in molar pregnancy, multiple pregnancy or ovulation induction.",
+  "significance": "Usually regress once hCG falls; may undergo torsion or haemorrhage, and their presence should prompt evaluation for gestational trophoblastic disease."
+ },
+ "gyn-ohss": {
+  "full_form": "Ovarian hyperstimulation syndrome",
+  "definition": "An iatrogenic complication of ovarian stimulation causing enlarged multicystic ovaries and increased capillary permeability with fluid shift into third spaces.",
+  "significance": "Severe OHSS can cause ascites, pleural effusion, haemoconcentration, thrombosis and renal failure; ultrasound helps grade and monitor it."
+ },
+ "gyn-endometrioma": {
+  "full_form": "",
+  "definition": "An ovarian cyst lined by endometrial-type tissue containing old haemorrhagic fluid (chocolate cyst), a manifestation of endometriosis.",
+  "significance": "Associated with pelvic pain and infertility; rarely undergoes malignant transformation (clear cell or endometrioid carcinoma)."
+ },
+ "gyn-dermoid": {
+  "full_form": "",
+  "definition": "A benign ovarian germ cell tumour containing mature tissues from two or more germ layers, typically fat, hair, teeth and sebum.",
+  "significance": "The commonest ovarian neoplasm in young women; risk of torsion and rarely rupture or malignant transformation."
+ },
+ "gyn-ovarian-torsion": {
+  "full_form": "",
+  "definition": "Partial or complete rotation of the ovary, often with the fallopian tube, around its vascular pedicle, compromising blood flow.",
+  "significance": "A gynaecological emergency; normal Doppler flow does not exclude torsion, and clinical suspicion warrants laparoscopy."
+ },
+ "gyn-paraovarian-cyst": {
+  "full_form": "",
+  "definition": "A cyst arising from mesonephric or paramesonephric remnants in the broad ligament or near the fallopian tube, separate from the ovary.",
+  "significance": "Usually benign; can undergo torsion, and demonstrating a separate normal ovary avoids misdiagnosis as an ovarian cyst."
+ },
+ "gyn-peritoneal-inclusion-cyst": {
+  "full_form": "",
+  "definition": "A non-neoplastic fluid collection trapped by peritoneal adhesions, enveloping a normal ovary, in women with previous surgery, PID or endometriosis.",
+  "significance": "Can mimic a cystic ovarian neoplasm; recognising an entrapped normal ovary avoids unnecessary surgery."
+ },
+ "gyn-ovarian-tumour-orads": {
+  "full_form": "O-RADS: Ovarian-Adnexal Reporting and Data System; IOTA: International Ovarian Tumor Analysis",
+  "definition": "Standardised ultrasound risk stratification of adnexal masses into benign or malignant categories using O-RADS US lexicon or IOTA simple rules/ADNEX model.",
+  "significance": "Guides triage between follow-up, general gynaecology and gynaecological oncology referral, reducing unnecessary surgery and delayed cancer diagnosis."
+ },
+ "gyn-serous-cystadenoma": {
+  "full_form": "",
+  "definition": "A benign epithelial ovarian neoplasm lined by tubal-type serous epithelium, usually unilocular or with few septa.",
+  "significance": "Benign but may become large or undergo torsion; papillary projections should prompt consideration of borderline tumour."
+ },
+ "gyn-mucinous-cystadenoma": {
+  "full_form": "",
+  "definition": "A benign epithelial ovarian neoplasm lined by mucin-secreting epithelium, often large and multilocular.",
+  "significance": "May reach very large sizes; borderline or malignant forms exist, and rupture may cause pseudomyxoma peritonei."
+ },
+ "gyn-ovarian-malignancy": {
+  "full_form": "",
+  "definition": "Malignant tumour of ovarian surface or tubal epithelium, most commonly high-grade serous carcinoma.",
+  "significance": "Often detected at advanced stage with ascites and peritoneal spread; CA-125, CT and surgical staging guide management."
+ },
+ "gyn-fibroma-thecoma": {
+  "full_form": "",
+  "definition": "Benign sex cord–stromal ovarian tumours composed of fibroblasts (fibroma) and/or lipid-laden theca cells (thecoma); Meigs syndrome adds ascites and pleural effusion.",
+  "significance": "Solid adnexal masses that mimic fibroids or malignancy; thecomas may produce oestrogen, and effusions resolve after removal."
+ },
+ "gyn-granulosa-cell-tumour": {
+  "full_form": "",
+  "definition": "A sex cord–stromal ovarian tumour, usually oestrogen-secreting, of low malignant potential, with adult and juvenile types.",
+  "significance": "Causes endometrial hyperplasia, bleeding or precocious puberty; may recur late, and inhibin is a tumour marker."
+ },
+ "gyn-krukenberg-tumour": {
+  "full_form": "",
+  "definition": "Metastatic tumour to the ovaries containing mucin-filled signet-ring cells, usually from gastric or colonic primary carcinoma.",
+  "significance": "Often bilateral; the gastrointestinal primary must be sought, and prognosis is poor."
+ },
+ "gyn-pid": {
+  "full_form": "Pelvic inflammatory disease",
+  "definition": "Infection of the upper female genital tract (endometrium, tubes, ovaries and pelvic peritoneum), usually ascending from sexually transmitted organisms.",
+  "significance": "Causes infertility, ectopic pregnancy and chronic pelvic pain; may progress to tubo-ovarian abscess."
+ },
+ "gyn-hydrosalpinx": {
+  "full_form": "",
+  "definition": "Distension of a fallopian tube with serous fluid due to distal tubal occlusion, usually after PID, endometriosis or surgery.",
+  "significance": "Reduces fertility and IVF success; tubal surgery or salpingectomy may be advised before IVF."
+ },
+ "gyn-tubo-ovarian-abscess": {
+  "full_form": "Tubo-ovarian abscess",
+  "definition": "An inflammatory mass involving the fallopian tube and ovary with pus formation, usually complicating PID.",
+  "significance": "Can rupture causing life-threatening peritonitis; requires antibiotics and often image-guided or surgical drainage."
+ },
+ "gyn-ectopic-pregnancy": {
+  "full_form": "",
+  "definition": "A pregnancy implanted outside the endometrial cavity, most commonly in the ampulla of the fallopian tube.",
+  "significance": "A leading cause of first-trimester maternal death due to rupture and haemorrhage; early diagnosis permits medical or conservative surgical treatment."
+ },
+ "gyn-pelvic-free-fluid": {
+  "full_form": "",
+  "definition": "Fluid within the peritoneal recesses of the pelvis, chiefly the pouch of Douglas, which may be physiological or pathological (blood, pus, ascites).",
+  "significance": "Small anechoic fluid is normal mid-cycle; large or echogenic fluid suggests haemoperitoneum, as in ruptured ectopic or cyst."
+ },
+ "gyn-postmenopausal-changes": {
+  "full_form": "",
+  "definition": "Physiological atrophy of the uterus, endometrium and ovaries after cessation of ovarian function at menopause.",
+  "significance": "Knowing normal postmenopausal appearances helps detect pathology; endometrial thickness over 4 mm with bleeding needs evaluation."
+ },
+ "gyn-pelvic-congestion": {
+  "full_form": "",
+  "definition": "Chronic pelvic pain associated with dilated, refluxing ovarian and pelvic veins (pelvic venous insufficiency).",
+  "significance": "A cause of chronic pelvic pain in multiparous women; may be treated with ovarian vein embolisation."
+ },
+ "ob-early-iup": {
+  "full_form": "Crown–rump length",
+  "definition": "A normal pregnancy implanted within the uterine cavity, sequentially showing gestational sac, yolk sac and embryo with cardiac activity; CRL dates the pregnancy.",
+  "significance": "First-trimester CRL is the most accurate method of dating (commonly quoted within about 5–7 days), and confirming an IUP effectively excludes ectopic pregnancy except heterotopic."
+ },
+ "ob-iup-confirmation": {
+  "full_form": "Beta human chorionic gonadotropin",
+  "definition": "Demonstration of a gestational sac containing a yolk sac or embryo in the uterine cavity, interpreted with the serum β-hCG level.",
+  "significance": "Absence of an IUP above the discriminatory β-hCG level (commonly about 1,500–3,500 IU/L) raises concern for ectopic pregnancy or failed pregnancy."
+ },
+ "ob-pul": {
+  "full_form": "Pregnancy of unknown location",
+  "definition": "A positive pregnancy test with no intrauterine or extrauterine pregnancy seen on transvaginal ultrasound.",
+  "significance": "A descriptive, temporary category; serial β-hCG and repeat TVS are needed because a proportion prove to be ectopic pregnancies."
+ },
+ "ob-ectopic": {
+  "full_form": "",
+  "definition": "A pregnancy implanted outside the endometrial cavity, most often in the fallopian tube, and less often interstitial, cervical, caesarean scar, ovarian or abdominal.",
+  "significance": "Rupture causes life-threatening haemorrhage; early detection allows methotrexate or conservative surgery."
+ },
+ "ob-increased-nt": {
+  "full_form": "",
+  "definition": "Increased thickness of the fluid space behind the fetal neck at 11–14 weeks (commonly 3.5 mm or more, or above 99th centile); cystic hygroma is a septated lymphatic form.",
+  "significance": "Associated with aneuploidy, cardiac defects, genetic syndromes and adverse outcome; prompts counselling, invasive testing and detailed fetal echocardiography."
+ },
+ "ob-threatened-abortion": {
+  "full_form": "",
+  "definition": "Vaginal bleeding in the first half of pregnancy with a closed cervix and a live intrauterine pregnancy.",
+  "significance": "Most pregnancies continue normally, but the risk of miscarriage is increased; ultrasound confirms viability and looks for subchorionic haematoma."
+ },
+ "ob-subchorionic-hematoma": {
+  "full_form": "",
+  "definition": "A collection of blood between the chorion and the uterine wall, usually from marginal separation of the developing placenta.",
+  "significance": "Common cause of early bleeding; large haematomas are associated with increased miscarriage and later placental complications."
+ },
+ "ob-missed-abortion": {
+  "full_form": "",
+  "definition": "Embryonic or fetal death in early pregnancy with retention of the gestation in the uterus and a closed cervix.",
+  "significance": "Diagnosis requires strict criteria (e.g. CRL 7 mm or more without heartbeat) to avoid harming a potentially viable pregnancy."
+ },
+ "ob-anembryonic-pregnancy": {
+  "full_form": "",
+  "definition": "A failed pregnancy in which the gestational sac develops without an embryo.",
+  "significance": "Diagnosed by strict criteria (e.g. mean sac diameter 25 mm or more with no embryo); management is expectant, medical or surgical."
+ },
+ "ob-incomplete-miscarriage": {
+  "full_form": "Retained products of conception",
+  "definition": "Miscarriage in which part of the products of conception has been expelled while some tissue remains within the uterus.",
+  "significance": "Causes persistent bleeding and infection risk; managed expectantly, medically or by evacuation."
+ },
+ "ob-complete-miscarriage": {
+  "full_form": "",
+  "definition": "Miscarriage in which all products of conception have been expelled and the uterine cavity is empty.",
+  "significance": "Diagnosis is safe only when a previous scan confirmed an IUP; otherwise it is treated as a PUL to exclude ectopic pregnancy."
+ },
+ "ob-molar": {
+  "full_form": "",
+  "definition": "Hydatidiform mole is an abnormal pregnancy with hydropic trophoblastic villi: complete (diploid, paternal, no fetus) or partial (triploid, with fetal parts).",
+  "significance": "Can progress to persistent gestational trophoblastic neoplasia or choriocarcinoma, so post-evacuation β-hCG follow-up is mandatory."
+ },
+ "ob-twins": {
+  "full_form": "",
+  "definition": "Pregnancy with two or more fetuses, classified by number of placentas (chorionicity) and amniotic sacs (amnionicity).",
+  "significance": "Chorionicity, best determined before 14 weeks, is the main determinant of risk and monitoring; monochorionic twins risk TTTS and other complications."
+ },
+ "ob-ttts": {
+  "full_form": "Twin–twin transfusion syndrome",
+  "definition": "A complication of monochorionic twins in which unbalanced placental vascular anastomoses cause one twin (donor) to transfuse the other (recipient).",
+  "significance": "High perinatal mortality if untreated; diagnosed by oligo–polyhydramnios sequence, staged by Quintero, and treated by fetoscopic laser ablation."
+ },
+ "ob-monoamniotic-twins": {
+  "full_form": "",
+  "definition": "Twins sharing a single placenta and a single amniotic sac, with no intertwin membrane.",
+  "significance": "High risk of cord entanglement, fetal death, TTTS and conjoined twins, requiring intensive surveillance and planned early delivery."
+ },
+ "ob-biometry": {
+  "full_form": "",
+  "definition": "Standard ultrasound measurements of the fetal head, abdomen and femur used to assess gestational age, growth and estimate fetal weight.",
+  "significance": "Detects growth restriction and macrosomia; EFW (e.g. Hadlock formula) has an error of about 10–15%."
+ },
+ "ob-fgr": {
+  "full_form": "FGR: Fetal growth restriction; IUGR: Intrauterine growth restriction",
+  "definition": "Failure of a fetus to reach its genetic growth potential, usually from placental insufficiency, defined by biometric and Doppler criteria (Delphi consensus).",
+  "significance": "Associated with stillbirth, perinatal morbidity and long-term disease; Doppler surveillance guides timing of delivery."
+ },
+ "ob-macrosomia": {
+  "full_form": "Large for gestational age",
+  "definition": "Fetal macrosomia is a birthweight above 4,000–4,500 g; LGA is an estimated fetal weight or AC above the 90th centile for gestational age.",
+  "significance": "Associated with maternal diabetes and obesity; risk of shoulder dystocia, birth injury and caesarean delivery."
+ },
+ "ob-ua-doppler": {
+  "full_form": "",
+  "definition": "Spectral Doppler of the umbilical artery; absent or reversed end-diastolic flow indicates markedly raised placental resistance.",
+  "significance": "AEDF/REDF indicate severe placental insufficiency with high risk of fetal acidaemia and death, prompting close monitoring or delivery."
+ },
+ "ob-mca-doppler": {
+  "full_form": "PSV: Peak systolic velocity; CPR: Cerebroplacental ratio",
+  "definition": "Spectral Doppler of the fetal middle cerebral artery measuring peak systolic velocity for anaemia and pulsatility index/cerebroplacental ratio for brain sparing.",
+  "significance": "Raised MCA-PSV (above 1.5 MoM) predicts moderate–severe fetal anaemia; low CPR indicates hypoxic redistribution in growth-restricted fetuses."
+ },
+ "ob-biophysical-profile": {
+  "full_form": "",
+  "definition": "Assessment of a pregnancy continuing beyond its due date; the biophysical profile scores fetal breathing, movements, tone, amniotic fluid and NST (Manning score).",
+  "significance": "Post-term pregnancy has increased stillbirth risk; a low BPP score suggests fetal hypoxia and may prompt delivery."
+ },
+ "ob-malpresentation": {
+  "full_form": "",
+  "definition": "Any fetal presentation other than vertex (cephalic), including breech, transverse and oblique lie.",
+  "significance": "Affects the mode of delivery; persistent malpresentation near term may require external cephalic version or caesarean section."
+ },
+ "ob-oligohydramnios": {
+  "full_form": "",
+  "definition": "A reduced amount of amniotic fluid for gestational age, commonly defined as AFI 5 cm or less or deepest vertical pocket below 2 cm.",
+  "significance": "Associated with fetal renal anomalies, ruptured membranes, placental insufficiency and post-term pregnancy; may cause pulmonary hypoplasia and limb deformities."
+ },
+ "ob-polyhydramnios": {
+  "full_form": "",
+  "definition": "An excess amount of amniotic fluid for gestational age, commonly defined as AFI 24–25 cm or more or deepest vertical pocket 8 cm or more.",
+  "significance": "Associated with diabetes, fetal GI obstruction, neural tube defects and hydrops; increases risk of preterm labour and cord prolapse."
+ },
+ "ob-placenta-previa": {
+  "full_form": "",
+  "definition": "A placenta implanted in the lower uterine segment covering the internal cervical os; low-lying placenta lies within 2 cm of the os.",
+  "significance": "Causes painless antepartum haemorrhage; previa requires caesarean delivery, and transvaginal ultrasound is the accurate method."
+ },
+ "ob-abruption": {
+  "full_form": "",
+  "definition": "Premature separation of a normally sited placenta from the uterine wall before delivery of the fetus.",
+  "significance": "A cause of painful antepartum haemorrhage, fetal death and coagulopathy; it is a clinical diagnosis and a normal scan does not exclude it."
+ },
+ "ob-placenta-accreta": {
+  "full_form": "",
+  "definition": "Abnormally adherent or invasive placenta: accreta adheres to, increta invades into and percreta penetrates through the myometrium.",
+  "significance": "Major risk factors are previous caesarean and placenta previa; causes massive haemorrhage at delivery and needs planned multidisciplinary management."
+ },
+ "ob-vasa-previa": {
+  "full_form": "",
+  "definition": "Unprotected fetal blood vessels running in the membranes over or near the internal cervical os.",
+  "significance": "Rupture of membranes can cause rapid fetal exsanguination; antenatal diagnosis with planned caesarean greatly improves survival."
+ },
+ "ob-velamentous-cord": {
+  "full_form": "",
+  "definition": "Insertion of the umbilical cord into the membranes (velamentous) or at the placental edge (marginal) rather than the placental disc.",
+  "significance": "Velamentous insertion is associated with FGR, vasa previa and vessel rupture."
+ },
+ "ob-single-umbilical-artery": {
+  "full_form": "",
+  "definition": "An umbilical cord containing only one artery and one vein instead of two arteries and one vein.",
+  "significance": "Associated with renal, cardiac and other anomalies and with FGR; a detailed anatomy scan is advised."
+ },
+ "ob-short-cervix": {
+  "full_form": "",
+  "definition": "A cervical length shorter than normal in mid-pregnancy, commonly 25 mm or less before 24 weeks on transvaginal ultrasound.",
+  "significance": "Strong predictor of spontaneous preterm birth; vaginal progesterone or cerclage may be offered."
+ },
+ "ob-anomaly-scan": {
+  "full_form": "",
+  "definition": "A detailed second-trimester (usually 18–22 weeks) ultrasound examination of fetal anatomy, growth, placenta and amniotic fluid.",
+  "significance": "Detects major structural anomalies to allow counselling and planning; legally governed in India by the PCPNDT Act."
+ },
+ "ob-anencephaly": {
+  "full_form": "",
+  "definition": "A lethal neural tube defect with absence of the cranial vault and cerebral hemispheres above the orbits, following acrania–exencephaly.",
+  "significance": "Uniformly fatal; detectable in the first trimester, and folic acid supplementation reduces risk."
+ },
+ "ob-spina-bifida": {
+  "full_form": "",
+  "definition": "An open neural tube defect in which the vertebral arches fail to close, with exposure of meninges (meningocele) or meninges and neural tissue (myelomeningocele).",
+  "significance": "Causes lower limb paralysis, bladder/bowel dysfunction and hydrocephalus; cranial signs (lemon, banana) aid detection, and folic acid reduces risk."
+ },
+ "ob-encephalocele": {
+  "full_form": "",
+  "definition": "Herniation of intracranial contents (meninges with or without brain) through a skull defect, most often occipital.",
+  "significance": "Prognosis depends on the amount of herniated brain and associated anomalies (e.g. Meckel–Gruber syndrome)."
+ },
+ "ob-ventriculomegaly": {
+  "full_form": "",
+  "definition": "Enlargement of the fetal cerebral lateral ventricles, defined as an atrial diameter of 10 mm or more (severe at 15 mm or more).",
+  "significance": "Associated with aneuploidy, infection and structural brain anomalies; severity and associated findings determine prognosis."
+ },
+ "ob-holoprosencephaly": {
+  "full_form": "",
+  "definition": "A spectrum of forebrain malformations due to failed cleavage of the prosencephalon into two hemispheres: alobar, semilobar and lobar types.",
+  "significance": "Often associated with trisomy 13 and facial anomalies; alobar forms have a very poor prognosis."
+ },
+ "ob-dandy-walker": {
+  "full_form": "",
+  "definition": "A posterior fossa malformation with cystic dilatation of the fourth ventricle, vermian hypoplasia/upward rotation and an enlarged posterior fossa.",
+  "significance": "Associated with chromosomal abnormalities, other anomalies and variable neurodevelopmental outcome; fetal MRI helps confirm."
+ },
+ "ob-choroid-plexus-cyst": {
+  "full_form": "",
+  "definition": "A small fluid-filled cyst within the fetal choroid plexus of the lateral ventricle, usually transient and resolving by about 28 weeks.",
+  "significance": "Isolated cysts are a normal variant; with other markers or anomalies they raise concern for trisomy 18."
+ },
+ "ob-cleft-lip": {
+  "full_form": "",
+  "definition": "A congenital orofacial defect from failure of fusion of facial processes, involving the upper lip with or without the palate.",
+  "significance": "Isolated clefts are surgically correctable; associated anomalies and aneuploidy must be sought, and midline clefts are associated with holoprosencephaly."
+ },
+ "ob-cdh": {
+  "full_form": "Congenital diaphragmatic hernia",
+  "definition": "A congenital defect of the diaphragm allowing abdominal organs to herniate into the thorax, most often left posterolateral (Bochdalek).",
+  "significance": "Pulmonary hypoplasia and pulmonary hypertension determine survival; lung-to-head ratio and liver herniation predict prognosis."
+ },
+ "ob-cpam": {
+  "full_form": "Congenital pulmonary airway malformation",
+  "definition": "A hamartomatous malformation of the lung with cystic or solid components; bronchopulmonary sequestration is non-functioning lung tissue supplied by a systemic artery.",
+  "significance": "Large lesions can cause mediastinal shift, hydrops and pulmonary hypoplasia; many regress, and Doppler showing a systemic feeding artery suggests sequestration."
+ },
+ "ob-chd-screening": {
+  "full_form": "",
+  "definition": "Structural abnormalities of the heart or great vessels present at birth, screened prenatally using four-chamber, outflow tract and three-vessel views.",
+  "significance": "The commonest serious congenital anomaly; prenatal detection allows delivery planning at a cardiac centre."
+ },
+ "ob-echogenic-intracardiac-focus": {
+  "full_form": "",
+  "definition": "A small bright echogenic focus within the fetal heart, usually in the left ventricle, representing papillary muscle microcalcification.",
+  "significance": "A soft marker for trisomy 21; isolated in low-risk women it is usually a normal variant."
+ },
+ "ob-omphalocele": {
+  "full_form": "",
+  "definition": "A midline anterior abdominal wall defect at the cord insertion with herniation of abdominal contents covered by a membrane (peritoneum–amnion).",
+  "significance": "Strongly associated with aneuploidy (trisomy 18, 13) and other anomalies (Beckwith–Wiedemann), so karyotyping is advised."
+ },
+ "ob-gastroschisis": {
+  "full_form": "",
+  "definition": "A full-thickness paraumbilical abdominal wall defect, usually to the right of the cord, with free-floating uncovered bowel loops.",
+  "significance": "Usually isolated with good survival after surgery; risks include bowel damage, atresia and FGR."
+ },
+ "ob-duodenal-atresia": {
+  "full_form": "",
+  "definition": "Congenital absence or complete obstruction of the duodenal lumen, usually below the ampulla.",
+  "significance": "Associated with trisomy 21 in about 30% of cases and causes polyhydramnios; requires neonatal surgical repair."
+ },
+ "ob-utd": {
+  "full_form": "Urinary tract dilation",
+  "definition": "Dilatation of the fetal renal pelvis and/or calyces, classified by the 2014 UTD consensus into A1 (low risk) and A2–3 (increased risk) categories.",
+  "significance": "Most mild cases resolve, but higher categories indicate possible obstruction or reflux requiring postnatal follow-up."
+ },
+ "ob-puv": {
+  "full_form": "Posterior urethral valves",
+  "definition": "Obstructing membranes of the posterior male urethra causing fetal lower urinary tract obstruction with dilated bladder and posterior urethra (keyhole sign).",
+  "significance": "Can cause renal dysplasia, oligohydramnios and pulmonary hypoplasia; severe cases have high perinatal mortality."
+ },
+ "ob-renal-agenesis": {
+  "full_form": "",
+  "definition": "Congenital absence of both kidneys, resulting in anhydramnios after about 16 weeks and Potter sequence.",
+  "significance": "Lethal due to severe pulmonary hypoplasia; colour Doppler showing absent renal arteries supports the diagnosis."
+ },
+ "ob-arpkd": {
+  "full_form": "",
+  "definition": "An autosomal recessive (PKHD1) disorder causing bilaterally enlarged, echogenic fetal kidneys with collecting duct dilatation, associated with hepatic fibrosis.",
+  "significance": "Severe prenatal forms cause oligohydramnios and fatal pulmonary hypoplasia; recurrence risk is 25% in future pregnancies."
+ },
+ "ob-skeletal-dysplasia": {
+  "full_form": "",
+  "definition": "A heterogeneous group of genetic disorders of bone and cartilage growth producing abnormal limb length, shape and mineralisation.",
+  "significance": "Lethality depends mainly on thoracic hypoplasia; FL below 5th centile or below −2 SD warrants detailed assessment."
+ },
+ "ob-club-foot": {
+  "full_form": "",
+  "definition": "A congenital deformity with the foot fixed in plantar flexion, inversion and adduction, so the sole faces medially.",
+  "significance": "Usually isolated and correctable with Ponseti casting; may be associated with neural tube defects, aneuploidy or neuromuscular disorders."
+ },
+ "ob-hydrops": {
+  "full_form": "",
+  "definition": "Abnormal fluid accumulation in two or more fetal compartments (ascites, pleural or pericardial effusion, skin oedema), immune or non-immune in origin.",
+  "significance": "Carries high perinatal mortality; causes include Rh alloimmunisation, cardiac, chromosomal, infective and anaemic disorders."
+ },
+ "ob-iufd": {
+  "full_form": "Intrauterine fetal death",
+  "definition": "Death of the fetus in utero, commonly defined as after 20 weeks (stillbirth by WHO criteria after 28 weeks).",
+  "significance": "Ultrasound confirms absent cardiac activity; prolonged retention risks coagulopathy, and the cause should be investigated."
+ },
+ "vas-dvt": {
+  "full_form": "",
+  "definition": "Formation of thrombus within the deep veins of the lower limb, either proximal (popliteal and above) or isolated distal (calf) veins.",
+  "significance": "Risk of pulmonary embolism and post-thrombotic syndrome; compression ultrasound is the first-line diagnostic test and guides anticoagulation."
+ },
+ "vas-upper-limb-dvt": {
+  "full_form": "",
+  "definition": "Thrombosis of the deep veins of the arm and thoracic inlet (brachial, axillary, subclavian, internal jugular), often catheter-related or effort-induced (Paget–Schroetter).",
+  "significance": "Can cause pulmonary embolism, catheter dysfunction and post-thrombotic syndrome; central segments are hard to compress and may need CT or venography."
+ },
+ "vas-superficial-thrombophlebitis": {
+  "full_form": "",
+  "definition": "Thrombosis with inflammation of a superficial vein, commonly the great or small saphenous vein or a varicose tributary.",
+  "significance": "Can extend into the deep system via the saphenofemoral junction; thrombus near the junction (commonly within 3 cm) may need anticoagulation."
+ },
+ "vas-varicose-veins": {
+  "full_form": "",
+  "definition": "Dilated (3 mm or more), tortuous superficial veins of the lower limb, usually due to valvular incompetence with reflux at the saphenofemoral or saphenopopliteal junction.",
+  "significance": "Cause aching, oedema, skin changes and ulceration; duplex mapping of reflux sources guides ablation or surgery."
+ },
+ "vas-chronic-venous-insufficiency": {
+  "full_form": "",
+  "definition": "Long-standing venous hypertension from valvular reflux and/or obstruction; post-thrombotic syndrome follows previous DVT.",
+  "significance": "Leads to oedema, skin pigmentation, lipodermatosclerosis and venous ulcers; duplex identifies reflux and obstruction for treatment planning."
+ },
+ "vas-ivc-thrombosis": {
+  "full_form": "",
+  "definition": "Thrombus within the inferior vena cava, either bland (extension of iliofemoral DVT, IVC anomalies, filters) or tumour thrombus (renal cell carcinoma, HCC, adrenal tumours).",
+  "significance": "Can cause bilateral leg swelling and pulmonary embolism; tumour thrombus extent affects staging and surgical approach."
+ },
+ "vas-may-thurner-syndrome": {
+  "full_form": "",
+  "definition": "Compression of the left common iliac vein by the overlying right common iliac artery against the vertebra, predisposing to left iliofemoral DVT.",
+  "significance": "An underlying cause of left-sided DVT and chronic swelling, especially in young women; CT/MR venography or IVUS confirm, and stenting may help."
+ },
+ "vas-portal-vein-thrombosis-doppler": {
+  "full_form": "",
+  "definition": "Occlusion of the portal vein by bland or tumour thrombus, assessed with colour and spectral Doppler for flow and internal vascularity.",
+  "significance": "Arterial signal within the thrombus suggests tumour thrombus (often HCC); chronic occlusion leads to cavernous transformation."
+ },
+ "vas-portal-hypertension-tips-doppler": {
+  "full_form": "Transjugular intrahepatic portosystemic shunt",
+  "definition": "Raised portal venous pressure assessed by Doppler (portal velocity, flow direction, collaterals); TIPS is a stent shunt between hepatic and portal veins.",
+  "significance": "Doppler detects hepatofugal flow, portosystemic collaterals and TIPS stenosis or occlusion, guiding further management."
+ },
+ "vas-hepatic-vein-waveform-abnormalities": {
+  "full_form": "",
+  "definition": "Alteration of the normal triphasic hepatic vein Doppler waveform to pulsatile, biphasic, monophasic (flat) or absent flow.",
+  "significance": "Pulsatile waveforms suggest right heart failure or tricuspid regurgitation; monophasic suggests cirrhosis or outflow obstruction such as Budd–Chiari."
+ },
+ "vas-renal-artery-stenosis": {
+  "full_form": "",
+  "definition": "Narrowing of the main renal artery or its branches, usually due to atherosclerosis (ostial, older patients) or fibromuscular dysplasia (mid-distal, young women).",
+  "significance": "A correctable cause of hypertension and ischaemic nephropathy; Doppler (PSV over about 180–200 cm/s, RAR over 3.5) screens for it."
+ },
+ "vas-renal-vein-thrombosis": {
+  "full_form": "",
+  "definition": "Thrombosis of the renal vein, associated with nephrotic syndrome, neonatal dehydration, hypercoagulability or tumour extension (renal cell carcinoma).",
+  "significance": "Can cause renal infarction and loss of function, particularly in neonates and transplants, and may embolise."
+ },
+ "vas-mesenteric-ischaemia": {
+  "full_form": "Superior mesenteric artery",
+  "definition": "Inadequate blood supply to the intestine; chronic mesenteric ischaemia is usually due to atherosclerotic stenosis of the coeliac axis and SMA.",
+  "significance": "Causes postprandial pain and weight loss; acute ischaemia is an emergency needing CT angiography, as ultrasound has limited role."
+ },
+ "vas-aneurysm": {
+  "full_form": "",
+  "definition": "A permanent focal dilatation of an artery to at least 1.5 times its normal diameter, involving all three wall layers, fusiform or saccular.",
+  "significance": "Main risks are rupture, thrombosis and distal embolisation; diameter and growth rate guide intervention."
+ },
+ "vas-aaa": {
+  "full_form": "",
+  "definition": "Dilatation of the abdominal aorta to a diameter of 3 cm or more, usually infrarenal and atherosclerotic in origin.",
+  "significance": "Rupture carries high mortality; ultrasound screening of older men and surveillance by size guide elective repair (commonly at 5.5 cm)."
+ },
+ "vas-popliteal-artery-aneurysm": {
+  "full_form": "",
+  "definition": "Dilatation of the popliteal artery to at least 1.5 times normal diameter (commonly quoted as over 1.5 cm), frequently bilateral and associated with AAA.",
+  "significance": "The commonest peripheral aneurysm; complications are thrombosis and distal embolism causing limb ischaemia rather than rupture."
+ },
+ "vas-pseudoaneurysm": {
+  "full_form": "",
+  "definition": "A contained arterial leak in which blood flows into a perivascular sac bounded by surrounding tissue rather than all three vessel wall layers, often post-catheterisation.",
+  "significance": "Risk of rupture, compression and haemorrhage; ultrasound-guided compression or thrombin injection is often effective."
+ },
+ "vas-aortic-dissection": {
+  "full_form": "",
+  "definition": "A tear in the aortic intima allowing blood to enter the media and create a false lumen separated by an intimal flap; classified by Stanford/DeBakey.",
+  "significance": "A life-threatening emergency; type A needs urgent surgery, and CT angiography is the diagnostic test, ultrasound having only a limited role."
+ },
+ "vas-carotid-plaque-cimt": {
+  "full_form": "Carotid intima-media thickness",
+  "definition": "Carotid plaque is focal atherosclerotic wall thickening; CIMT is the distance from the lumen–intima to the media–adventitia interface of the carotid wall.",
+  "significance": "Plaque presence and increased CIMT indicate systemic atherosclerosis and higher cardiovascular risk; echolucent or ulcerated plaques may be unstable."
+ },
+ "vas-carotid-stenosis": {
+  "full_form": "",
+  "definition": "Narrowing of the carotid artery lumen, most commonly the proximal internal carotid artery, due to atherosclerotic plaque.",
+  "significance": "A major cause of ischaemic stroke; Doppler grading (SRU criteria) selects patients for endarterectomy or stenting."
+ },
+ "vas-carotid-occlusion-near-occlusion": {
+  "full_form": "",
+  "definition": "Complete occlusion or near-occlusion (subtotal) of the internal carotid artery lumen with severely reduced distal flow.",
+  "significance": "Distinguishing near-occlusion (may be treatable) from complete occlusion (not surgically treatable) is crucial; CTA or MRA usually confirms."
+ },
+ "vas-subclavian-steal": {
+  "full_form": "",
+  "definition": "Reversal of flow in the vertebral artery due to proximal subclavian (or brachiocephalic) stenosis or occlusion, so blood is 'stolen' from the brain to the arm.",
+  "significance": "Usually asymptomatic but may cause vertebrobasilar symptoms with arm exercise; unequal arm blood pressures are a clue."
+ },
+ "vas-carotid-vertebral-dissection": {
+  "full_form": "",
+  "definition": "An intimal tear in the cervical carotid or vertebral artery with intramural haematoma causing stenosis, occlusion or pseudoaneurysm.",
+  "significance": "An important cause of stroke in young adults, often after minor neck trauma; CTA or MRI/MRA confirm the diagnosis."
+ },
+ "vas-pad": {
+  "full_form": "",
+  "definition": "Atherosclerotic narrowing or occlusion of the arteries supplying the lower limbs.",
+  "significance": "Causes claudication, rest pain, ulceration and gangrene and indicates high cardiovascular risk; ABI and duplex guide revascularisation."
+ },
+ "vas-arterial-embolic-occlusion": {
+  "full_form": "",
+  "definition": "Sudden occlusion of a limb artery by an embolus (often cardiac, from atrial fibrillation) or thrombosis, causing acute limb ischaemia.",
+  "significance": "A vascular emergency: without urgent revascularisation, limb loss can occur within hours (6 Ps)."
+ },
+ "vas-av-fistula-dialysis": {
+  "full_form": "",
+  "definition": "A surgically created connection between an artery and vein (e.g. radiocephalic or brachiocephalic) to provide vascular access for haemodialysis.",
+  "significance": "Ultrasound assesses maturity (commonly 'rule of 6s') and detects stenosis, thrombosis, aneurysm or steal syndrome."
+ },
+ "vas-takayasu-arteritis": {
+  "full_form": "",
+  "definition": "A chronic granulomatous large-vessel vasculitis affecting the aorta and its major branches, typically in young women, common in Asia including India.",
+  "significance": "Causes stenoses, occlusions and aneurysms with absent pulses, hypertension and stroke; ultrasound shows the macaroni sign of wall thickening."
+ },
+ "vas-giant-cell-arteritis": {
+  "full_form": "",
+  "definition": "A granulomatous large- and medium-vessel vasculitis of people over 50, characteristically involving the temporal and axillary arteries.",
+  "significance": "Untreated it may cause sudden permanent blindness; urgent steroids are given, and the halo sign on ultrasound supports the diagnosis."
+ },
+ "vas-testicular-torsion-doppler": {
+  "full_form": "",
+  "definition": "Twisting of the spermatic cord causing reduced or absent testicular blood flow, evaluated with colour Doppler and visualisation of the cord twist (whirlpool sign).",
+  "significance": "A surgical emergency; normal Doppler does not exclude partial or intermittent torsion, and clinical suspicion warrants exploration."
+ },
+ "vas-ovarian-torsion-doppler": {
+  "full_form": "",
+  "definition": "Rotation of the ovary and/or tube on its vascular pedicle, causing venous then arterial compromise, assessed with Doppler and the whirlpool sign.",
+  "significance": "Preserved arterial flow is common and does not exclude torsion; an enlarged oedematous ovary with pain should prompt laparoscopy."
+ },
+ "thy-diffuse-goitre": {
+  "full_form": "",
+  "definition": "Diffuse enlargement of the thyroid gland without discrete nodules, commonly due to iodine deficiency, physiological demand or autoimmune disease.",
+  "significance": "Common in iodine-deficient regions of India; thyroid function tests determine whether it is euthyroid, hypo- or hyperthyroid."
+ },
+ "thy-thyroiditis": {
+  "full_form": "",
+  "definition": "Inflammation of the thyroid gland, including chronic lymphocytic (Hashimoto), subacute (de Quervain), painless/postpartum and acute suppurative forms.",
+  "significance": "Different types cause transient hyperthyroidism, permanent hypothyroidism or pain; diagnosis rests on clinical features, antibodies and uptake studies."
+ },
+ "thy-hashimoto": {
+  "full_form": "",
+  "definition": "Chronic autoimmune (lymphocytic) thyroiditis with lymphocytic infiltration and fibrosis of the gland, associated with anti-TPO antibodies.",
+  "significance": "The commonest cause of hypothyroidism in iodine-sufficient areas; carries an increased risk of primary thyroid lymphoma."
+ },
+ "thy-graves": {
+  "full_form": "",
+  "definition": "Autoimmune hyperthyroidism caused by TSH-receptor stimulating antibodies, producing diffuse toxic goitre, ophthalmopathy and sometimes dermopathy.",
+  "significance": "The commonest cause of hyperthyroidism; markedly increased vascularity (thyroid inferno) supports the diagnosis, confirmed by TRAb and uptake scan."
+ },
+ "thy-subacute-thyroiditis": {
+  "full_form": "",
+  "definition": "A self-limiting, painful, granulomatous inflammation of the thyroid, usually following a viral upper respiratory infection.",
+  "significance": "Causes neck pain, fever, raised ESR and transient thyrotoxicosis with low radioiodine uptake; usually recovers fully."
+ },
+ "thy-ectopic-thyroid": {
+  "full_form": "",
+  "definition": "Thyroid tissue located away from its normal pretracheal position along the path of thyroglossal descent, most commonly at the tongue base (lingual thyroid).",
+  "significance": "May be the only functioning thyroid tissue, so excision can cause hypothyroidism; scintigraphy confirms its nature."
+ },
+ "thy-nodule": {
+  "full_form": "ACR: American College of Radiology; TI-RADS: Thyroid Imaging Reporting and Data System",
+  "definition": "A discrete lesion within the thyroid that is radiologically distinct from surrounding parenchyma.",
+  "significance": "Very common and mostly benign; ACR TI-RADS features and size determine whether FNA or follow-up is needed."
+ },
+ "thy-cyst": {
+  "full_form": "",
+  "definition": "A predominantly fluid-filled thyroid nodule, usually a degenerated colloid (adenomatous) nodule, sometimes with haemorrhage or colloid crystals.",
+  "significance": "Purely cystic and spongiform nodules are benign (TR1) and do not need FNA; aspiration may relieve symptoms."
+ },
+ "thy-mng": {
+  "full_form": "",
+  "definition": "Enlargement of the thyroid gland with multiple nodules, usually from long-standing hyperplasia and involution.",
+  "significance": "May cause compression, retrosternal extension or toxicity; each nodule should be assessed individually by TI-RADS for FNA."
+ },
+ "thy-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumours of the thyroid, mainly differentiated (papillary and follicular), medullary and anaplastic types.",
+  "significance": "Suspicious features (solid, hypoechoic, taller-than-wide, irregular margins, microcalcifications) guide FNA; most differentiated cancers have excellent prognosis."
+ },
+ "thy-papillary-ca": {
+  "full_form": "",
+  "definition": "The commonest thyroid malignancy, arising from follicular cells, characterised by papillae and typical nuclear features, spreading mainly via lymphatics.",
+  "significance": "Excellent prognosis; cervical lymph node metastases are common, so the lateral neck must be scanned."
+ },
+ "thy-follicular-neoplasm": {
+  "full_form": "",
+  "definition": "A thyroid tumour of follicular cells; carcinoma is distinguished from adenoma only by capsular or vascular invasion on histology.",
+  "significance": "FNA cannot distinguish adenoma from carcinoma (Bethesda IV), so diagnostic lobectomy or molecular testing is often required; carcinoma spreads haematogenously."
+ },
+ "thy-medullary-ca": {
+  "full_form": "",
+  "definition": "A malignant neuroendocrine tumour arising from parafollicular C cells that secrete calcitonin, sporadic or familial (MEN2).",
+  "significance": "Calcitonin and CEA are tumour markers; familial cases require RET testing and screening for phaeochromocytoma and hyperparathyroidism."
+ },
+ "thy-anaplastic-ca": {
+  "full_form": "",
+  "definition": "A highly aggressive undifferentiated thyroid carcinoma, typically in elderly patients with a rapidly enlarging neck mass.",
+  "significance": "Carries very poor prognosis with early local invasion of trachea, oesophagus and vessels; often unresectable at diagnosis."
+ },
+ "thy-lymphoma": {
+  "full_form": "",
+  "definition": "Lymphoma arising in the thyroid, usually B-cell non-Hodgkin type, almost always on a background of Hashimoto thyroiditis.",
+  "significance": "Presents as a rapidly enlarging goitre in elderly women; core biopsy is needed, and it is treated with chemotherapy and radiotherapy rather than surgery."
+ },
+ "neck-parathyroid-adenoma": {
+  "full_form": "",
+  "definition": "A benign tumour of a single parathyroid gland causing autonomous secretion of parathyroid hormone.",
+  "significance": "The commonest cause of primary hyperparathyroidism; ultrasound with sestamibi scan localises it for minimally invasive surgery."
+ },
+ "neck-parathyroid-hyperplasia-carcinoma": {
+  "full_form": "",
+  "definition": "Parathyroid hyperplasia is enlargement of all glands, usually secondary to chronic kidney disease; parathyroid carcinoma is a rare malignant parathyroid tumour.",
+  "significance": "Hyperplasia causes renal bone disease; carcinoma causes severe hypercalcaemia and very high PTH and requires en bloc surgery."
+ },
+ "neck-lymphadenopathy": {
+  "full_form": "",
+  "definition": "Enlargement or abnormal morphology of cervical lymph nodes due to reactive, infective (tuberculosis), lymphomatous or metastatic disease, described by neck levels I–VII.",
+  "significance": "Shape, hilum, cortex, necrosis, calcification and vascularity help separate benign from malignant nodes and guide FNAC or biopsy."
+ },
+ "neck-reactive-nodes": {
+  "full_form": "",
+  "definition": "Benign enlargement of lymph nodes due to immune response to local or systemic infection or inflammation.",
+  "significance": "Very common, especially in children; usually oval with preserved fatty hilum and hilar vascularity, and they regress with time."
+ },
+ "neck-tb-lymphadenitis": {
+  "full_form": "",
+  "definition": "Infection of cervical lymph nodes by Mycobacterium tuberculosis, often matted with caseation, abscess or collar-stud extension.",
+  "significance": "The commonest form of extrapulmonary tuberculosis in India; FNAC/GeneXpert confirms, and nodes may form sinuses or cold abscesses."
+ },
+ "neck-lymphoma-nodes": {
+  "full_form": "",
+  "definition": "Involvement of cervical lymph nodes by Hodgkin or non-Hodgkin lymphoma.",
+  "significance": "Nodes are typically enlarged, rounded and markedly hypoechoic; excision or core biopsy is needed for histological subtyping."
+ },
+ "neck-metastatic-nodes": {
+  "full_form": "",
+  "definition": "Spread of malignancy to cervical lymph nodes, commonly from head and neck squamous cell carcinoma, thyroid carcinoma or infraclavicular primaries.",
+  "significance": "Affects staging and prognosis; the primary tumour must be sought and FNAC confirms metastasis."
+ },
+ "neck-sialolithiasis": {
+  "full_form": "",
+  "definition": "Formation of calculi within a salivary gland or its duct, most commonly the submandibular gland and Wharton duct.",
+  "significance": "Causes meal-time pain and swelling and predisposes to sialadenitis; small distal stones may be removed transorally."
+ },
+ "neck-sialadenitis": {
+  "full_form": "",
+  "definition": "Inflammation of a salivary gland, acute (bacterial or viral, e.g. mumps) or chronic (recurrent, obstructive or autoimmune).",
+  "significance": "Acute bacterial cases may form abscesses; chronic cases need a search for stones or strictures."
+ },
+ "neck-sjogren": {
+  "full_form": "",
+  "definition": "A chronic autoimmune disease with lymphocytic infiltration of exocrine glands, particularly salivary and lacrimal glands, causing dry mouth and eyes.",
+  "significance": "Increases risk of non-Hodgkin (MALT) lymphoma; salivary ultrasound is a useful adjunct to diagnosis."
+ },
+ "neck-pleomorphic-adenoma": {
+  "full_form": "",
+  "definition": "The commonest benign salivary gland tumour, composed of epithelial and myoepithelial elements in a mesenchymal stroma, usually in the parotid.",
+  "significance": "Slow growing but recurs if incompletely excised and has a small risk of malignant transformation over time."
+ },
+ "neck-warthin-tumour": {
+  "full_form": "",
+  "definition": "A benign salivary tumour of the parotid composed of oncocytic epithelium and lymphoid stroma, strongly associated with smoking, in older men.",
+  "significance": "The second commonest benign parotid tumour; may be bilateral or multifocal and has negligible malignant potential."
+ },
+ "neck-parotid-malignancy": {
+  "full_form": "",
+  "definition": "Malignant tumours of salivary glands, including mucoepidermoid, adenoid cystic and acinic cell carcinoma, lymphoma and metastases.",
+  "significance": "Facial nerve palsy, rapid growth and fixity suggest malignancy; FNAC/core biopsy and MRI are needed for diagnosis and staging."
+ },
+ "neck-ranula": {
+  "full_form": "",
+  "definition": "A mucus extravasation pseudocyst arising from the sublingual gland in the floor of mouth; a plunging ranula extends into the submandibular space.",
+  "significance": "Plunging ranula can mimic other neck cysts; treatment usually requires excision of the sublingual gland to prevent recurrence."
+ },
+ "neck-thyroglossal-cyst": {
+  "full_form": "",
+  "definition": "A cyst arising from a persistent remnant of the thyroglossal duct, typically midline near the hyoid bone, moving with tongue protrusion.",
+  "significance": "The commonest congenital neck mass; prone to infection, and a normal thyroid must be confirmed before Sistrunk excision."
+ },
+ "neck-branchial-cyst": {
+  "full_form": "",
+  "definition": "A congenital cyst arising from remnants of the branchial apparatus, most commonly the second cleft, at the anterior border of the sternocleidomastoid.",
+  "significance": "May become infected; in adults over 40, a cystic metastatic node (HPV-related or thyroid cancer) must be excluded."
+ },
+ "neck-lymphatic-malformation": {
+  "full_form": "",
+  "definition": "A congenital low-flow vascular malformation of dilated lymphatic channels forming macrocystic or microcystic masses, commonly in the neck (cystic hygroma).",
+  "significance": "May compress the airway, bleed or become infected; fetal cystic hygroma is associated with aneuploidy (Turner syndrome)."
+ },
+ "neck-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus in the superficial or deep neck spaces, usually from dental, tonsillar, salivary or nodal infection.",
+  "significance": "Deep neck abscesses can cause airway compromise and mediastinitis; ultrasound guides drainage, while CT assesses deep extent."
+ },
+ "neck-carotid-body-tumour": {
+  "full_form": "",
+  "definition": "A paraganglioma arising from the carotid body chemoreceptor at the carotid bifurcation, splaying the internal and external carotid arteries.",
+  "significance": "Highly vascular, so biopsy is avoided; may be familial (SDH mutations) or multiple, and surgery risks cranial nerve and vascular injury."
+ },
+ "br-birads-approach": {
+  "full_form": "Breast Imaging Reporting and Data System",
+  "definition": "A standardised ACR lexicon and assessment system (categories 0–6) for describing breast imaging findings and indicating the likelihood of malignancy.",
+  "significance": "Each category links to a management recommendation (follow-up, short-interval follow-up or biopsy), improving communication and reducing variability."
+ },
+ "br-cyst": {
+  "full_form": "",
+  "definition": "A fluid-filled, round or oval breast lesion arising from terminal duct lobular units; simple cysts are anechoic, while complicated cysts contain internal echoes.",
+  "significance": "Simple cysts are benign (BI-RADS 2); complicated cysts are probably benign, while any solid component needs biopsy."
+ },
+ "br-complex-cystic-solid": {
+  "full_form": "",
+  "definition": "A breast mass with both cystic and solid components, such as thick wall, thick septa or intracystic mass.",
+  "significance": "Carries significant malignancy risk (papillary lesions, carcinoma), so it is usually categorised BI-RADS 4 and biopsied."
+ },
+ "br-galactocele": {
+  "full_form": "",
+  "definition": "A milk-filled retention cyst of the breast occurring during or shortly after lactation, due to ductal obstruction.",
+  "significance": "Benign; appearance varies with milk content, so clinical context prevents unnecessary biopsy."
+ },
+ "br-fibrocystic-change": {
+  "full_form": "",
+  "definition": "A common benign condition of the premenopausal breast with cysts, stromal fibrosis, adenosis and epithelial hyperplasia, often with cyclical pain.",
+  "significance": "Benign and not a disease; it may cause lumpiness and mask or mimic other lesions."
+ },
+ "br-sebaceous-cyst": {
+  "full_form": "",
+  "definition": "A benign keratin-filled cyst arising in the skin or subcutaneous tissue of the breast from an occluded hair follicle or implanted epidermis.",
+  "significance": "Recognising its skin origin (dermal tract) avoids biopsy; it may rupture or become infected."
+ },
+ "br-fibroadenoma": {
+  "full_form": "",
+  "definition": "A benign fibroepithelial tumour of the breast composed of epithelial and stromal elements, commonest in young women.",
+  "significance": "The commonest breast lump under 30 years; typical lesions can be followed, while enlarging or atypical lesions need biopsy to exclude phyllodes tumour."
+ },
+ "br-phyllodes-tumour": {
+  "full_form": "",
+  "definition": "A fibroepithelial breast tumour with leaf-like stromal overgrowth, classified as benign, borderline or malignant, typically in women aged 40–50.",
+  "significance": "Often grows rapidly and recurs locally if incompletely excised; resembles fibroadenoma, so biopsy of enlarging lesions is important."
+ },
+ "br-intraductal-papilloma": {
+  "full_form": "",
+  "definition": "A benign papillary tumour arising within a breast duct, usually central (subareolar) and solitary.",
+  "significance": "Commonest cause of bloody nipple discharge; may harbour atypia or carcinoma, so biopsy or excision is usually advised."
+ },
+ "br-lipoma": {
+  "full_form": "",
+  "definition": "A benign tumour of mature adipose tissue in the breast.",
+  "significance": "Benign and needs no further action when typical; must be distinguished from fat-containing lesions such as hamartoma and fat necrosis."
+ },
+ "br-lactating-adenoma": {
+  "full_form": "",
+  "definition": "A benign breast tumour occurring during pregnancy or lactation, composed of hyperplastic lobules showing secretory change.",
+  "significance": "Benign and usually regresses after lactation; biopsy may be needed to exclude pregnancy-associated breast cancer."
+ },
+ "br-fat-necrosis": {
+  "full_form": "",
+  "definition": "Benign inflammatory reaction to damaged breast fat following trauma, surgery or radiotherapy, sometimes forming oil cysts or calcification.",
+  "significance": "Can closely mimic carcinoma clinically and on imaging; history of trauma or surgery helps, but biopsy may be needed."
+ },
+ "br-mastitis": {
+  "full_form": "",
+  "definition": "Inflammation of breast tissue, usually bacterial during lactation, or non-lactational (periductal, granulomatous) forms.",
+  "significance": "May progress to abscess; inflammatory breast carcinoma must be excluded if symptoms do not respond to antibiotics."
+ },
+ "br-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus within the breast, usually complicating lactational or periductal mastitis.",
+  "significance": "Ultrasound confirms pus and guides needle aspiration or drainage; non-resolving cases need exclusion of carcinoma."
+ },
+ "br-duct-ectasia": {
+  "full_form": "",
+  "definition": "Dilatation of the major subareolar breast ducts with inspissated secretions and periductal inflammation, usually in perimenopausal women.",
+  "significance": "Causes nipple discharge, retraction and subareolar mass that may mimic carcinoma."
+ },
+ "br-carcinoma": {
+  "full_form": "",
+  "definition": "Malignant epithelial tumour of the breast, most commonly invasive carcinoma of no special type (ductal), followed by lobular carcinoma.",
+  "significance": "The commonest cancer in Indian women; triple assessment (clinical, imaging, biopsy) confirms diagnosis and axillary assessment aids staging."
+ },
+ "br-inflammatory-carcinoma": {
+  "full_form": "",
+  "definition": "An aggressive form of breast cancer (T4d) with tumour emboli in dermal lymphatics, causing diffuse erythema, oedema and peau d'orange.",
+  "significance": "Poor prognosis; mimics mastitis, so lack of antibiotic response requires skin punch and core biopsy."
+ },
+ "br-gynaecomastia": {
+  "full_form": "",
+  "definition": "Benign proliferation of glandular breast tissue in males, physiological (neonatal, pubertal, old age) or due to drugs, hormones or liver disease.",
+  "significance": "The commonest male breast condition; must be distinguished from pseudogynaecomastia (fat) and male breast cancer."
+ },
+ "br-male-breast-cancer": {
+  "full_form": "",
+  "definition": "Malignant tumour of the male breast, usually invasive ductal carcinoma, typically presenting as an eccentric subareolar mass in older men.",
+  "significance": "About 1% of breast cancers; often presents late, and BRCA2 mutation and Klinefelter syndrome are risk factors."
+ },
+ "br-intramammary-lymph-node": {
+  "full_form": "",
+  "definition": "A normal lymph node located within breast tissue, most commonly in the upper outer quadrant.",
+  "significance": "Benign when it shows a reniform shape and fatty hilum; loss of these features may indicate metastasis or lymphoma."
+ },
+ "br-axillary-lymphadenopathy": {
+  "full_form": "",
+  "definition": "Enlarged or morphologically abnormal axillary lymph nodes from reactive causes, infection, lymphoma or metastatic breast cancer.",
+  "significance": "Cortical thickening (commonly over 3 mm) or hilum loss suggests metastasis; FNA or core biopsy aids staging of breast cancer."
+ },
+ "br-implant-rupture": {
+  "full_form": "",
+  "definition": "Breach of the shell of a breast implant, contained within the fibrous capsule (intracapsular) or with silicone escaping beyond it (extracapsular).",
+  "significance": "May cause contour change and silicone granulomas; MRI is the most accurate test for silicone implant integrity."
+ },
+ "ch-pleural-effusion": {
+  "full_form": "",
+  "definition": "Abnormal accumulation of fluid in the pleural space, classified as transudate or exudate.",
+  "significance": "Ultrasound detects small effusions better than chest X-ray and guides safe thoracentesis; the cause must be determined by fluid analysis."
+ },
+ "ch-empyema": {
+  "full_form": "",
+  "definition": "Pus in the pleural space, or a complicated parapneumonic effusion with infected, septated or loculated fluid.",
+  "significance": "Requires drainage in addition to antibiotics; loculations may need fibrinolytics or surgery (VATS)."
+ },
+ "ch-haemothorax": {
+  "full_form": "",
+  "definition": "Accumulation of blood in the pleural space, usually from chest trauma, and less often from malignancy, anticoagulation or iatrogenic injury.",
+  "significance": "Large haemothorax causes haemodynamic instability and needs chest tube or surgery; retained clot may cause fibrothorax or empyema."
+ },
+ "ch-pneumothorax": {
+  "full_form": "",
+  "definition": "Presence of air in the pleural space causing partial or complete collapse of the lung, spontaneous or traumatic.",
+  "significance": "Tension pneumothorax is life-threatening and needs immediate decompression; lung ultrasound is more sensitive than supine chest X-ray."
+ },
+ "ch-pleural-thickening-mass": {
+  "full_form": "",
+  "definition": "Focal or diffuse thickening of the pleura or a pleural-based mass, due to old inflammation, asbestos exposure, metastases or mesothelioma.",
+  "significance": "Nodular, circumferential or mediastinal pleural thickening over 1 cm suggests malignancy; CT and biopsy are needed."
+ },
+ "ch-consolidation": {
+  "full_form": "",
+  "definition": "Replacement of alveolar air by fluid, pus, blood or cells, most commonly due to pneumonia.",
+  "significance": "Lung ultrasound can detect consolidation at the bedside, especially in children and critically ill patients, but central lesions may be missed."
+ },
+ "ch-atelectasis": {
+  "full_form": "",
+  "definition": "Incomplete expansion or collapse of part or all of a lung due to compression (effusion) or airway obstruction (resorption).",
+  "significance": "Obstructive atelectasis may indicate a central tumour or mucus plug; it is distinguished from pneumonia clinically and by the dynamic air bronchogram."
+ },
+ "ch-pulmonary-oedema": {
+  "full_form": "",
+  "definition": "Accumulation of fluid in lung interstitium and alveoli due to raised pulmonary capillary pressure from left heart failure.",
+  "significance": "A common cause of acute dyspnoea; bilateral diffuse B-lines on lung ultrasound help rapid diagnosis and treatment monitoring."
+ },
+ "ch-interstitial-syndrome-ards-covid": {
+  "full_form": "ARDS: Acute respiratory distress syndrome; COVID-19: Coronavirus disease 2019",
+  "definition": "Interstitial syndrome is diffuse lung interstitial involvement (multiple B-lines); ARDS is acute non-cardiogenic hypoxaemic respiratory failure with bilateral lung opacities.",
+  "significance": "Patchy B-lines, pleural line irregularity and spared areas suggest ARDS or COVID pneumonia rather than cardiogenic oedema; severity guides monitoring."
+ },
+ "ch-lung-abscess-peripheral-mass": {
+  "full_form": "",
+  "definition": "A lung abscess is a necrotic cavity containing pus within lung parenchyma; a peripheral mass is a lung lesion abutting the pleura.",
+  "significance": "Ultrasound can guide aspiration or biopsy of pleural-based lesions; CT is required for full characterisation."
+ },
+ "ch-diaphragmatic-paralysis": {
+  "full_form": "",
+  "definition": "Loss or weakness of diaphragmatic movement, usually due to phrenic nerve injury, causing paradoxical or absent excursion of the hemidiaphragm.",
+  "significance": "Causes dyspnoea and failed ventilator weaning; ultrasound measures excursion and thickening fraction at the bedside."
+ },
+ "ch-rib-fracture": {
+  "full_form": "",
+  "definition": "A break in the bony rib or costal cartilage, usually traumatic.",
+  "significance": "Ultrasound can detect fractures missed on X-ray and associated pneumothorax or haemothorax; multiple fractures may cause flail chest."
+ },
+ "ch-thymus-normal": {
+  "full_form": "",
+  "definition": "The normal thymus is a lymphoid organ in the anterior mediastinum, prominent in infants and young children, which involutes with age.",
+  "significance": "A normal large thymus can mimic a mediastinal mass on chest X-ray; ultrasound confirms its typical homogeneous appearance."
+ },
+ "ch-anterior-mediastinal-mass": {
+  "full_form": "",
+  "definition": "A mass in the anterior (prevascular) mediastinum, classically thymoma, lymphoma, germ cell tumour or retrosternal goitre (the '4 Ts').",
+  "significance": "May compress airway and vessels; CT or MRI and biopsy are needed for diagnosis."
+ },
+ "ch-pericardial-effusion": {
+  "full_form": "",
+  "definition": "Abnormal accumulation of fluid in the pericardial sac, from infection (tuberculosis), uraemia, malignancy, hypothyroidism, trauma or heart failure.",
+  "significance": "Rapidly accumulating or large effusions can cause tamponade; echocardiography quantifies size and guides pericardiocentesis."
+ },
+ "ch-tamponade": {
+  "full_form": "",
+  "definition": "Compression of the heart by pericardial fluid under pressure, impairing diastolic filling and reducing cardiac output.",
+  "significance": "A life-threatening clinical emergency (Beck triad, pulsus paradoxus) requiring urgent pericardiocentesis."
+ },
+ "ch-lv-systolic-dysfunction": {
+  "full_form": "LV: Left ventricular; POCUS: Point-of-care ultrasound",
+  "definition": "Reduced contractile function of the left ventricle, assessed on POCUS by visual estimation of ejection fraction, wall motion and E-point septal separation.",
+  "significance": "Helps rapidly identify cardiogenic shock and heart failure in breathless or hypotensive patients, guiding fluid and inotrope decisions."
+ },
+ "ch-rv-dilatation-pe": {
+  "full_form": "RV: Right ventricular; POCUS: Point-of-care ultrasound",
+  "definition": "Enlargement and dysfunction of the right ventricle due to acute pressure overload, as in massive pulmonary embolism.",
+  "significance": "Signs of RV strain in a shocked patient support massive PE and may prompt thrombolysis, but CT pulmonary angiography is diagnostic."
+ },
+ "ch-ivc-volume-assessment": {
+  "full_form": "Inferior vena cava",
+  "definition": "Bedside ultrasound measurement of IVC diameter and respiratory variation (collapsibility or distensibility index) as an estimate of right atrial pressure and fluid status.",
+  "significance": "Helps estimate volume status and fluid responsiveness, but is affected by ventilation, intra-abdominal pressure and cardiac disease, so it must be interpreted cautiously."
+ },
+ "ch-efast": {
+  "full_form": "Extended focused assessment with sonography in trauma",
+  "definition": "A rapid bedside trauma ultrasound protocol examining the peritoneum, pericardium and pleural spaces for fluid (blood) and pneumothorax.",
+  "significance": "Guides immediate decisions in unstable trauma patients; a negative scan does not exclude solid organ or retroperitoneal injury."
+ },
+ "ch-retinal-detachment": {
+  "full_form": "Point-of-care ultrasound",
+  "definition": "Separation of the neurosensory retina from the underlying retinal pigment epithelium, rhegmatogenous, tractional or exudative in type.",
+  "significance": "An ophthalmic emergency that can cause permanent vision loss, especially when the macula is involved; urgent referral is needed."
+ },
+ "ch-posterior-vitreous-detachment": {
+  "full_form": "Point-of-care ultrasound",
+  "definition": "Separation of the posterior vitreous cortex from the retina, usually age-related due to vitreous liquefaction.",
+  "significance": "Usually benign but may cause retinal tears, vitreous haemorrhage or detachment, so ophthalmological review is advised."
+ },
+ "ch-vitreous-haemorrhage": {
+  "full_form": "Point-of-care ultrasound",
+  "definition": "Bleeding into the vitreous cavity of the eye, commonly from diabetic retinopathy, retinal tear, trauma or vein occlusion.",
+  "significance": "Causes sudden vision loss; ultrasound is important when the fundus cannot be seen, to exclude associated retinal detachment."
+ },
+ "ch-raised-icp-onsd": {
+  "full_form": "Optic nerve sheath diameter",
+  "definition": "Raised intracranial pressure is elevated pressure within the skull; ONSD is the ultrasound-measured diameter of the optic nerve sheath 3 mm behind the globe.",
+  "significance": "ONSD above about 5–6 mm in adults suggests raised ICP, useful for bedside triage, but it does not replace CT or invasive monitoring."
+ },
+ "ch-germinal-matrix-ivh": {
+  "full_form": "",
+  "definition": "Haemorrhage from the fragile germinal matrix in preterm infants, which may extend into the ventricles or parenchyma, graded I–IV (Papile).",
+  "significance": "Common in very preterm infants; higher grades cause post-haemorrhagic hydrocephalus and neurodevelopmental impairment."
+ },
+ "ch-periventricular-leukomalacia": {
+  "full_form": "",
+  "definition": "Ischaemic injury and necrosis of periventricular white matter in preterm infants, which may become cystic.",
+  "significance": "A major cause of cerebral palsy (spastic diplegia) in preterm infants; cystic change appears weeks after the insult."
+ },
+ "ch-neonatal-hydrocephalus": {
+  "full_form": "",
+  "definition": "Enlargement of the cerebral ventricles in neonates due to impaired CSF flow or absorption, commonly post-haemorrhagic or congenital (aqueductal stenosis).",
+  "significance": "Progressive dilatation needs serial measurements and may require ventricular drainage or shunting."
+ },
+ "msk-joint-effusion": {
+  "full_form": "",
+  "definition": "Abnormal accumulation of fluid (synovial fluid, blood, pus or lipid-blood) within a joint cavity.",
+  "significance": "Indicates underlying arthritis, infection, trauma or crystal disease; ultrasound guides aspiration, which is essential when septic arthritis is suspected."
+ },
+ "msk-septic-arthritis": {
+  "full_form": "",
+  "definition": "Septic arthritis is bacterial infection of a joint; transient synovitis is a self-limiting, non-infective inflammation of the hip in children.",
+  "significance": "Septic arthritis is an orthopaedic emergency that destroys cartilage within days; effusion cannot distinguish the two, so aspiration and clinical criteria (Kocher) are needed."
+ },
+ "msk-rheumatoid-synovitis": {
+  "full_form": "",
+  "definition": "Inflammation of the synovial lining of joints and tendon sheaths in rheumatoid arthritis and other inflammatory arthritides.",
+  "significance": "Ultrasound detects subclinical synovitis and erosions earlier than X-ray, and power Doppler activity helps monitor disease and treatment."
+ },
+ "msk-gout": {
+  "full_form": "",
+  "definition": "An inflammatory arthritis caused by deposition of monosodium urate crystals in and around joints due to hyperuricaemia.",
+  "significance": "Causes recurrent acute attacks, tophi and joint destruction; the double contour sign supports diagnosis, while crystal identification in fluid is definitive."
+ },
+ "msk-ddh": {
+  "full_form": "",
+  "definition": "A spectrum of abnormal development of the infant hip, from a shallow acetabulum to subluxation or dislocation of the femoral head.",
+  "significance": "Early detection (ultrasound under about 4–6 months, Graf method) allows harness treatment, preventing premature osteoarthritis and limp."
+ },
+ "msk-bakers-cyst": {
+  "full_form": "",
+  "definition": "Distension of the gastrocnemius–semimembranosus bursa in the popliteal fossa, usually communicating with the knee joint and secondary to intra-articular pathology.",
+  "significance": "Rupture can mimic DVT (pseudothrombophlebitis); a coexisting DVT should be excluded with Doppler."
+ },
+ "msk-ganglion": {
+  "full_form": "",
+  "definition": "A benign mucin-filled cyst arising from a joint capsule or tendon sheath, most commonly at the dorsal wrist.",
+  "significance": "Commonest soft-tissue mass of the hand and wrist; can cause pain or nerve compression, and ultrasound confirms its cystic nature and origin."
+ },
+ "msk-tendinopathy": {
+  "full_form": "",
+  "definition": "Degenerative (rather than primarily inflammatory) tendon disorder with collagen disorganisation, neovascularisation and pain, usually from overuse.",
+  "significance": "Common cause of pain in athletes and the elderly; predisposes to tears, and ultrasound guides rehabilitation and injections."
+ },
+ "msk-tenosynovitis": {
+  "full_form": "",
+  "definition": "Inflammation of a tendon sheath with effusion and/or synovial thickening, due to overuse, inflammatory arthritis, infection or crystals.",
+  "significance": "Infective flexor tenosynovitis of the hand is a surgical emergency; recurrent cases suggest systemic arthritis."
+ },
+ "msk-de-quervain": {
+  "full_form": "",
+  "definition": "Stenosing tenosynovitis of the first extensor compartment of the wrist (abductor pollicis longus and extensor pollicis brevis).",
+  "significance": "Common in new mothers and repetitive hand use; causes radial wrist pain (positive Finkelstein test), and ultrasound guides steroid injection."
+ },
+ "msk-trigger-finger": {
+  "full_form": "",
+  "definition": "Stenosing flexor tenosynovitis with thickening of the A1 pulley, causing catching or locking of the finger in flexion.",
+  "significance": "Common in diabetes; treated with steroid injection or A1 pulley release, which ultrasound can guide."
+ },
+ "msk-lateral-epicondylitis": {
+  "full_form": "",
+  "definition": "Degenerative tendinopathy of the common extensor tendon origin (mainly extensor carpi radialis brevis) at the lateral epicondyle of the humerus.",
+  "significance": "A common cause of elbow pain from repetitive wrist extension; mostly self-limiting, with ultrasound used to grade and guide injections."
+ },
+ "msk-rotator-cuff-tear": {
+  "full_form": "",
+  "definition": "A partial- or full-thickness tear of one or more rotator cuff tendons, most commonly the supraspinatus, from degeneration or trauma.",
+  "significance": "Common cause of shoulder pain and weakness; tear size, retraction and muscle atrophy guide surgical repair."
+ },
+ "msk-sasd-bursitis-impingement": {
+  "full_form": "",
+  "definition": "Inflammation and distension of the subacromial–subdeltoid bursa, often with impingement of the cuff and bursa under the coracoacromial arch during abduction.",
+  "significance": "A common cause of painful arc; dynamic ultrasound demonstrates impingement and guides bursal injection."
+ },
+ "msk-calcific-tendinitis": {
+  "full_form": "",
+  "definition": "Deposition of calcium hydroxyapatite crystals within a tendon, most commonly the supraspinatus.",
+  "significance": "Can cause severe acute shoulder pain during the resorptive phase; ultrasound-guided barbotage can be therapeutic."
+ },
+ "msk-achilles-tear": {
+  "full_form": "",
+  "definition": "Partial or complete disruption of the Achilles tendon, typically 2–6 cm above its calcaneal insertion, often during sudden push-off.",
+  "significance": "Missed complete tears cause permanent weakness; gap size and apposition on plantar flexion help decide surgical versus conservative treatment."
+ },
+ "msk-ligament-injury": {
+  "full_form": "",
+  "definition": "Stretching (sprain) or partial or complete tearing of a ligament, most commonly the ankle anterior talofibular ligament or knee medial collateral ligament.",
+  "significance": "Severity grading guides treatment; untreated complete tears may cause chronic instability, and MRI is needed for deep or intra-articular ligaments."
+ },
+ "msk-plantar-fasciitis": {
+  "full_form": "",
+  "definition": "Degenerative and inflammatory thickening of the plantar fascia at its calcaneal origin, causing heel pain worst with the first steps in the morning.",
+  "significance": "The commonest cause of inferior heel pain; ultrasound confirms thickening (commonly over 4 mm) and guides injection."
+ },
+ "msk-muscle-tear": {
+  "full_form": "",
+  "definition": "Disruption of muscle fibres, usually at the myotendinous junction, due to eccentric contraction, graded from minor strain to complete rupture.",
+  "significance": "Grade and size predict recovery time and return to sport; complications include haematoma, scarring and myositis ossificans."
+ },
+ "msk-haematoma": {
+  "full_form": "",
+  "definition": "A localised collection of blood within soft tissues (muscle, subcutaneous tissue), usually due to trauma or anticoagulation.",
+  "significance": "May compress structures, cause compartment syndrome or become infected; a non-resolving 'haematoma' must be evaluated for an underlying sarcoma."
+ },
+ "msk-myositis-ossificans": {
+  "full_form": "",
+  "definition": "Benign heterotopic bone formation within soft tissue (usually muscle) following trauma, maturing peripherally over weeks.",
+  "significance": "Early lesions can mimic sarcoma clinically and histologically; peripheral (zonal) calcification on imaging favours the diagnosis."
+ },
+ "msk-pyomyositis": {
+  "full_form": "",
+  "definition": "Primary bacterial infection of skeletal muscle, usually by Staphylococcus aureus, progressing to intramuscular abscess.",
+  "significance": "Common in tropical regions and in immunocompromised patients; needs antibiotics and drainage, which ultrasound can guide."
+ },
+ "msk-muscle-hernia": {
+  "full_form": "",
+  "definition": "Protrusion of muscle tissue through a defect in its overlying fascia, most commonly the tibialis anterior.",
+  "significance": "Usually presents as a soft lump that enlarges with muscle contraction; dynamic ultrasound confirms the diagnosis and avoids unnecessary biopsy."
+ },
+ "msk-carpal-tunnel": {
+  "full_form": "",
+  "definition": "Compression neuropathy of the median nerve within the carpal tunnel at the wrist.",
+  "significance": "The commonest entrapment neuropathy; nerve cross-sectional area (commonly over 10–12 mm² at the inlet) supports the diagnosis alongside nerve conduction studies."
+ },
+ "msk-morton-neuroma": {
+  "full_form": "",
+  "definition": "Perineural fibrosis of a plantar digital nerve, most commonly in the third intermetatarsal space, caused by chronic compression.",
+  "significance": "Causes forefoot pain and numbness; ultrasound confirms and can guide injection."
+ },
+ "msk-pnst": {
+  "full_form": "",
+  "definition": "A tumour arising from peripheral nerve sheath cells, mainly benign schwannoma and neurofibroma, with rare malignant forms.",
+  "significance": "Continuity with a nerve confirms nerve origin; rapid growth or pain suggests malignant PNST, especially in neurofibromatosis type 1."
+ },
+ "msk-cellulitis": {
+  "full_form": "",
+  "definition": "Diffuse bacterial infection of the dermis and subcutaneous tissue without a drainable collection.",
+  "significance": "Ultrasound distinguishes simple cellulitis (antibiotics) from abscess (drainage) and may raise concern for necrotising fasciitis."
+ },
+ "msk-soft-tissue-abscess": {
+  "full_form": "",
+  "definition": "A localised collection of pus within the skin, subcutaneous tissue or muscle, usually due to bacterial infection.",
+  "significance": "Requires incision and drainage or aspiration; ultrasound confirms pus, defines extent and guides the procedure."
+ },
+ "msk-necrotising-fasciitis": {
+  "full_form": "",
+  "definition": "A rapidly spreading, life-threatening bacterial infection of the fascia and subcutaneous tissue with tissue necrosis.",
+  "significance": "A surgical emergency with high mortality; imaging should never delay surgical debridement, though fascial fluid or gas supports the diagnosis."
+ },
+ "msk-foreign-body": {
+  "full_form": "",
+  "definition": "Any retained exogenous material (wood, glass, metal, plant thorn) within the soft tissues following penetrating injury.",
+  "significance": "Retained foreign bodies cause infection and chronic inflammation; ultrasound detects radiolucent materials (wood, plastic) missed on X-ray and guides removal."
+ },
+ "msk-osteomyelitis": {
+  "full_form": "",
+  "definition": "Infection of bone and marrow, commonly haematogenous in children and contiguous or diabetic-foot related in adults.",
+  "significance": "Ultrasound can show early subperiosteal abscess before X-ray changes; MRI is the most sensitive test, and delay risks chronic infection and growth disturbance."
+ },
+ "msk-fracture": {
+  "full_form": "",
+  "definition": "A break in the continuity of bone, which ultrasound can detect as a cortical step, gap or angulation.",
+  "significance": "Useful in children (forearm, skull), ribs and occult fractures, avoiding radiation; X-ray remains the standard for diagnosis and alignment."
+ },
+ "msk-soft-tissue-tumour": {
+  "full_form": "",
+  "definition": "Any mass arising in the soft tissues (fat, muscle, fibrous tissue, vessels, nerves), benign or malignant.",
+  "significance": "Red flags (size over 5 cm, deep to fascia, growth, pain, vascularity) mandate MRI and referral to a sarcoma centre before biopsy."
+ },
+ "msk-lipoma": {
+  "full_form": "",
+  "definition": "A benign tumour of mature adipose tissue, the commonest soft-tissue tumour, usually subcutaneous.",
+  "significance": "Typical superficial lipomas need no treatment; large, deep or atypical lesions need MRI to exclude well-differentiated liposarcoma."
+ },
+ "msk-epidermoid-cyst": {
+  "full_form": "",
+  "definition": "A benign cyst lined by squamous epithelium and filled with keratin, arising from the skin, commonly mislabelled 'sebaceous cyst'.",
+  "significance": "Commonly ruptures or becomes infected; recognition prevents misdiagnosis as solid tumour."
+ },
+ "msk-vascular-anomaly": {
+  "full_form": "",
+  "definition": "Vascular anomalies (ISSVA) are vascular tumours (e.g. infantile haemangioma, which proliferates then involutes) and vascular malformations (venous, lymphatic, arteriovenous) that grow with the child.",
+  "significance": "Classification determines management; Doppler flow (high versus low) distinguishes types, and arteriovenous malformations need specialist care."
+ },
+ "msk-sarcoma": {
+  "full_form": "",
+  "definition": "A malignant tumour of mesenchymal origin arising in soft tissues, e.g. undifferentiated pleomorphic sarcoma, liposarcoma, synovial sarcoma.",
+  "significance": "Must be suspected in large, deep or growing masses; MRI staging and biopsy at a specialist centre precede surgery."
+ }
+}
