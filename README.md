@@ -4,13 +4,13 @@ An organ-wise ultrasound (USG) textbook for MBBS / BAMS / radiology learners. It
 
 ## Output (in `output/`)
 
-| File | Contents |
-|---|---|
-| `USG_A-Z_Vol1.pdf` | Ultrasound fundamentals (physics, modes: B-mode, colour, power and spectral Doppler, elastography, CEUS), terminology dictionary, radiological signs, normal measurements, report sentences with Hindi |
-| `USG_A-Z_Vol2.pdf` | Abdomen: liver, gallbladder & biliary, pancreas, spleen/adrenal/retroperitoneum, kidneys & urinary tract, GI tract/peritoneum/abdominal wall |
-| `USG_A-Z_Vol3.pdf` | Male reproductive, gynaecology, obstetrics, vascular Doppler, thyroid & neck, breast, chest/POCUS, musculoskeletal |
-| `USG_A-Z_Vol4.pdf` | Rapid-revision master table, A–Z glossary, abbreviations, references, image credits |
-| `USG_A-Z_Complete_Edition.pdf` | All four volumes merged, with bookmarks |
+| File | Pages | Contents |
+|---|---|---|
+| `USG_A-Z_Vol1.pdf` | 113 | Ultrasound fundamentals (physics, modes: B-mode, colour, power and spectral Doppler, elastography, CEUS), terminology dictionary, radiological signs, normal measurements, report sentences with Hindi |
+| `USG_A-Z_Vol2.pdf` | 248 | Abdomen: liver, gallbladder & biliary, pancreas, spleen/adrenal/retroperitoneum, kidneys & urinary tract, GI tract/peritoneum/abdominal wall |
+| `USG_A-Z_Vol3.pdf` | 356 | Male reproductive, gynaecology, obstetrics, vascular Doppler, thyroid & neck, breast, chest/POCUS, musculoskeletal |
+| `USG_A-Z_Vol4.pdf` | 123 | Rapid-revision master table, A–Z glossary, abbreviations, references, image credits |
+| `USG_A-Z_Complete_Edition.pdf` | 840 | All four volumes merged, with bookmarks |
 
 ## Disease table format
 
