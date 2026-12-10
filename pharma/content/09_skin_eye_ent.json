@@ -26,7 +26,7 @@
         {
           "generic": "Permethrin",
           "class_form": "synthetic pyrethroid; scabicide/pediculicide; **5% cream** (scabies), **1% lotion/cream rinse** (head lice)",
-          "brands": "Permite (5% cream), Scaboma; Perlice (1% lotion)",
+          "brands": "Permite (5% cream); Perlice (1% lotion)",
           "dose": "**Scabies**: apply 5% cream thinly to whole body from neck down (about 30 g for adult), leave **8–14 h (overnight)**, then wash; **repeat after 7 days**. **Head lice**: apply 1% lotion to washed, towel-dried hair, leave **10 min**, rinse; repeat after 7–10 days; remove nits with fine-tooth comb",
           "indications": "**Drug of choice for scabies** (including pregnancy, lactation, infants >= 2 months); head lice, pubic lice",
           "contraindications": "Hypersensitivity to pyrethroids or chrysanthemums; infants < 2 months (limited data). Avoid eyes and mucous membranes; do not apply on broken/inflamed skin extensively",
@@ -87,7 +87,7 @@
           "brands": "Persol, Benzac AC",
           "dose": "Apply 2.5% (start low) thin layer once daily at night to whole affected area, increase to BD if tolerated; wash off variants 1–2 times daily",
           "indications": "**Mild-moderate acne** (comedonal and inflammatory) - first line; combined with topical/oral antibiotics to **prevent bacterial resistance**; pitted keratolysis",
-          "contraindications": "Hypersensitivity; avoid eyes, lips, mucosa, broken skin; avoid simultaneous application with tretinoin (oxidises it - apply at different times) ",
+          "contraindications": "Hypersensitivity; avoid eyes, lips, mucosa, broken skin; avoid simultaneous application with tretinoin (oxidises it - apply at different times)",
           "moa": "Releases **free oxygen radicals** -> **bactericidal against C. acnes** (no resistance develops); mild keratolytic and comedolytic; reduces free fatty acids",
           "adverse": "Dryness, peeling, erythema, burning; contact dermatitis; **bleaches hair, clothes and bed linen**",
           "pregnancy": "Considered safe (minimal absorption)",
@@ -108,7 +108,7 @@
         {
           "generic": "Clindamycin (topical)",
           "class_form": "lincosamide antibiotic; gel/lotion 1%; FDC with nicotinamide or adapalene/BPO",
-          "brands": "Clindac A, Faceclin",
+          "brands": "Clindac A",
           "dose": "Apply 1% gel thinly **twice daily** to affected areas; limit course to about **12 weeks**; always combine with benzoyl peroxide",
           "indications": "**Inflammatory (papulopustular) acne** in combination with BPO ± retinoid; also bacterial vaginosis (vaginal cream) - different formulation",
           "contraindications": "Hypersensitivity to clindamycin or lincomycin; history of **antibiotic-associated colitis**, regional enteritis or ulcerative colitis",
@@ -144,7 +144,7 @@
         {
           "generic": "Clobetasol propionate",
           "class_form": "**very potent (super-potent, class I)** topical corticosteroid; cream/ointment/lotion 0.05%",
-          "brands": "Tenovate, Dermovate",
+          "brands": "Tenovate",
           "dose": "Apply thin layer once or twice daily for **max 2 (to 4) weeks** on small areas, **max 50 g/week**; then taper or switch to weaker steroid. Measure by **fingertip unit (FTU = about 0.5 g, covers 2 adult palms)**",
           "indications": "Short courses for **resistant thick plaques of psoriasis** (scalp, palms, soles), lichen planus, discoid lupus, lichen simplex chronicus, severe chronic hand eczema, vitiligo (limited areas), alopecia areata",
           "contraindications": "**Untreated skin infections (tinea, scabies, herpes, impetigo)**, acne, rosacea, perioral dermatitis, **face, flexures, genitals and children** (avoid very potent steroids), widespread plaque psoriasis (rebound/pustular flare), occlusion over large areas",
@@ -159,9 +159,9 @@
           "caption": "Topical corticosteroid potency ladder (UK classification; US class I = strongest, VII = weakest)",
           "headers": ["Potency", "Examples (strength)", "Common Indian brands", "Where to use", "Max duration / caution"],
           "rows": [
-            ["**Very potent** (US class I)", "**Clobetasol propionate 0.05%**; Halobetasol 0.05%", "Tenovate, Dermovate", "Thick plaques of psoriasis, palms/soles, lichen planus, discoid lupus", "2–4 weeks, max 50 g/week; never face, flexures, infants"],
+            ["**Very potent** (US class I)", "**Clobetasol propionate 0.05%**; Halobetasol 0.05%", "Tenovate", "Thick plaques of psoriasis, palms/soles, lichen planus, discoid lupus", "2–4 weeks, max 50 g/week; never face, flexures, infants"],
             ["**Potent** (US class II–III)", "**Betamethasone valerate 0.1%**, Betamethasone dipropionate 0.05%, **Mometasone furoate 0.1%** (class II–IV depending on base), Fluticasone 0.05%", "Betnovate (betamethasone valerate), Elocon (mometasone)", "Trunk and limbs in eczema/psoriasis, scalp", "Up to 4 weeks then taper; mometasone once daily, low systemic absorption - can be used short term on face"],
-            ["**Moderate** (US class IV–V)", "Clobetasone butyrate 0.05%, Fluocinolone acetonide 0.025%, Hydrocortisone butyrate 0.1%", "Eumosone (clobetasone butyrate)", "Children (short), face/flexures briefly, mild eczema", "1–2 weeks on face/flexures"],
+            ["**Moderate** (US class IV–V)", "Clobetasone butyrate 0.05%, Fluocinolone acetonide 0.025%, Hydrocortisone butyrate 0.1%", "Many generics", "Children (short), face/flexures briefly, mild eczema", "1–2 weeks on face/flexures"],
             ["**Mild** (US class VI–VII)", "**Hydrocortisone 1%** (0.5–2.5%), Desonide 0.05%", "Many generics", "Face, flexures, genitals, **infants**, napkin dermatitis, mild eczema", "Safest; still avoid prolonged use on large areas in infants"]
           ]
         }
@@ -223,7 +223,7 @@
         {
           "generic": "Timolol",
           "class_form": "non-selective beta-blocker (no intrinsic sympathomimetic or local anaesthetic activity); eye drops 0.25%, 0.5%, gel-forming 0.5%; FDC with dorzolamide/brimonidine/latanoprost",
-          "brands": "Iotim, Glucomol",
+          "brands": "Iotim",
           "dose": "**1 drop of 0.25–0.5% twice daily** in affected eye(s); gel-forming solution once daily (morning). Use punctal occlusion",
           "indications": "**Primary open-angle glaucoma**, ocular hypertension, secondary glaucoma, adjunct in **acute angle-closure glaucoma**; also infantile haemangioma (topical, off-label)",
           "contraindications": "**Bronchial asthma, severe COPD**, sinus bradycardia, **2nd/3rd degree heart block**, cardiogenic shock, uncompensated heart failure. Caution: diabetes (masks hypoglycaemia), myasthenia gravis, with oral beta-blockers, verapamil/diltiazem (additive bradycardia)",
@@ -247,7 +247,7 @@
         {
           "generic": "Acetazolamide (cross-ref: Diuretics chapter)",
           "class_form": "sulfonamide carbonic anhydrase inhibitor; tablet 250 mg, SR 250 mg, injection 500 mg vial",
-          "brands": "Diamox, Synamox",
+          "brands": "Diamox",
           "dose": "**Acute angle-closure glaucoma: 500 mg IV (or oral) stat, then 250 mg every 6 h**. Chronic glaucoma (short term, pre-operative): 250 mg 1–4 times daily or SR 250 mg BD. Acute mountain sickness prevention: 125 mg BD starting 1 day before ascent",
           "indications": "**Acute angle-closure glaucoma** (rapid IOP reduction), pre-operative IOP control, refractory glaucoma (short term); **acute mountain sickness**, idiopathic intracranial hypertension, metabolic alkalosis, absence epilepsy/catamenial epilepsy (adjunct), periodic paralysis",
           "contraindications": "**Sulfonamide allergy**, **hepatic cirrhosis (precipitates hepatic encephalopathy - ammonia)**, hypokalaemia, hyponatraemia, hyperchloraemic acidosis, severe renal impairment, adrenal insufficiency, long-term use in angle-closure. Interacts with aspirin high dose (toxicity), lithium",
@@ -342,7 +342,7 @@
         {
           "generic": "Ear wax softeners (Cerumenolytics)",
           "class_form": "**Sodium bicarbonate 5%** ear drops, **olive/almond oil**, docusate sodium, hydrogen peroxide; combination drops of **paradichlorobenzene 2% + benzocaine 2.7% + chlorbutol 5% + turpentine oil 15%**",
-          "brands": "Waxolve; Cerumol; Soliwax (docusate); sodium bicarbonate ear drops (generics)",
+          "brands": "Waxolve; sodium bicarbonate ear drops (generics)",
           "dose": "Lie with affected ear up, instil **3–5 drops 2–3 times daily for 3–5 days** (combination drops: 4–5 drops, plug with cotton for 15–30 min, then mop); then **syringing/micro-suction** if wax persists. Olive oil may be used regularly to prevent build-up",
           "indications": "Impacted or hard cerumen causing **deafness, blockage, discomfort or before syringing**; to allow visualisation of tympanic membrane",
           "contraindications": "**Perforated tympanic membrane** or history of perforation, **grommets**, active otitis externa/media, ear discharge, recent ear surgery; benzocaine allergy (combination drops)",
