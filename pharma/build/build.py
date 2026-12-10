@@ -159,7 +159,7 @@ followed by an <b>Extra safety box</b>: adverse effects, pregnancy/lactation and
             h.append("</ol>")
         no = 1
         for i, s in enumerate(ch["sections"], 1):
-            h.append(f'<h2 class="sec" id="s{cn}_{i}">{cn}.{i} {esc(s["title"]).upper()}</h2>')
+            h.append(f'<h2 class="sec" id="s{cn}_{i}">{cn}.{i} {esc(s["title"])}</h2>')
             if s.get("disease"):
                 h.append(f'<div class="dis"><b>Disease / use:</b> {esc(s["disease"])}</div>')
             if s.get("intro"):

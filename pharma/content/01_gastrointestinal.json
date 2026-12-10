@@ -1,0 +1,855 @@
+{
+  "chapter_no": 1,
+  "part": "A",
+  "title": "Gastrointestinal System",
+  "hindi_title": "पाचन तंत्र (Digestive system)",
+  "classification": [
+    "**Antacids**: Aluminium hydroxide, Magnesium hydroxide, Calcium carbonate, Sodium bicarbonate",
+    "**H2 blockers**: Famotidine, Cimetidine (Ranitidine and nizatidine: withdrawn/restricted because of NDMA)",
+    "**PPIs**: Omeprazole, Esomeprazole, Pantoprazole, Rabeprazole, Lansoprazole",
+    "**P-CABs**: Vonoprazan (Tegoprazan in some markets)",
+    "**Mucosal protectives**: Sucralfate, Colloidal bismuth subcitrate; **PG analogue**: Misoprostol",
+    "**H. pylori regimens**: bismuth quadruple, standard triple, vonoprazan dual, levofloxacin-based rescue",
+    "**Antiemetics**: 5-HT3 antagonists (ondansetron), D2 antagonists (domperidone, metoclopramide, prochlorperazine), H1 antihistamines (promethazine, doxylamine), NK1 antagonists (aprepitant), corticosteroids (dexamethasone)",
+    "**Prokinetics**: Metoclopramide, Domperidone, Itopride",
+    "**Antidiarrhoeals**: ORS, Zinc, Racecadotril, Loperamide; cause-specific antimicrobials",
+    "**Laxatives**: bulk (isabgol), osmotic (lactulose, PEG, Mg salts), stimulant (bisacodyl, senna, sodium picosulfate), lubricant (liquid paraffin)",
+    "**IBD drugs**: Mesalamine, Sulfasalazine, Budesonide, Azathioprine, Infliximab",
+    "**Antispasmodics (IBS)**: Dicyclomine, Hyoscine butylbromide, Drotaverine, Mebeverine",
+    "**Liver/biliary/pancreas**: UDCA, Lactulose, Rifaximin, Silymarin, Pancreatin, Octreotide, Terlipressin, Propranolol"
+  ],
+  "sections": [
+    {
+      "title": "Antacids",
+      "disease": "Acid-peptic disease (GERD, peptic ulcer, dyspepsia)",
+      "intro": "Weak bases that neutralise gastric HCl already secreted. **Non-systemic** (Al, Mg, Ca salts: cation forms insoluble/poorly absorbed salts) vs **systemic** (sodium bicarbonate: absorbed, can cause alkalosis). Give 1 h after meals and at bedtime; separate other drugs by 2 h.",
+      "hindi": "Al = कब्ज़ (constipation), Mg = दस्त (diarrhoea), इसलिए दोनों साथ देते हैं। Antacid खाना खाने के 1 घंटे बाद दें और दूसरी दवाओं से 2 घंटे का गैप रखें।",
+      "drugs": [
+        {
+          "generic": "Aluminium hydroxide",
+          "class_form": "non-systemic antacid; slow acting, constipating; suspension, chewable tablet; usually combined with Mg(OH)2 ± simethicone",
+          "brands": "Digene, Gelusil (with Mg(OH)2), Mucaine (with oxetacaine)",
+          "dose": "Oral, per product label; typically 10 to 20 mL of Al(OH)3 + Mg(OH)2 suspension (or 1 to 2 chewed tablets) 1 h after meals and at bedtime, and PRN. Short-term use",
+          "indications": "Heartburn, dyspepsia, symptomatic relief in GERD and peptic ulcer; phosphate binder in CKD (older use)",
+          "contraindications": "Severe renal impairment (aluminium accumulation: encephalopathy, osteomalacia), hypophosphatemia. Reduces absorption of tetracyclines, fluoroquinolones, iron, digoxin, levothyroxine, azoles: **separate by 2 h**",
+          "moa": "Weak base: neutralises HCl (Al(OH)3 + 3HCl → AlCl3 + 3H2O), raises gastric pH to about 3.5 to 4 and inactivates pepsin. Delays gastric emptying. Al binds gut phosphate → constipation and hypophosphatemia",
+          "adverse": "Constipation, hypophosphatemia; Al toxicity in CKD",
+          "pregnancy": "Short term generally acceptable",
+          "exam": "**Al = constipation; Mg = diarrhoea**; hence combined"
+        },
+        {
+          "generic": "Magnesium hydroxide",
+          "class_form": "milk of magnesia; fast-acting antacid and osmotic laxative; suspension, tablet",
+          "brands": "Milk of Magnesia (many generics); component of Digene, Gelusil; Cremaffin (with liquid paraffin)",
+          "dose": "Antacid: oral, commonly 5 to 15 mL up to QID PRN per label. Laxative: higher dose (about 30 to 60 mL once daily per label)",
+          "indications": "Acid indigestion, heartburn; occasional constipation",
+          "contraindications": "Renal impairment (hypermagnesemia), intestinal obstruction. Reduces absorption of tetracyclines, quinolones, iron, bisphosphonates",
+          "moa": "Neutralises HCl (Mg(OH)2 + 2HCl → MgCl2 + 2H2O). Unabsorbed Mg2+ draws water into the gut (osmotic effect) and releases CCK, causing diarrhoea",
+          "adverse": "Diarrhoea, hypermagnesemia in CKD",
+          "pregnancy": "Short term acceptable",
+          "exam": "Usually combined with Al(OH)3"
+        },
+        {
+          "generic": "Calcium carbonate",
+          "class_form": "potent, rapid antacid; also calcium supplement; chewable tablet",
+          "brands": "Shelcal, Calcimax (mainly as calcium supplements); many generics",
+          "dose": "Oral, chewable; 500 to 1500 mg as needed, usually 1 to 2 h after meals or at bedtime; do not exceed the label daily limit",
+          "indications": "Occasional heartburn; also hypocalcemia, osteoporosis supplementation",
+          "contraindications": "Hypercalcemia, hypercalciuria, renal stones, severe renal impairment. Thiazides (hypercalcemia); reduces absorption of tetracyclines, quinolones, levothyroxine, iron",
+          "moa": "CaCO3 + 2HCl → CaCl2 + H2O + CO2. Neutralises acid rapidly; calcium stimulates gastrin release, causing **acid rebound**",
+          "adverse": "Constipation, belching, hypercalcemia, **milk-alkali syndrome** (excess calcium + alkali)",
+          "pregnancy": "Acceptable at label doses",
+          "exam": "Causes **acid rebound**"
+        },
+        {
+          "generic": "Sodium bicarbonate",
+          "class_form": "systemic, rapidly acting antacid; not preferred for regular use; powder, tablet, injection",
+          "brands": "Eno (with citric acid), Sodamint",
+          "dose": "Oral, per label; about 0.5 to 2 g in water PRN; occasional use only",
+          "indications": "Occasional acidity; also metabolic acidosis, urinary alkalinisation (by indication)",
+          "contraindications": "Hypertension, heart failure, renal failure, edema (sodium load), metabolic alkalosis, pregnancy (edema, alkalosis)",
+          "moa": "NaHCO3 + HCl → NaCl + H2O + CO2. Fast neutralisation, but absorbed Na+ and HCO3- cause **systemic alkalosis**; CO2 causes distension and acid rebound",
+          "adverse": "Alkalosis, sodium load, belching",
+          "pregnancy": "Avoid regular use",
+          "exam": "**Systemic antacid = sodium bicarbonate**; non-systemic = Al, Mg, Ca salts"
+        }
+      ]
+    },
+    {
+      "title": "H2 receptor blockers",
+      "disease": "Acid-peptic disease (GERD, peptic ulcer, dyspepsia)",
+      "intro": "Competitive reversible H2 antagonists on parietal cells. Best against **nocturnal and basal** acid. **Ranitidine** (and nizatidine) withdrawn or restricted in many countries (2019–2020) because of **NDMA** (probable carcinogen) contamination; ranitidine is no longer recommended.",
+      "hindi": "H2 blocker रात के (nocturnal) acid पर सबसे अच्छा। Ranitidine NDMA (कैंसर-कारी impurity) की वजह से withdraw हो चुका है; अब famotidine पसंद किया जाता है।",
+      "drugs": [
+        {
+          "generic": "Famotidine",
+          "class_form": "preferred H2 blocker; tablets 10, 20, 40 mg; injection 20 mg",
+          "brands": "Famocid, Pepcid",
+          "dose": "Oral: duodenal/gastric ulcer 40 mg at bedtime or 20 mg BD for 4 to 8 wk; maintenance 20 mg at bedtime; GERD 20 mg BD up to 6 wk; ZES start 20 mg every 6 h (titrate). IV: 20 mg every 12 h. Renal: CrCl below 50 mL/min, reduce dose by 50% or extend interval",
+          "indications": "Duodenal and gastric ulcer, GERD, nocturnal acid breakthrough, stress-ulcer prophylaxis (alternative), ZES, NSAID-ulcer healing",
+          "contraindications": "Hypersensitivity to H2 blockers. Caution: renal impairment (confusion in elderly), hepatic impairment. Reduces absorption of ketoconazole, itraconazole, atazanavir",
+          "moa": "Competitive reversible blockade of H2 receptors on parietal cells → ↓cAMP → ↓H+/K+ ATPase activity. Strongest effect on nocturnal and basal acid; modest effect on meal-stimulated acid",
+          "adverse": "Headache, dizziness, constipation/diarrhoea, CNS effects in elderly/renal failure; tachyphylaxis with continuous use",
+          "pregnancy": "Relatively safe",
+          "exam": "Almost **no CYP450 inhibition**. Ranitidine and nizatidine withdrawn or restricted (NDMA)"
+        },
+        {
+          "generic": "Cimetidine",
+          "class_form": "first H2 blocker, imidazole ring; tablets 200, 400, 800 mg",
+          "brands": "Few brands; many generics (rarely used now)",
+          "dose": "Oral: 400 mg BD or 800 mg at bedtime for 4 to 8 wk; maintenance 400 mg at bedtime. Renal: reduce dose in renal impairment",
+          "indications": "Peptic ulcer, GERD (now rarely used because of interactions)",
+          "contraindications": "Hypersensitivity; caution in elderly, renal/hepatic disease. **Major CYP inhibitor**: warfarin, phenytoin, theophylline, lidocaine, propranolol, diazepam, carbamazepine",
+          "moa": "Competitive H2 receptor blockade; also inhibits CYP450 enzymes and has weak **antiandrogenic** action",
+          "adverse": "**Gynecomastia**, galactorrhoea, impotence, confusion in elderly, rare agranulocytosis",
+          "pregnancy": "Avoid if alternatives exist",
+          "exam": "Most potent CYP inhibitor among H2 blockers; famotidine is cleanest"
+        }
+      ]
+    },
+    {
+      "title": "Proton pump inhibitors (PPIs)",
+      "disease": "Acid-peptic disease (GERD, peptic ulcer, dyspepsia); ZES; H. pylori; NSAID ulcer; upper GI bleed",
+      "intro": "Common mechanism (all PPIs): **prodrugs** (weak bases) → absorbed → concentrate in acidic secretory canaliculi of parietal cell → converted to active **sulfenamide** → **covalent (irreversible)** binding to cysteine on H+/K+ ATPase → blocks the **final common pathway** of acid secretion. Acid secretion returns only after new pumps are synthesised (24 to 48 h). Take **30 to 60 min before breakfast** because only actively secreting pumps are inhibited.",
+      "hindi": "PPI खाली पेट, नाश्ते से 30-60 मिनट पहले लें। ये proton pump को irreversible block करते हैं; लंबे समय तक बिना कारण न दें (B12 कमी, Mg कमी, fracture)।",
+      "drugs": [
+        {
+          "generic": "Omeprazole",
+          "class_form": "PPI, benzimidazole; capsules 10, 20, 40 mg; IV 40 mg",
+          "brands": "Omez, Ocid",
+          "dose": "Oral: 20 mg OD 30 to 60 min before breakfast; duodenal ulcer 20 mg for 4 wk; gastric ulcer/erosive GERD 20 to 40 mg for 4 to 8 wk; ZES start 60 mg OD (above 80 mg/day divide); H. pylori 20 mg BD. IV 40 mg OD. Hepatic: consider 20 mg/day in severe impairment",
+          "indications": "GERD, erosive esophagitis, duodenal/gastric ulcer, NSAID-ulcer treatment/prophylaxis, ZES, H. pylori, stress-ulcer prophylaxis, upper GI bleed (adjunct)",
+          "contraindications": "Hypersensitivity to PPIs; rilpivirine/nelfinavir. Caution: severe liver disease, osteoporosis, hypomagnesemia, long-term use. Interactions: **clopidogrel** (CYP2C19 inhibition; avoid), methotrexate (high dose), diazepam, phenytoin, warfarin, ketoconazole, iron, atazanavir",
+          "moa": "Irreversible H+/K+ ATPase inhibition (see common mechanism above)",
+          "adverse": "As class: headache, diarrhoea; long-term: C. difficile and enteric infections, hypomagnesemia, vitamin B12 deficiency, fractures, rebound hyperacidity, pneumonia",
+          "pregnancy": "Data reassuring; use when needed",
+          "exam": "Step down after 8 wk if possible"
+        },
+        {
+          "generic": "Esomeprazole",
+          "class_form": "S-isomer of omeprazole; tablets 20, 40 mg; IV 20, 40 mg",
+          "brands": "Nexpro, Raciper",
+          "dose": "Oral: 20 to 40 mg OD for 4 to 8 wk; maintenance 20 mg OD. IV 20 to 40 mg OD. High-risk ulcer bleeding after endoscopic therapy: 80 mg IV bolus then 8 mg/h for 72 h (per label). Severe hepatic impairment: max 20 mg/day",
+          "indications": "GERD, erosive esophagitis, NSAID-ulcer prophylaxis, ZES, H. pylori, post-endoscopic ulcer-bleeding prevention",
+          "contraindications": "Hypersensitivity; rilpivirine. Clopidogrel interaction (avoid). Long-term risks as for class",
+          "moa": "Irreversible H+/K+ ATPase inhibition; lower first-pass metabolism than omeprazole gives more consistent acid suppression",
+          "adverse": "As omeprazole",
+          "pregnancy": "Use if indicated",
+          "exam": "S-enantiomer: higher bioavailability"
+        },
+        {
+          "generic": "Pantoprazole",
+          "class_form": "enteric-coated PPI; tablets 20, 40 mg; IV 40 mg",
+          "brands": "Pan 40, Pantocid, Pantop",
+          "dose": "Oral: 40 mg OD for 4 to 8 wk; ZES 40 mg BD (adjust). IV 40 mg OD to BD. Upper GI bleed (72 h): 80 mg IV bolus then 8 mg/h infusion, or 40 mg IV BD in many protocols. No routine renal adjustment; caution in severe hepatic impairment",
+          "indications": "GERD, erosive esophagitis, ulcer, ZES, NSAID prophylaxis, stress-ulcer prophylaxis, ulcer bleeding (IV), H. pylori regimens",
+          "contraindications": "Hypersensitivity; rilpivirine. Fewer CYP interactions (**preferred with clopidogrel**)",
+          "moa": "Irreversible H+/K+ ATPase inhibition; higher pH stability, so slower activation and fewer drug interactions",
+          "adverse": "Headache, diarrhoea; IV thrombophlebitis; long-term risks as class",
+          "pregnancy": "Use if indicated",
+          "exam": "PPI of choice with clopidogrel; common IV PPI"
+        },
+        {
+          "generic": "Rabeprazole",
+          "class_form": "PPI; tablets 10, 20 mg",
+          "brands": "Razo, Rabeloc",
+          "dose": "Oral: 20 mg OD for 4 to 8 wk (duodenal ulcer up to 4 wk); ZES 60 mg OD (adjust); H. pylori 20 mg BD",
+          "indications": "GERD, duodenal ulcer, ZES, H. pylori",
+          "contraindications": "Hypersensitivity; rilpivirine. Caution: severe liver disease",
+          "moa": "Irreversible H+/K+ ATPase inhibition; **fastest onset** (activated at higher pH) and least dependent on CYP2C19",
+          "adverse": "As class: headache, diarrhoea; long-term: C. difficile and enteric infections, hypomagnesemia, vitamin B12 deficiency, fractures, rebound hyperacidity, pneumonia",
+          "pregnancy": "Use if indicated",
+          "exam": "Fastest onset; least affected by CYP2C19 polymorphism"
+        },
+        {
+          "generic": "Lansoprazole",
+          "class_form": "PPI; capsules 15, 30 mg",
+          "brands": "Lanzol",
+          "dose": "Oral: duodenal ulcer 15 to 30 mg OD for 4 wk; gastric ulcer/erosive GERD 30 mg OD for 8 wk; GERD maintenance 15 mg OD; ZES 60 mg OD (adjust); H. pylori 30 mg BD. Severe hepatic impairment: reduce dose",
+          "indications": "Ulcer, GERD, erosive esophagitis, ZES, H. pylori, NSAID-ulcer",
+          "contraindications": "Hypersensitivity; rilpivirine. Sucralfate delays absorption (give 30 min apart)",
+          "moa": "Irreversible H+/K+ ATPase inhibition",
+          "adverse": "As class: headache, diarrhoea; long-term: C. difficile and enteric infections, hypomagnesemia, vitamin B12 deficiency, fractures, rebound hyperacidity, pneumonia",
+          "pregnancy": "Use if indicated",
+          "exam": "Paediatric dosing by weight (check label)"
+        }
+      ],
+      "exam_points": "Exam points (PPIs): (1) take **before meals**; (2) all equal efficacy at equivalent doses; (3) not for long-term use without indication; (4) PPI is the **drug of choice for ZES** and GERD/erosive esophagitis; (5) PPI + clopidogrel: prefer **pantoprazole**."
+    },
+    {
+      "title": "Potassium-competitive acid blockers (P-CABs)",
+      "disease": "Erosive esophagitis, GERD, H. pylori",
+      "intro": "",
+      "hindi": "Vonoprazan pump को reversible तरीके से K+ site पर block करता है; acid में activation की ज़रूरत नहीं, खाने से पहले लेना ज़रूरी नहीं।",
+      "drugs": [
+        {
+          "generic": "Vonoprazan",
+          "class_form": "P-CAB; tablets 10, 20 mg; availability and labelled indications vary by country, check local approval",
+          "brands": "Newer drug in India; few brands (check locally)",
+          "dose": "Oral: erosive esophagitis 20 mg OD for 4 to 8 wk, maintenance 10 mg OD; H. pylori 20 mg BD with antibiotics (e.g., amoxicillin ± clarithromycin) for 14 days per regional label/guideline. Severe renal/hepatic impairment: reduce per label",
+          "indications": "Erosive esophagitis, non-erosive GERD, H. pylori eradication, PPI-refractory acid disease",
+          "contraindications": "Hypersensitivity; rilpivirine; strong CYP3A inhibitors/inducers (clarithromycin raises levels; adjust per label). Caution: hepatic impairment",
+          "moa": "Reversibly and competitively blocks the **K+ binding site** of H+/K+ ATPase. Acid-stable, no prior activation needed, rapid onset, not meal-dependent, long-lasting inhibition",
+          "adverse": "Diarrhoea, nausea, hypergastrinemia (long-term effects still being studied)",
+          "pregnancy": "Insufficient data",
+          "exam": "Newer drug; PPI remains first-line in most guidelines"
+        }
+      ]
+    },
+    {
+      "title": "Mucosal protective agents and prostaglandin analogue",
+      "disease": "Acid-peptic disease (GERD, peptic ulcer, dyspepsia); NSAID-induced ulcer",
+      "intro": "",
+      "hindi": "Sucralfate को acid चाहिए (pH < 4), इसलिए PPI/antacid के साथ नहीं। Misoprostol गर्भावस्था में बिल्कुल मना है (गर्भपात करवाता है)।",
+      "drugs": [
+        {
+          "generic": "Sucralfate",
+          "class_form": "sucrose octasulfate + aluminium hydroxide; 1 g tablet/suspension",
+          "brands": "Sucrafil, Sucral",
+          "dose": "Oral: 1 g QID (1 h before meals and at bedtime) or 2 g BD for 4 to 8 wk; maintenance 1 g BD. Max about 8 g/day. Avoid or use with caution in renal failure",
+          "indications": "Duodenal ulcer, gastric ulcer, stress-ulcer prophylaxis (limited), NSAID ulcers, reflux esophagitis (adjunct)",
+          "contraindications": "Severe renal impairment (aluminium accumulation), dysphagia/aspiration risk with suspension. Decreases absorption of fluoroquinolones, tetracyclines, digoxin, levothyroxine, warfarin, phenytoin: separate by 2 h; needs acidic pH (not together with PPIs/H2 blockers/antacids)",
+          "moa": "In acid (pH below 4) polymerises into a sticky gel that binds selectively to ulcer crater proteins, forming a barrier against acid, pepsin and bile. Also stimulates mucus, bicarbonate and prostaglandin synthesis and binds growth factors",
+          "adverse": "Constipation, dry mouth",
+          "pregnancy": "Minimal absorption, considered acceptable",
+          "exam": "**Not an antacid**, no acid-neutralising action"
+        },
+        {
+          "generic": "Colloidal bismuth subcitrate (CBS)",
+          "class_form": "tripotassium dicitrato bismuthate; tablet 120 mg",
+          "brands": "Denol",
+          "dose": "Oral: 120 mg QID (30 min before meals and bedtime) or 240 mg BD for 4 to 8 wk; in H. pylori quadruple therapy per regimen (14 days). Short courses only, then a bismuth-free interval",
+          "indications": "Peptic ulcer, H. pylori eradication (bismuth quadruple therapy), dyspepsia",
+          "contraindications": "Renal failure, pregnancy. Avoid prolonged use (neurotoxicity: encephalopathy). Bismuth/calcium reduce tetracycline absorption. Avoid with milk or antacids",
+          "moa": "Coats the ulcer crater; stimulates mucus, bicarbonate and prostaglandin secretion; **direct bactericidal action on H. pylori** (disrupts cell wall, inhibits enzymes)",
+          "adverse": "**Black stools and black tongue** (harmless), nausea, rarely neurotoxicity",
+          "pregnancy": "Avoid",
+          "exam": "Salicylate form (bismuth subsalicylate): avoid in children with viral illness (**Reye syndrome**)"
+        },
+        {
+          "generic": "Misoprostol",
+          "class_form": "synthetic PGE1 analogue; tablets 100, 200 mcg",
+          "brands": "Cytolog, Misoprost",
+          "dose": "Oral: 200 mcg QID with meals and at bedtime (100 mcg QID if not tolerated) for NSAID-ulcer prophylaxis/treatment, for the duration of NSAID therapy. (Obstetric uses follow separate protocols)",
+          "indications": "Prevention of NSAID-induced gastric and duodenal ulcers (high-risk patients); NSAID-ulcer healing",
+          "contraindications": "**Pregnancy (ABSOLUTE**; abortion, uterine rupture, teratogenic); women of childbearing age without contraception; prostaglandin hypersensitivity; caution in IBD (diarrhoea)",
+          "moa": "Acts on **EP3 receptors** of parietal cells → ↓cAMP → ↓acid; ↑mucus, bicarbonate, mucosal blood flow and epithelial repair (**cytoprotection**); contracts uterus",
+          "adverse": "Diarrhoea, abdominal cramps, vaginal bleeding",
+          "pregnancy": "**Contraindicated**",
+          "exam": "Alternative to PPI for NSAID-ulcer prophylaxis (PPIs better tolerated, usually preferred)"
+        }
+      ]
+    },
+    {
+      "title": "H. pylori eradication regimens",
+      "disease": "H. pylori-associated peptic ulcer, gastritis, MALT lymphoma",
+      "intro": "Principle: **acid suppression + 2 antibiotics (+ bismuth)**. Drugs used are described in their own sections (PPIs, vonoprazan, bismuth) and in antimicrobial chapters.",
+      "hindi": "H. pylori के लिए PPI + 2 antibiotic (± bismuth) 14 दिन। Metronidazole के साथ शराब न लें; bismuth से मल काला होता है।",
+      "drugs": [],
+      "extra_tables": [
+        {
+          "caption": "H. pylori eradication regimens",
+          "headers": [
+            "Regimen",
+            "Drugs and dose",
+            "Duration",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Bismuth quadruple (preferred first-line in many guidelines, incl. ACG 2024)",
+              "PPI standard dose BD + bismuth (subcitrate 120 mg or subsalicylate 300 mg) QID + tetracycline 500 mg QID + metronidazole 500 mg TID/QID",
+              "14 days",
+              "Best where clarithromycin/metronidazole resistance is high (common in India)"
+            ],
+            [
+              "Standard triple",
+              "PPI BD + clarithromycin 500 mg BD + amoxicillin 1 g BD (or metronidazole 400 to 500 mg BD if penicillin allergic)",
+              "14 days",
+              "Use only where clarithromycin resistance is below about 15%"
+            ],
+            [
+              "Vonoprazan-amoxicillin dual (where approved)",
+              "Vonoprazan 20 mg BD + amoxicillin 1 g TID",
+              "14 days",
+              "Newer option; check local approval"
+            ],
+            [
+              "Rescue/second line",
+              "Levofloxacin-based triple (PPI + levofloxacin 500 mg OD + amoxicillin 1 g BD) or bismuth quadruple if not used before",
+              "14 days",
+              "Guided by prior exposure and susceptibility testing"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Confirm eradication with **urea breath test or stool antigen** at least 4 weeks after antibiotics and 1 to 2 weeks off PPI. Sequence of drugs does not change the principle: acid suppression + 2 antibiotics (+ bismuth). Counselling: metronidazole + alcohol → **disulfiram-like reaction**; bismuth blackens stool."
+    },
+    {
+      "title": "Antiemetics and prokinetics",
+      "disease": "Nausea and vomiting (CINV, PONV, gastroenteritis, motion sickness, pregnancy), gastroparesis, functional dyspepsia",
+      "intro": "Vomiting centre/CTZ receptors: **5-HT3** (gut vagal afferents, CTZ), **D2** (CTZ), **H1 and M1** (vestibular), **NK1** (substance P; delayed CINV). Prokinetics (D2 blockers, 5-HT4 agonists) increase gastric emptying.",
+      "hindi": "Chemo/surgery vomiting में ondansetron; motion sickness में promethazine/hyoscine; गर्भावस्था की उल्टी में doxylamine + pyridoxine। Metoclopramide से EPS (मुँह-गर्दन की ऐंठन) हो सकती है।",
+      "drugs": [
+        {
+          "generic": "Ondansetron",
+          "class_form": "5-HT3 antagonist; tablet, MD tablet 4, 8 mg; syrup; injection 2 mg/mL",
+          "brands": "Emeset, Vomikind, Ondem",
+          "dose": "CINV: 8 mg IV 30 min before chemo (or 16 to 24 mg oral) then 8 mg BD for 1 to 2 days; PONV: 4 mg IV at end of surgery; gastroenteritis 4 to 8 mg. Child 0.1 to 0.15 mg/kg (max 4 mg). Max single IV dose 16 mg (QT). Severe hepatic impairment: max 8 mg/day",
+          "indications": "Chemotherapy- and radiotherapy-induced vomiting (drug of choice), PONV, vomiting of gastroenteritis",
+          "contraindications": "Congenital long QT, concomitant **apomorphine** (hypotension). Caution: QT-prolonging drugs, hypokalemia; serotonergic drugs (serotonin syndrome)",
+          "moa": "Blocks 5-HT3 receptors on vagal afferents in gut and in CTZ/NTS",
+          "adverse": "Headache, constipation, dizziness, **QT prolongation**",
+          "pregnancy": "Possible small risk of oral clefts in 1st trimester; use if needed",
+          "exam": "Ineffective in **motion sickness**; less effective in delayed CINV (add NK1 antagonist)"
+        },
+        {
+          "generic": "Domperidone",
+          "class_form": "peripheral D2 antagonist, prokinetic; tablet 10 mg, suspension",
+          "brands": "Domstal",
+          "dose": "Oral: 10 mg up to TDS before meals; max 30 mg/day, usually max 1 week (EMA/label). Child: 0.25 mg/kg up to TDS (weight >35 kg as adult)",
+          "indications": "Nausea and vomiting, dyspepsia, gastroparesis, levodopa-induced vomiting in Parkinsonism",
+          "contraindications": "Prolactinoma, GI bleed/obstruction, moderate-severe hepatic impairment, **QT prolongation**, strong CYP3A4 inhibitors (ketoconazole, clarithromycin)",
+          "moa": "Blocks D2 receptors in CTZ (outside BBB) and upper gut → ↑ACh release, ↑LES tone and gastric emptying",
+          "adverse": "Hyperprolactinemia (galactorrhoea, gynecomastia), dry mouth; **QT prolongation/sudden cardiac death** at high doses",
+          "pregnancy": "Avoid in pregnancy; small amount in milk",
+          "exam": "Does **not cross BBB** → minimal EPS; preferred antiemetic in Parkinson's disease"
+        },
+        {
+          "generic": "Metoclopramide",
+          "class_form": "D2 antagonist + 5-HT4 agonist (+ 5-HT3 block at high dose); tablet 10 mg, injection 5 mg/mL",
+          "brands": "Perinorm, Reglan",
+          "dose": "Oral/IM/IV: 10 mg up to TDS; max 30 mg/day (0.5 mg/kg/day), max 5 days (EMA). Slow IV over at least 3 min. Renal impairment: reduce dose",
+          "indications": "Nausea/vomiting (PONV, migraine, drug-induced), gastroparesis (diabetic), GERD (adjunct), to hasten gastric emptying before emergency anaesthesia/radiology",
+          "contraindications": "GI obstruction/perforation/haemorrhage, **pheochromocytoma**, epilepsy, Parkinson's disease, history of tardive dyskinesia, children below 1 year. Avoid with levodopa, antipsychotics",
+          "moa": "Central D2 block in CTZ; peripheral 5-HT4 agonism → ↑ACh release in myenteric plexus → ↑LES tone, gastric emptying",
+          "adverse": "**EPS (acute dystonia** in young), sedation, hyperprolactinemia, **tardive dyskinesia** (long use), diarrhoea",
+          "pregnancy": "Used in pregnancy (data reassuring)",
+          "exam": "Crosses BBB → EPS; treat dystonia with IV **promethazine/diphenhydramine** or benztropine"
+        },
+        {
+          "generic": "Itopride",
+          "class_form": "D2 antagonist + acetylcholinesterase inhibitor; prokinetic; tablet 50 mg",
+          "brands": "Ganaton",
+          "dose": "Oral: 50 mg TDS before meals",
+          "indications": "Functional dyspepsia, gastroparesis symptoms (bloating, early satiety)",
+          "contraindications": "GI bleed/obstruction/perforation; hypersensitivity. Caution with anticholinergics (antagonism)",
+          "moa": "D2 receptor antagonism + inhibition of AChE → ↑ACh in gut → enhanced gastric motility",
+          "adverse": "Diarrhoea, abdominal pain, hyperprolactinemia (rare)",
+          "pregnancy": "Avoid (insufficient data)",
+          "exam": "Not metabolised by CYP3A4 → fewer interactions and less QT risk than cisapride/domperidone"
+        },
+        {
+          "generic": "Prochlorperazine",
+          "class_form": "phenothiazine (D2 antagonist); tablet 5 mg, buccal 3 mg, injection 12.5 mg",
+          "brands": "Stemetil",
+          "dose": "Oral: 5 to 10 mg TDS to QID; vertigo 5 mg TDS; buccal 3 to 6 mg BD; deep IM 12.5 mg",
+          "indications": "Vertigo, labyrinthine disorders (Meniere's), nausea/vomiting",
+          "contraindications": "Children below 2 years (some labels below 10 kg), CNS depression, bone marrow depression, Parkinsonism, angle-closure glaucoma",
+          "moa": "D2 blockade in CTZ; also H1 and M blocking actions (anti-vertigo)",
+          "adverse": "Sedation, EPS, hypotension, anticholinergic effects, NMS (rare)",
+          "pregnancy": "Avoid unless needed",
+          "exam": "Drug of choice in many for **vertigo** with vomiting"
+        },
+        {
+          "generic": "Promethazine",
+          "class_form": "H1 antihistamine (phenothiazine, anticholinergic); tablet 10, 25 mg; syrup; injection 25 mg/mL",
+          "brands": "Phenergan, Avomine (theoclate)",
+          "dose": "Motion sickness: 25 mg 30 to 60 min before travel, repeat every 6 to 8 h if needed; nausea 25 mg at bedtime or every 4 to 6 h; IM 25 to 50 mg",
+          "indications": "Motion sickness, vomiting of pregnancy (morning sickness), drug-induced dystonia, allergy, sedation",
+          "contraindications": "**Children below 2 years** (fatal respiratory depression), CNS depression; avoid intra-arterial/SC injection (gangrene)",
+          "moa": "Blocks H1 and muscarinic receptors in vestibular pathway and vomiting centre; weak D2 block",
+          "adverse": "Sedation, dry mouth, blurred vision, urinary retention",
+          "pregnancy": "Generally acceptable (long experience)",
+          "exam": "Antihistaminics useful in **motion sickness**; drivers should avoid (sedation)"
+        },
+        {
+          "generic": "Doxylamine + pyridoxine",
+          "class_form": "H1 antihistamine + vitamin B6; delayed-release tablet 10 mg + 10 mg",
+          "brands": "Doxinate, Pregnidoxin",
+          "dose": "Oral: 2 tablets at bedtime; may increase to 1 morning + 1 afternoon + 2 bedtime (max 4 tablets/day), on empty stomach",
+          "indications": "Nausea and vomiting of pregnancy (**NVP**, first-line drug)",
+          "contraindications": "MAO inhibitor use, hypersensitivity; caution: asthma, angle-closure glaucoma, urinary retention; avoid with alcohol/CNS depressants",
+          "moa": "Doxylamine blocks H1 (and muscarinic) receptors in vomiting pathway; pyridoxine mechanism unclear (cofactor)",
+          "adverse": "Drowsiness, dry mouth, dizziness",
+          "pregnancy": "**Safe in pregnancy** (US FDA approved for NVP); avoid in breastfeeding (infant sedation)",
+          "exam": "First-line for **morning sickness**"
+        },
+        {
+          "generic": "Aprepitant",
+          "class_form": "NK1 receptor antagonist; capsule 80, 125 mg; fosaprepitant IV prodrug",
+          "brands": "Emend, Aprecap",
+          "dose": "Oral: 125 mg 1 h before chemo on day 1, then 80 mg on days 2 and 3 (with 5-HT3 antagonist + dexamethasone). Fosaprepitant 150 mg IV on day 1",
+          "indications": "Prevention of acute and **delayed CINV** (highly/moderately emetogenic chemo, e.g. cisplatin); PONV",
+          "contraindications": "Pimozide, cisapride (CYP3A4 interaction). Interacts with warfarin (↓INR), hormonal contraceptives (reduced efficacy); reduce dexamethasone dose when combined",
+          "moa": "Blocks substance P at **NK1 receptors** in NTS/area postrema",
+          "adverse": "Fatigue, hiccups, constipation, raised transaminases",
+          "pregnancy": "Insufficient data; avoid unless needed",
+          "exam": "Triple regimen for high-emetogenic chemo: **NK1 antagonist + 5-HT3 antagonist + dexamethasone** (± olanzapine)"
+        },
+        {
+          "generic": "Dexamethasone (as antiemetic)",
+          "class_form": "glucocorticoid; tablet 0.5 mg, injection 4 mg/mL",
+          "brands": "Decadron, Dexona",
+          "dose": "CINV: 8 to 12 mg IV/oral on day 1 (lower dose with aprepitant), then 8 mg on days 2 to 4 for highly emetogenic chemo; PONV: 4 to 8 mg IV at induction",
+          "indications": "Adjunct in CINV (acute and delayed), PONV prophylaxis",
+          "contraindications": "Systemic fungal infection; caution in diabetes (hyperglycemia), peptic ulcer, active infection",
+          "moa": "Mechanism not fully known: reduced prostaglandin synthesis and 5-HT release; enhances 5-HT3/NK1 antagonist effect",
+          "adverse": "Hyperglycemia, insomnia, mood change, perineal burning (rapid IV)",
+          "pregnancy": "Short course acceptable",
+          "exam": "Corticosteroid enhances other antiemetics; short courses only"
+        }
+      ],
+      "exam_points": "Choice by cause: **CINV** → ondansetron + dexamethasone ± aprepitant; **motion sickness** → hyoscine (scopolamine) or promethazine; **pregnancy** → doxylamine-pyridoxine; **Parkinson's** → domperidone; **vertigo** → prochlorperazine/cinnarizine; **diabetic gastroparesis** → metoclopramide. Cisapride withdrawn (QT/arrhythmia)."
+    },
+    {
+      "title": "Acute diarrhoea",
+      "disease": "Acute watery diarrhoea, dehydration, dysentery",
+      "intro": "Treatment pillars: **rehydration (ORS)**, **zinc** in children, continued feeding, antimicrobials only for specific causes (cholera, dysentery, amoebiasis, giardiasis). Antimotility drugs avoided in children and bloody diarrhoea.",
+      "hindi": "दस्त में सबसे ज़रूरी ORS। बच्चों को zinc 14 दिन। खूनी दस्त (dysentery) या बच्चों में loperamide न दें। हर दस्त में antibiotic की ज़रूरत नहीं।",
+      "drugs": [
+        {
+          "generic": "Oral rehydration salts (ORS), low osmolarity",
+          "class_form": "WHO/UNICEF reduced osmolarity ORS; sachet for 1 litre",
+          "brands": "Electral, many generics",
+          "dose": "Per litre: NaCl 2.6 g, glucose anhydrous 13.5 g, KCl 1.5 g, trisodium citrate dihydrate 2.9 g. After each loose stool: below 2 y 50 to 100 mL; 2 to 10 y 100 to 200 mL; older as much as wanted. Some dehydration (Plan B): **75 mL/kg over 4 h**",
+          "indications": "Prevention and treatment of dehydration in acute diarrhoea (all causes, including cholera)",
+          "contraindications": "Severe dehydration with shock (give IV Ringer lactate first), paralytic ileus, persistent vomiting, unconsciousness; glucose malabsorption",
+          "moa": "**Sodium-glucose cotransport (SGLT1)** in small intestine remains intact in secretory diarrhoea → glucose drags Na+ and water in. Composition (mmol/L): **Na 75, Cl 65, glucose 75, K 20, citrate 10; total 245 mOsm/L**",
+          "adverse": "Vomiting if given too fast (give small sips), hypernatremia if wrongly prepared",
+          "pregnancy": "Safe",
+          "exam": "Low-osmolarity ORS (245) reduces stool output, vomiting and need for IV fluids vs old ORS (311 mOsm/L)"
+        },
+        {
+          "generic": "Zinc",
+          "class_form": "zinc sulfate/acetate/gluconate; dispersible tablet 20 mg, syrup",
+          "brands": "Many generics (national programme supply)",
+          "dose": "Child 2 to 6 months: 10 mg/day; above 6 months: **20 mg/day for 14 days**",
+          "indications": "Acute and persistent diarrhoea in children (with ORS)",
+          "contraindications": "Hypersensitivity. Reduces absorption of tetracyclines and quinolones",
+          "moa": "Restores mucosal integrity and brush-border enzymes, improves immune function, reduces intestinal secretion",
+          "adverse": "Nausea, vomiting, metallic taste",
+          "pregnancy": "Safe",
+          "exam": "Reduces duration and severity of the episode and recurrence over next 2 to 3 months"
+        },
+        {
+          "generic": "Racecadotril",
+          "class_form": "enkephalinase inhibitor (antisecretory); capsule 100 mg, granules 10, 30 mg",
+          "brands": "Redotil",
+          "dose": "Adult 100 mg TDS (first dose any time); child 1.5 mg/kg TDS; until 2 normal stools, max 7 days; with ORS",
+          "indications": "Acute watery diarrhoea (adjunct to ORS)",
+          "contraindications": "Hypersensitivity, bloody/febrile diarrhoea (dysentery), hepatic/renal impairment caution, ACE inhibitor use (angioedema risk)",
+          "moa": "Prodrug → thiorphan inhibits **enkephalinase** in intestinal epithelium → ↑enkephalins → δ-opioid receptors → ↓cAMP → ↓water and electrolyte secretion; no effect on motility",
+          "adverse": "Headache, rash, rarely angioedema",
+          "pregnancy": "Avoid (insufficient data)",
+          "exam": "**Antisecretory** without slowing transit (unlike loperamide); no CNS effects"
+        },
+        {
+          "generic": "Loperamide",
+          "class_form": "peripheral opioid (mu) agonist, antimotility; capsule 2 mg",
+          "brands": "Imodium, Eldoper",
+          "dose": "Adult 4 mg initially then 2 mg after each loose stool; max **16 mg/day**; short term (up to 48 h for acute)",
+          "indications": "Acute non-specific diarrhoea in adults, traveller's diarrhoea, chronic diarrhoea (ileostomy, IBS-D)",
+          "contraindications": "**Children** (avoid below 12 y in many labels; never below 2 y), dysentery/bloody diarrhoea, fever, C. difficile colitis, acute UC (toxic megacolon), ileus",
+          "moa": "Acts on mu receptors in myenteric plexus → ↓peristalsis, ↑segmentation, ↑anal sphincter tone; little CNS entry (P-gp efflux)",
+          "adverse": "Constipation, abdominal cramps, paralytic ileus; **QT prolongation/arrhythmia** at high (abuse) doses",
+          "pregnancy": "Avoid if possible",
+          "exam": "Does not reach CNS at normal doses → low abuse; diphenoxylate is combined with atropine to deter abuse"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Diarrhoea by cause: drug of choice",
+          "headers": [
+            "Cause",
+            "Drug of choice (adult)",
+            "Alternative / child",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Viral (rotavirus) / most watery diarrhoea",
+              "ORS + zinc (child); no antibiotic",
+              "Racecadotril (adjunct)",
+              "Antibiotics not indicated"
+            ],
+            [
+              "Cholera",
+              "Doxycycline 300 mg single dose",
+              "Azithromycin 1 g single (child 20 mg/kg single); ciprofloxacin",
+              "ORS/IV Ringer lactate is the main therapy; antibiotic shortens duration"
+            ],
+            [
+              "Shigella dysentery",
+              "Ciprofloxacin 500 mg BD × 3 days (child 15 mg/kg BD × 3 days)",
+              "Azithromycin; ceftriaxone for severe cases",
+              "Choose by local resistance; avoid antimotility drugs"
+            ],
+            [
+              "Amoebic dysentery / liver abscess",
+              "Metronidazole 400 to 800 mg TDS × 5 to 10 days (or tinidazole 2 g OD × 3 days)",
+              "Follow with luminal agent: diloxanide furoate 500 mg TDS × 10 days",
+              "Luminal agent clears cysts"
+            ],
+            [
+              "Giardiasis",
+              "Tinidazole 2 g single dose",
+              "Metronidazole 400 mg TDS × 5 days",
+              "Single dose improves adherence"
+            ],
+            [
+              "C. difficile (antibiotic-associated)",
+              "Oral vancomycin 125 mg QID × 10 days or fidaxomicin 200 mg BD × 10 days",
+              "Oral metronidazole 400 to 500 mg TDS (non-severe, if others unavailable)",
+              "Stop offending antibiotic; avoid loperamide"
+            ],
+            [
+              "Traveller's diarrhoea",
+              "Azithromycin 1 g single or 500 mg OD × 3 days",
+              "Rifaximin 200 mg TDS × 3 days (non-invasive)",
+              "Loperamide may be added if no fever/blood"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Low-osmolarity ORS: **245 mOsm/L** (Na 75, glucose 75). Zinc **20 mg × 14 days**. Antimotility drugs contraindicated in children and dysentery. Cholera: **doxycycline single dose**; Shigella: **ciprofloxacin**."
+    },
+    {
+      "title": "Constipation: laxatives",
+      "disease": "Constipation, bowel preparation, hepatic encephalopathy (lactulose)",
+      "intro": "Classes: **bulk-forming** (isabgol), **osmotic** (lactulose, PEG, Mg salts), **stimulant** (bisacodyl, senna, sodium picosulfate), **stool softener/lubricant** (liquid paraffin, docusate). Avoid all laxatives in suspected intestinal obstruction.",
+      "hindi": "कब्ज़ में पहले पानी, फाइबर और isabgol। Stimulant laxative (bisacodyl, senna) लंबे समय तक न लें। Liquid paraffin लेटते समय न लें (फेफड़ों में जा सकता है)।",
+      "drugs": [
+        {
+          "generic": "Isabgol (psyllium, ispaghula husk)",
+          "class_form": "bulk-forming laxative; husk powder/granules",
+          "brands": "Sat Isabgol, many generics",
+          "dose": "Oral: 5 to 10 g (1 to 2 tsp) in a full glass of water 1 to 3 times daily; onset 1 to 3 days",
+          "indications": "Chronic constipation, IBS, haemorrhoids/fissure (soft stool), diverticular disease; also to bulk stool in chronic diarrhoea",
+          "contraindications": "Intestinal obstruction, faecal impaction, dysphagia/oesophageal stricture (take with enough water). Separate other drugs by 2 h",
+          "moa": "Non-absorbable fibre absorbs water, swells, increases stool bulk → stretches gut wall → reflex peristalsis; also fermented to short-chain fatty acids",
+          "adverse": "Bloating, flatulence; oesophageal/intestinal obstruction if taken with little water",
+          "pregnancy": "**Safe** (first choice in pregnancy)",
+          "exam": "First-line, most physiological laxative; slow onset"
+        },
+        {
+          "generic": "Lactulose",
+          "class_form": "osmotic laxative, synthetic disaccharide (galactose + fructose); solution 10 g/15 mL",
+          "brands": "Duphalac, Looz",
+          "dose": "Constipation: 15 to 30 mL OD or BD (onset 1 to 3 days). Hepatic encephalopathy: 30 to 45 mL TDS to QID, titrate to **2 to 3 soft stools/day**",
+          "indications": "Chronic constipation, **hepatic encephalopathy** (treatment and prevention)",
+          "contraindications": "Galactosaemia, intestinal obstruction. Caution in diabetes (contains some free sugars)",
+          "moa": "Not absorbed; colonic bacteria ferment it to lactic and acetic acid → osmotic water retention + acidic colon converts NH3 to non-absorbable **NH4+ (ion trapping)**",
+          "adverse": "Flatulence, abdominal cramps, diarrhoea, electrolyte imbalance (dehydration, hypernatremia)",
+          "pregnancy": "Safe",
+          "exam": "Drug of choice for **hepatic encephalopathy**"
+        },
+        {
+          "generic": "Polyethylene glycol (PEG 3350, macrogol)",
+          "class_form": "osmotic laxative; powder sachet; bowel-prep solution with electrolytes",
+          "brands": "Peglec (bowel prep), many generics",
+          "dose": "Constipation: 17 g in 240 mL water OD (child about 0.4 to 0.8 g/kg/day per label). Bowel preparation: PEG-electrolyte solution about 4 L (often split dose) before colonoscopy",
+          "indications": "Chronic constipation, faecal impaction, **bowel preparation** for colonoscopy/surgery",
+          "contraindications": "Intestinal obstruction/perforation, toxic megacolon, severe IBD",
+          "moa": "Inert polymer, not absorbed or fermented → retains water by osmosis; PEG-electrolyte (isotonic) causes no net fluid/electrolyte shift",
+          "adverse": "Bloating, nausea, cramps",
+          "pregnancy": "Safe (minimal absorption)",
+          "exam": "Less flatulence than lactulose; preferred bowel-prep solution"
+        },
+        {
+          "generic": "Bisacodyl",
+          "class_form": "stimulant (diphenylmethane) laxative; enteric-coated tablet 5 mg, suppository 10 mg",
+          "brands": "Dulcolax",
+          "dose": "Oral: 5 to 10 mg at bedtime (acts in 6 to 12 h); rectal: 10 mg suppository (acts in 15 to 60 min)",
+          "indications": "Constipation (short term), bowel evacuation before procedures/surgery, opioid-induced constipation",
+          "contraindications": "Intestinal obstruction, acute abdomen, severe dehydration. Do not take with milk or antacids (dissolve enteric coat → gastric irritation)",
+          "moa": "Hydrolysed to active desacetyl form → stimulates colonic myenteric plexus → ↑peristalsis; ↓water absorption and ↑secretion",
+          "adverse": "Abdominal cramps, rectal irritation (suppository); long-term: hypokalemia, cathartic colon",
+          "pregnancy": "Short-term use acceptable",
+          "exam": "Swallow whole; avoid with milk/antacids"
+        },
+        {
+          "generic": "Senna (sennosides)",
+          "class_form": "anthraquinone stimulant laxative; tablet (sennosides 8.6 to 12 mg), granules",
+          "brands": "Pursennid, many generics",
+          "dose": "Oral: sennosides 15 to 30 mg at bedtime (acts in 8 to 12 h), per label",
+          "indications": "Constipation (short term), opioid-induced constipation, bowel preparation",
+          "contraindications": "Intestinal obstruction, acute abdomen, IBD flare, children (per label)",
+          "moa": "Glycosides hydrolysed by colonic bacteria to active anthrones/emodins → stimulate myenteric plexus and colonic secretion",
+          "adverse": "Cramps, red-brown urine discoloration, **melanosis coli** (long-term), hypokalemia",
+          "pregnancy": "Short course acceptable; small amounts in milk",
+          "exam": "**Melanosis coli** with chronic anthraquinone use"
+        },
+        {
+          "generic": "Liquid paraffin",
+          "class_form": "lubricant/stool softener (mineral oil); emulsion",
+          "brands": "Cremaffin (with milk of magnesia), many generics",
+          "dose": "Oral: 10 to 30 mL at bedtime (not immediately before lying down)",
+          "indications": "Constipation with painful defecation (fissure, haemorrhoids, post-operative), to avoid straining (post-MI, hernia)",
+          "contraindications": "Children below 3 years, elderly/bedridden, dysphagia (**lipid aspiration pneumonia**), long-term use",
+          "moa": "Not digested or absorbed; coats and softens faeces, lubricates passage",
+          "adverse": "Anal seepage (pruritus ani), **lipid pneumonia**, ↓absorption of **fat-soluble vitamins A, D, E, K**, foreign-body granulomas",
+          "pregnancy": "Avoid prolonged use",
+          "exam": "Interferes with fat-soluble vitamin absorption"
+        },
+        {
+          "generic": "Sodium picosulfate",
+          "class_form": "stimulant laxative (bisacodyl-like); oral liquid 5 mg/5 mL, tablet",
+          "brands": "Cremalax",
+          "dose": "Oral: 5 to 10 mg at bedtime (acts in 6 to 12 h). Bowel prep: as sodium picosulfate + magnesium citrate combination per label",
+          "indications": "Constipation, bowel preparation before colonoscopy",
+          "contraindications": "Intestinal obstruction, acute abdomen, severe dehydration; bowel-prep forms: renal impairment (Mg)",
+          "moa": "Prodrug activated by colonic bacteria to the same active metabolite as bisacodyl → stimulates colonic peristalsis and secretion",
+          "adverse": "Cramps, diarrhoea, electrolyte disturbance (hyponatremia, hypokalemia)",
+          "pregnancy": "Short-term use acceptable",
+          "exam": "Acts only in colon (needs bacterial activation)"
+        }
+      ],
+      "exam_points": "Order of preference in chronic constipation: **fibre/isabgol → osmotic (PEG, lactulose) → stimulant**. Pregnancy: bulk-forming, then lactulose/PEG. Opioid-induced: stimulant + softener (or peripheral opioid antagonists like methylnaltrexone, naldemedine). Phenolphthalein withdrawn (carcinogenicity)."
+    },
+    {
+      "title": "Inflammatory bowel disease (IBD)",
+      "disease": "Ulcerative colitis, Crohn's disease",
+      "intro": "Step-up therapy: **5-ASA** (mild-moderate UC) → **corticosteroids** (induction only, not maintenance) → **immunomodulators** (azathioprine, methotrexate) → **biologics** (anti-TNF: infliximab, adalimumab; vedolizumab, ustekinumab) / small molecules (tofacitinib).",
+      "hindi": "IBD (UC, Crohn's) में mesalamine पहली दवा; steroid सिर्फ flare रोकने के लिए, लंबे समय तक नहीं। Infliximab से पहले TB की जांच ज़रूर करें।",
+      "drugs": [
+        {
+          "generic": "Mesalamine (mesalazine, 5-ASA)",
+          "class_form": "aminosalicylate; delayed/extended-release tablets 400, 800, 1200 mg; enema, suppository 500 mg/1 g",
+          "brands": "Mesacol, Asacol",
+          "dose": "Active UC: 2.4 to 4.8 g/day oral in divided doses (or once daily MMX); maintenance 1.2 to 2.4 g/day. Proctitis: 1 g suppository at bedtime; left-sided colitis: 1 to 4 g enema",
+          "indications": "Mild-moderate **ulcerative colitis** (induction and maintenance), proctitis; limited role in Crohn's",
+          "contraindications": "Salicylate hypersensitivity, severe renal or hepatic impairment. Monitor renal function (interstitial nephritis)",
+          "moa": "5-ASA acts topically on colonic mucosa: inhibits COX and LOX (↓PGs, LTs), scavenges free radicals, inhibits NF-kB and cytokines; PPAR-gamma activation",
+          "adverse": "Headache, nausea, diarrhoea, **interstitial nephritis**, pancreatitis, rarely pericarditis",
+          "pregnancy": "Safe in pregnancy and lactation",
+          "exam": "Sulfa-free 5-ASA: better tolerated than sulfasalazine; delivery forms target release to ileum/colon"
+        },
+        {
+          "generic": "Sulfasalazine",
+          "class_form": "5-ASA + sulfapyridine (azo bond) prodrug; tablet 500 mg (plain and EC)",
+          "brands": "Saaz, Salazopyrin",
+          "dose": "UC active: start 500 mg BD, increase to 1 g TDS to QID; maintenance 2 g/day (1 g BD). RA: 2 to 3 g/day (EC). Take with folic acid",
+          "indications": "Ulcerative colitis, **rheumatoid arthritis** (DMARD), ankylosing spondylitis/reactive arthritis",
+          "contraindications": "Sulfonamide/salicylate allergy, porphyria, intestinal/urinary obstruction, children below 2 years; G6PD deficiency (haemolysis)",
+          "moa": "Colonic bacteria split azo bond → 5-ASA (local anti-inflammatory, the active moiety in IBD) + sulfapyridine (absorbed; responsible for antirheumatic action and most side effects)",
+          "adverse": "Nausea, headache, rash, **reversible oligospermia**, folate deficiency, haemolysis (G6PD), agranulocytosis, orange urine/skin",
+          "pregnancy": "Acceptable with folic acid supplement",
+          "exam": "**Oligospermia** (reversible); sulfapyridine causes toxicity"
+        },
+        {
+          "generic": "Budesonide",
+          "class_form": "glucocorticoid with high first-pass metabolism; controlled-release capsule 3 mg, MMX tablet 9 mg, rectal foam",
+          "brands": "Entocort (where available); few brands in India",
+          "dose": "Crohn's (ileocaecal): 9 mg OD for up to 8 wk, then taper; UC (MMX): 9 mg OD for up to 8 wk",
+          "indications": "Mild-moderate ileocaecal **Crohn's disease**, mild-moderate UC (MMX), microscopic colitis",
+          "contraindications": "Systemic infections, active TB; caution with strong CYP3A4 inhibitors (ketoconazole, ritonavir, grapefruit → Cushingoid effects)",
+          "moa": "Topically acting glucocorticoid in ileum/colon; ~90% first-pass hepatic metabolism (CYP3A4) → low systemic steroid effects",
+          "adverse": "Fewer steroid effects than prednisolone; Cushingoid features, adrenal suppression at high dose",
+          "pregnancy": "Use if needed",
+          "exam": "Not for **maintenance**; steroids induce remission only"
+        },
+        {
+          "generic": "Azathioprine",
+          "class_form": "purine antimetabolite immunomodulator; tablet 50 mg",
+          "brands": "Azoran, Imuran",
+          "dose": "Oral: 2 to 2.5 mg/kg/day (start 50 mg/day, increase); effect takes 3 to 6 months. Check **TPMT** status before starting",
+          "indications": "Steroid-dependent/refractory IBD (maintenance, steroid-sparing), renal transplant, autoimmune hepatitis, SLE, RA",
+          "contraindications": "TPMT deficiency (severe myelosuppression); with **allopurinol/febuxostat** (xanthine oxidase inhibition → toxicity; reduce dose to 25%); live vaccines; pregnancy relative",
+          "moa": "Converted to 6-mercaptopurine → 6-thioguanine nucleotides → inhibit purine synthesis → ↓T and B lymphocyte proliferation",
+          "adverse": "Bone marrow suppression, nausea, pancreatitis, hepatotoxicity, infections, lymphoma and skin cancer",
+          "pregnancy": "Often continued in IBD (benefit > risk); specialist advice",
+          "exam": "**Allopurinol interaction**: reduce azathioprine dose"
+        },
+        {
+          "generic": "Infliximab",
+          "class_form": "chimeric anti-TNF-alpha monoclonal antibody; IV infusion 100 mg vial",
+          "brands": "Remicade; biosimilars available",
+          "dose": "IV: 5 mg/kg at weeks 0, 2 and 6, then every 8 weeks (may increase to 10 mg/kg). Premedicate as per protocol",
+          "indications": "Moderate-severe Crohn's (including **fistulising**), UC, acute severe UC (rescue), RA, ankylosing spondylitis, psoriasis",
+          "contraindications": "Active infection, **latent TB (screen with IGRA/TST + chest X-ray)**, hepatitis B, moderate-severe heart failure (NYHA III/IV), demyelinating disease; no live vaccines",
+          "moa": "Binds soluble and membrane TNF-alpha → neutralises it and causes apoptosis of activated T cells",
+          "adverse": "Infusion reactions, serious infections (**TB reactivation**), HBV reactivation, lupus-like syndrome, lymphoma, antibody formation",
+          "pregnancy": "Can be used (stop in 3rd trimester per specialist); avoid live vaccines in infant for 6 months",
+          "exam": "**Screen for TB** before anti-TNF (important in India)"
+        }
+      ],
+      "exam_points": "UC mild-moderate → 5-ASA; flare → steroids; steroid-dependent → azathioprine; refractory → anti-TNF. Steroids are never for maintenance. **Sulfasalazine: oligospermia; azathioprine + allopurinol: toxicity; infliximab: TB reactivation.** Smoking worsens Crohn's but not UC."
+    },
+    {
+      "title": "IBS and antispasmodics",
+      "disease": "Irritable bowel syndrome, abdominal colic, dysmenorrhoea",
+      "intro": "IBS: diet (low FODMAP, fibre), reassurance; **antispasmodics** for pain, loperamide for IBS-D, isabgol/PEG for IBS-C, low-dose TCA (amitriptyline) for pain; rifaximin for IBS-D.",
+      "hindi": "पेट के मरोड़ (colic) और IBS में antispasmodic (dicyclomine, drotaverine) देते हैं। Anticholinergic दवा glaucoma और prostate बढ़ने में न दें।",
+      "drugs": [
+        {
+          "generic": "Dicyclomine (dicycloverine)",
+          "class_form": "anticholinergic antispasmodic (tertiary amine); tablet 10, 20 mg; injection 10 mg/mL; drops",
+          "brands": "Cyclopam (with paracetamol), Meftal-Spas (with mefenamic acid)",
+          "dose": "Oral: 10 to 20 mg TDS to QID; IM 20 mg (not IV)",
+          "indications": "Abdominal colic, IBS, dysmenorrhoea, infantile colic (older use)",
+          "contraindications": "**Infants below 6 months** (respiratory symptoms, apnoea), angle-closure glaucoma, BPH/urinary retention, paralytic ileus, myasthenia gravis, reflux esophagitis",
+          "moa": "Antimuscarinic (M1/M3) plus direct smooth-muscle relaxant action → ↓GI spasm",
+          "adverse": "Dry mouth, blurred vision, urinary retention, tachycardia, constipation, drowsiness",
+          "pregnancy": "Considered acceptable; avoid in lactation",
+          "exam": "Avoid in infants; anticholinergic contraindications"
+        },
+        {
+          "generic": "Drotaverine",
+          "class_form": "papaverine-like smooth-muscle relaxant (PDE4 inhibitor); tablet 40, 80 mg; injection 40 mg/2 mL",
+          "brands": "Drotin",
+          "dose": "Oral: 40 to 80 mg TDS (max 240 mg/day); IM/IV 40 to 80 mg",
+          "indications": "Biliary and renal colic, IBS, dysmenorrhoea, intestinal spasm",
+          "contraindications": "Severe hepatic, renal or cardiac failure (AV block), porphyria; caution with IV use in hypotension",
+          "moa": "Inhibits **PDE4** → ↑cAMP → smooth-muscle relaxation; no anticholinergic action",
+          "adverse": "Nausea, dizziness, hypotension (IV), palpitations",
+          "pregnancy": "Avoid in pregnancy/lactation unless needed",
+          "exam": "**No anticholinergic** side effects; safe where anticholinergics contraindicated (glaucoma, BPH)"
+        },
+        {
+          "generic": "Hyoscine butylbromide",
+          "class_form": "quaternary antimuscarinic antispasmodic; tablet 10 mg, injection 20 mg/mL",
+          "brands": "Buscopan",
+          "dose": "Oral: 10 to 20 mg TDS to QID; IM/IV 20 mg, repeat after 30 min if needed (max 100 mg/day)",
+          "indications": "Abdominal colic (biliary, renal, intestinal), IBS, spasm during endoscopy/radiology",
+          "contraindications": "Angle-closure glaucoma, myasthenia gravis, BPH/urinary retention, paralytic ileus, megacolon, tachyarrhythmia. IV: caution in heart disease",
+          "moa": "Blocks muscarinic receptors on GI smooth muscle; quaternary → does **not cross BBB**",
+          "adverse": "Dry mouth, tachycardia, blurred vision, urinary retention; severe cardiac events with injection in heart disease",
+          "pregnancy": "Avoid unless needed",
+          "exam": "Butylbromide = no CNS effects; hyoscine **hydrobromide** (tertiary) crosses BBB → used in **motion sickness**"
+        },
+        {
+          "generic": "Mebeverine",
+          "class_form": "musculotropic antispasmodic; tablet 135 mg, MR capsule 200 mg",
+          "brands": "Colospa",
+          "dose": "Oral: 135 mg TDS, 20 min before meals, or 200 mg MR BD",
+          "indications": "IBS (abdominal pain, bloating), functional bowel spasm",
+          "contraindications": "Paralytic ileus, hypersensitivity; porphyria (caution)",
+          "moa": "Direct action on GI smooth muscle (blocks Na+ channels and Ca2+ influx; local anaesthetic-like) → relieves spasm without affecting normal motility",
+          "adverse": "Rarely rash, dizziness",
+          "pregnancy": "Avoid (limited data)",
+          "exam": "**No anticholinergic** side effects; IBS-specific antispasmodic"
+        }
+      ]
+    },
+    {
+      "title": "Liver, biliary and pancreatic drugs",
+      "disease": "Gallstones, cholestatic liver disease (PBC), hepatic encephalopathy, variceal bleeding, portal hypertension, exocrine pancreatic insufficiency",
+      "intro": "Variceal bleed: **vasoactive drug (terlipressin/octreotide) + endoscopic band ligation + antibiotic prophylaxis (ceftriaxone)**. Primary/secondary prophylaxis: **non-selective beta blocker** (propranolol, carvedilol). Hepatic encephalopathy: **lactulose + rifaximin**.",
+      "hindi": "लिवर सिरोसिस में varices से खून आए तो terlipressin/octreotide + endoscopy; रोकथाम के लिए propranolol। Hepatic encephalopathy में lactulose + rifaximin। Silymarin के फायदे के ठोस सबूत नहीं।",
+      "drugs": [
+        {
+          "generic": "Ursodeoxycholic acid (UDCA)",
+          "class_form": "hydrophilic bile acid; tablet 150, 300, 450 mg",
+          "brands": "Udiliv",
+          "dose": "Gallstone dissolution: 8 to 12 mg/kg/day for 6 to 24 months; **PBC 13 to 15 mg/kg/day**; ICP (cholestasis of pregnancy) 10 to 15 mg/kg/day",
+          "indications": "**Primary biliary cholangitis** (drug of choice), small radiolucent cholesterol gallstones in functioning gallbladder, intrahepatic cholestasis of pregnancy, prevention of gallstones after bariatric surgery",
+          "contraindications": "Calcified/pigment stones, non-functioning gallbladder, acute cholecystitis, biliary obstruction. Antacids, cholestyramine reduce absorption; estrogens/clofibrate increase biliary cholesterol",
+          "moa": "↓hepatic cholesterol secretion and absorption → bile undersaturated → dissolves cholesterol stones; replaces toxic hydrophobic bile acids (cytoprotective, choleretic, immunomodulatory)",
+          "adverse": "Diarrhoea, rarely RUQ pain, stone calcification",
+          "pregnancy": "Used in cholestasis of pregnancy (specialist)",
+          "exam": "Works only on **radiolucent cholesterol** stones; recurrence after stopping is common"
+        },
+        {
+          "generic": "Lactulose (hepatic encephalopathy)",
+          "class_form": "osmotic laxative; see Constipation section",
+          "brands": "Duphalac, Looz",
+          "dose": "30 to 45 mL TDS to QID, titrate to 2 to 3 soft stools/day; retention enema 300 mL in 700 mL water if oral not possible",
+          "indications": "Treatment and secondary prevention of **hepatic encephalopathy**",
+          "contraindications": "Galactosaemia, intestinal obstruction; avoid over-dosing (dehydration/hypernatremia can worsen HE)",
+          "moa": "Colonic acidification → NH3 trapped as NH4+ and excreted; laxative effect removes ammonia-producing bacteria; favours non-urease bacteria",
+          "adverse": "See Constipation section (flatulence, diarrhoea, electrolyte imbalance)",
+          "pregnancy": "Safe",
+          "exam": "Cross-reference: full details under laxatives"
+        },
+        {
+          "generic": "Rifaximin",
+          "class_form": "non-absorbable rifamycin antibiotic; tablet 200, 400, 550 mg",
+          "brands": "Rifagut",
+          "dose": "Hepatic encephalopathy: 550 mg BD (with lactulose). Traveller's diarrhoea: 200 mg TDS × 3 days. IBS-D: 550 mg TDS × 14 days",
+          "indications": "Prevention of recurrent **hepatic encephalopathy** (add-on to lactulose), traveller's diarrhoea (non-invasive E. coli), IBS-D, SIBO",
+          "contraindications": "Hypersensitivity to rifamycins; dysentery/invasive diarrhoea (fever, blood) (not absorbed, so ineffective systemically)",
+          "moa": "Binds bacterial DNA-dependent RNA polymerase (beta subunit) → ↓RNA synthesis; <0.4% absorbed → acts in gut → ↓ammonia-producing bacteria",
+          "adverse": "Nausea, flatulence, peripheral edema, C. difficile (rare)",
+          "pregnancy": "Avoid (limited data)",
+          "exam": "**Gut-selective** antibiotic; no systemic resistance issue relevant to TB"
+        },
+        {
+          "generic": "Silymarin",
+          "class_form": "milk thistle flavonolignan (hepatoprotective); tablet 70, 140 mg",
+          "brands": "Silybon, Limarin",
+          "dose": "Oral: 70 to 140 mg TDS per label",
+          "indications": "Marketed for alcoholic liver disease, fatty liver, drug-induced hepatitis, Amanita mushroom poisoning (IV silibinin, specialised)",
+          "contraindications": "Hypersensitivity (Asteraceae allergy)",
+          "moa": "Claimed antioxidant, membrane-stabilising, antifibrotic actions; inhibits hepatocyte uptake of amatoxin",
+          "adverse": "GI upset, allergic reactions (mild)",
+          "pregnancy": "Insufficient data; avoid",
+          "exam": "**Weak evidence**: no proven benefit on mortality in chronic liver disease; do not replace standard therapy"
+        },
+        {
+          "generic": "Pancreatin / pancrelipase",
+          "class_form": "pancreatic enzymes (lipase, amylase, protease); enteric-coated microsphere capsules (e.g. 10,000/25,000 lipase units)",
+          "brands": "Creon",
+          "dose": "With meals: start 25,000 to 40,000 lipase units per main meal and half with snacks (adults), titrate; max 10,000 lipase units/kg/day (or 2,500 units/kg/meal). Swallow whole, do not crush",
+          "indications": "**Exocrine pancreatic insufficiency**: chronic pancreatitis, cystic fibrosis, post-pancreatectomy, steatorrhoea",
+          "contraindications": "Acute pancreatitis or acute exacerbation of chronic pancreatitis; pork protein hypersensitivity. Antacids (Ca/Mg) reduce effect; PPI improves efficacy",
+          "moa": "Replaces lipase, amylase and proteases → digestion of fat, starch and protein in duodenum; enteric coating protects enzymes from gastric acid",
+          "adverse": "Nausea, abdominal discomfort, hyperuricemia, **fibrosing colonopathy** (high doses in cystic fibrosis), oral mucositis if chewed",
+          "pregnancy": "Safe (not absorbed)",
+          "exam": "Take **with meals**; add PPI if poor response (acid inactivates lipase)"
+        },
+        {
+          "generic": "Octreotide",
+          "class_form": "somatostatin analogue; injection 50, 100 mcg/mL; LAR depot",
+          "brands": "Sandostatin",
+          "dose": "Variceal bleed: 50 mcg IV bolus then **50 mcg/h infusion for 2 to 5 days**. Acromegaly/carcinoid: 50 to 100 mcg SC TDS (then LAR)",
+          "indications": "Acute **variceal bleeding**, acromegaly, carcinoid syndrome, VIPoma, secretory diarrhoea, sulfonylurea overdose, pancreatic fistula",
+          "contraindications": "Hypersensitivity. Caution: diabetes (alters insulin/glucagon), gallstones, cardiac conduction disease (bradycardia)",
+          "moa": "Acts on somatostatin receptors (SSTR2, 5) → ↓splanchnic blood flow and portal pressure (inhibits glucagon and vasodilator peptides); ↓GH, insulin, gut hormones",
+          "adverse": "Nausea, abdominal cramps, steatorrhoea, **gallstones** (long term), hypo/hyperglycemia, bradycardia",
+          "pregnancy": "Use only if clearly needed",
+          "exam": "Longer half-life (about 1.5 h) than somatostatin (2 to 3 min)"
+        },
+        {
+          "generic": "Terlipressin",
+          "class_form": "vasopressin analogue prodrug (V1 agonist); injection 1 mg vial",
+          "brands": "Glypressin",
+          "dose": "Variceal bleed: **2 mg IV every 4 h** until bleeding controlled (24 to 48 h), then 1 mg every 4 h, for up to 2 to 5 days. HRS: 1 mg IV every 4 to 6 h (or infusion) with albumin",
+          "indications": "Acute **variceal bleeding**, hepatorenal syndrome (type 1 / HRS-AKI)",
+          "contraindications": "Pregnancy, ischaemic heart disease, peripheral vascular disease, uncontrolled hypertension, severe hypoxia/respiratory failure (SpO2 <90%), serum creatinine very high (per label)",
+          "moa": "Converted to lysine vasopressin → V1 receptors on splanchnic vascular smooth muscle → splanchnic vasoconstriction → ↓portal pressure; ↑renal perfusion in HRS",
+          "adverse": "Abdominal cramps, diarrhoea, hypertension, **ischaemia** (cardiac, mesenteric, digital), hyponatremia, respiratory failure (fluid overload)",
+          "pregnancy": "**Contraindicated** (uterine contraction)",
+          "exam": "Only vasoactive drug shown to reduce mortality in variceal bleed; longer acting than vasopressin"
+        },
+        {
+          "generic": "Propranolol (varices prophylaxis)",
+          "class_form": "non-selective beta blocker; tablet 10, 40 mg; SR 40, 80 mg",
+          "brands": "Inderal, Ciplar",
+          "dose": "Start 20 to 40 mg BD; titrate to resting HR 55 to 60/min or max tolerated (about 160 mg/day in cirrhosis; lower if ascites/low BP). Carvedilol 6.25 mg OD → 12.5 mg/day is an alternative",
+          "indications": "Primary and secondary **prophylaxis of variceal bleeding** in portal hypertension (also prevents decompensation); hypertension, angina, migraine, thyrotoxicosis",
+          "contraindications": "Asthma/COPD (bronchospasm), bradycardia, heart block, decompensated heart failure, refractory ascites with low BP (SBP <90) or AKI, Prinzmetal angina; caution with verapamil/diltiazem, insulin (masks hypoglycemia)",
+          "moa": "β1 block → ↓cardiac output; β2 block → unopposed alpha splanchnic vasoconstriction → ↓portal blood flow and portal pressure",
+          "adverse": "Bradycardia, fatigue, hypotension, bronchospasm, cold extremities, masked hypoglycemia; do not stop abruptly",
+          "pregnancy": "Used if needed (monitor fetal growth, neonatal bradycardia/hypoglycemia)",
+          "exam": "**Non-selective** BB needed (β2 block is key); **selective** blockers (atenolol, metoprolol) not effective. Not for acute bleed"
+        }
+      ],
+      "exam_points": "Acute variceal bleed: **terlipressin/octreotide + EBL + ceftriaxone**; prophylaxis: **propranolol/carvedilol** (non-selective). HE: **lactulose (first) + rifaximin**. PBC: **UDCA**. Pancreatic enzymes: **with meals**, add PPI. Silymarin: weak evidence."
+    }
+  ],
+  "summary": [
+    "Fastest acid relief: **antacids**. Strongest acid suppression: **PPIs / P-CABs**. Nocturnal acid: **H2 blockers**. ZES: **high-dose PPIs**.",
+    "NSAID-ulcer prevention: **PPIs** (first), misoprostol (alternative; **contraindicated in pregnancy**).",
+    "Sucralfate: needs acid, separate from other drugs by 2 h, avoid in renal failure.",
+    "Clopidogrel + PPI: avoid omeprazole/esomeprazole, prefer **pantoprazole**. Ranitidine withdrawn (**NDMA**).",
+    "H. pylori: **bismuth quadruple 14 days** preferred in India (high clarithromycin resistance); confirm eradication with urea breath test/stool antigen.",
+    "CINV: **ondansetron + dexamethasone ± aprepitant**; motion sickness: hyoscine/promethazine; pregnancy: **doxylamine-pyridoxine**; Parkinson's: domperidone.",
+    "Metoclopramide: **EPS/tardive dyskinesia**, max 5 days; domperidone and ondansetron: **QT prolongation**.",
+    "Low-osmolarity ORS **245 mOsm/L**; zinc **20 mg × 14 days**; no loperamide in children/dysentery; cholera → doxycycline single dose.",
+    "Laxatives: isabgol first; lactulose = drug of choice for **hepatic encephalopathy**; liquid paraffin → lipid pneumonia, ↓fat-soluble vitamins; senna → melanosis coli.",
+    "IBD: 5-ASA → steroids (induction only) → azathioprine → anti-TNF; **screen TB before infliximab**; sulfasalazine → oligospermia.",
+    "Antispasmodics without anticholinergic effects: **drotaverine, mebeverine**.",
+    "Variceal bleed: **terlipressin/octreotide + band ligation + ceftriaxone**; prophylaxis with **non-selective beta blocker** (propranolol/carvedilol). PBC: UDCA."
+  ]
+}
