@@ -1,0 +1,1266 @@
+[
+ {
+  "abbr": "USG",
+  "full": "Ultrasonography",
+  "definition": "Diagnostic imaging using high-frequency sound waves reflected from tissues to create real-time images.",
+  "hindi": "अल्ट्रासाउंड जाँच – ध्वनि तरंगों से शरीर के अंदर की तस्वीर बनाना",
+  "organ": "General / technique",
+  "significance": "Radiation-free, portable and inexpensive; first-line imaging for many abdominal, pelvic, obstetric and superficial conditions."
+ },
+ {
+  "abbr": "TAS",
+  "full": "Transabdominal sonography",
+  "definition": "Ultrasound performed by placing the probe on the abdominal wall, usually with a curvilinear 2–5 MHz transducer.",
+  "hindi": "पेट के ऊपर से की जाने वाली अल्ट्रासाउंड जाँच",
+  "organ": "General / technique",
+  "significance": "For pelvic scans it needs a full bladder; gives a wide overview but lower resolution than TVS."
+ },
+ {
+  "abbr": "TVS",
+  "full": "Transvaginal sonography",
+  "definition": "Ultrasound performed with a high-frequency endocavitary probe placed in the vagina to image the uterus, ovaries and early pregnancy.",
+  "hindi": "योनि मार्ग से की जाने वाली अल्ट्रासाउंड जाँच",
+  "organ": "General / technique",
+  "significance": "Best method for early pregnancy, endometrium and adnexa; done with an empty bladder and only with consent."
+ },
+ {
+  "abbr": "TRUS",
+  "full": "Transrectal ultrasound",
+  "definition": "Ultrasound performed with an endocavitary probe inserted into the rectum, mainly to image the prostate and seminal vesicles.",
+  "hindi": "मलाशय (rectum) के रास्ते की जाने वाली अल्ट्रासाउंड जाँच",
+  "organ": "General / technique",
+  "significance": "Gives accurate prostate volume and guides prostate biopsy; MRI is better for detecting significant cancer."
+ },
+ {
+  "abbr": "POCUS",
+  "full": "Point-of-care ultrasound",
+  "definition": "Focused bedside ultrasound performed and interpreted by the treating clinician to answer specific clinical questions.",
+  "hindi": "मरीज़ के बिस्तर के पास डॉक्टर द्वारा तुरंत की गई सीमित अल्ट्रासाउंड जाँच",
+  "organ": "Chest / POCUS",
+  "significance": "Speeds diagnosis in emergencies and critical care, but is goal-directed and does not replace a full diagnostic scan."
+ },
+ {
+  "abbr": "MSK",
+  "full": "Musculoskeletal",
+  "definition": "Relating to muscles, tendons, ligaments, joints, bones and soft tissues; MSK ultrasound images these structures with high-frequency linear probes.",
+  "hindi": "मांसपेशी, कंडरा (tendon), जोड़ और हड्डी से संबंधित",
+  "organ": "Musculoskeletal",
+  "significance": "Dynamic MSK ultrasound allows real-time assessment of tendons and joints and guided injections."
+ },
+ {
+  "abbr": "SOL",
+  "full": "Space-occupying lesion",
+  "definition": "A general term for any mass or focal lesion (cyst, abscess, tumour) occupying space within an organ.",
+  "hindi": "किसी अंग में जगह घेरने वाली गाँठ या घाव",
+  "organ": "General / technique",
+  "significance": "A descriptive term only; the lesion's nature must be characterised further by imaging or biopsy."
+ },
+ {
+  "abbr": "LN",
+  "full": "Lymph node",
+  "definition": "A small bean-shaped organ of the lymphatic system that filters lymph and contains immune cells.",
+  "hindi": "लसीका ग्रंथि (lymph gland / गिल्टी)",
+  "organ": "Thyroid & neck",
+  "significance": "Normal nodes are oval with a fatty hilum; rounded shape, lost hilum, necrosis or calcification suggest disease."
+ },
+ {
+  "abbr": "TGC",
+  "full": "Time gain compensation",
+  "definition": "An operator control that selectively amplifies echoes returning from greater depths to compensate for attenuation.",
+  "hindi": "गहराई के अनुसार चित्र की चमक (gain) को बराबर करने वाला नियंत्रण",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Incorrect TGC can create false hypo- or hyperechoic areas, so it must be set for uniform brightness."
+ },
+ {
+  "abbr": "PRF",
+  "full": "Pulse repetition frequency",
+  "definition": "The number of ultrasound pulses transmitted per second; in Doppler it determines the maximum velocity measurable without aliasing.",
+  "hindi": "एक सेकंड में भेजी जाने वाली ध्वनि तरंग-पल्स की संख्या",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Too low a PRF (scale) causes aliasing; too high misses slow flow, so it must be matched to expected velocity."
+ },
+ {
+  "abbr": "TI",
+  "full": "Thermal index",
+  "definition": "An on-screen safety index estimating the potential temperature rise of tissue due to ultrasound energy absorption.",
+  "hindi": "ऊतक के गर्म होने के जोखिम का सूचकांक",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Should be kept as low as possible, especially in obstetric and neonatal scans; TIB for bone and TIS for soft tissue."
+ },
+ {
+  "abbr": "MI",
+  "full": "Mechanical index",
+  "definition": "An on-screen safety index estimating the likelihood of non-thermal (cavitation) bioeffects from the ultrasound pressure wave.",
+  "hindi": "ध्वनि तरंगों के यांत्रिक (cavitation) प्रभाव का सूचकांक",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Kept low, especially with contrast agents and near gas; a low MI is used for CEUS imaging."
+ },
+ {
+  "abbr": "ALARA",
+  "full": "As low as reasonably achievable",
+  "definition": "The safety principle of using the minimum ultrasound energy and scanning time needed to obtain diagnostic information.",
+  "hindi": "जितना कम संभव हो उतनी ध्वनि ऊर्जा और समय का प्रयोग करने का सिद्धांत",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Particularly important in early pregnancy and fetal Doppler, where exposure should be minimised."
+ },
+ {
+  "abbr": "CEUS",
+  "full": "Contrast-enhanced ultrasound",
+  "definition": "Ultrasound performed after intravenous injection of microbubble contrast agent to show tissue perfusion in real time.",
+  "hindi": "माइक्रोबबल कंट्रास्ट इंजेक्शन देकर की जाने वाली अल्ट्रासाउंड जाँच",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Characterises focal liver and renal lesions without radiation or nephrotoxic contrast."
+ },
+ {
+  "abbr": "SWE",
+  "full": "Shear wave elastography",
+  "definition": "A quantitative elastography method that measures the speed of shear waves in tissue to estimate stiffness, in m/s or kPa.",
+  "hindi": "ऊतक की कठोरता (stiffness) नापने की अल्ट्रासाउंड तकनीक",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Widely used to stage liver fibrosis and to assess breast, thyroid and other lesions."
+ },
+ {
+  "abbr": "TE",
+  "full": "Transient elastography",
+  "definition": "A non-imaging one-dimensional elastography technique (e.g. FibroScan) that measures liver stiffness in kPa.",
+  "hindi": "लिवर की कठोरता नापने की विशेष मशीन जाँच (FibroScan)",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Non-invasively estimates liver fibrosis and cirrhosis; inflammation, congestion and food intake can falsely raise values."
+ },
+ {
+  "abbr": "CAP",
+  "full": "Controlled attenuation parameter",
+  "definition": "A measurement obtained with transient elastography that quantifies ultrasound attenuation in the liver as an estimate of fat content (dB/m).",
+  "hindi": "लिवर में चर्बी की मात्रा का अनुमान लगाने वाला माप",
+  "organ": "Ultrasound physics & safety",
+  "significance": "Quantifies hepatic steatosis non-invasively; higher values indicate more fat, with cut-offs varying between studies."
+ },
+ {
+  "abbr": "CD",
+  "full": "Colour Doppler",
+  "definition": "A Doppler mode that displays the direction and mean velocity of blood flow as a colour map superimposed on the grey-scale image.",
+  "hindi": "रंगीन डॉप्लर – रक्त प्रवाह को रंगों में दिखाने वाली तकनीक",
+  "organ": "Doppler",
+  "significance": "Conventionally red and blue show flow towards and away from the probe, not arteries and veins."
+ },
+ {
+  "abbr": "CDUS",
+  "full": "Colour Doppler ultrasound",
+  "definition": "Ultrasound examination combining grey-scale imaging with colour Doppler (and usually spectral Doppler) assessment of blood flow.",
+  "hindi": "रंगीन डॉप्लर सहित अल्ट्रासाउंड जाँच",
+  "organ": "Doppler",
+  "significance": "Standard for evaluating vessels, organ perfusion, torsion and tumour vascularity."
+ },
+ {
+  "abbr": "PW",
+  "full": "Pulsed-wave Doppler",
+  "definition": "Spectral Doppler that uses intermittent pulses to sample velocity at a chosen depth (sample volume) and display a waveform.",
+  "hindi": "किसी निश्चित स्थान पर रक्त की गति का ग्राफ़ दिखाने वाला डॉप्लर",
+  "organ": "Doppler",
+  "significance": "Allows site-specific velocity measurement but is limited by aliasing at high velocities."
+ },
+ {
+  "abbr": "CW",
+  "full": "Continuous-wave Doppler",
+  "definition": "Spectral Doppler using continuous transmission and reception by separate crystals, measuring all velocities along the beam.",
+  "hindi": "लगातार तरंग भेजकर तेज़ रक्त-प्रवाह नापने वाला डॉप्लर",
+  "organ": "Doppler",
+  "significance": "Measures very high velocities without aliasing (e.g. cardiac valves) but cannot localise depth."
+ },
+ {
+  "abbr": "PSV",
+  "full": "Peak systolic velocity",
+  "definition": "The maximum blood flow velocity during systole on a spectral Doppler waveform, in cm/s.",
+  "hindi": "सिस्टोल के समय रक्त-प्रवाह की अधिकतम गति",
+  "organ": "Doppler",
+  "significance": "Key parameter for grading arterial stenosis (e.g. ICA PSV of 125 cm/s or more suggests ≥50% stenosis by SRU criteria)."
+ },
+ {
+  "abbr": "EDV",
+  "full": "End-diastolic velocity",
+  "definition": "The blood flow velocity at the end of diastole on a spectral Doppler waveform.",
+  "hindi": "डायस्टोल के अंत में रक्त-प्रवाह की गति",
+  "organ": "Doppler",
+  "significance": "Raised EDV indicates severe stenosis; absent or reversed EDV in the umbilical artery indicates high placental resistance."
+ },
+ {
+  "abbr": "RI",
+  "full": "Resistive index",
+  "definition": "A Doppler index calculated as (PSV − EDV) / PSV, reflecting resistance to flow in the downstream vascular bed.",
+  "hindi": "रक्त-प्रवाह में प्रतिरोध दर्शाने वाला सूचकांक",
+  "organ": "Doppler",
+  "significance": "Normal intrarenal RI is commonly quoted below 0.70; raised values suggest parenchymal disease or obstruction but are non-specific."
+ },
+ {
+  "abbr": "PI",
+  "full": "Pulsatility index",
+  "definition": "A Doppler index calculated as (PSV − EDV) / mean velocity, reflecting downstream resistance and waveform pulsatility.",
+  "hindi": "रक्त-प्रवाह के उतार-चढ़ाव (pulsatility) का सूचकांक",
+  "organ": "Doppler",
+  "significance": "Used in obstetric (umbilical, uterine, middle cerebral artery) Doppler; raised uterine artery PI predicts pre-eclampsia and FGR."
+ },
+ {
+  "abbr": "S/D",
+  "full": "Systolic/diastolic ratio",
+  "definition": "The ratio of peak systolic to end-diastolic velocity on a spectral Doppler waveform.",
+  "hindi": "सिस्टोलिक और डायस्टोलिक गति का अनुपात",
+  "organ": "Doppler",
+  "significance": "Rises with downstream resistance; an umbilical artery S/D ratio above about 3 after 30 weeks is commonly regarded as abnormal."
+ },
+ {
+  "abbr": "AT",
+  "full": "Acceleration time",
+  "definition": "The time from the start of systole to the systolic peak on a spectral Doppler waveform.",
+  "hindi": "सिस्टोल शुरू होने से अधिकतम गति तक पहुँचने का समय",
+  "organ": "Doppler",
+  "significance": "Prolonged intrarenal AT (commonly above 70 ms) with a tardus-parvus waveform suggests proximal renal artery stenosis."
+ },
+ {
+  "abbr": "CPR",
+  "full": "Cerebroplacental ratio",
+  "definition": "The ratio of fetal middle cerebral artery PI to umbilical artery PI.",
+  "hindi": "मस्तिष्क और नाल (placenta) की धमनी के PI का अनुपात",
+  "organ": "Obstetrics",
+  "significance": "A low CPR (commonly below 1 or below 5th centile) indicates fetal brain-sparing redistribution in growth restriction."
+ },
+ {
+  "abbr": "MCA",
+  "full": "Middle cerebral artery",
+  "definition": "The main branch of the internal carotid artery supplying the lateral cerebral hemisphere; insonated in fetal Doppler studies.",
+  "hindi": "मस्तिष्क की मध्य धमनी",
+  "organ": "Obstetrics",
+  "significance": "Fetal MCA-PSV above 1.5 MoM suggests moderate–severe fetal anaemia; low MCA PI indicates brain sparing."
+ },
+ {
+  "abbr": "UA",
+  "full": "Umbilical artery",
+  "definition": "One of the two arteries in the umbilical cord carrying deoxygenated blood from the fetus to the placenta.",
+  "hindi": "नाभि-नाल की धमनी",
+  "organ": "Obstetrics",
+  "significance": "UA Doppler reflects placental resistance; absent or reversed end-diastolic flow indicates severe placental insufficiency."
+ },
+ {
+  "abbr": "CBD",
+  "full": "Common bile duct",
+  "definition": "The bile duct formed by union of the common hepatic duct and cystic duct, draining bile into the duodenum at the ampulla.",
+  "hindi": "सामान्य पित्त नली",
+  "organ": "Biliary system",
+  "significance": "Normal diameter commonly up to 6 mm in adults (slightly larger in the elderly and post-cholecystectomy); dilatation suggests distal obstruction."
+ },
+ {
+  "abbr": "CHD",
+  "full": "Common hepatic duct",
+  "definition": "The duct formed by union of the right and left hepatic ducts, joining the cystic duct to form the CBD. Note: CHD also means congenital heart disease.",
+  "hindi": "यकृत (लिवर) की मुख्य पित्त नली",
+  "organ": "Biliary system",
+  "significance": "Context decides meaning: in biliary reports CHD is the common hepatic duct; in obstetric or paediatric reports it means congenital heart disease."
+ },
+ {
+  "abbr": "IHBR",
+  "full": "Intrahepatic biliary radicles",
+  "definition": "The small bile ducts within the liver that drain bile towards the hepatic ducts.",
+  "hindi": "लिवर के अंदर की छोटी पित्त नलियाँ",
+  "organ": "Biliary system",
+  "significance": "Dilated IHBR (double-barrel or parallel channel sign) indicate biliary obstruction."
+ },
+ {
+  "abbr": "GB",
+  "full": "Gallbladder",
+  "definition": "A pear-shaped organ under the liver that stores and concentrates bile.",
+  "hindi": "पित्ताशय (पित्त की थैली)",
+  "organ": "Biliary system",
+  "significance": "Best scanned after 6–8 hours fasting; normal wall thickness is commonly up to 3 mm."
+ },
+ {
+  "abbr": "MPD",
+  "full": "Main pancreatic duct",
+  "definition": "The principal duct (duct of Wirsung) running through the pancreas and draining into the duodenum at the ampulla with the CBD.",
+  "hindi": "अग्न्याशय (pancreas) की मुख्य नली",
+  "organ": "Pancreas",
+  "significance": "Normal diameter commonly up to 3 mm; dilatation suggests chronic pancreatitis, IPMN or an obstructing tumour."
+ },
+ {
+  "abbr": "PV",
+  "full": "Portal vein",
+  "definition": "The vein formed by union of the splenic and superior mesenteric veins, carrying blood from the gut and spleen to the liver.",
+  "hindi": "पोर्टल शिरा – आँतों से लिवर तक रक्त ले जाने वाली नस",
+  "organ": "Liver",
+  "significance": "Normal diameter commonly up to 13 mm with hepatopetal flow; dilatation, slow or reversed flow suggest portal hypertension. (PV also means per vaginal.)"
+ },
+ {
+  "abbr": "HCC",
+  "full": "Hepatocellular carcinoma",
+  "definition": "The commonest primary malignant tumour of the liver, arising from hepatocytes, usually in cirrhosis or chronic hepatitis B.",
+  "hindi": "लिवर का प्राथमिक कैंसर",
+  "organ": "Liver",
+  "significance": "Six-monthly ultrasound (± AFP) surveillance is advised in cirrhosis to detect early, treatable HCC."
+ },
+ {
+  "abbr": "FNH",
+  "full": "Focal nodular hyperplasia",
+  "definition": "A benign liver lesion of hyperplastic hepatocytes arranged around a central stellate scar with a central feeding artery.",
+  "hindi": "लिवर की सौम्य (non-cancer) गाँठ",
+  "organ": "Liver",
+  "significance": "Has no malignant potential; spoke-wheel vascularity on Doppler or CEUS supports the diagnosis."
+ },
+ {
+  "abbr": "NAFLD / MASLD",
+  "full": "Non-alcoholic fatty liver disease / Metabolic dysfunction-associated steatotic liver disease",
+  "definition": "Hepatic steatosis associated with metabolic risk factors in the absence of significant alcohol intake; MASLD is the 2023 replacement term for NAFLD.",
+  "hindi": "मोटापे/मधुमेह से जुड़ा फैटी लिवर",
+  "organ": "Liver",
+  "significance": "Very common; may progress to steatohepatitis, fibrosis, cirrhosis and HCC, and marks cardiovascular risk."
+ },
+ {
+  "abbr": "TIPS",
+  "full": "Transjugular intrahepatic portosystemic shunt",
+  "definition": "A stent placed through the liver via the jugular vein connecting a hepatic vein to a portal vein branch to reduce portal pressure.",
+  "hindi": "लिवर के अंदर पोर्टल और हिपैटिक नस के बीच डाला गया स्टेंट",
+  "organ": "Liver",
+  "significance": "Doppler surveillance checks shunt patency; shunt velocities commonly quoted at about 90–190 cm/s."
+ },
+ {
+  "abbr": "SMA",
+  "full": "Superior mesenteric artery",
+  "definition": "The branch of the abdominal aorta supplying the midgut (small bowel to proximal two-thirds of transverse colon).",
+  "hindi": "आँतों को रक्त देने वाली ऊपरी मेसेंटेरिक धमनी",
+  "organ": "Vascular",
+  "significance": "Stenosis causes mesenteric ischaemia; SMA–SMV relationship is reversed in malrotation."
+ },
+ {
+  "abbr": "SMV",
+  "full": "Superior mesenteric vein",
+  "definition": "The vein draining the midgut, lying to the right of the SMA and joining the splenic vein to form the portal vein.",
+  "hindi": "आँतों से रक्त लाने वाली ऊपरी मेसेंटेरिक नस",
+  "organ": "Vascular",
+  "significance": "An SMV lying left of or anterior to the SMA suggests malrotation; the whirlpool sign indicates midgut volvulus."
+ },
+ {
+  "abbr": "IVC",
+  "full": "Inferior vena cava",
+  "definition": "The large vein carrying blood from the lower body to the right atrium.",
+  "hindi": "नीचे के शरीर से हृदय तक रक्त ले जाने वाली बड़ी नस",
+  "organ": "Vascular",
+  "significance": "Diameter and respiratory variation estimate right atrial pressure; may contain thrombus or tumour (e.g. from RCC)."
+ },
+ {
+  "abbr": "IVC-CI",
+  "full": "Inferior vena cava collapsibility index",
+  "definition": "(Maximum − minimum IVC diameter) / maximum diameter during spontaneous breathing, expressed as a percentage.",
+  "hindi": "साँस के साथ IVC के सिकुड़ने का प्रतिशत",
+  "organ": "Chest / POCUS",
+  "significance": "A small IVC (commonly under 2.1 cm) collapsing over 50% suggests low right atrial pressure; interpret cautiously in ventilated patients."
+ },
+ {
+  "abbr": "CCA",
+  "full": "Common carotid artery",
+  "definition": "The main artery of the neck that divides into the internal and external carotid arteries at about the level of C4.",
+  "hindi": "गर्दन की सामान्य कैरोटिड धमनी",
+  "organ": "Vascular",
+  "significance": "Used for CIMT measurement and as reference velocity for the ICA/CCA ratio in stenosis grading."
+ },
+ {
+  "abbr": "ICA",
+  "full": "Internal carotid artery",
+  "definition": "The branch of the CCA supplying the brain and eye, with a low-resistance Doppler waveform and no neck branches.",
+  "hindi": "मस्तिष्क को रक्त देने वाली आंतरिक कैरोटिड धमनी",
+  "organ": "Vascular",
+  "significance": "Stenosis of the proximal ICA is a major cause of stroke; Doppler grades stenosis by SRU criteria."
+ },
+ {
+  "abbr": "ECA",
+  "full": "External carotid artery",
+  "definition": "The branch of the CCA supplying the face and scalp, with a high-resistance waveform and branches in the neck.",
+  "hindi": "चेहरे और खोपड़ी को रक्त देने वाली बाहरी कैरोटिड धमनी",
+  "organ": "Vascular",
+  "significance": "Identified by its neck branches and temporal tap; must not be confused with the ICA."
+ },
+ {
+  "abbr": "CFV",
+  "full": "Common femoral vein",
+  "definition": "The main deep vein of the groin, continuing from the femoral vein and becoming the external iliac vein above the inguinal ligament.",
+  "hindi": "जाँघ के ऊपरी भाग (groin) की मुख्य गहरी नस",
+  "organ": "Vascular",
+  "significance": "A key compression point in DVT scanning; loss of respiratory phasicity suggests proximal (iliac) obstruction."
+ },
+ {
+  "abbr": "GSV",
+  "full": "Great saphenous vein",
+  "definition": "The longest superficial vein of the lower limb, running along the medial leg and thigh to join the CFV at the saphenofemoral junction.",
+  "hindi": "पैर की अंदरूनी तरफ़ की लंबी सतही नस",
+  "organ": "Vascular",
+  "significance": "Reflux in the GSV is the commonest cause of varicose veins; also used as a bypass conduit."
+ },
+ {
+  "abbr": "SSV",
+  "full": "Small saphenous vein",
+  "definition": "The superficial vein of the posterior calf, usually draining into the popliteal vein at the saphenopopliteal junction.",
+  "hindi": "पिंडली के पीछे की छोटी सतही नस",
+  "organ": "Vascular",
+  "significance": "Reflux in the SSV causes posterior calf varicosities; junction anatomy is variable."
+ },
+ {
+  "abbr": "SFJ",
+  "full": "Saphenofemoral junction",
+  "definition": "The junction of the great saphenous vein with the common femoral vein in the groin.",
+  "hindi": "GSV और CFV के मिलने का स्थान",
+  "organ": "Vascular",
+  "significance": "Reflux here (commonly over 0.5 s) is a key target for varicose vein treatment; thrombus near it risks DVT extension."
+ },
+ {
+  "abbr": "DVT",
+  "full": "Deep vein thrombosis",
+  "definition": "Formation of thrombus within the deep veins, most commonly of the lower limb.",
+  "hindi": "गहरी नस में खून का थक्का",
+  "organ": "Vascular",
+  "significance": "Risk of pulmonary embolism; non-compressibility of the vein on ultrasound is the main diagnostic sign."
+ },
+ {
+  "abbr": "AAA",
+  "full": "Abdominal aortic aneurysm",
+  "definition": "Dilatation of the abdominal aorta to 3 cm or more in diameter, usually infrarenal.",
+  "hindi": "पेट की महाधमनी (aorta) का फूल जाना",
+  "organ": "Vascular",
+  "significance": "Rupture risk rises with size; elective repair is usually considered at 5.5 cm in men."
+ },
+ {
+  "abbr": "ABI",
+  "full": "Ankle-brachial index",
+  "definition": "The ratio of ankle systolic blood pressure to brachial systolic pressure, measured with a hand-held Doppler.",
+  "hindi": "टखने और बाँह के रक्तचाप का अनुपात",
+  "organ": "Vascular",
+  "significance": "Normal about 1.0–1.4; below 0.9 indicates PAD, and above 1.4 suggests incompressible calcified arteries."
+ },
+ {
+  "abbr": "AVF",
+  "full": "Arteriovenous fistula",
+  "definition": "An abnormal or surgically created connection between an artery and a vein; in dialysis, created for vascular access.",
+  "hindi": "धमनी और नस के बीच बना सीधा जोड़",
+  "organ": "Vascular",
+  "significance": "Dialysis fistulae are assessed for maturity, stenosis and thrombosis; acquired AVF may follow trauma or biopsy."
+ },
+ {
+  "abbr": "PAD",
+  "full": "Peripheral arterial disease",
+  "definition": "Atherosclerotic narrowing or occlusion of arteries supplying the limbs, mostly the legs.",
+  "hindi": "हाथ-पैर की धमनियों का सिकुड़ना/बंद होना",
+  "organ": "Vascular",
+  "significance": "Causes claudication and limb ischaemia; a PSV ratio of 2 or more across a lesion suggests ≥50% stenosis."
+ },
+ {
+  "abbr": "CVI",
+  "full": "Chronic venous insufficiency",
+  "definition": "Long-term venous hypertension in the legs due to valvular reflux and/or venous obstruction.",
+  "hindi": "पैरों की नसों के वाल्व खराब होने से लंबे समय की सूजन/रोग",
+  "organ": "Vascular",
+  "significance": "Causes oedema, pigmentation and venous ulcers; duplex maps reflux to guide treatment."
+ },
+ {
+  "abbr": "RAS",
+  "full": "Renal artery stenosis",
+  "definition": "Narrowing of the renal artery, usually atherosclerotic or due to fibromuscular dysplasia.",
+  "hindi": "गुर्दे की धमनी का सिकुड़ना",
+  "organ": "Vascular",
+  "significance": "A correctable cause of hypertension; renal artery PSV over about 180–200 cm/s and RAR over 3.5 suggest significant stenosis."
+ },
+ {
+  "abbr": "CIMT",
+  "full": "Carotid intima-media thickness",
+  "definition": "The thickness of the intima and media layers of the carotid wall, measured on B-mode, usually at the far wall of the distal CCA.",
+  "hindi": "कैरोटिड धमनी की दीवार की भीतरी परतों की मोटाई",
+  "organ": "Vascular",
+  "significance": "Increased CIMT (commonly above about 0.9 mm or above the 75th centile for age) indicates higher cardiovascular risk."
+ },
+ {
+  "abbr": "KUB",
+  "full": "Kidneys, ureters and bladder",
+  "definition": "The urinary tract examination covering both kidneys, ureters and urinary bladder (used for ultrasound, X-ray and CT protocols).",
+  "hindi": "गुर्दे, मूत्रवाहिनी और मूत्राशय की जाँच",
+  "organ": "Kidney & urinary tract",
+  "significance": "A standard request for urinary symptoms and stones; NCCT KUB is the most sensitive test for urinary calculi."
+ },
+ {
+  "abbr": "PCS",
+  "full": "Pelvicalyceal system",
+  "definition": "The collecting system of the kidney comprising the calyces and renal pelvis.",
+  "hindi": "गुर्दे की मूत्र-संग्रह प्रणाली (कैलिक्स और पेल्विस)",
+  "organ": "Kidney & urinary tract",
+  "significance": "Dilatation of the PCS (hydronephrosis) suggests obstruction or reflux."
+ },
+ {
+  "abbr": "CMD",
+  "full": "Corticomedullary differentiation",
+  "definition": "The normal sonographic distinction between the more echogenic renal cortex and the relatively hypoechoic medullary pyramids.",
+  "hindi": "गुर्दे के बाहरी (cortex) और भीतरी (medulla) भाग में अंतर",
+  "organ": "Kidney & urinary tract",
+  "significance": "Loss of CMD suggests chronic or diffuse renal parenchymal disease."
+ },
+ {
+  "abbr": "PUJ",
+  "full": "Pelviureteric junction",
+  "definition": "The junction between the renal pelvis and the ureter (also called ureteropelvic junction, UPJ).",
+  "hindi": "गुर्दे की पेल्विस और मूत्रवाहिनी का जोड़",
+  "organ": "Kidney & urinary tract",
+  "significance": "PUJ obstruction is the commonest cause of congenital hydronephrosis; also a common site of stone impaction."
+ },
+ {
+  "abbr": "VUJ",
+  "full": "Vesicoureteric junction",
+  "definition": "The junction where the ureter enters the urinary bladder (also called ureterovesical junction, UVJ).",
+  "hindi": "मूत्रवाहिनी और मूत्राशय का जोड़",
+  "organ": "Kidney & urinary tract",
+  "significance": "The narrowest point of the ureter and commonest site for ureteric stones to lodge."
+ },
+ {
+  "abbr": "VUR",
+  "full": "Vesicoureteric reflux",
+  "definition": "Retrograde flow of urine from the bladder into the ureter and kidney, graded I–V.",
+  "hindi": "मूत्र का मूत्राशय से गुर्दे की ओर उल्टा बहना",
+  "organ": "Kidney & urinary tract",
+  "significance": "Predisposes to pyelonephritis and renal scarring in children; MCU is the reference test, as ultrasound may be normal."
+ },
+ {
+  "abbr": "UTD",
+  "full": "Urinary tract dilation",
+  "definition": "A standardised 2014 consensus classification of antenatal (A1, A2–3) and postnatal (P1–P3) urinary tract dilatation.",
+  "hindi": "मूत्र मार्ग का फैलाव – मानक वर्गीकरण",
+  "organ": "Kidney & urinary tract",
+  "significance": "Replaces vague terms like pyelectasis and guides postnatal follow-up; fetal APRPD of 4 mm or more before 28 weeks is abnormal."
+ },
+ {
+  "abbr": "PVR",
+  "full": "Post-void residual (urine)",
+  "definition": "The volume of urine left in the bladder immediately after voiding.",
+  "hindi": "पेशाब करने के बाद मूत्राशय में बचा मूत्र",
+  "organ": "Kidney & urinary tract",
+  "significance": "A raised PVR (commonly over 50–100 mL in adults) indicates incomplete emptying from outlet obstruction or detrusor failure."
+ },
+ {
+  "abbr": "ADPKD",
+  "full": "Autosomal dominant polycystic kidney disease",
+  "definition": "An inherited disorder causing multiple progressively enlarging cysts in both kidneys, often with liver cysts.",
+  "hindi": "वंशानुगत रोग जिसमें दोनों गुर्दों में अनेक सिस्ट बनते हैं",
+  "organ": "Kidney & urinary tract",
+  "significance": "A common genetic cause of renal failure; associated with hypertension and intracranial berry aneurysms."
+ },
+ {
+  "abbr": "ARPKD",
+  "full": "Autosomal recessive polycystic kidney disease",
+  "definition": "An inherited disorder of collecting-duct dilatation causing large echogenic kidneys in fetuses and infants, with congenital hepatic fibrosis.",
+  "hindi": "बच्चों में गुर्दे के बड़े और चमकीले होने वाला वंशानुगत रोग",
+  "organ": "Kidney & urinary tract",
+  "significance": "Severe forms cause oligohydramnios and pulmonary hypoplasia; recurrence risk 25%."
+ },
+ {
+  "abbr": "RCC",
+  "full": "Renal cell carcinoma",
+  "definition": "The commonest malignant tumour of the adult kidney, arising from renal tubular epithelium.",
+  "hindi": "गुर्दे का कैंसर",
+  "organ": "Kidney & urinary tract",
+  "significance": "Often found incidentally; may extend into the renal vein and IVC, so Doppler of these veins is part of the scan."
+ },
+ {
+  "abbr": "AML",
+  "full": "Angiomyolipoma",
+  "definition": "A benign renal tumour composed of blood vessels, smooth muscle and fat. Note: AML also means acute myeloid leukaemia.",
+  "hindi": "गुर्दे की सौम्य (non-cancer) चर्बीयुक्त गाँठ",
+  "organ": "Kidney & urinary tract",
+  "significance": "Typically markedly echogenic; large AMLs (commonly over 4 cm) may bleed, and CT confirms fat."
+ },
+ {
+  "abbr": "TCC / UC",
+  "full": "Transitional cell carcinoma / Urothelial carcinoma",
+  "definition": "Malignant tumour of the urothelium lining the renal pelvis, ureters and bladder; urothelial carcinoma is the current term.",
+  "hindi": "मूत्र मार्ग की भीतरी परत का कैंसर",
+  "organ": "Kidney & urinary tract",
+  "significance": "Presents with painless haematuria; often multifocal, so the whole urinary tract must be evaluated."
+ },
+ {
+  "abbr": "MCDK",
+  "full": "Multicystic dysplastic kidney",
+  "definition": "A non-functioning dysplastic kidney replaced by multiple non-communicating cysts of varying size.",
+  "hindi": "सिस्टों से भरा, काम न करने वाला जन्मजात गुर्दा",
+  "organ": "Kidney & urinary tract",
+  "significance": "Usually involutes; the opposite kidney must be checked as it often has PUJ obstruction or reflux."
+ },
+ {
+  "abbr": "PUV",
+  "full": "Posterior urethral valves",
+  "definition": "Congenital obstructing membranes in the posterior urethra of boys.",
+  "hindi": "लड़कों में मूत्रनली के पिछले भाग में जन्मजात रुकावट",
+  "organ": "Kidney & urinary tract",
+  "significance": "Causes thick-walled bladder, bilateral hydroureteronephrosis and keyhole sign; may lead to renal failure."
+ },
+ {
+  "abbr": "BPH",
+  "full": "Benign prostatic hyperplasia",
+  "definition": "Non-malignant enlargement of the prostate due to stromal and glandular hyperplasia of the transition zone in ageing men.",
+  "hindi": "बढ़ती उम्र में प्रोस्टेट ग्रंथि का सौम्य बढ़ना",
+  "organ": "Male reproductive",
+  "significance": "Causes lower urinary tract symptoms and retention; ultrasound measures volume, IPP and post-void residual."
+ },
+ {
+  "abbr": "IPP",
+  "full": "Intravesical prostatic protrusion",
+  "definition": "The distance the prostate projects into the bladder base, measured on a midline sagittal transabdominal image.",
+  "hindi": "प्रोस्टेट का मूत्राशय के अंदर उभार",
+  "organ": "Male reproductive",
+  "significance": "IPP over 10 mm is commonly associated with significant bladder outlet obstruction."
+ },
+ {
+  "abbr": "PSA",
+  "full": "Prostate-specific antigen",
+  "definition": "A serine protease secreted by prostatic epithelium and measured in serum. Note: PSA also abbreviates pseudoaneurysm in vascular reports.",
+  "hindi": "प्रोस्टेट से बनने वाला रक्त-जाँच मार्कर",
+  "organ": "Laboratory",
+  "significance": "Raised in prostate cancer, BPH and prostatitis (commonly quoted upper limit 4 ng/mL); PSA density uses ultrasound volume."
+ },
+ {
+  "abbr": "GS",
+  "full": "Gestational sac",
+  "definition": "The first sonographic sign of an intrauterine pregnancy: a fluid-filled sac within the decidua, visible on TVS from about 4.5–5 weeks.",
+  "hindi": "गर्भ-थैली",
+  "organ": "Obstetrics",
+  "significance": "An intradecidual sac with a yolk sac confirms an IUP; a large empty sac suggests failed pregnancy."
+ },
+ {
+  "abbr": "MSD",
+  "full": "Mean sac diameter",
+  "definition": "The average of three orthogonal internal diameters of the gestational sac, used for early dating.",
+  "hindi": "गर्भ-थैली का औसत व्यास",
+  "organ": "Obstetrics",
+  "significance": "An MSD of 25 mm or more without an embryo is diagnostic of failed (anembryonic) pregnancy."
+ },
+ {
+  "abbr": "YS",
+  "full": "Yolk sac",
+  "definition": "The first structure seen within the gestational sac, providing early nutrition to the embryo.",
+  "hindi": "योक सैक – गर्भ की शुरुआती पोषण थैली",
+  "organ": "Obstetrics",
+  "significance": "Confirms an intrauterine pregnancy; an abnormally large (commonly over 6 mm), irregular or calcified yolk sac suggests poor outcome."
+ },
+ {
+  "abbr": "CRL",
+  "full": "Crown–rump length",
+  "definition": "The longest straight length of the embryo or fetus from head to rump, measured in a midsagittal view.",
+  "hindi": "भ्रूण की सिर से नितम्ब तक की लंबाई",
+  "organ": "Obstetrics",
+  "significance": "The most accurate method of dating pregnancy in the first trimester; CRL 7 mm or more without heartbeat indicates failed pregnancy."
+ },
+ {
+  "abbr": "BPD",
+  "full": "Biparietal diameter",
+  "definition": "Fetal head measurement from the outer edge of the near parietal bone to the inner edge of the far parietal bone at the thalamic level.",
+  "hindi": "भ्रूण के सिर की एक ओर से दूसरी ओर की चौड़ाई",
+  "organ": "Obstetrics",
+  "significance": "Used for dating and weight estimation; affected by head shape (dolichocephaly, brachycephaly)."
+ },
+ {
+  "abbr": "HC",
+  "full": "Head circumference",
+  "definition": "Circumference of the fetal head measured on the same axial plane as BPD.",
+  "hindi": "भ्रूण के सिर की परिधि",
+  "organ": "Obstetrics",
+  "significance": "Less affected by head shape than BPD; detects microcephaly and macrocephaly."
+ },
+ {
+  "abbr": "AC",
+  "full": "Abdominal circumference",
+  "definition": "Circumference of the fetal abdomen measured at the level of the stomach and umbilical vein (portal sinus).",
+  "hindi": "भ्रूण के पेट की परिधि",
+  "organ": "Obstetrics",
+  "significance": "The most sensitive single measurement for fetal growth restriction and macrosomia."
+ },
+ {
+  "abbr": "FL",
+  "full": "Femur length",
+  "definition": "Length of the ossified fetal femoral diaphysis, measured with the bone horizontal to the beam.",
+  "hindi": "भ्रूण की जाँघ की हड्डी की लंबाई",
+  "organ": "Obstetrics",
+  "significance": "Used in dating and EFW; a short femur may suggest skeletal dysplasia, FGR or aneuploidy."
+ },
+ {
+  "abbr": "EFW",
+  "full": "Estimated fetal weight",
+  "definition": "Fetal weight calculated from biometric measurements (BPD, HC, AC, FL) using formulae such as Hadlock.",
+  "hindi": "अनुमानित भ्रूण वज़न",
+  "organ": "Obstetrics",
+  "significance": "Used to diagnose FGR and macrosomia; error is commonly about 10–15%."
+ },
+ {
+  "abbr": "AFI",
+  "full": "Amniotic fluid index",
+  "definition": "The sum of the deepest vertical pockets of amniotic fluid in the four uterine quadrants, measured in cm.",
+  "hindi": "गर्भजल (liquor) की मात्रा का सूचकांक",
+  "organ": "Obstetrics",
+  "significance": "Commonly normal about 5–24 cm; 5 cm or less is oligohydramnios, 24–25 cm or more is polyhydramnios."
+ },
+ {
+  "abbr": "SDP / DVP",
+  "full": "Single deepest pocket / Deepest vertical pocket",
+  "definition": "The vertical depth of the largest pocket of amniotic fluid free of cord and fetal parts.",
+  "hindi": "गर्भजल की सबसे गहरी जेब की ऊँचाई",
+  "organ": "Obstetrics",
+  "significance": "Commonly normal 2–8 cm; below 2 cm is oligohydramnios and 8 cm or more polyhydramnios; preferred in twins."
+ },
+ {
+  "abbr": "NT",
+  "full": "Nuchal translucency",
+  "definition": "The fluid-filled space at the back of the fetal neck measured at 11–14 weeks (CRL about 45–84 mm).",
+  "hindi": "गर्दन के पीछे तरल की परत (11–14 सप्ताह की जाँच)",
+  "organ": "Obstetrics",
+  "significance": "Increased NT (commonly 3.5 mm or more) raises the risk of aneuploidy and cardiac defects."
+ },
+ {
+  "abbr": "FHR",
+  "full": "Fetal heart rate",
+  "definition": "The number of fetal heart beats per minute, measured with M-mode rather than spectral Doppler in early pregnancy.",
+  "hindi": "भ्रूण की हृदय-गति",
+  "organ": "Obstetrics",
+  "significance": "Normal is commonly 110–160 bpm in the second and third trimesters; persistent bradycardia suggests fetal compromise."
+ },
+ {
+  "abbr": "BPP",
+  "full": "Biophysical profile",
+  "definition": "A fetal well-being test scoring fetal breathing, movement, tone, amniotic fluid volume and NST, each 0 or 2 (Manning score).",
+  "hindi": "भ्रूण की सेहत जाँचने का स्कोर",
+  "organ": "Obstetrics",
+  "significance": "A score of 8–10/10 is reassuring; 4/10 or less suggests fetal hypoxia."
+ },
+ {
+  "abbr": "IUGR / FGR",
+  "full": "Intrauterine growth restriction / Fetal growth restriction",
+  "definition": "Failure of the fetus to reach its genetic growth potential, usually due to placental insufficiency; FGR is the preferred term.",
+  "hindi": "गर्भ में शिशु का पूरा विकास न होना",
+  "organ": "Obstetrics",
+  "significance": "Associated with stillbirth and neonatal morbidity; Doppler surveillance guides delivery timing."
+ },
+ {
+  "abbr": "SGA",
+  "full": "Small for gestational age",
+  "definition": "A fetus or newborn with estimated or actual weight below the 10th centile for gestational age.",
+  "hindi": "गर्भकाल के अनुसार कम वज़न वाला शिशु",
+  "organ": "Obstetrics",
+  "significance": "Not all SGA fetuses are growth restricted; Doppler and growth velocity help identify true FGR."
+ },
+ {
+  "abbr": "LGA",
+  "full": "Large for gestational age",
+  "definition": "A fetus or newborn with estimated or actual weight above the 90th centile for gestational age.",
+  "hindi": "गर्भकाल के अनुसार अधिक वज़न वाला शिशु",
+  "organ": "Obstetrics",
+  "significance": "Associated with maternal diabetes and obesity; risk of shoulder dystocia and caesarean delivery."
+ },
+ {
+  "abbr": "IUFD",
+  "full": "Intrauterine fetal death",
+  "definition": "Death of the fetus in the uterus, usually after 20 weeks (stillbirth after 28 weeks by WHO definition).",
+  "hindi": "गर्भ में शिशु की मृत्यु",
+  "organ": "Obstetrics",
+  "significance": "Confirmed by absent cardiac activity on real-time ultrasound; the cause should be investigated."
+ },
+ {
+  "abbr": "IUP",
+  "full": "Intrauterine pregnancy",
+  "definition": "A pregnancy implanted normally within the uterine cavity.",
+  "hindi": "गर्भाशय के अंदर ठहरा गर्भ",
+  "organ": "Obstetrics",
+  "significance": "Seeing an IUP effectively excludes ectopic pregnancy, except rare heterotopic pregnancy (more common after IVF)."
+ },
+ {
+  "abbr": "PUL",
+  "full": "Pregnancy of unknown location",
+  "definition": "A positive pregnancy test with no intrauterine or extrauterine pregnancy seen on TVS.",
+  "hindi": "गर्भ जाँच पॉज़िटिव पर गर्भ का स्थान न दिखना",
+  "organ": "Obstetrics",
+  "significance": "Requires serial β-hCG and repeat TVS as some prove to be ectopic pregnancies."
+ },
+ {
+  "abbr": "POC / RPOC",
+  "full": "Products of conception / Retained products of conception",
+  "definition": "Placental and fetal tissue of a pregnancy; RPOC refers to such tissue remaining in the uterus after miscarriage or delivery.",
+  "hindi": "गर्भपात/प्रसव के बाद गर्भाशय में बचा गर्भ ऊतक",
+  "organ": "Obstetrics",
+  "significance": "RPOC causes bleeding and infection; a vascular endometrial mass on Doppler is the most useful sign."
+ },
+ {
+  "abbr": "GTD",
+  "full": "Gestational trophoblastic disease",
+  "definition": "A spectrum of placental trophoblast proliferative disorders including hydatidiform mole, invasive mole and choriocarcinoma.",
+  "hindi": "गर्भ-नाल के ऊतक की असामान्य वृद्धि (मोलर गर्भ आदि)",
+  "organ": "Obstetrics",
+  "significance": "Followed with serial β-hCG after evacuation to detect persistent or malignant disease."
+ },
+ {
+  "abbr": "TTTS",
+  "full": "Twin–twin transfusion syndrome",
+  "definition": "A complication of monochorionic twins where unbalanced placental vascular connections transfuse blood from donor to recipient twin.",
+  "hindi": "एक जुड़वाँ से दूसरे जुड़वाँ में असंतुलित रक्त-प्रवाह",
+  "organ": "Obstetrics",
+  "significance": "Serious risk of fetal death; diagnosed by oligo–polyhydramnios sequence and treated by fetoscopic laser."
+ },
+ {
+  "abbr": "DCDA",
+  "full": "Dichorionic diamniotic",
+  "definition": "Twins with two separate placentas (chorions) and two amniotic sacs; shows the lambda (twin-peak) sign.",
+  "hindi": "दो अलग नाल और दो अलग थैली वाले जुड़वाँ",
+  "organ": "Obstetrics",
+  "significance": "The lowest-risk twin type; all dizygotic and about one-third of monozygotic twins are DCDA."
+ },
+ {
+  "abbr": "MCDA",
+  "full": "Monochorionic diamniotic",
+  "definition": "Twins sharing one placenta but with two amniotic sacs separated by a thin membrane (T sign).",
+  "hindi": "एक नाल पर दो अलग थैली वाले जुड़वाँ",
+  "organ": "Obstetrics",
+  "significance": "Risk of TTTS and other complications; requires fortnightly scans from 16 weeks."
+ },
+ {
+  "abbr": "MCMA",
+  "full": "Monochorionic monoamniotic",
+  "definition": "Twins sharing a single placenta and a single amniotic sac with no dividing membrane.",
+  "hindi": "एक नाल और एक ही थैली वाले जुड़वाँ",
+  "organ": "Obstetrics",
+  "significance": "Highest-risk twin type with cord entanglement and conjoined twinning; needs intensive surveillance."
+ },
+ {
+  "abbr": "CDH",
+  "full": "Congenital diaphragmatic hernia",
+  "definition": "A congenital defect of the diaphragm through which abdominal organs herniate into the chest, usually left-sided.",
+  "hindi": "डायाफ्राम में जन्मजात छेद जिससे पेट के अंग छाती में चले जाते हैं",
+  "organ": "Obstetrics",
+  "significance": "Prognosis depends on lung hypoplasia (lung-to-head ratio) and liver herniation."
+ },
+ {
+  "abbr": "NTD",
+  "full": "Neural tube defect",
+  "definition": "Congenital malformations from failure of neural tube closure, e.g. anencephaly, encephalocele and spina bifida.",
+  "hindi": "मस्तिष्क/रीढ़ की नली के न बंद होने से होने वाली जन्मजात विकृति",
+  "organ": "Obstetrics",
+  "significance": "Detected on anomaly scan (lemon and banana signs); periconceptional folic acid reduces risk."
+ },
+ {
+  "abbr": "CHD",
+  "full": "Congenital heart disease",
+  "definition": "Structural abnormalities of the heart or great vessels present at birth. Note: CHD also means common hepatic duct in biliary reports.",
+  "hindi": "जन्मजात हृदय रोग",
+  "organ": "Obstetrics",
+  "significance": "The commonest major congenital anomaly; four-chamber, outflow and three-vessel views are used for prenatal screening."
+ },
+ {
+  "abbr": "EIF",
+  "full": "Echogenic intracardiac focus",
+  "definition": "A small bright focus within the fetal heart, usually the left ventricle, representing papillary muscle calcification.",
+  "hindi": "भ्रूण के हृदय में छोटा चमकीला बिंदु",
+  "organ": "Obstetrics",
+  "significance": "A soft marker for trisomy 21; usually a normal variant when isolated in low-risk women."
+ },
+ {
+  "abbr": "SUA",
+  "full": "Single umbilical artery",
+  "definition": "An umbilical cord with only one artery and one vein (two-vessel cord).",
+  "hindi": "नाभि-नाल में केवल एक धमनी",
+  "organ": "Obstetrics",
+  "significance": "Associated with renal and cardiac anomalies and FGR; prompts a detailed anomaly scan."
+ },
+ {
+  "abbr": "LMP",
+  "full": "Last menstrual period",
+  "definition": "The first day of the woman's last normal menstrual period, used for clinical dating of pregnancy.",
+  "hindi": "अंतिम मासिक धर्म की तारीख",
+  "organ": "Obstetrics",
+  "significance": "Dating by LMP is replaced by ultrasound dating when the discrepancy exceeds accepted limits."
+ },
+ {
+  "abbr": "EDD",
+  "full": "Expected date of delivery",
+  "definition": "The estimated date of birth, calculated as LMP plus 280 days (Naegele rule) or from early ultrasound dating.",
+  "hindi": "प्रसव की अनुमानित तारीख",
+  "organ": "Obstetrics",
+  "significance": "Accurate EDD is essential for timing of tests and delivery and for diagnosing preterm and post-term pregnancy."
+ },
+ {
+  "abbr": "GA",
+  "full": "Gestational age",
+  "definition": "The age of the pregnancy counted in weeks and days from the first day of the LMP (or equivalent ultrasound dating).",
+  "hindi": "गर्भ की आयु (सप्ताह और दिन में)",
+  "organ": "Obstetrics",
+  "significance": "All fetal biometry and screening tests are interpreted against GA; first-trimester CRL gives the most accurate GA."
+ },
+ {
+  "abbr": "β-hCG",
+  "full": "Beta human chorionic gonadotropin",
+  "definition": "A hormone produced by trophoblast, measured in serum or urine to diagnose and monitor pregnancy and trophoblastic disease.",
+  "hindi": "गर्भावस्था हार्मोन (प्रेग्नेंसी टेस्ट में मापा जाता है)",
+  "organ": "Laboratory",
+  "significance": "An IUP should usually be seen on TVS above the discriminatory level (commonly 1,500–3,500 IU/L); serial values help assess PUL."
+ },
+ {
+  "abbr": "AFP",
+  "full": "Alpha-fetoprotein",
+  "definition": "A glycoprotein produced by the fetal yolk sac and liver, and by some tumours.",
+  "hindi": "अल्फ़ा-फ़ीटोप्रोटीन – रक्त-जाँच मार्कर",
+  "organ": "Laboratory",
+  "significance": "Raised maternal AFP suggests open NTD or abdominal wall defect; in adults it is a marker for HCC, hepatoblastoma and germ cell tumours."
+ },
+ {
+  "abbr": "ET",
+  "full": "Endometrial thickness",
+  "definition": "The double-layer thickness of the endometrium measured in the midsagittal plane of the uterus. (ET also means embryo transfer.)",
+  "hindi": "गर्भाशय की भीतरी परत (एंडोमेट्रियम) की मोटाई",
+  "organ": "Gynaecology",
+  "significance": "In postmenopausal bleeding, ET of 4 mm or less makes endometrial cancer unlikely."
+ },
+ {
+  "abbr": "IUCD / IUD",
+  "full": "Intrauterine contraceptive device",
+  "definition": "A contraceptive device placed within the uterine cavity, such as Copper-T or levonorgestrel-releasing system.",
+  "hindi": "गर्भनिरोधक के लिए गर्भाशय में डाला गया उपकरण (कॉपर-टी)",
+  "organ": "Gynaecology",
+  "significance": "Ultrasound confirms correct fundal position and detects malposition, embedment, perforation or expulsion."
+ },
+ {
+  "abbr": "PCOS",
+  "full": "Polycystic ovary syndrome",
+  "definition": "An endocrine disorder diagnosed (Rotterdam) by two of three: oligo/anovulation, hyperandrogenism and polycystic ovarian morphology.",
+  "hindi": "हार्मोन असंतुलन से अनियमित माहवारी व अंडाशय में अनेक फॉलिकल वाली स्थिति",
+  "organ": "Gynaecology",
+  "significance": "Causes infertility, hirsutism and metabolic risk; ultrasound is not required if the other two criteria are present."
+ },
+ {
+  "abbr": "PCOM",
+  "full": "Polycystic ovarian morphology",
+  "definition": "Ultrasound appearance of 20 or more follicles per ovary and/or ovarian volume of 10 mL or more (2023 guideline, TVS with modern probes).",
+  "hindi": "अंडाशय में अनेक छोटे फॉलिकल दिखना",
+  "organ": "Gynaecology",
+  "significance": "PCOM alone is not PCOS and is common in normal young women; not used within 8 years of menarche."
+ },
+ {
+  "abbr": "AFC",
+  "full": "Antral follicle count",
+  "definition": "The total number of antral follicles (commonly 2–9 mm) in both ovaries counted on TVS in the early follicular phase.",
+  "hindi": "दोनों अंडाशयों में छोटे फॉलिकल की गिनती",
+  "organ": "Gynaecology",
+  "significance": "A marker of ovarian reserve used in infertility and IVF planning; low AFC suggests reduced reserve."
+ },
+ {
+  "abbr": "OHSS",
+  "full": "Ovarian hyperstimulation syndrome",
+  "definition": "An iatrogenic complication of ovarian stimulation with enlarged multicystic ovaries and fluid shift causing ascites.",
+  "hindi": "प्रजनन उपचार की दवाओं से अंडाशय का अत्यधिक बढ़ जाना",
+  "organ": "Gynaecology",
+  "significance": "Severe cases cause pleural effusion, thrombosis and renal failure; ultrasound monitors ovarian size and ascites."
+ },
+ {
+  "abbr": "PID",
+  "full": "Pelvic inflammatory disease",
+  "definition": "Infection of the upper female genital tract (uterus, tubes, ovaries, pelvic peritoneum).",
+  "hindi": "स्त्री जननांगों का ऊपरी संक्रमण",
+  "organ": "Gynaecology",
+  "significance": "Mainly a clinical diagnosis; ultrasound detects complications like pyosalpinx and tubo-ovarian abscess."
+ },
+ {
+  "abbr": "TOA",
+  "full": "Tubo-ovarian abscess",
+  "definition": "An inflammatory mass of the tube and ovary with pus formation, complicating PID.",
+  "hindi": "डिम्बवाहिनी नली और अंडाशय में मवाद की गाँठ",
+  "organ": "Gynaecology",
+  "significance": "Rupture can cause peritonitis; may need image-guided or surgical drainage."
+ },
+ {
+  "abbr": "POD",
+  "full": "Pouch of Douglas",
+  "definition": "The rectouterine pouch, the most dependent part of the female peritoneal cavity between the uterus and rectum.",
+  "hindi": "गर्भाशय और मलाशय के बीच की थैली (सबसे निचला स्थान)",
+  "organ": "Gynaecology",
+  "significance": "Small fluid is physiological; large or echogenic fluid suggests haemoperitoneum (e.g. ruptured ectopic)."
+ },
+ {
+  "abbr": "FIGO",
+  "full": "International Federation of Gynecology and Obstetrics",
+  "definition": "An international body whose systems include staging of gynaecological cancers and the PALM-COEIN fibroid classification (types 0–8).",
+  "hindi": "स्त्री-रोग और प्रसूति का अंतरराष्ट्रीय संघ (वर्गीकरण प्रणाली)",
+  "organ": "Gynaecology",
+  "significance": "FIGO fibroid type in the report guides hysteroscopic versus other treatment."
+ },
+ {
+  "abbr": "O-RADS",
+  "full": "Ovarian-Adnexal Reporting and Data System",
+  "definition": "An ACR risk stratification and management system for adnexal lesions on ultrasound and MRI, with US categories 0–5.",
+  "hindi": "अंडाशय/एडनेक्सा की गाँठ में कैंसर-जोखिम का वर्गीकरण",
+  "organ": "Gynaecology",
+  "significance": "Standardises reporting; O-RADS 4–5 lesions warrant gynaecological oncology involvement."
+ },
+ {
+  "abbr": "IOTA",
+  "full": "International Ovarian Tumor Analysis",
+  "definition": "An international group whose simple rules (B and M features) and ADNEX model classify adnexal masses as benign or malignant.",
+  "hindi": "अंडाशय की गाँठ के सौम्य या कैंसर होने का अनुमान लगाने के अंतरराष्ट्रीय नियम",
+  "organ": "Gynaecology",
+  "significance": "Validated tools that help non-experts triage adnexal masses with high accuracy."
+ },
+ {
+  "abbr": "TI-RADS",
+  "full": "Thyroid Imaging Reporting and Data System",
+  "definition": "A risk stratification system for thyroid nodules (ACR TI-RADS: TR1–TR5) based on composition, echogenicity, shape, margin and echogenic foci.",
+  "hindi": "थायरॉइड गाँठ में कैंसर-जोखिम का अंक-आधारित वर्गीकरण",
+  "organ": "Thyroid & neck",
+  "significance": "Combined with size, decides FNA or follow-up (e.g. TR5 FNA at 1 cm or more)."
+ },
+ {
+  "abbr": "BI-RADS",
+  "full": "Breast Imaging Reporting and Data System",
+  "definition": "An ACR lexicon and assessment system (categories 0–6) for mammography, ultrasound and MRI of the breast.",
+  "hindi": "स्तन जाँच के परिणाम का मानक वर्गीकरण (0 से 6)",
+  "organ": "Breast",
+  "significance": "Each category links to management: 3 short-term follow-up, 4–5 biopsy, 6 known cancer."
+ },
+ {
+  "abbr": "LI-RADS",
+  "full": "Liver Imaging Reporting and Data System",
+  "definition": "An ACR system for standardising liver imaging in patients at risk of HCC, including US surveillance and CT/MRI diagnostic categories (LR-1 to LR-5).",
+  "hindi": "लिवर कैंसर के जोखिम वाले मरीज़ों की जाँच का मानक वर्गीकरण",
+  "organ": "Liver",
+  "significance": "US LI-RADS categories (US-1 to US-3) guide whether further CT/MRI is needed."
+ },
+ {
+  "abbr": "PI-RADS",
+  "full": "Prostate Imaging Reporting and Data System",
+  "definition": "A scoring system (1–5) for multiparametric MRI of the prostate, estimating the likelihood of clinically significant cancer; it is an MRI, not ultrasound, system.",
+  "hindi": "प्रोस्टेट MRI में कैंसर-जोखिम का अंक (1–5)",
+  "organ": "Male reproductive",
+  "significance": "PI-RADS 4–5 lesions usually undergo targeted biopsy, often MRI–TRUS fusion."
+ },
+ {
+  "abbr": "FNA / FNAC",
+  "full": "Fine-needle aspiration / Fine-needle aspiration cytology",
+  "definition": "Sampling of cells from a lesion using a thin needle (commonly 22–25 G), usually under ultrasound guidance, for cytological examination.",
+  "hindi": "पतली सुई से कोशिकाएँ निकालकर जाँच",
+  "organ": "General / technique",
+  "significance": "Minimally invasive and widely used for thyroid nodules, lymph nodes and breast lesions; non-diagnostic samples may need core biopsy."
+ },
+ {
+  "abbr": "FAST",
+  "full": "Focused assessment with sonography in trauma",
+  "definition": "A rapid bedside ultrasound protocol in trauma to detect free fluid in the peritoneum (RUQ, LUQ, pelvis) and pericardium.",
+  "hindi": "चोट के मरीज़ में पेट और हृदय के आसपास खून देखने की त्वरित जाँच",
+  "organ": "Chest / POCUS",
+  "significance": "In unstable patients, a positive FAST supports urgent laparotomy; a negative FAST does not exclude injury."
+ },
+ {
+  "abbr": "eFAST",
+  "full": "Extended focused assessment with sonography in trauma",
+  "definition": "FAST extended to include both pleural spaces for haemothorax and pneumothorax.",
+  "hindi": "FAST जाँच के साथ छाती में हवा/खून की जाँच",
+  "organ": "Chest / POCUS",
+  "significance": "More sensitive than supine chest X-ray for pneumothorax; quick and repeatable."
+ },
+ {
+  "abbr": "BLUE",
+  "full": "Bedside lung ultrasound in emergency",
+  "definition": "A protocol (Lichtenstein 2008) using lung sliding, A-/B-line profiles, consolidation and venous analysis to diagnose causes of acute respiratory failure.",
+  "hindi": "आपात स्थिति में साँस फूलने का कारण जानने के लिए फेफड़ों की अल्ट्रासाउंड जाँच",
+  "organ": "Chest / POCUS",
+  "significance": "Rapidly distinguishes pulmonary oedema, pneumonia, pneumothorax, COPD/asthma and pulmonary embolism at the bedside."
+ },
+ {
+  "abbr": "LVEF",
+  "full": "Left ventricular ejection fraction",
+  "definition": "The percentage of left ventricular end-diastolic volume ejected with each systole.",
+  "hindi": "हर धड़कन में बाएँ निलय से निकलने वाले रक्त का प्रतिशत",
+  "organ": "Chest / POCUS",
+  "significance": "Normal commonly 50–55% or more; below about 40% indicates reduced systolic function (HFrEF)."
+ },
+ {
+  "abbr": "RV",
+  "full": "Right ventricle",
+  "definition": "The cardiac chamber that pumps deoxygenated blood into the pulmonary artery.",
+  "hindi": "हृदय का दायाँ निलय",
+  "organ": "Chest / POCUS",
+  "significance": "An RV larger than the LV (RV:LV ratio over 1) on POCUS suggests acute pressure overload such as massive pulmonary embolism."
+ },
+ {
+  "abbr": "TAPSE",
+  "full": "Tricuspid annular plane systolic excursion",
+  "definition": "M-mode measurement of the longitudinal systolic movement of the lateral tricuspid annulus towards the apex.",
+  "hindi": "दाएँ निलय की संकुचन क्षमता का माप",
+  "organ": "Chest / POCUS",
+  "significance": "Values below about 17 mm indicate RV systolic dysfunction."
+ },
+ {
+  "abbr": "ONSD",
+  "full": "Optic nerve sheath diameter",
+  "definition": "Diameter of the optic nerve sheath measured 3 mm behind the globe on ocular ultrasound.",
+  "hindi": "आँख के पीछे ऑप्टिक नस के आवरण का व्यास",
+  "organ": "Chest / POCUS",
+  "significance": "Above about 5–6 mm in adults suggests raised intracranial pressure; it is a screening tool only."
+ },
+ {
+  "abbr": "IVH",
+  "full": "Intraventricular haemorrhage",
+  "definition": "Bleeding into the cerebral ventricles, typically from the germinal matrix in preterm infants, graded I–IV.",
+  "hindi": "मस्तिष्क के निलयों (ventricles) में रक्तस्राव",
+  "organ": "Neonatal brain",
+  "significance": "Cranial ultrasound through the anterior fontanelle is the screening test; higher grades cause hydrocephalus and disability."
+ },
+ {
+  "abbr": "GMH",
+  "full": "Germinal matrix haemorrhage",
+  "definition": "Haemorrhage in the fragile germinal matrix at the caudothalamic groove in preterm infants (grade I IVH).",
+  "hindi": "समय से पहले जन्मे शिशु के मस्तिष्क की नाज़ुक परत में रक्तस्राव",
+  "organ": "Neonatal brain",
+  "significance": "Commonest in infants under 32 weeks, usually in the first 72 hours; routine cranial ultrasound screening is advised."
+ },
+ {
+  "abbr": "PVL",
+  "full": "Periventricular leukomalacia",
+  "definition": "Ischaemic necrosis of periventricular white matter in preterm infants, sometimes evolving into cysts.",
+  "hindi": "समय से पहले जन्मे शिशु के मस्तिष्क की सफ़ेद परत को नुकसान",
+  "organ": "Neonatal brain",
+  "significance": "A major cause of cerebral palsy; cystic change appears 2–4 weeks after injury, so follow-up scans are needed."
+ },
+ {
+  "abbr": "HPS",
+  "full": "Hypertrophic pyloric stenosis",
+  "definition": "Hypertrophy of the pyloric muscle causing gastric outlet obstruction in infants aged about 2–8 weeks.",
+  "hindi": "शिशुओं में आमाशय के निकास की मांसपेशी का मोटा होना",
+  "organ": "Paediatric GI",
+  "significance": "Commonly quoted criteria: muscle thickness 3 mm or more and channel length 15–17 mm or more."
+ },
+ {
+  "abbr": "NEC",
+  "full": "Necrotising enterocolitis",
+  "definition": "Inflammatory and ischaemic necrosis of the bowel wall, mainly in preterm neonates.",
+  "hindi": "समय से पहले जन्मे शिशुओं में आँतों का गलना",
+  "organ": "Paediatric GI",
+  "significance": "Ultrasound shows pneumatosis, portal venous gas, bowel wall perfusion and complex fluid, aiding surgical decisions."
+ },
+ {
+  "abbr": "DDH",
+  "full": "Developmental dysplasia of the hip",
+  "definition": "A spectrum of abnormal infant hip development from acetabular dysplasia to dislocation.",
+  "hindi": "शिशु के कूल्हे के जोड़ का असामान्य विकास",
+  "organ": "Musculoskeletal",
+  "significance": "Graf ultrasound (alpha angle 60° or more normal) is used under about 4–6 months; early treatment prevents disability."
+ },
+ {
+  "abbr": "RA",
+  "full": "Rheumatoid arthritis",
+  "definition": "A chronic autoimmune inflammatory polyarthritis affecting mainly small joints of the hands and feet. (RA also means right atrium in cardiac reports.)",
+  "hindi": "गठिया का एक प्रकार – ऑटोइम्यून जोड़ों की सूजन",
+  "organ": "Musculoskeletal",
+  "significance": "Ultrasound detects synovitis, power Doppler activity and erosions earlier than X-ray."
+ },
+ {
+  "abbr": "SAB",
+  "full": "Subacromial (subdeltoid) bursa",
+  "definition": "The synovial bursa lying between the rotator cuff and the acromion/deltoid (SASD bursa), normally under 2 mm thick.",
+  "hindi": "कंधे में रोटेटर कफ़ के ऊपर की तरल थैली",
+  "organ": "Musculoskeletal",
+  "significance": "Bursal thickening or fluid indicates bursitis or impingement; also an indirect sign of full-thickness cuff tear."
+ },
+ {
+  "abbr": "CTS",
+  "full": "Carpal tunnel syndrome",
+  "definition": "Compression neuropathy of the median nerve within the carpal tunnel at the wrist.",
+  "hindi": "कलाई में मीडियन नस के दबने से हाथ में झनझनाहट/सुन्नता",
+  "organ": "Musculoskeletal",
+  "significance": "Median nerve cross-sectional area commonly over 10–12 mm² at the tunnel inlet supports the diagnosis."
+ },
+ {
+  "abbr": "HU",
+  "full": "Hounsfield unit",
+  "definition": "The CT scale of radiodensity in which water is 0 and air −1000; it is a CT term and has no meaning in ultrasound.",
+  "hindi": "CT स्कैन में ऊतक घनत्व मापने की इकाई",
+  "organ": "Other imaging",
+  "significance": "Used on CT to characterise fat, fluid, blood and calcification; ultrasound uses echogenicity terms instead."
+ },
+ {
+  "abbr": "CT",
+  "full": "Computed tomography",
+  "definition": "Cross-sectional imaging using X-rays and computer reconstruction.",
+  "hindi": "एक्स-रे आधारित क्रॉस-सेक्शनल स्कैन",
+  "organ": "Other imaging",
+  "significance": "Used when ultrasound is limited (obesity, gas, bone) or for staging; involves ionising radiation."
+ },
+ {
+  "abbr": "CECT",
+  "full": "Contrast-enhanced computed tomography",
+  "definition": "CT performed after intravenous iodinated contrast injection to show vascularity and enhancement patterns.",
+  "hindi": "कंट्रास्ट इंजेक्शन देकर किया गया CT स्कैन",
+  "organ": "Other imaging",
+  "significance": "Standard for staging tumours and assessing abscesses and trauma; requires adequate renal function."
+ },
+ {
+  "abbr": "NCCT",
+  "full": "Non-contrast computed tomography",
+  "definition": "CT performed without intravenous contrast.",
+  "hindi": "बिना कंट्रास्ट इंजेक्शन का CT स्कैन",
+  "organ": "Other imaging",
+  "significance": "NCCT KUB is the most sensitive test for urinary stones; also used first for head trauma and stroke."
+ },
+ {
+  "abbr": "MRI",
+  "full": "Magnetic resonance imaging",
+  "definition": "Imaging using a strong magnetic field and radiofrequency pulses to produce detailed cross-sectional images without ionising radiation.",
+  "hindi": "चुंबकीय क्षेत्र से बनने वाला विस्तृत स्कैन (बिना विकिरण)",
+  "organ": "Other imaging",
+  "significance": "Excellent soft-tissue contrast; used for problem-solving after ultrasound, e.g. liver lesions, pelvis, prostate and fetal brain."
+ },
+ {
+  "abbr": "MRCP",
+  "full": "Magnetic resonance cholangiopancreatography",
+  "definition": "Heavily T2-weighted MRI that non-invasively shows the bile ducts and pancreatic duct.",
+  "hindi": "पित्त नली और पैंक्रियास नली की MRI जाँच",
+  "organ": "Other imaging",
+  "significance": "Non-invasive test of choice for suspected choledocholithiasis, strictures and choledochal cysts after ultrasound."
+ },
+ {
+  "abbr": "ERCP",
+  "full": "Endoscopic retrograde cholangiopancreatography",
+  "definition": "An endoscopic procedure in which contrast is injected into the bile and pancreatic ducts through the ampulla under fluoroscopy.",
+  "hindi": "एंडोस्कोप द्वारा पित्त नली में कंट्रास्ट डालकर जाँच व उपचार",
+  "organ": "Other imaging",
+  "significance": "Now mainly therapeutic (stone removal, stenting); carries a risk of post-ERCP pancreatitis."
+ },
+ {
+  "abbr": "EUS",
+  "full": "Endoscopic ultrasound",
+  "definition": "Ultrasound performed with a high-frequency transducer on an endoscope, imaging the GI wall and adjacent organs from within the lumen.",
+  "hindi": "एंडोस्कोप पर लगे प्रोब से की गई अल्ट्रासाउंड जाँच",
+  "organ": "Other imaging",
+  "significance": "Highly sensitive for small CBD stones and pancreatic lesions, and allows EUS-guided FNA."
+ },
+ {
+  "abbr": "PET-CT",
+  "full": "Positron emission tomography–computed tomography",
+  "definition": "Hybrid imaging combining metabolic PET (usually with 18F-FDG) and anatomical CT.",
+  "hindi": "शरीर की चयापचय गतिविधि दिखाने वाला PET और CT का संयुक्त स्कैन",
+  "organ": "Other imaging",
+  "significance": "Used for cancer staging, treatment response and detecting occult malignancy."
+ },
+ {
+  "abbr": "CA-125",
+  "full": "Cancer antigen 125",
+  "definition": "A glycoprotein tumour marker measured in serum, raised in many epithelial ovarian cancers.",
+  "hindi": "अंडाशय कैंसर से जुड़ा रक्त-जाँच मार्कर",
+  "organ": "Laboratory",
+  "significance": "Commonly quoted cut-off 35 U/mL; also raised in endometriosis, PID, pregnancy and any peritoneal irritation, so it is non-specific."
+ },
+ {
+  "abbr": "PCPNDT",
+  "full": "Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994",
+  "definition": "An Indian law regulating prenatal diagnostic techniques and prohibiting sex selection and disclosure of fetal sex.",
+  "hindi": "भ्रूण लिंग जाँच और लिंग चयन पर रोक लगाने वाला भारतीय कानून",
+  "organ": "Legal / regulatory",
+  "significance": "Mandates registration of ultrasound machines, Form F for every pregnant woman scanned and strict prohibition of sex disclosure."
+ },
+ {
+  "abbr": "MTP",
+  "full": "Medical Termination of Pregnancy (Act)",
+  "definition": "The Indian MTP Act, 1971 (amended 2021), governing legal termination of pregnancy.",
+  "hindi": "गर्भपात को नियंत्रित करने वाला भारतीय कानून (MTP अधिनियम)",
+  "organ": "Legal / regulatory",
+  "significance": "Allows termination up to 20 weeks, up to 24 weeks for specified categories, and beyond for substantial fetal anomalies via a medical board."
+ }
+]
