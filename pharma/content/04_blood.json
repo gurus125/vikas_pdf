@@ -1,0 +1,378 @@
+{
+  "chapter_no": 4,
+  "part": "A",
+  "title": "Blood: Anaemia, Clotting & Bleeding",
+  "hindi_title": "रक्त: खून की कमी, थक्का और रक्तस्राव (Blood: anaemia, clotting and bleeding)",
+  "classification": [
+    "**Haematinics - oral iron**: Ferrous sulfate, Ferrous fumarate, Ferrous gluconate, Ferrous ascorbate, Carbonyl iron, Ferric ammonium citrate",
+    "**Parenteral iron**: Iron sucrose, Ferric carboxymaltose (FCM), Iron isomaltoside (ferric derisomaltose), Iron dextran (rarely used)",
+    "**Maturation factors**: Folic acid, Folinic acid (leucovorin), Vitamin B12 (Cyanocobalamin, Hydroxocobalamin, Methylcobalamin)",
+    "**Erythropoiesis-stimulating agents**: Epoetin alfa/beta, Darbepoetin, Methoxy-PEG epoetin beta; HIF-PH inhibitor (Desidustat - Indian)",
+    "**Parenteral anticoagulants**: Unfractionated heparin (UFH), LMWHs (Enoxaparin, Dalteparin), Fondaparinux, Direct thrombin inhibitors (Bivalirudin, Argatroban)",
+    "**Oral anticoagulants**: Vitamin K antagonists (Warfarin, Acenocoumarol); DOACs - Factor Xa inhibitors (Apixaban, Rivaroxaban, Edoxaban), Direct thrombin inhibitor (Dabigatran)",
+    "**Antiplatelets**: COX inhibitor (Aspirin), P2Y12 blockers (Clopidogrel, Prasugrel, Ticagrelor, Cangrelor), GP IIb/IIIa blockers (Abciximab, Eptifibatide, Tirofiban), PDE inhibitors (Dipyridamole, Cilostazol), PAR-1 blocker (Vorapaxar)",
+    "**Fibrinolytics (thrombolytics)**: Streptokinase, Urokinase, Alteplase (rt-PA), Reteplase, Tenecteplase",
+    "**Haemostatics / antifibrinolytics**: Tranexamic acid, Epsilon-aminocaproic acid, Vitamin K1 (Phytonadione), Ethamsylate; local - thrombin, gelatin foam, adrenaline; blood products - FFP, cryoprecipitate, PCC",
+    "**Antidotes**: Protamine (heparin), Vitamin K and PCC (warfarin), Idarucizumab (dabigatran), Andexanet alfa (Xa inhibitors)"
+  ],
+  "sections": [
+    {
+      "title": "Drugs for anaemia (haematinics and erythropoietin)",
+      "disease": "Iron deficiency anaemia, megaloblastic anaemia (folate/B12 deficiency), anaemia of CKD, anaemia in pregnancy",
+      "intro": "Iron deficiency is the commonest anaemia in India. Oral iron is first line; give **60-120 mg elemental iron/day** (once daily or alternate days improves absorption because a dose raises hepcidin for ~24 h). Hb should rise ~1-2 g/dL in 3-4 weeks (reticulocyte peak at 7-10 days). Continue **3 months after Hb normalises** to refill stores. Parenteral iron if intolerance, malabsorption, poor compliance, severe anaemia in late pregnancy, CKD on ESA, or ongoing blood loss.",
+      "hindi": "आयरन की गोली खाली पेट या खाने के बीच, विटामिन C (नींबू, आंवला) के साथ लें; चाय, दूध, antacid के साथ नहीं। मल काला होना सामान्य है। B12 की कमी में सिर्फ़ फोलिक एसिड न दें - नसों (SACD) को नुकसान बढ़ सकता है।",
+      "drugs": [
+        {
+          "generic": "Ferrous sulfate / Ferrous ascorbate",
+          "class_form": "oral ferrous (Fe2+) salts; ferrous sulfate 200 mg (≈ 60-65 mg elemental iron) tablet; ferrous ascorbate 100 mg elemental iron tablet, syrup; often with folic acid",
+          "brands": "Ferrous sulfate + folic acid: Fefol, Livogen; Ferrous ascorbate: Orofer XT, Ferium XT",
+          "dose": "Adults: 60-120 mg elemental iron OD (or alternate days), 1 h before meals; treatment ~3 months beyond Hb normalisation. Children: 3 mg/kg/day elemental iron. Pregnancy treatment: 2 IFA tablets (120 mg) daily (AMB)",
+          "indications": "Iron deficiency anaemia (treatment and prophylaxis), pregnancy and lactation, menorrhagia, hookworm, post-blood loss, CKD (non-dialysis, mild)",
+          "contraindications": "Haemochromatosis, haemosiderosis, haemolytic anaemia without iron deficiency, thalassaemia major with iron overload, repeated transfusions. Interactions: **antacids, PPIs, calcium, tea, milk, tetracyclines, fluoroquinolones, levothyroxine** (separate by 2-4 h)",
+          "moa": "Replaces body iron; Fe2+ absorbed in duodenum via DMT1, exported by ferroportin (regulated by hepcidin), carried by transferrin to marrow for haem synthesis. Vitamin C keeps iron in ferrous form → better absorption",
+          "adverse": "Epigastric pain, nausea, **constipation** or diarrhoea, **black stools**, metallic taste, teeth staining (liquid). **Acute iron poisoning** in children: vomiting, haematemesis, shock, hepatic necrosis, later pyloric stenosis",
+          "pregnancy": "Safe and recommended (IFA from 2nd trimester); safe in lactation",
+          "exam": "Acute iron poisoning antidote = **desferrioxamine** IV. Failure of oral iron: non-compliance, wrong diagnosis (thalassaemia trait), ongoing blood loss, malabsorption (celiac, H. pylori)"
+        },
+        {
+          "generic": "Iron sucrose",
+          "class_form": "parenteral iron (ferric hydroxide-sucrose complex); injection 20 mg/mL (100 mg/5 mL)",
+          "brands": "Orofer-S, many generics",
+          "dose": "100-200 mg elemental iron IV per dose (slow IV over 2-5 min or infusion in 100-200 mL NS over 15-30 min), 1-3 times/week; max 200 mg per dose, 500 mg/week. Total dose by **Ganzoni formula**: weight (kg) × (target Hb − actual Hb, g/dL) × 2.4 + 500 mg (stores)",
+          "indications": "Iron deficiency anaemia not responding to/intolerant of oral iron, moderate-severe anaemia in 2nd/3rd trimester pregnancy, CKD (with ESA), IBD, postpartum anaemia",
+          "contraindications": "Anaemia not due to iron deficiency, iron overload, hypersensitivity to parenteral iron, **1st trimester pregnancy**, active infection (bacteraemia). Do not give with oral iron (oral absorption reduced)",
+          "moa": "Iron-carbohydrate complex taken up by reticuloendothelial macrophages → iron released to transferrin → erythropoiesis",
+          "adverse": "Hypotension, metallic taste, nausea, injection site reaction, headache, hypersensitivity (much rarer than iron dextran)",
+          "pregnancy": "Use in 2nd and 3rd trimesters (preferred parenteral iron in national programme); safe in lactation",
+          "exam": "Needs multiple visits (max 200 mg/dose) - FCM needs fewer. Observe for 30 min after dose; have resuscitation facilities. No test dose needed"
+        },
+        {
+          "generic": "Ferric carboxymaltose (FCM)",
+          "class_form": "parenteral iron, stable complex allowing large single dose; injection 50 mg/mL (500 mg/10 mL, 1000 mg/20 mL)",
+          "brands": "Ferinject, Encicarb, Orofer FCM",
+          "dose": "Up to **1000 mg per single IV infusion** (max 20 mg/kg) over ≥ 15 min (diluted in NS), or up to 200 mg undiluted slow IV push; repeat after ≥ 7 days if required; total by weight and Hb (≈ 1000-2000 mg)",
+          "indications": "Iron deficiency anaemia when oral iron ineffective/not tolerated or rapid repletion needed, pregnancy (2nd/3rd trimester), postpartum anaemia, CKD, **HFrEF with iron deficiency** (improves symptoms)",
+          "contraindications": "Non-iron-deficiency anaemia, iron overload, hypersensitivity, 1st trimester pregnancy",
+          "moa": "Carboxymaltose shell releases iron slowly to RE system and transferrin, permitting large single dose with low free iron",
+          "adverse": "**Hypophosphataemia** (FGF-23 rise, osteomalacia with repeated doses), headache, nausea, injection site skin staining, flushing, hypersensitivity (rare)",
+          "pregnancy": "2nd/3rd trimester (used in AMB for moderate-severe anaemia); avoid 1st trimester",
+          "exam": "1-2 visits give full replacement (vs iron sucrose 5-10 visits). Check phosphate if repeated doses"
+        },
+        {
+          "generic": "Folic acid",
+          "class_form": "B-complex vitamin (pteroylglutamic acid); tablet 0.4 mg (400 mcg), 1 mg, 5 mg; often with iron",
+          "brands": "Folvite; with iron: Fefol, Orofer XT",
+          "dose": "Megaloblastic anaemia: **5 mg OD for 4 months** (after excluding/treating B12 deficiency). Prophylaxis: 0.4 mg OD from 1-3 months before conception till 12 weeks; **4-5 mg** OD if previous NTD baby, epilepsy on valproate/carbamazepine, diabetes, obesity. Haemolytic anaemia: 5 mg OD long term",
+          "indications": "Folate-deficiency megaloblastic anaemia, **neural tube defect prevention**, pregnancy, haemolytic anaemias (sickle cell, thalassaemia), methotrexate/phenytoin/trimethoprim-related deficiency, malabsorption",
+          "contraindications": "**Undiagnosed megaloblastic anaemia** (alone, may correct blood picture while B12-deficiency neuropathy (SACD) progresses), folate-dependent malignancy. Reduces phenytoin levels",
+          "moa": "Reduced to tetrahydrofolate (THF) by dihydrofolate reductase → one-carbon donor for **thymidylate (dTMP)** and purine synthesis → DNA synthesis in erythroid precursors",
+          "adverse": "Very safe; rarely allergy, GI upset; masks B12 deficiency",
+          "pregnancy": "Recommended (periconceptional); safe in lactation",
+          "exam": "Methotrexate toxicity and high-dose MTX rescue: use **folinic acid (leucovorin)**, not folic acid (bypasses DHFR). Antiepileptics, alcohol, methotrexate, pyrimethamine, trimethoprim cause folate deficiency"
+        },
+        {
+          "generic": "Vitamin B12 (Cyanocobalamin, Hydroxocobalamin, Methylcobalamin)",
+          "class_form": "cobalamins; cyanocobalamin/hydroxocobalamin injection 1000 mcg/mL; methylcobalamin tablet 500, 1500 mcg, injection 500 mcg",
+          "brands": "Methylcobalamin: Methycobal, Nurokind; cyanocobalamin injection: many generics",
+          "dose": "Cyanocobalamin 1000 mcg IM daily or alternate days for 1-2 weeks, then weekly till Hb normal, then **monthly for life** in pernicious anaemia. Hydroxocobalamin 1 mg IM 3 times/week ×2 weeks, then every 3 months. Oral high dose 1000-2000 mcg OD works even in pernicious anaemia (passive absorption). Methylcobalamin 1500 mcg OD oral",
+          "indications": "B12-deficiency megaloblastic anaemia, **pernicious anaemia**, post-gastrectomy/ileal resection, strict vegetarians (common in India), metformin/PPI-related deficiency, neuropathy (methylcobalamin, adjunct); hydroxocobalamin 5 g IV for **cyanide poisoning**",
+          "contraindications": "Hypersensitivity to cobalt/cobalamin; Leber's optic atrophy (cyanocobalamin - use hydroxocobalamin). Caution: severe anaemia treatment → hypokalaemia",
+          "moa": "Cofactor for (1) **methionine synthase** (methyl-THF → THF; regenerates folate for DNA synthesis - folate trap) and (2) **methylmalonyl-CoA mutase** (myelin synthesis - lack causes neuropathy, raised MMA)",
+          "adverse": "Rare: injection pain, allergy/anaphylaxis (rare), **hypokalaemia** in first 48 h of treating severe megaloblastic anaemia, acne; red urine with high-dose hydroxocobalamin",
+          "pregnancy": "Safe in pregnancy and lactation",
+          "exam": "Pernicious anaemia needs **lifelong parenteral** (or high-dose oral) B12. Hydroxocobalamin is better retained (protein-bound) than cyanocobalamin. Neurological damage (SACD) may be irreversible if delayed"
+        },
+        {
+          "generic": "Erythropoietin (Epoetin alfa/beta)",
+          "class_form": "recombinant human erythropoietin (ESA, glycoprotein hormone); prefilled syringe 2000, 4000, 10000 IU",
+          "brands": "Wepox, Epofit",
+          "dose": "CKD: 50-100 IU/kg SC/IV **3 times weekly** (or weekly equivalent), adjust monthly to target **Hb 10-11.5 g/dL (do not exceed 13 g/dL)**. Chemotherapy anaemia: 150 IU/kg 3 times weekly or 40,000 IU weekly. Ensure ferritin > 100-200 ng/mL and TSAT > 20%",
+          "indications": "**Anaemia of CKD** (dialysis and non-dialysis), chemotherapy-induced anaemia, zidovudine-induced anaemia in HIV, anaemia of prematurity, reduce transfusion in elective surgery",
+          "contraindications": "Uncontrolled hypertension, pure red cell aplasia after previous ESA, active malignancy with curative intent (caution), history of stroke/thrombosis (caution). Iron deficiency causes poor response",
+          "moa": "Binds EPO receptors (JAK2-STAT5) on erythroid progenitors (CFU-E) in marrow → proliferation, differentiation, prevents apoptosis → ↑ reticulocytes and Hb",
+          "adverse": "**Hypertension**, thrombosis (AV fistula/graft), seizures (hypertensive encephalopathy), flu-like illness, **pure red cell aplasia** (anti-EPO antibodies), ↑ stroke/CV events and tumour progression when Hb > 12-13 g/dL",
+          "pregnancy": "Use if clearly needed (does not cross placenta in significant amounts)",
+          "exam": "Most common cause of ESA resistance = **iron deficiency**. Darbepoetin (longer t1/2, weekly/fortnightly) and Desidustat (oral HIF-PH inhibitor, approved in India) are alternatives. Misused in sport (blood doping)"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Anemia Mukt Bharat (AMB, 6×6×6 strategy, MoHFW) - prophylactic IFA dosing by age group",
+          "headers": ["Beneficiary group", "IFA formulation (elemental iron + folic acid)", "Dose and frequency", "Notes"],
+          "rows": [
+            ["Children 6-59 months", "IFA syrup: 20 mg iron + 100 mcg folic acid per mL", "**1 mL biweekly** (twice a week) by auto-dispenser bottle, through ASHA", "Deworming albendazole 200 mg (12-24 mo) / 400 mg (24-59 mo) biannually"],
+            ["Children 5-9 years", "Pink IFA tablet: 45 mg iron + 400 mcg folic acid", "**1 tablet weekly** (sugar-coated), in school/Anganwadi", "Albendazole 400 mg biannually"],
+            ["Adolescents 10-19 years (boys and girls, in and out of school)", "Blue IFA tablet: 60 mg iron + 500 mcg folic acid", "**1 tablet weekly** (WIFS - Weekly Iron Folic acid Supplementation)", "Albendazole 400 mg biannually"],
+            ["Women of reproductive age (20-49 y, non-pregnant, non-lactating)", "Red IFA tablet: 60 mg iron + 500 mcg folic acid", "**1 tablet weekly**", "Periconceptional folic acid 400 mcg daily for those planning pregnancy"],
+            ["Pregnant women", "Red IFA tablet: 60 mg iron + 500 mcg folic acid", "**1 tablet daily from 4th month (2nd trimester) for at least 180 days**", "Albendazole 400 mg once in 2nd trimester; calcium supplementation; if anaemic: 2 tablets daily or IV iron (FCM/iron sucrose) for moderate-severe anaemia"],
+            ["Lactating mothers", "Red IFA tablet: 60 mg iron + 500 mcg folic acid", "**1 tablet daily for 180 days postpartum**", "Starting soon after delivery"],
+            ["Treatment of anaemia (all ages)", "Same IFA products at therapeutic dose", "Children: 3 mg/kg/day elemental iron; adolescents/adults: 2 tablets (120 mg) daily, for 2-3 months then prophylactic dose", "Test (digital haemoglobinometer), Treat, Talk (T3 camps); refer severe anaemia"]
+          ]
+        }
+      ],
+      "exam_points": "Iron absorption ↑ by vitamin C, ferrous form, acid; ↓ by tea (tannins), phytates, calcium, antacids, PPIs, tetracyclines. Parenteral iron does not raise Hb faster than oral iron in compliant patients; it only replenishes stores faster. Megaloblastic anaemia: always give B12 with (or before) folate unless B12 deficiency is excluded. Anaemia of CKD: iron first, then ESA to Hb 10-11.5 g/dL."
+    },
+    {
+      "title": "Anticoagulants",
+      "disease": "DVT/PE (VTE) treatment and prophylaxis, atrial fibrillation (stroke prevention), ACS, mechanical heart valves, during PCI/dialysis",
+      "intro": "Parenteral anticoagulants (heparin, LMWH) act fast (via antithrombin); oral VKAs (warfarin) take 3-5 days and need **heparin overlap**. DOACs (apixaban, rivaroxaban, dabigatran) have fixed doses, no routine INR monitoring, fewer food/drug interactions and less intracranial bleeding, but are **contraindicated in mechanical valves, moderate-severe mitral stenosis, pregnancy and triple-positive antiphospholipid syndrome**.",
+      "hindi": "Warfarin पर INR 2-3 रखें; हरी पत्तेदार सब्ज़ियाँ (vitamin K) अचानक ज़्यादा-कम न करें, और कई दवाओं से interaction होता है। गर्भावस्था में Warfarin नहीं, Heparin/LMWH सुरक्षित। मसूड़ों/पेशाब में खून आए तो डॉक्टर को बताएँ।",
+      "drugs": [
+        {
+          "generic": "Unfractionated heparin (UFH)",
+          "class_form": "indirect thrombin and Xa inhibitor (sulfated glycosaminoglycan, MW 5000-30000); injection 5000 IU/mL, 25000 IU/5 mL",
+          "brands": "many generics (Heparin sodium inj)",
+          "dose": "VTE treatment: **80 IU/kg IV bolus, then 18 IU/kg/h** infusion, adjust to **aPTT 1.5-2.5 × control**. ACS: 60 IU/kg (max 4000) then 12 IU/kg/h (max 1000). Prophylaxis: 5000 IU SC every 8-12 h. Not given IM",
+          "indications": "VTE treatment/prophylaxis, ACS, PCI, cardiopulmonary bypass, haemodialysis, DIC (selected), **anticoagulation in pregnancy**, patients with severe renal failure (CrCl < 30) or high bleeding risk (short t1/2, fully reversible)",
+          "contraindications": "Active bleeding, **history of HIT**, severe thrombocytopenia, haemophilia, recent intracranial haemorrhage, eye/brain/spinal surgery, severe uncontrolled HT, threatened abortion; caution with antiplatelets, NSAIDs",
+          "moa": "Binds **antithrombin III** (pentasaccharide sequence) → 1000-fold acceleration of inactivation of **thrombin (IIa) and Xa** (also IXa, XIa). Long chains (≥ 18 saccharides) needed to bridge thrombin. t1/2 ~1-1.5 h (dose-dependent)",
+          "adverse": "**Bleeding**, **heparin-induced thrombocytopenia (HIT type II**, day 5-14, paradoxical thrombosis), **osteoporosis** (long-term), alopecia, hyperkalaemia (aldosterone suppression), hypersensitivity, raised transaminases",
+          "pregnancy": "**Safe** (does not cross placenta - large molecule); safe in lactation",
+          "exam": "Monitor with **aPTT** (and platelets). Antidote **protamine sulfate** 1 mg per 100 IU heparin (max 50 mg). HIT → stop all heparin, use argatroban/fondaparinux/bivalirudin; never platelets or warfarin initially"
+        },
+        {
+          "generic": "Enoxaparin",
+          "class_form": "low molecular weight heparin (LMWH, MW ~4500); prefilled syringe 20, 40, 60, 80 mg (1 mg = 100 IU anti-Xa)",
+          "brands": "Clexane, Lupenox",
+          "dose": "Treatment (DVT/PE, NSTE-ACS): **1 mg/kg SC every 12 h** (or 1.5 mg/kg OD). Prophylaxis: **40 mg SC OD**. **CrCl < 30**: 1 mg/kg OD (treatment), 20-30 mg OD (prophylaxis). STEMI with fibrinolysis: 30 mg IV + 1 mg/kg SC q12h (< 75 y)",
+          "indications": "VTE prophylaxis (surgery, medical patients), DVT/PE treatment and bridging to warfarin, unstable angina/NSTEMI, STEMI, cancer-associated VTE, **VTE in pregnancy**, mechanical valve in pregnancy (dose-adjusted)",
+          "contraindications": "Active major bleeding, history of HIT (cross-reacts), severe thrombocytopenia, spinal/epidural puncture within 12-24 h (spinal haematoma), severe renal failure (dose adjust/monitor anti-Xa), bacterial endocarditis",
+          "moa": "Binds antithrombin → preferential inhibition of **factor Xa** (anti-Xa:anti-IIa ratio ~3-4:1); chains too short to bridge thrombin. Predictable SC bioavailability (~90%), t1/2 4-5 h, renal excretion",
+          "adverse": "Bleeding, injection site haematoma, HIT (less than UFH), osteoporosis (less), hyperkalaemia",
+          "pregnancy": "**Anticoagulant of choice in pregnancy**; safe in lactation",
+          "exam": "No routine aPTT monitoring (aPTT barely changes); monitor **anti-Xa levels** in renal failure, obesity, pregnancy. Protamine reverses only ~60%. Fondaparinux (pure Xa, no HIT) is an alternative"
+        },
+        {
+          "generic": "Warfarin",
+          "class_form": "oral vitamin K antagonist (coumarin; racemic, S-isomer more potent); tablet 1, 2, 5 mg",
+          "brands": "Warf, Uniwarfin (Acenocoumarol: Acitrom - commonly used in India)",
+          "dose": "Start **5 mg OD** (2-3 mg in elderly, liver disease, low weight, Asians), adjust by INR. Target **INR 2-3** (DVT/PE, AF, bioprosthetic valve); **2.5-3.5** for mechanical mitral valve. Overlap with heparin/LMWH for **≥ 5 days and until INR ≥ 2 for 24 h**",
+          "indications": "Long-term anticoagulation: **mechanical heart valves** (drug of choice), AF with rheumatic mitral stenosis, DVT/PE, LV thrombus, antiphospholipid syndrome",
+          "contraindications": "**Pregnancy** (1st trimester and near term), active bleeding, haemorrhagic stroke, severe liver disease, uncontrolled HT, non-compliance/no INR monitoring. Many interactions: ↑ INR by **amiodarone, metronidazole, cotrimoxazole, fluconazole, macrolides, ciprofloxacin, cimetidine, NSAIDs/aspirin (bleeding)**; ↓ INR by **rifampicin, phenytoin, carbamazepine, barbiturates, vitamin K-rich food, OCPs**",
+          "moa": "Inhibits **vitamin K epoxide reductase (VKORC1)** → prevents regeneration of reduced vitamin K → impaired gamma-carboxylation of factors **II, VII, IX, X** and proteins C and S. Delayed effect (3-5 days) because existing factors must decay (VII first, II last)",
+          "adverse": "**Bleeding** (most common), **warfarin skin necrosis** (protein C deficiency, early days), purple toe syndrome, alopecia; **teratogenic** - fetal warfarin syndrome (nasal hypoplasia, stippled epiphyses), CNS defects, fetal haemorrhage",
+          "pregnancy": "**Contraindicated** (crosses placenta; teratogenic 6-12 weeks); use LMWH (exception: some mechanical-valve patients if dose ≤ 5 mg/day, per specialist). Safe in lactation",
+          "exam": "Monitor **PT/INR** (extrinsic pathway). Initial transient **hypercoagulable state** (protein C falls first) → heparin overlap. Genetic: CYP2C9 and VKORC1 polymorphisms alter dose. Antidote: vitamin K ± PCC/FFP"
+        },
+        {
+          "generic": "Apixaban",
+          "class_form": "DOAC, direct oral factor Xa inhibitor; tablet 2.5, 5 mg",
+          "brands": "Eliquis, many generics",
+          "dose": "**AF: 5 mg BD**; 2.5 mg BD if any 2 of: age ≥ 80 y, weight ≤ 60 kg, serum creatinine ≥ 1.5 mg/dL. **VTE treatment: 10 mg BD × 7 days, then 5 mg BD**; extended prevention 2.5 mg BD. Post hip/knee replacement: 2.5 mg BD",
+          "indications": "Stroke prevention in **non-valvular AF**, DVT/PE treatment and secondary prevention, VTE prophylaxis after hip/knee replacement, cancer-associated VTE",
+          "contraindications": "Mechanical valves, moderate-severe mitral stenosis, active bleeding, severe hepatic disease, pregnancy, triple-positive APS. Strong CYP3A4 + P-gp inhibitors (ketoconazole, ritonavir) or inducers (rifampicin, carbamazepine, phenytoin) - avoid. Antiplatelets/NSAIDs ↑ bleeding",
+          "moa": "Directly and reversibly inhibits free and clot-bound **factor Xa** (no antithrombin needed) → decreased thrombin generation. ~27% renal excretion (least renal-dependent DOAC), t1/2 ~12 h",
+          "adverse": "Bleeding (lower major bleeding than warfarin), anaemia, nausea, bruising",
+          "pregnancy": "Avoid in pregnancy and lactation",
+          "exam": "Least renally excreted DOAC → preferred in CKD among DOACs. No routine monitoring. Antidote andexanet alfa (or 4F-PCC)"
+        },
+        {
+          "generic": "Rivaroxaban",
+          "class_form": "DOAC, direct oral factor Xa inhibitor; tablet 2.5, 10, 15, 20 mg",
+          "brands": "Xarelto, many generics",
+          "dose": "**AF: 20 mg OD with evening meal** (15 mg OD if CrCl 15-50). **VTE: 15 mg BD × 21 days, then 20 mg OD**; extended 10-20 mg OD. Post hip/knee replacement: 10 mg OD. CAD/PAD: 2.5 mg BD + aspirin. Take 15/20 mg doses **with food**",
+          "indications": "Non-valvular AF, DVT/PE treatment and prevention, VTE prophylaxis after orthopaedic surgery, stable CAD/PAD (vascular dose with aspirin)",
+          "contraindications": "Mechanical valves, active bleeding, CrCl < 15, hepatic disease with coagulopathy, pregnancy, triple-positive APS; strong CYP3A4/P-gp inhibitors or inducers",
+          "moa": "Direct, reversible inhibitor of free and prothrombinase-bound **factor Xa**; t1/2 5-9 h (11-13 h elderly); ~1/3 renal excretion unchanged",
+          "adverse": "Bleeding (GI bleeding higher than warfarin), anaemia, raised transaminases",
+          "pregnancy": "Avoid in pregnancy and lactation",
+          "exam": "Higher doses must be taken with food (absorption ↑ ~40%). Once-daily DOAC for AF"
+        },
+        {
+          "generic": "Dabigatran etexilate",
+          "class_form": "DOAC, direct thrombin (IIa) inhibitor, prodrug; capsule 75, 110, 150 mg",
+          "brands": "Pradaxa",
+          "dose": "**AF: 150 mg BD**; **110 mg BD** if age ≥ 80 y, on verapamil, or high bleeding risk (CrCl 30-50 consider 110 mg). VTE: 150 mg BD after ≥ 5 days of parenteral anticoagulant. Post hip/knee: 220 mg OD. Swallow capsule whole",
+          "indications": "Non-valvular AF, DVT/PE treatment (after parenteral lead-in), VTE prophylaxis after hip/knee replacement",
+          "contraindications": "**CrCl < 30** (80% renal excretion), mechanical valves (↑ thrombosis and bleeding - RE-ALIGN), active bleeding, pregnancy. P-gp inhibitors (ketoconazole, dronedarone; caution verapamil, amiodarone) ↑ levels; P-gp inducers (rifampicin) ↓",
+          "moa": "Prodrug → dabigatran, which **directly and reversibly binds the active site of thrombin** (free and fibrin-bound) → blocks fibrinogen → fibrin and thrombin-induced platelet activation",
+          "adverse": "Bleeding (more GI bleeding), **dyspepsia/gastritis** (tartaric acid core), less intracranial haemorrhage than warfarin",
+          "pregnancy": "Avoid in pregnancy and lactation",
+          "exam": "Only oral direct thrombin inhibitor. Most renally excreted DOAC. Specific antidote **idarucizumab**; also dialysable. Capsules should not be opened (↑ bioavailability 75%)"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Anticoagulant reversal - antidotes",
+          "headers": ["Anticoagulant", "Antidote", "Dose", "Notes"],
+          "rows": [
+            ["Unfractionated heparin", "**Protamine sulfate** (strongly basic protein from fish sperm)", "1 mg per 100 IU of heparin given in previous 2-3 h (≈ half if given 30-60 min ago); slow IV ≤ 5 mg/min, max 50 mg per dose", "Forms inactive salt with heparin. AE: hypotension, bradycardia, anaphylaxis (fish allergy, vasectomy, NPH insulin users); excess protamine is itself anticoagulant"],
+            ["LMWH (enoxaparin)", "Protamine sulfate (partial, ~60% anti-Xa reversal)", "1 mg per 1 mg enoxaparin if given within 8 h; 0.5 mg per 1 mg if 8-12 h", "Fondaparinux is not reversed by protamine"],
+            ["Warfarin / acenocoumarol", "**Vitamin K1 (phytonadione)** ± 4-factor **prothrombin complex concentrate (PCC)** or FFP", "INR > 10 no bleeding: vitamin K 2.5-5 mg oral. Major bleeding: stop warfarin, **vitamin K 5-10 mg slow IV** + 4F-PCC 25-50 IU/kg (or FFP 15 mL/kg if PCC unavailable)", "Vitamin K acts in 6-24 h (new factor synthesis); PCC acts in minutes. INR above range without bleeding → omit doses, adjust"],
+            ["Dabigatran", "**Idarucizumab** (humanised monoclonal antibody Fab fragment)", "**5 g IV** (2 × 2.5 g/50 mL) as two consecutive infusions or bolus", "Binds dabigatran with ~350× affinity of thrombin; immediate reversal. Haemodialysis also removes dabigatran"],
+            ["Apixaban, rivaroxaban (factor Xa inhibitors)", "**Andexanet alfa** (recombinant modified inactive factor Xa decoy)", "Low dose: 400 mg IV bolus + 4 mg/min for 120 min; high dose: 800 mg bolus + 8 mg/min for 120 min (depending on drug, dose and timing)", "Limited availability/cost in India → **4F-PCC 50 IU/kg** used as alternative. Thrombotic risk after reversal"],
+            ["Fibrinolytics (alteplase, tenecteplase, streptokinase)", "Antifibrinolytic + fibrinogen replacement", "Tranexamic acid 1 g IV over 10 min (or aminocaproic acid 4-5 g IV); cryoprecipitate 10 units, target fibrinogen > 150-200 mg/dL", "Stop infusion; platelets if on antiplatelets with ICH (case-based)"]
+          ]
+        }
+      ],
+      "exam_points": "**Heparin → aPTT; warfarin → PT/INR (WEPT: Warfarin - Extrinsic - PT; Heparin - intrinsic - aPTT)**. UFH safe in pregnancy and renal failure; LMWH preferred in pregnancy and cancer. Warfarin is the only oral anticoagulant for mechanical valves. HIT: stop heparin, start non-heparin anticoagulant (argatroban, bivalirudin, fondaparinux). Warfarin skin necrosis is due to early protein C depletion → always overlap with heparin."
+    },
+    {
+      "title": "Antiplatelet drugs",
+      "disease": "Acute coronary syndrome, stable CAD, PCI with stents, ischaemic stroke/TIA, peripheral arterial disease, pre-eclampsia prevention",
+      "intro": "Antiplatelets prevent arterial (platelet-rich, white) thrombi; anticoagulants prevent venous (fibrin-rich, red) thrombi. **DAPT** (aspirin + P2Y12 inhibitor) for 12 months after ACS/stenting (6 months after elective PCI in stable CAD), then single antiplatelet lifelong. Stop clopidogrel/ticagrelor 5 days and prasugrel 7 days before elective surgery (do not stop early after a stent without cardiology advice).",
+      "hindi": "Aspirin 75-150 mg रोज़ - दिल के दौरे/स्ट्रोक से बचाव। Heart attack के समय 300 mg aspirin चबाकर खाएँ। बच्चों में aspirin (वायरल बुखार) नहीं - Reye syndrome। Stent के बाद DAPT अपने आप बंद न करें।",
+      "drugs": [
+        {
+          "generic": "Aspirin (low dose)",
+          "class_form": "irreversible COX-1 inhibitor (acetylsalicylic acid); tablet 75, 150 mg (enteric-coated), 325 mg; with clopidogrel/statins",
+          "brands": "Ecosprin 75/150, Disprin (325 mg dispersible); Ecosprin-AV (with atorvastatin), Clopitab-A",
+          "dose": "Antiplatelet: **75-150 mg OD**. ACS/acute ischaemic stroke loading: **150-325 mg chewed** (non-enteric coated), then 75-150 mg OD. Pre-eclampsia prevention: 75-150 mg at bedtime from 12 to 36 weeks in high-risk women",
+          "indications": "Secondary prevention of MI/stroke/PAD, ACS (with P2Y12), after CABG/PCI, acute ischaemic stroke (after excluding haemorrhage, 24 h after thrombolysis), pre-eclampsia prophylaxis, Kawasaki disease, antiphospholipid syndrome",
+          "contraindications": "Active peptic ulcer/GI bleeding, haemophilia, aspirin-exacerbated respiratory disease (asthma + nasal polyps), **children < 16-19 y with viral illness (Reye's syndrome)**, G6PD deficiency (high dose). **Ibuprofen** taken before aspirin blocks its antiplatelet effect; caution with anticoagulants, SSRIs",
+          "moa": "**Irreversibly acetylates COX-1 (serine 529)** in platelets → decreased thromboxane A2 (TXA2) for the platelet's life (7-10 days; platelets have no nucleus). Low dose spares endothelial PGI2 (endothelium resynthesises COX)",
+          "adverse": "Dyspepsia, **GI ulceration and bleeding**, bronchospasm in AERD, bleeding, tinnitus/salicylism at high dose, hypersensitivity",
+          "pregnancy": "**Low dose safe** (used for pre-eclampsia); avoid analgesic doses in 3rd trimester (premature ductus closure, bleeding). Low dose OK in lactation",
+          "exam": "Effect lasts 7-10 days after stopping. Not recommended for routine primary prevention in low-risk adults. Give PPI if GI bleed risk with DAPT"
+        },
+        {
+          "generic": "Clopidogrel",
+          "class_form": "thienopyridine P2Y12 ADP-receptor blocker, irreversible, prodrug; tablet 75, 150 mg",
+          "brands": "Clopilet, Plavix, Deplatt",
+          "dose": "**Loading 300-600 mg** (600 mg before PCI; 300 mg with fibrinolysis, no loading if > 75 y), then **75 mg OD**",
+          "indications": "ACS (with aspirin), after PCI/stent, P2Y12 of choice with fibrinolysis and with oral anticoagulants (triple therapy), ischaemic stroke/TIA (short-term DAPT 21 days), PAD, aspirin intolerance",
+          "contraindications": "Active pathological bleeding, severe hepatic impairment. **CYP2C19 inhibitors (omeprazole, esomeprazole)** ↓ activation → use pantoprazole. Caution with anticoagulants, NSAIDs, SSRIs",
+          "moa": "Prodrug activated by hepatic **CYP2C19** (two steps) → active thiol **irreversibly** blocks P2Y12 ADP receptor → decreased cAMP-independent GP IIb/IIIa activation and aggregation for platelet life",
+          "adverse": "Bleeding, dyspepsia, diarrhoea, rash, **TTP** (rare), neutropenia (rare)",
+          "pregnancy": "Use only if needed (limited data)",
+          "exam": "**CYP2C19 poor metabolisers** (common in South Asians) → poor response ('clopidogrel resistance'). Onset slow (2-6 h with loading). Stop 5 days before surgery"
+        },
+        {
+          "generic": "Ticagrelor",
+          "class_form": "cyclopentyl-triazolopyrimidine, **reversible**, direct-acting P2Y12 blocker (not a prodrug); tablet 60, 90 mg",
+          "brands": "Brilinta, Axcer",
+          "dose": "**180 mg loading, then 90 mg BD** for 12 months with aspirin (**aspirin dose ≤ 100 mg/day**); beyond 12 months 60 mg BD in high-risk patients",
+          "indications": "ACS (STEMI with primary PCI, NSTEMI, unstable angina) - preferred over clopidogrel (PLATO trial)",
+          "contraindications": "**History of intracranial haemorrhage**, active bleeding, severe hepatic impairment, **strong CYP3A4 inhibitors** (ketoconazole, clarithromycin, ritonavir) or inducers; simvastatin/lovastatin > 40 mg; caution in asthma/COPD, bradyarrhythmia",
+          "moa": "Binds P2Y12 at a site distinct from ADP (allosteric), **reversibly** → rapid, potent, consistent platelet inhibition; t1/2 ~7-9 h; also ↑ adenosine levels (inhibits ENT1)",
+          "adverse": "Bleeding, **dyspnoea** (~15%, adenosine-mediated), ventricular pauses/bradycardia, hyperuricaemia, raised creatinine",
+          "pregnancy": "Avoid (limited data)",
+          "exam": "Twice daily; reversible, so offset faster. Aspirin > 100 mg reduces ticagrelor efficacy. Dyspnoea is a characteristic side effect"
+        },
+        {
+          "generic": "Prasugrel",
+          "class_form": "third-generation thienopyridine, irreversible P2Y12 blocker, prodrug; tablet 5, 10 mg",
+          "brands": "Effient (international), Indian generics",
+          "dose": "**60 mg loading**, then **10 mg OD** with aspirin (5 mg OD if weight < 60 kg). Generally **not recommended ≥ 75 y**. Give only once coronary anatomy known (at PCI)",
+          "indications": "ACS undergoing **PCI** (TRITON-TIMI 38), esp. diabetics and stent thrombosis on clopidogrel",
+          "contraindications": "**Previous stroke or TIA** (net harm, ↑ ICH), active bleeding, age ≥ 75 y (except high-risk diabetes/prior MI), weight < 60 kg (reduce dose), severe hepatic impairment, CABG planned (stop 7 days before)",
+          "moa": "Prodrug efficiently activated (esterases + single CYP step, mainly CYP3A4/2B6; not affected by CYP2C19 polymorphism) → irreversible P2Y12 blockade; faster and more potent than clopidogrel",
+          "adverse": "**Bleeding** (more than clopidogrel, including fatal), rash, TTP (rare)",
+          "pregnancy": "Avoid (limited data)",
+          "exam": "Contraindicated with prior stroke/TIA; avoid ≥ 75 y and < 60 kg. Not used with fibrinolysis"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Aspirin: irreversible COX-1 → ↓ TXA2; low dose spares PGI2. P2Y12 blockers: clopidogrel (prodrug, CYP2C19, irreversible), prasugrel (prodrug, irreversible, avoid prior stroke), ticagrelor (direct, reversible, BD, dyspnoea). GP IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban) - IV, during PCI; thrombocytopenia. Dipyridamole + aspirin for stroke prevention; cilostazol for intermittent claudication (contraindicated in HF)."
+    },
+    {
+      "title": "Fibrinolytic (thrombolytic) drugs",
+      "disease": "STEMI (when primary PCI not available in time), acute ischaemic stroke, massive (high-risk) pulmonary embolism, occluded catheters",
+      "intro": "Fibrinolytics convert **plasminogen to plasmin**, which lyses fibrin in clot. Benefit is time-dependent (**'time is muscle/brain'**): STEMI within 12 h (best < 3 h), stroke within 4.5 h. Fibrin-specific agents (alteplase, tenecteplase) act mainly on clot-bound plasminogen; streptokinase is non-specific (systemic fibrinogenolysis). **Absolute contraindications**: any prior ICH, ischaemic stroke within 3 months, known intracranial neoplasm/AVM, active internal bleeding (not menses), suspected aortic dissection, significant closed-head/facial trauma within 3 months, intracranial/spinal surgery within 2 months, severe uncontrolled HT unresponsive to treatment.",
+      "hindi": "Thrombolysis = थक्का घोलने वाली दवा। जितनी जल्दी दें उतना फायदा - STEMI में 12 घंटे के भीतर, स्ट्रोक में 4.5 घंटे के भीतर। सबसे बड़ा खतरा दिमाग में रक्तस्राव। Streptokinase दोबारा नहीं (antibodies बनती हैं)।",
+      "drugs": [
+        {
+          "generic": "Streptokinase",
+          "class_form": "non-fibrin-specific fibrinolytic, bacterial protein (beta-haemolytic streptococci); injection 7.5 lakh IU, 15 lakh IU vial",
+          "brands": "STPase, Shankinase",
+          "dose": "**STEMI: 1.5 million IU in 100 mL NS (or 5% dextrose) IV over 60 min**. PE/DVT: 2.5 lakh IU over 30 min, then 1 lakh IU/h for 24 h (PE) to 72 h (DVT)",
+          "indications": "STEMI (cheapest, widely used in Indian public hospitals), massive PE, extensive DVT (rare now); **not** used in acute ischaemic stroke",
+          "contraindications": "Absolute contraindications of fibrinolysis (see intro), **prior streptokinase exposure (5 days to ≥ 1 year) or recent streptococcal infection** (neutralising antibodies), allergy",
+          "moa": "Not an enzyme itself; forms **1:1 complex with plasminogen** → complex converts other plasminogen molecules to plasmin (free and fibrin-bound) → fibrin and fibrinogen degradation (systemic lytic state)",
+          "adverse": "Bleeding (ICH ~0.5%), **hypotension** (bradykinin; slow/stop infusion), **allergic reactions/fever**, anaphylaxis (rare), reperfusion arrhythmias, cholesterol embolism",
+          "pregnancy": "Relative contraindication (pregnancy and 1 week postpartum); use only if life-threatening",
+          "exam": "**Antigenic** → do not repeat; use tenecteplase/alteplase for re-thrombolysis. Hypotension during infusion is common. Not fibrin-specific"
+        },
+        {
+          "generic": "Alteplase (recombinant tissue plasminogen activator, rt-PA)",
+          "class_form": "fibrin-specific fibrinolytic (recombinant human t-PA); lyophilised powder 20, 50 mg",
+          "brands": "Actilyse",
+          "dose": "**Acute ischaemic stroke: 0.9 mg/kg (max 90 mg) - 10% IV bolus over 1 min, rest infused over 60 min, within 4.5 h** of onset (BP < 185/110). **STEMI (accelerated)**: 15 mg IV bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg) - total ≤ 100 mg over 90 min, with heparin. **Massive PE**: 100 mg over 2 h",
+          "indications": "**Acute ischaemic stroke**, STEMI, massive PE, catheter occlusion (low dose 2 mg)",
+          "contraindications": "Absolute contraindications of fibrinolysis; stroke-specific: haemorrhage on CT, BP > 185/110 not controlled, platelets < 1 lakh, INR > 1.7 or recent DOAC, glucose < 50 mg/dL, extensive infarct on CT",
+          "moa": "Serine protease that binds fibrin → activates **fibrin-bound plasminogen** to plasmin much more than circulating plasminogen → local clot lysis. t1/2 4-6 min (needs infusion). Non-antigenic",
+          "adverse": "**Intracranial haemorrhage** (~6% symptomatic in stroke), other bleeding, **orolingual angioedema** (esp. with ACEi), reperfusion arrhythmias",
+          "pregnancy": "Relative contraindication; used in life-threatening PE/stroke case-by-case (does not cross placenta significantly)",
+          "exam": "Only alteplase/tenecteplase used in stroke, never streptokinase. No antiplatelet/anticoagulant for 24 h after stroke thrombolysis. Repeatable (non-antigenic)"
+        },
+        {
+          "generic": "Tenecteplase (TNK-tPA)",
+          "class_form": "genetically modified t-PA (3 substitutions): longer t1/2, more fibrin-specific, PAI-1 resistant; vial 20, 30, 40 mg",
+          "brands": "Metalyse, Elaxim (Indian biosimilar)",
+          "dose": "**STEMI: single IV bolus over 5-10 s, weight-based** - < 60 kg 30 mg; 60-69 kg 35 mg; 70-79 kg 40 mg; 80-89 kg 45 mg; ≥ 90 kg 50 mg (≈ 0.5 mg/kg); **half dose if ≥ 75 y**. Acute ischaemic stroke: 0.25 mg/kg single bolus (max 25 mg) within 4.5 h",
+          "indications": "**STEMI** (pre-hospital and in-hospital fibrinolysis), acute ischaemic stroke (now an accepted alternative to alteplase)",
+          "contraindications": "Absolute contraindications of fibrinolysis (see intro); caution in age ≥ 75 y (ICH risk - half dose), recent CPR > 10 min, oral anticoagulant therapy",
+          "moa": "Binds fibrin → converts fibrin-bound plasminogen to plasmin; 14-fold greater fibrin specificity and 80-fold resistance to PAI-1 vs alteplase; t1/2 ~20-24 min allows **single bolus**",
+          "adverse": "Bleeding, ICH (~0.9% in STEMI), allergic reactions (rare), reperfusion arrhythmias",
+          "pregnancy": "Relative contraindication; only if life-threatening",
+          "exam": "**Single bolus** → ideal for pre-hospital/district hospital thrombolysis; give with aspirin, clopidogrel and enoxaparin/heparin. Check reperfusion at 60-90 min (ST resolution > 50%); failed → rescue PCI"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Fibrin-specificity: tenecteplase > alteplase > reteplase > streptokinase (non-specific). Antigenic: streptokinase (and anistreplase). Bolus dosing: tenecteplase (single), reteplase (double bolus 10 U + 10 U 30 min apart). Signs of successful reperfusion: pain relief, ST resolution > 50%, reperfusion arrhythmia (accelerated idioventricular rhythm). Bleeding from fibrinolytics: stop drug, cryoprecipitate, tranexamic acid."
+    },
+    {
+      "title": "Haemostatic drugs (coagulants and antifibrinolytics)",
+      "disease": "Trauma haemorrhage, postpartum haemorrhage (PPH), menorrhagia, surgical bleeding, vitamin K deficiency bleeding, warfarin over-anticoagulation, haemophilia/von Willebrand dental procedures",
+      "intro": "Systemic haemostatics either prevent clot breakdown (antifibrinolytics: tranexamic acid, aminocaproic acid) or replace deficient factors (vitamin K, plasma products, factor concentrates). Local haemostatics (gelatin sponge, oxidised cellulose, thrombin, adrenaline) control surface oozing. Tranexamic acid works best when given **early (within 3 h)** of bleeding.",
+      "hindi": "Tranexamic acid चोट या प्रसव के बाद खून बहने में 3 घंटे के भीतर दें - जान बचाता है। नवजात को जन्म पर Vitamin K 1 mg की सुई - रक्तस्राव (VKDB) से बचाव। Vitamin K की IV सुई धीरे दें।",
+      "drugs": [
+        {
+          "generic": "Tranexamic acid (TXA)",
+          "class_form": "synthetic lysine analogue antifibrinolytic; tablet 500 mg, injection 100 mg/mL (5 mL); combos with mefenamic acid",
+          "brands": "Pause, Trapic; Pause-MF, Trapic-MF (with mefenamic acid)",
+          "dose": "**Trauma (CRASH-2)**: 1 g IV over 10 min within 3 h of injury, then 1 g over 8 h. **PPH (WOMAN trial, WHO)**: 1 g IV over 10 min within 3 h of birth; second 1 g if bleeding continues after 30 min or restarts within 24 h. **Menorrhagia**: 1-1.3 g oral TDS for up to 5 days during menses. Surgery: 10-15 mg/kg IV. Reduce dose in renal impairment",
+          "indications": "Trauma haemorrhage, PPH, heavy menstrual bleeding, cardiac/orthopaedic surgery, dental extraction in haemophilia/vWD (also mouthwash), epistaxis, hereditary angioedema prophylaxis, upper GI bleed (not beneficial - HALT-IT), fibrinolytic overdose",
+          "contraindications": "**Active thromboembolism** (DVT, PE, cerebral thrombosis), history of thrombosis, DIC with active clotting, subarachnoid haemorrhage (cerebral oedema/infarction), severe renal impairment (accumulates), upper urinary tract bleeding (ureteric clot obstruction). **Seizures** (high dose); caution with OCPs (thrombosis)",
+          "moa": "Binds **lysine-binding sites on plasminogen** → prevents plasminogen/plasmin binding to fibrin → inhibits fibrinolysis (≈ 10× more potent than aminocaproic acid). Stabilises existing clot; does not form new clot",
+          "adverse": "Nausea, diarrhoea, giddiness, hypotension on fast IV push, **seizures** (high dose, cardiac surgery), thrombosis (rare), colour vision disturbance (stop drug)",
+          "pregnancy": "Used in PPH; crosses placenta; compatible with breastfeeding",
+          "exam": "Benefit only if given **within 3 h** (after 3 h it may increase death from bleeding in trauma). On WHO Essential Medicines List; part of PPH bundle with uterotonics"
+        },
+        {
+          "generic": "Vitamin K1 (Phytonadione / Phytomenadione)",
+          "class_form": "fat-soluble vitamin (natural, plant-derived K1); injection 10 mg/mL, 1 mg/0.5 mL (paediatric); tablet 10 mg",
+          "brands": "Kenadion",
+          "dose": "**Newborn prophylaxis: 1 mg IM at birth** (0.5 mg if birth weight < 1000 g per national guideline). Warfarin reversal: INR > 10 without bleeding 2.5-5 mg oral; major bleeding **5-10 mg slow IV** (≤ 1 mg/min, diluted) + PCC. Vitamin K deficiency (malabsorption, obstructive jaundice): 10 mg IM/IV OD",
+          "indications": "**Prevention of vitamin K deficiency bleeding (haemorrhagic disease) of newborn**, warfarin/coumarin overdose, hypoprothrombinaemia due to obstructive jaundice, malabsorption, prolonged broad-spectrum antibiotics, liver disease (limited response), superwarfarin rodenticide poisoning",
+          "contraindications": "Hypersensitivity. Not effective for heparin or DOAC reversal. Avoid IM in severe coagulopathy (haematoma) - use slow IV. Large doses cause warfarin resistance for days (prefer low doses if re-anticoagulation planned)",
+          "moa": "Cofactor for **gamma-glutamyl carboxylase** → carboxylation of glutamate residues of factors **II, VII, IX, X** and proteins C, S → allows Ca2+ binding and activity. Effect starts in 6-12 h (needs new factor synthesis)",
+          "adverse": "**Anaphylactoid reaction with rapid IV** (flushing, dyspnoea, hypotension, cardiac arrest - polyethoxylated castor oil vehicle), pain/haematoma at IM site",
+          "pregnancy": "Safe; given to mothers on enzyme-inducing antiepileptics in late pregnancy (per protocol)",
+          "exam": "**Menadione (K3)** is not used in newborns: causes **haemolysis in G6PD deficiency** and **kernicterus**. Phytonadione is the form of choice. Newborn VKDB risk ↑ in exclusively breastfed babies (breast milk low in vitamin K)"
+        },
+        {
+          "generic": "Ethamsylate (Etamsylate)",
+          "class_form": "capillary-stabilising haemostatic (non-hormonal); tablet 250, 500 mg; injection 125 mg/mL; combos with tranexamic acid/mefenamic acid",
+          "brands": "Dicynene (international); many Indian generics and fixed-dose combinations",
+          "dose": "Oral 500 mg QID (or 250-500 mg TDS-QID) from start of menses for up to 10 days in menorrhagia. IV/IM 250-500 mg every 4-6 h for capillary bleeding (per label)",
+          "indications": "Capillary bleeding, menorrhagia (IUCD-related), epistaxis, haematuria, after dental/ENT surgery, periventricular haemorrhage prevention in preterm (old use, not recommended now)",
+          "contraindications": "Porphyria, hypersensitivity (contains sulfite in injection - asthma), history of thromboembolism (caution)",
+          "moa": "Exact mechanism unclear; **improves platelet adhesion** and capillary wall resistance (restores endothelial integrity, inhibits PGI2 synthesis); does **not** affect coagulation tests or fibrinolysis",
+          "adverse": "Nausea, headache, rash, transient hypotension (IV), fever",
+          "pregnancy": "Avoid unless clearly needed (limited data)",
+          "exam": "Weaker evidence than tranexamic acid (TXA reduces menstrual blood loss more). Does not alter PT, aPTT or bleeding time significantly"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Antifibrinolytics: tranexamic acid, epsilon-aminocaproic acid (lysine analogues); aprotinin (withdrawn, then restricted - renal failure and mortality). PPH: oxytocin first-line uterotonic + TXA within 3 h. Haemophilia A: factor VIII concentrate, desmopressin (mild), emicizumab prophylaxis; haemophilia B: factor IX. Vitamin K1 to every newborn at birth. Snake bite coagulopathy: anti-snake venom, not vitamin K or TXA."
+    }
+  ],
+  "summary": [
+    "Oral iron first line: **60-120 mg elemental iron/day**, continue 3 months after Hb normalises; take with vitamin C, away from tea, milk, antacids, PPIs.",
+    "Iron poisoning antidote: **desferrioxamine**. Parenteral iron: iron sucrose (≤ 200 mg/dose), ferric carboxymaltose (up to 1000 mg single dose; hypophosphataemia).",
+    "Anemia Mukt Bharat: pregnant women 1 IFA (60 mg + 500 mcg) daily for 180 days from 2nd trimester; adolescents weekly blue tablet (WIFS); children 6-59 months 1 mL syrup biweekly.",
+    "Never give folic acid alone in undiagnosed megaloblastic anaemia - may precipitate SACD (B12 deficiency). Methotrexate rescue = folinic acid.",
+    "Pernicious anaemia: lifelong B12 (IM monthly or high-dose oral). Hypokalaemia during early treatment of severe megaloblastic anaemia.",
+    "Erythropoietin in CKD: target Hb 10-11.5 g/dL; iron deficiency is the commonest cause of ESA resistance; causes hypertension and PRCA.",
+    "Heparin acts via antithrombin (monitor aPTT; antidote protamine); safe in pregnancy; HIT is a prothrombotic emergency.",
+    "LMWH: anti-Xa > anti-IIa, SC, monitor anti-Xa in renal failure/pregnancy; anticoagulant of choice in pregnancy.",
+    "Warfarin: VKORC1 inhibitor → ↓ II, VII, IX, X, C, S; monitor INR (2-3); heparin overlap ≥ 5 days; teratogenic; many CYP interactions.",
+    "DOACs: apixaban/rivaroxaban (Xa) and dabigatran (thrombin); no INR monitoring; **contraindicated in mechanical valves and pregnancy**.",
+    "Antidotes: protamine (heparin), vitamin K + PCC (warfarin), **idarucizumab** (dabigatran), **andexanet alfa** (Xa inhibitors).",
+    "Aspirin irreversibly acetylates COX-1 → ↓ TXA2 for platelet life; Reye's syndrome in children.",
+    "Clopidogrel needs CYP2C19 activation (avoid omeprazole); ticagrelor reversible, causes dyspnoea; prasugrel contraindicated after stroke/TIA.",
+    "Fibrinolytics: streptokinase antigenic (no repeat) and not used in stroke; alteplase 0.9 mg/kg for stroke within 4.5 h; tenecteplase single weight-based bolus for STEMI.",
+    "Tranexamic acid within 3 h for trauma and PPH; vitamin K1 1 mg IM to every newborn; menadione causes haemolysis in G6PD deficiency."
+  ]
+}

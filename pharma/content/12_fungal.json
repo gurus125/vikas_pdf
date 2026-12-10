@@ -1,0 +1,327 @@
+{
+  "chapter_no": 12,
+  "part": "B",
+  "title": "Fungal Diseases & Antifungal Drugs",
+  "hindi_title": "फंगल रोग और एंटीफंगल दवाएँ (Fungal infections)",
+  "classification": [
+    "**Polyene macrolides**: Amphotericin B (conventional deoxycholate, liposomal, lipid complex), Nystatin, Natamycin (eye)",
+    "**Azoles — Imidazoles**: Ketoconazole, Clotrimazole, Miconazole, Econazole, Oxiconazole, Sertaconazole, Luliconazole, Eberconazole (mostly topical)",
+    "**Azoles — Triazoles (systemic)**: Fluconazole, Itraconazole (incl. SUBA), Voriconazole, Posaconazole, Isavuconazole",
+    "**Echinocandins**: Caspofungin, Micafungin, Anidulafungin, Rezafungin (once weekly)",
+    "**Allylamines**: Terbinafine (oral, topical), Naftifine, Butenafine (benzylamine)",
+    "**Antimetabolite**: Flucytosine (5-FC)",
+    "**Mitotic inhibitor**: Griseofulvin",
+    "**Others (topical)**: Amorolfine (morpholine), Ciclopirox olamine (hydroxypyridone), Tolnaftate, Whitfield ointment (benzoic + salicylic acid), Selenium sulfide, Potassium iodide (sporotrichosis)",
+    "**Anti-Pneumocystis**: Cotrimoxazole (DOC), Pentamidine, Atovaquone, Clindamycin + primaquine, Dapsone"
+  ],
+  "sections": [
+    {
+      "title": "Polyene antifungals: Amphotericin B and Nystatin",
+      "disease": "Mucormycosis, cryptococcal meningitis, invasive candidiasis and aspergillosis, histoplasmosis, kala-azar (visceral leishmaniasis); oral, oesophageal and vaginal candidiasis (nystatin)",
+      "intro": "Polyenes bind **ergosterol** in the fungal cell membrane and form **pores/channels** → leakage of K+ and other ions → **fungicidal**. They also bind (less avidly) to **cholesterol** in human cell membranes — the basis of toxicity (especially renal tubules). Lipid formulations deliver the drug to the reticuloendothelial system and release less free drug to the kidney → much less nephrotoxicity, allowing higher doses.",
+      "hindi": "Amphotericin B — mucormycosis (black fungus) की DOC। Conventional AmB से kidney खराब और K+ कम होता है; liposomal AmB ज़्यादा सुरक्षित पर महँगा। हमेशा 5% dextrose में घोलें, saline में नहीं। Nystatin सिर्फ़ local (मुँह/vagina) में।",
+      "drugs": [
+        {
+          "generic": "Amphotericin B — conventional (deoxycholate, AmB-d)",
+          "class_form": "polyene macrolide; IV infusion 50 mg vial",
+          "brands": "Fungizone, Amphotret",
+          "dose": "**0.5–1 mg/kg/day IV** infused over 4–6 h in **5% dextrose** (precipitates in saline); 1 mg test dose optional; cryptococcal induction 1 mg/kg/day. Kala-azar: 1 mg/kg alternate days/daily x 15–20 doses (older). Bladder irrigation / intrathecal in special cases",
+          "indications": "Life-threatening systemic mycoses: mucormycosis, cryptococcal meningitis (with flucytosine), invasive candidiasis, aspergillosis, histoplasmosis, blastomycosis; **visceral leishmaniasis**; empirical therapy in febrile neutropenia",
+          "contraindications": "Renal impairment (use lipid form); **other nephrotoxins** (aminoglycosides, cyclosporine, tacrolimus, cisplatin, cidofovir, NSAIDs); hypokalaemia potentiates **digoxin** toxicity; corticosteroids worsen K+ loss",
+          "moa": "Binds **ergosterol** → forms transmembrane **pores** → leakage of K+, Na+ and small molecules → fungal cell death (fungicidal); also immunostimulant and oxidative damage",
+          "adverse": "**Infusion reactions** ('shake and bake' — fever, chills, rigors, hypotension; premedicate with paracetamol, antihistamine, hydrocortisone); **nephrotoxicity** (azotaemia, RTA type 1); **hypokalaemia, hypomagnesaemia**; normocytic anaemia (↓ erythropoietin); thrombophlebitis; arrhythmia if infused rapidly",
+          "pregnancy": "**Preferred systemic antifungal in pregnancy** (no teratogenicity reported); breastfeeding — limited data, probably acceptable",
+          "exam": "Reduce nephrotoxicity: **saline loading (500 mL–1 L NS before infusion)**, avoid other nephrotoxins, K+/Mg2+ supplementation, use lipid formulation. Not absorbed orally; poor CSF penetration but still effective in meningitis. Resistance rare (C. lusitaniae, A. terreus, C. auris some)"
+        },
+        {
+          "generic": "Amphotericin B — liposomal (L-AmB) / lipid complex (ABLC)",
+          "class_form": "lipid formulation of polyene; IV infusion 50 mg vial",
+          "brands": "AmBisome, Fungisome, Phosome",
+          "dose": "**3–5 mg/kg/day IV** over 1–2 h; **mucormycosis 5 mg/kg/day (10 mg/kg/day for CNS involvement)**; cryptococcal meningitis: **single 10 mg/kg dose** (WHO 2022) or 3–4 mg/kg/day; **kala-azar: 10 mg/kg single dose** (Indian national programme). ABLC 5 mg/kg/day",
+          "indications": "Same as conventional, preferred in **mucormycosis**, renal impairment, intolerance to AmB-d, febrile neutropenia, **visceral leishmaniasis (single-dose L-AmB in India)**, invasive fungal infection in children",
+          "contraindications": "Hypersensitivity; same interactions (nephrotoxins, digoxin, corticosteroids) but lower risk",
+          "moa": "Same as AmB; lipid carrier delivers drug to macrophages/infected tissue and releases it at fungal cell, with less binding to renal cell cholesterol",
+          "adverse": "Fewer infusion reactions and **much less nephrotoxicity**; still hypokalaemia, hypomagnesaemia; infusion-related back/chest pain (liposomal), hepatotoxicity (rare); very expensive",
+          "pregnancy": "Preferred in pregnancy (as conventional AmB)",
+          "exam": "**DOC for mucormycosis** — 2021 post-COVID mucormycosis epidemic in India caused shortages of L-AmB. Single-dose 10 mg/kg L-AmB is used for kala-azar elimination in India"
+        },
+        {
+          "generic": "Nystatin",
+          "class_form": "polyene; oral suspension 1,00,000 units/mL, tablets (GI), vaginal tablet 1,00,000 units, cream/ointment",
+          "brands": "Mycostatin, Nystatin (many generics)",
+          "dose": "**Oral thrush**: adult 4–6 mL (4–6 lakh units) QID, **swish and swallow** after feeds x 7–14 days (continue 48 h after cure); infants 1–2 mL QID. **Vaginal**: 1 tablet (1 lakh units) at night x 14 days. Topical: apply BID–TID",
+          "indications": "Oral/oropharyngeal and oesophageal candidiasis (local), intestinal candidiasis, vulvovaginal candidiasis, cutaneous candidiasis (intertrigo, napkin dermatitis), prophylaxis in neonates/immunocompromised",
+          "contraindications": "Hypersensitivity; **not for systemic infections** (not absorbed)",
+          "moa": "Same as amphotericin B — binds ergosterol, forms pores → fungal cell death; **not absorbed from gut, skin or mucosa**",
+          "adverse": "Bitter taste, nausea, vomiting, diarrhoea with high oral doses; local irritation",
+          "pregnancy": "Safe (not absorbed); safe in breastfeeding",
+          "exam": "**Too toxic for parenteral use** — only topical/local. Active only against Candida (not dermatophytes). Named after NY State (NYSTATe)"
+        }
+      ],
+      "exam_points": "AmB: **ergosterol-binding pore former**, fungicidal; 0.5–1 mg/kg/day in **5% dextrose**; toxicities = **infusion reactions, nephrotoxicity, hypokalaemia/hypomagnesaemia, anaemia**. Liposomal AmB **5–10 mg/kg** = DOC for **mucormycosis**; single 10 mg/kg for kala-azar and cryptococcal meningitis (WHO). AmB is the systemic antifungal of choice in pregnancy. Nystatin = topical/oral local only."
+    },
+    {
+      "title": "Azole antifungals (imidazoles and triazoles)",
+      "disease": "Candidiasis (mucocutaneous, invasive), cryptococcosis, dermatophytosis (tinea), pityriasis versicolor, aspergillosis, histoplasmosis, mucormycosis (posaconazole, isavuconazole), seborrhoeic dermatitis",
+      "intro": "All azoles inhibit fungal **lanosterol 14α-demethylase (CYP51)** → ergosterol synthesis blocked + toxic methylsterols accumulate → membrane dysfunction (**fungistatic** for yeasts; voriconazole fungicidal for Aspergillus). Imidazoles (2 N in ring) are mostly topical; triazoles (3 N) are more selective for fungal CYP, safer systemically. All azoles **inhibit human CYP3A4** (fluconazole mainly CYP2C9/2C19, 3A4 at high dose) → many drug interactions; most prolong **QT** (except isavuconazole which shortens QT) and can cause hepatotoxicity.",
+      "hindi": "Azoles ergosterol बनने से रोकते हैं (14α-demethylase)। Fluconazole 150 mg एक dose = vaginal candidiasis। Voriconazole = Aspergillus की DOC (दृष्टि धुँधली)। Mucor पर voriconazole काम नहीं करता — posaconazole/isavuconazole देते हैं। Oral ketoconazole अब नहीं (liver toxicity) — सिर्फ़ cream/shampoo।",
+      "drugs": [
+        {
+          "generic": "Fluconazole",
+          "class_form": "triazole; tablet/capsule 50/150/200/400 mg, oral suspension, IV 2 mg/mL, eye drops",
+          "brands": "Forcan, Zocon, Syscan",
+          "dose": "**Vaginal candidiasis: 150 mg single dose**. Oropharyngeal: 200 mg day 1 then 100–200 mg OD x 7–14 days; oesophageal 200–400 mg OD x 14–21 days. Candidaemia (step-down): 800 mg load then **400 mg OD**. **Cryptococcal**: 800 mg/day consolidation x 8 weeks, then 200 mg OD maintenance. Tinea/versicolor: 150–300 mg weekly. Child 3–12 mg/kg/day. Halve dose if CrCl <50",
+          "indications": "Oral, oesophageal, vaginal candidiasis; candiduria; step-down for invasive candidiasis (susceptible species); **cryptococcal meningitis** (consolidation and maintenance; part of induction), coccidioidal meningitis; prophylaxis in transplant/neutropenia; tinea, pityriasis versicolor",
+          "contraindications": "QT-prolonging drugs (cisapride, pimozide, erythromycin, quinidine); inhibits CYP2C9/2C19/3A4 → ↑ **warfarin**, phenytoin, sulfonylureas, cyclosporine, tacrolimus; rifampicin ↓ levels; renal impairment (dose reduction); liver disease caution",
+          "moa": "Inhibits fungal **lanosterol 14α-demethylase** (CYP51) → ↓ ergosterol, accumulation of 14α-methylsterols → fungistatic",
+          "adverse": "Nausea, headache, rash, **hepatotoxicity** (rare, can be severe), **QT prolongation/torsades**, alopecia with long-term high dose; SJS (rare)",
+          "pregnancy": "**Avoid high/prolonged doses in 1st trimester** (≥400 mg/day — craniofacial/skeletal defects); single 150 mg dose also linked to small miscarriage risk → use **topical clotrimazole** for vaginal candidiasis in pregnancy. Compatible with breastfeeding",
+          "exam": "**Water-soluble, ~90% oral bioavailability, excreted unchanged in urine** (useful in candiduria; adjust in renal failure), **excellent CSF penetration** (>70%). **No activity against Aspergillus or Mucorales; C. krusei intrinsically resistant; C. glabrata** dose-dependent; **C. auris** usually resistant"
+        },
+        {
+          "generic": "Itraconazole (conventional and SUBA)",
+          "class_form": "triazole; capsule 100/200 mg (conventional), **SUBA-itraconazole** capsule 50/65/100/130 mg (super bioavailable), oral solution",
+          "brands": "Canditral, Itaspor; SUBA forms: many Indian brands",
+          "dose": "**Dermatophytosis**: 100–200 mg/day (≈5 mg/kg/day) x 4–8 weeks (until clinical cure + 2 weeks); **onychomycosis pulse**: 200 mg BID x 1 week per month (2 pulses fingernails, 3 toenails). **Histoplasmosis/ABPA/CPA**: 200 mg TID x 3 days, then 200 mg BID. Versicolor 200 mg OD x 5–7 days. Conventional capsule **with food/acidic drink**; SUBA 50 mg ≈ 100 mg conventional, absorption independent of food/acid",
+          "indications": "Dermatophytosis (tinea corporis/cruris/pedis — **now first choice in Indian recalcitrant tinea**), onychomycosis, pityriasis versicolor, oral/vaginal candidiasis; **histoplasmosis, blastomycosis, sporotrichosis**, chromoblastomycosis; **ABPA, chronic pulmonary aspergillosis**; talaromycosis",
+          "contraindications": "**Congestive heart failure / ventricular dysfunction** (negative inotropic); strong CYP3A4 inhibitor → contraindicated with **simvastatin, lovastatin**, midazolam/triazolam (oral), ergots, cisapride, pimozide, dofetilide; **antacids/PPIs/H2 blockers reduce absorption** of conventional capsules; rifampicin, phenytoin reduce levels; liver disease",
+          "moa": "Inhibits fungal 14α-demethylase (CYP51) → ergosterol depletion; highly lipophilic — accumulates in **skin, nails, sebum**",
+          "adverse": "Nausea, abdominal pain, rash, **hepatotoxicity**, **CHF/oedema**, hypokalaemia, hypertension (mineralocorticoid-like), peripheral neuropathy",
+          "pregnancy": "Avoid (teratogenic in animals); contraception during and for 2 months after therapy (onychomycosis)",
+          "exam": "**Absorption of conventional capsule needs gastric acid and food**; SUBA = solid dispersion in polymer matrix → **better, predictable absorption at lower dose**. Poor CSF penetration, negligible urinary excretion (not for meningitis or UTI). Active against Aspergillus (not Mucor)"
+        },
+        {
+          "generic": "Voriconazole",
+          "class_form": "second-generation triazole (fluconazole derivative); tablet 50/200 mg, suspension, IV 200 mg vial",
+          "brands": "Vfend; many generics",
+          "dose": "**IV loading 6 mg/kg 12-hourly x 2 doses, then 4 mg/kg 12-hourly**. **Oral (≥40 kg): 400 mg 12-hourly x 2 doses, then 200 mg 12-hourly** (1 h before or after meals). Trough level monitoring (TDM) target ~1–5.5 mg/L",
+          "indications": "**Invasive aspergillosis (DOC)**, fluconazole-resistant Candida (C. krusei, C. glabrata), candidaemia in non-neutropenic patients, Scedosporium and Fusarium infections, fungal keratitis (topical 1%)",
+          "contraindications": "Rifampicin, rifabutin, carbamazepine, long-acting barbiturates, ritonavir high dose, St John's wort (↓ levels); sirolimus, ergots, pimozide, quinidine (↑ levels/QT); **IV form in CrCl <50** (SBECD vehicle accumulates — use oral); hepatic impairment (dose reduce)",
+          "moa": "Potent inhibitor of fungal 14α-demethylase → ergosterol depletion; **fungicidal against Aspergillus**, fungistatic against Candida; metabolised by CYP2C19 (polymorphism), 2C9, 3A4",
+          "adverse": "**Transient visual disturbances** (photopsia, blurred/altered colour vision ~30%), **visual hallucinations**, **photosensitivity** and **squamous cell skin cancer** (long-term), **hepatotoxicity**, QT prolongation, **periostitis (fluoride excess)**, rash, SJS",
+          "pregnancy": "**Avoid** — teratogenic in animals (Category D); effective contraception",
+          "exam": "**DOC for invasive aspergillosis**. **Not active against Mucorales** — breakthrough mucormycosis can occur on voriconazole. Classic AEs: visual changes + photosensitivity. Wide variation in levels due to **CYP2C19 polymorphism** → TDM"
+        },
+        {
+          "generic": "Posaconazole",
+          "class_form": "broad-spectrum triazole (itraconazole analogue); delayed-release (DR) tablet 100 mg, oral suspension 40 mg/mL, IV 300 mg",
+          "brands": "Noxafil; many Indian generics",
+          "dose": "**DR tablet / IV: 300 mg BID on day 1 (loading), then 300 mg OD**. Suspension: prophylaxis 200 mg TID; treatment 400 mg BID with **fatty meal**. TDM trough >0.7 mg/L (prophylaxis), >1 mg/L (treatment)",
+          "indications": "**Prophylaxis** of invasive Aspergillus/Candida infections in **AML/MDS with neutropenia** and **HSCT with GVHD**; **step-down/salvage therapy for mucormycosis** after initial L-AmB; invasive aspergillosis (alternative/salvage); refractory oropharyngeal candidiasis",
+          "contraindications": "Strong CYP3A4 inhibitor — contraindicated with **sirolimus**, ergots, pimozide, quinidine, simvastatin/lovastatin/atorvastatin; reduce tacrolimus/cyclosporine doses; PPIs and H2 blockers reduce suspension absorption (not DR tablet); rifampicin, efavirenz ↓ levels",
+          "moa": "Inhibits 14α-demethylase; extended spectrum includes **Mucorales** and Aspergillus",
+          "adverse": "Nausea, vomiting, diarrhoea, headache, **hepatotoxicity**, **QT prolongation**, hypokalaemia, pseudohyperaldosteronism (hypertension, hypokalaemia)",
+          "pregnancy": "Avoid (skeletal malformations in animals) unless no alternative",
+          "exam": "Triazole **active against Mucorales** (with isavuconazole). **DR tablet** has better, food-independent absorption than suspension. Used as oral step-down in post-COVID mucormycosis"
+        },
+        {
+          "generic": "Isavuconazole (isavuconazonium sulfate)",
+          "class_form": "broad-spectrum triazole (water-soluble prodrug); capsule 186 mg isavuconazonium (=100 mg isavuconazole), IV 372 mg vial (=200 mg)",
+          "brands": "Cresemba; Indian generics available",
+          "dose": "**Loading: 372 mg isavuconazonium (200 mg isavuconazole) every 8 h x 6 doses (48 h), then 372 mg OD** (oral or IV), starting 12–24 h after last loading dose; no renal adjustment",
+          "indications": "**Invasive aspergillosis** (first line alternative to voriconazole), **mucormycosis** (when AmB inappropriate or as step-down)",
+          "contraindications": "**Familial short QT syndrome**; strong CYP3A4 inhibitors (ketoconazole, ritonavir high dose) and inducers (rifampicin, carbamazepine, long-acting barbiturates, St John's wort)",
+          "moa": "Prodrug cleaved by plasma esterases to isavuconazole → inhibits 14α-demethylase",
+          "adverse": "Nausea, vomiting, diarrhoea, hepatotoxicity, infusion reactions, **QT shortening** (unique), headache; fewer visual and skin effects than voriconazole",
+          "pregnancy": "Avoid — skeletal abnormalities and perinatal mortality in animals",
+          "exam": "Unlike other azoles it **shortens QT**; **IV form has no cyclodextrin** → usable in renal impairment; predictable linear kinetics (TDM usually not needed)"
+        },
+        {
+          "generic": "Clotrimazole",
+          "class_form": "imidazole (topical); 1% cream/powder/lotion, 1% mouth paint, 10 mg troche (lozenge), vaginal tablet 100/200/500 mg, 1% ear drops",
+          "brands": "Candid, Canesten, Candid-V (vaginal)",
+          "dose": "**Skin**: 1% cream BID x 2–4 weeks (continue 2 weeks after clinical cure). **Oral thrush**: 10 mg troche 5 times/day x 14 days or 1% mouth paint QID. **Vaginal**: 500 mg pessary single dose at night, or 100 mg x 6–7 nights, or 200 mg x 3 nights",
+          "indications": "Tinea corporis, cruris, pedis; cutaneous candidiasis, intertrigo; pityriasis versicolor; oral candidiasis; **vulvovaginal candidiasis (first choice in pregnancy — 7-day course)**; otomycosis",
+          "contraindications": "Hypersensitivity. Avoid steroid-combination creams (e.g. clotrimazole + beclomethasone) in tinea. Vaginal pessaries may damage latex condoms",
+          "moa": "Inhibits 14α-demethylase → ergosterol depletion; at high local concentrations direct membrane damage (fungicidal)",
+          "adverse": "Local burning, erythema, irritation; troche: nausea, raised LFTs (rare)",
+          "pregnancy": "**Topical/vaginal use safe** in pregnancy (preferred over oral fluconazole)",
+          "exam": "Too toxic orally for systemic use (induces own metabolism) → topical/troche only. **Indian dermatophytosis epidemic linked to OTC steroid + antifungal + antibacterial FDC creams** — avoid them"
+        },
+        {
+          "generic": "Ketoconazole",
+          "class_form": "imidazole; 2% cream, 2% shampoo, soap; oral tablet 200 mg (restricted)",
+          "brands": "Nizral, Ketoconazole 2% shampoo (many generics)",
+          "dose": "**Topical**: 2% cream OD–BID x 2–4 weeks; **shampoo 2%**: pityriasis versicolor — apply to skin, leave **5 min**, wash, daily x 5 days; seborrhoeic dermatitis/dandruff — twice weekly x 2–4 weeks, then weekly. Oral 200–400 mg OD only per label in exceptional cases",
+          "indications": "Topical: **pityriasis versicolor, seborrhoeic dermatitis, dandruff**, tinea, cutaneous candidiasis, adjunct in tinea capitis (shampoo). Oral (specialist): endemic mycoses only when no alternative; **Cushing syndrome** (steroidogenesis inhibitor; levoketoconazole)",
+          "contraindications": "**Oral**: liver disease, with drugs metabolised by CYP3A4 (simvastatin, midazolam, cisapride, QT drugs), antacids/PPIs (needs acid). Not for fungal meningitis (poor CSF)",
+          "moa": "Inhibits fungal 14α-demethylase; **also inhibits human steroidogenic CYPs** (side-chain cleavage, 17α-hydroxylase/17,20-lyase, 11β-hydroxylase) → ↓ cortisol and testosterone",
+          "adverse": "Oral: **severe hepatotoxicity**, **adrenal insufficiency**, **gynaecomastia, oligospermia, loss of libido**, menstrual irregularity, QT prolongation; topical: irritation",
+          "pregnancy": "Oral: avoid (teratogenic in animals). Topical: minimal absorption, acceptable",
+          "exam": "**Oral ketoconazole suspended in EU and restricted by US FDA (2013)** for fungal infections due to hepatotoxicity and adrenal insufficiency → now essentially **topical only**. Anti-androgenic effects; first oral azole"
+        },
+        {
+          "generic": "Luliconazole",
+          "class_form": "imidazole (topical, ketene dithioacetal); 1% cream, lotion; 10% nail solution (Japan)",
+          "brands": "Lulifin, Luliconazole 1% (many generics)",
+          "dose": "**1% cream once daily** — tinea corporis/cruris 2–4 weeks (label 1–2 weeks; in Indian recalcitrant cases continue 2 weeks after clinical cure); tinea pedis 2–4 weeks",
+          "indications": "Tinea corporis, cruris, pedis (dermatophytosis), cutaneous candidiasis, pityriasis versicolor; widely used as **topical adjunct to oral itraconazole/terbinafine** in Indian recalcitrant dermatophytosis",
+          "contraindications": "Hypersensitivity; avoid eyes and mucosa; avoid with topical steroid combinations",
+          "moa": "Inhibits 14α-demethylase; very potent in vitro against dermatophytes (low MIC); good retention in stratum corneum",
+          "adverse": "Local irritation, contact dermatitis, pruritus",
+          "pregnancy": "Minimal systemic absorption — acceptable if needed",
+          "exam": "**Once-daily** topical azole, short treatment courses; one of the most used topical antifungals in India"
+        },
+        {
+          "generic": "Miconazole",
+          "class_form": "imidazole; 2% cream/powder, **2% oral gel**, mucoadhesive buccal tablet 50 mg, vaginal cream/pessary 100/200/1200 mg",
+          "brands": "Daktarin, Micogel",
+          "dose": "**Skin**: 2% cream BID x 2–6 weeks. **Oral gel** 20 mg/g: 2.5 mL (½ measuring spoon) QID after meals for adults, continue 7 days after cure; infants 4–24 months 1.25 mL QID (smear in mouth, not as a lump — choking risk). Vaginal: 200 mg x 3 nights or 100 mg x 7 nights",
+          "indications": "Oral and oropharyngeal candidiasis, cutaneous candidiasis, tinea, angular cheilitis, vulvovaginal candidiasis",
+          "contraindications": "**Warfarin** — even **oral gel** markedly ↑ INR (bleeding) → avoid or monitor INR; sulfonylureas (hypoglycaemia), phenytoin; infants <4 months (oral gel — choking); liver dysfunction (oral)",
+          "moa": "Inhibits 14α-demethylase → ergosterol depletion; also inhibits peroxidase → toxic peroxide accumulation",
+          "adverse": "Topical irritation; oral gel: nausea, vomiting, taste disturbance",
+          "pregnancy": "Topical/vaginal acceptable; oral gel — avoid in 1st trimester unless needed",
+          "exam": "Classic MCQ: **miconazole oral gel + warfarin → raised INR/bleeding** (systemic absorption, CYP2C9 inhibition)"
+        }
+      ],
+      "exam_points": "Azoles inhibit **14α-demethylase (CYP51)** → ↓ ergosterol; fungistatic. **Fluconazole**: renal excretion, best CSF penetration, 150 mg single dose for vaginal candidiasis; inactive vs Aspergillus, Mucor, C. krusei. **Itraconazole**: needs acid/food (SUBA overcomes), negative inotrope (avoid CHF), drug of choice for Indian recalcitrant dermatophytosis, histoplasmosis. **Voriconazole**: DOC invasive aspergillosis; visual disturbance, photosensitivity, skin cancer, periostitis; no Mucor cover. **Posaconazole/isavuconazole** cover Mucorales; isavuconazole shortens QT. Oral ketoconazole withdrawn/restricted (hepatotoxic, anti-androgenic). Miconazole gel + warfarin → bleeding."
+    },
+    {
+      "title": "Echinocandins and other antifungals (terbinafine, griseofulvin, flucytosine, amorolfine, ciclopirox)",
+      "disease": "Candidaemia/invasive candidiasis (incl. C. auris), refractory aspergillosis, febrile neutropenia; dermatophytosis (tinea capitis, corporis, unguium); cryptococcal meningitis (flucytosine); onychomycosis (nail lacquers)",
+      "intro": "**Echinocandins** inhibit **β-(1,3)-D-glucan synthase** (FKS1 subunit) → fungal **cell wall** weakened (humans have no cell wall → very safe). Fungicidal for Candida, fungistatic for Aspergillus; **inactive against Cryptococcus and Mucorales**; IV only, poor CSF/urine/eye penetration. **Terbinafine** inhibits squalene epoxidase (fungicidal for dermatophytes); **griseofulvin** binds microtubules and deposits in keratin; **flucytosine** is converted to 5-FU only in fungal cells.",
+      "hindi": "Echinocandins (caspofungin आदि) — fungal cell wall बनाने से रोकते हैं; candidaemia की first line, सिर्फ़ IV। Terbinafine — nail fungus में 6–12 हफ़्ते। Griseofulvin — बच्चों में tinea capitis, fatty meal के साथ। Flucytosine कभी अकेले नहीं (resistance)।",
+      "drugs": [
+        {
+          "generic": "Caspofungin",
+          "class_form": "echinocandin (lipopeptide); IV 50/70 mg vial",
+          "brands": "Cancidas; generics",
+          "dose": "**70 mg IV loading on day 1, then 50 mg IV OD** (1 h infusion); moderate hepatic impairment 35 mg OD after loading; 70 mg OD with enzyme inducers (rifampicin); children 70 mg/m² load then 50 mg/m²",
+          "indications": "**Candidaemia and invasive candidiasis (first line)**, oesophageal candidiasis, **empirical therapy in febrile neutropenia**, salvage therapy of invasive aspergillosis",
+          "contraindications": "Hypersensitivity; **cyclosporine** ↑ caspofungin levels and LFTs; rifampicin/phenytoin/carbamazepine ↓ levels (increase dose); reduces tacrolimus levels",
+          "moa": "Non-competitive inhibitor of **β-(1,3)-D-glucan synthase** → depletion of glucan in cell wall → osmotic instability and lysis (fungicidal for Candida)",
+          "adverse": "Generally well tolerated; **histamine-mediated infusion reactions** (flushing, rash, facial swelling — infuse slowly), fever, phlebitis, raised LFTs, hypokalaemia",
+          "pregnancy": "Avoid unless clearly needed (embryotoxic in animals); AmB preferred",
+          "exam": "First echinocandin. **No renal dose adjustment**, hepatic adjustment needed. Not useful in UTI, meningitis, endophthalmitis (poor penetration). Resistance via **FKS1/FKS2 mutations** (C. glabrata)"
+        },
+        {
+          "generic": "Micafungin",
+          "class_form": "echinocandin; IV 50/100 mg vial",
+          "brands": "Mycamine; generics",
+          "dose": "Candidaemia/invasive candidiasis **100 mg IV OD** (no loading); oesophageal candidiasis 150 mg OD; prophylaxis in HSCT 50 mg OD; children 2–4 mg/kg/day",
+          "indications": "Candidaemia, invasive and oesophageal candidiasis; **prophylaxis of Candida infections in HSCT recipients**; neonatal candidiasis (higher dose)",
+          "contraindications": "Hypersensitivity; ↑ levels of sirolimus, nifedipine, itraconazole (monitor)",
+          "moa": "Inhibits β-(1,3)-D-glucan synthase → cell wall damage",
+          "adverse": "Infusion reactions, phlebitis, ↑ LFTs, hyperbilirubinaemia, haemolysis (rare); liver tumours in rats (EU warning)",
+          "pregnancy": "Avoid unless clearly needed",
+          "exam": "No loading dose needed; no dose adjustment in renal or mild–moderate hepatic impairment"
+        },
+        {
+          "generic": "Anidulafungin",
+          "class_form": "echinocandin; IV 100 mg vial",
+          "brands": "Eraxis; generics",
+          "dose": "**200 mg IV loading on day 1, then 100 mg IV OD**; oesophageal candidiasis 100 mg load then 50 mg OD",
+          "indications": "Candidaemia and invasive candidiasis (incl. in renal or hepatic failure), oesophageal candidiasis",
+          "contraindications": "Hypersensitivity; fructose intolerance (some formulations)",
+          "moa": "Inhibits β-(1,3)-D-glucan synthase",
+          "adverse": "Infusion-related histamine reactions, diarrhoea, hypokalaemia, ↑ LFTs",
+          "pregnancy": "Avoid unless clearly needed",
+          "exam": "Eliminated by **slow chemical degradation** in plasma (not liver/kidney) → **no dose adjustment in renal or hepatic impairment**, minimal drug interactions. Echinocandins = drugs of choice for **Candida auris**"
+        },
+        {
+          "generic": "Terbinafine",
+          "class_form": "allylamine; tablet 250 mg, 1% cream, gel, spray",
+          "brands": "Lamisil, Terbicip, Sebifin",
+          "dose": "**250 mg OD**: tinea corporis/cruris 2–4 weeks; **onychomycosis: fingernails 6 weeks, toenails 12 weeks**; **tinea capitis** (Trichophyton) 4 weeks — child <20 kg 62.5 mg, 20–40 kg 125 mg, >40 kg 250 mg OD. Topical 1% cream OD–BID x 1–2 weeks. (Higher 500 mg/day used by some Indian dermatologists for recalcitrant tinea — per expert consensus)",
+          "indications": "**Onychomycosis (DOC for dermatophyte nail infection)**, tinea corporis, cruris, pedis, capitis (Trichophyton tonsurans); topical for tinea; **not effective orally in pityriasis versicolor or Candida**",
+          "contraindications": "Chronic/active liver disease; severe renal impairment (CrCl <50 — avoid oral); **lupus** (can induce/exacerbate SLE); inhibits **CYP2D6** → ↑ TCAs, β-blockers (metoprolol), SSRIs; rifampicin ↓ levels",
+          "moa": "Inhibits fungal **squalene epoxidase** → ergosterol deficiency + **toxic accumulation of squalene** → **fungicidal**; lipophilic, concentrates in skin, nails, hair",
+          "adverse": "GI upset, **taste disturbance (dysgeusia, may persist)**, smell disturbance, headache, **hepatotoxicity (rare liver failure — check LFT)**, rash, **SJS/TEN**, drug-induced lupus, neutropenia",
+          "pregnancy": "Oral: avoid (defer nail treatment till after pregnancy); topical acceptable; avoid oral during breastfeeding",
+          "exam": "**Squalene epoxidase inhibitor**, fungicidal, better than griseofulvin for onychomycosis. **Indian recalcitrant dermatophytosis**: high terbinafine failure due to **SQLE (squalene epoxidase) gene mutations in T. indotineae** → itraconazole now preferred"
+        },
+        {
+          "generic": "Griseofulvin",
+          "class_form": "mitotic inhibitor from Penicillium griseofulvum; tablet microsize 250/500 mg, fine particle (FP) 125/250/375 mg",
+          "brands": "Grisovin-FP",
+          "dose": "**Adult**: microsize 500 mg–1 g/day (FP 375–750 mg/day) in single or divided doses **with a fatty meal**. **Child (tinea capitis)**: microsize **20–25 mg/kg/day** (FP 10–15 mg/kg/day) x **6–8 weeks**. Duration: skin 4 weeks, fingernails 6 months, toenails 12 months (obsolete for nails)",
+          "indications": "**Tinea capitis in children (DOC esp. Microsporum)**, extensive tinea corporis; dermatophytes only — **inactive against Candida, pityriasis versicolor and deep mycoses**",
+          "contraindications": "**Porphyria** (enzyme inducer), severe liver disease, SLE, **pregnancy**; **enzyme inducer** → ↓ warfarin effect, **failure of oral contraceptives**; phenobarbitone ↓ its absorption; **disulfiram-like reaction with alcohol**",
+          "moa": "Binds **tubulin/microtubules** → disrupts mitotic spindle → **inhibits fungal mitosis** (metaphase arrest); deposited in **keratin precursor cells** → new keratin resistant to fungal invasion; **fungistatic**",
+          "adverse": "Headache (common), GI upset, **photosensitivity**, rash, urticaria, hepatotoxicity, leucopenia, peripheral neuritis, confusion; aggravates SLE and porphyria",
+          "pregnancy": "**Contraindicated** (teratogenic, aneugenic); women avoid pregnancy for 1 month and **men should not father a child for 6 months** after therapy",
+          "exam": "Not topically active; needs **fatty meal**; long treatment because it acts only as new keratin is formed. Disulfiram-like reaction, porphyria, OCP failure — classic MCQs"
+        },
+        {
+          "generic": "Flucytosine (5-FC)",
+          "class_form": "pyrimidine antimetabolite; capsule 250/500 mg (oral), IV (abroad) — limited availability in India",
+          "brands": "Ancobon (limited availability in India)",
+          "dose": "**25 mg/kg 6-hourly (100 mg/kg/day)** orally, **combined with amphotericin B** (and/or fluconazole) for 14 days in cryptococcal meningitis induction; **reduce dose in renal impairment** (TDM: peak 30–80 mg/L)",
+          "indications": "**Cryptococcal meningitis** (with AmB ± fluconazole), severe Candida infections (endocarditis, meningitis, endophthalmitis) in combination; chromoblastomycosis",
+          "contraindications": "**Never used alone** (rapid resistance); bone marrow depression; renal impairment (adjust); pregnancy; AmB raises levels by reducing renal clearance; cytarabine antagonism",
+          "moa": "Taken up by fungal **cytosine permease** → converted by fungal **cytosine deaminase** to **5-fluorouracil** → 5-FdUMP inhibits **thymidylate synthase** (DNA) and 5-FUTP incorporated into RNA; human cells lack cytosine deaminase",
+          "adverse": "**Bone marrow suppression** (leucopenia, thrombocytopenia — partly from conversion to 5-FU by gut bacteria), hepatotoxicity, enterocolitis, diarrhoea, rash",
+          "pregnancy": "Avoid — teratogenic in animals (converted to 5-FU)",
+          "exam": "Synergy with AmB (AmB pores ↑ 5-FC entry). Monotherapy → resistance. Part of **WHO 2022 single-dose L-AmB + 5-FC + fluconazole** regimen for HIV cryptococcal meningitis"
+        },
+        {
+          "generic": "Amorolfine",
+          "class_form": "morpholine (topical); **5% nail lacquer**, 0.25% cream",
+          "brands": "Loceryl; Indian generics",
+          "dose": "**Nail lacquer 5%**: file nail, clean, apply **once (or twice) weekly** x **6 months (fingernails) to 9–12 months (toenails)**. Cream 0.25% OD x 2–6 weeks",
+          "indications": "**Distal/lateral subungual onychomycosis** without matrix involvement (≤2–3 nails, <50–80% nail area), adjunct to oral terbinafine/itraconazole; tinea and cutaneous candidiasis (cream)",
+          "contraindications": "Hypersensitivity; avoid nail cosmetics/artificial nails during treatment; matrix involvement needs oral therapy",
+          "moa": "Inhibits two enzymes of ergosterol synthesis — **Δ14-reductase and Δ7–Δ8 isomerase** → ergosterol depletion, accumulation of ignosterol; fungicidal",
+          "adverse": "Mild local burning, nail discolouration/brittleness, periungual erythema",
+          "pregnancy": "Negligible absorption, but limited data — avoid unless necessary",
+          "exam": "Only morpholine antifungal; **topical only**; combination with oral agent increases cure rate in onychomycosis"
+        },
+        {
+          "generic": "Ciclopirox (ciclopirox olamine)",
+          "class_form": "hydroxypyridone (topical); **8% nail lacquer**, 1% cream/lotion, 1% shampoo",
+          "brands": "Penlac (abroad), Batrafen; Indian generics",
+          "dose": "**8% nail lacquer daily** (remove weekly with alcohol) for up to **48 weeks**; 1% cream BID x 2–4 weeks; shampoo 1% twice weekly (seborrhoeic dermatitis)",
+          "indications": "Mild–moderate onychomycosis (without lunula involvement), tinea corporis/cruris/pedis, cutaneous candidiasis, pityriasis versicolor, seborrhoeic dermatitis",
+          "contraindications": "Hypersensitivity; avoid eyes/mucosa; nail lacquer — avoid in diabetic/immunocompromised nail disease without supervision",
+          "moa": "**Chelates polyvalent cations (Fe3+, Al3+)** → inhibits metal-dependent enzymes (catalase, peroxidase) and transport of essential substrates → broad antifungal, antibacterial and anti-inflammatory action",
+          "adverse": "Local irritation, periungual erythema, burning",
+          "pregnancy": "Minimal absorption — use only if clearly needed",
+          "exam": "Unique MOA — **not an ergosterol inhibitor** (iron chelation); broad spectrum incl. Candida and some bacteria"
+        }
+      ],
+      "exam_points": "Echinocandins (caspofungin, micafungin, anidulafungin) inhibit **β-(1,3)-glucan synthase** → cell wall; IV only; **first line for candidaemia and C. auris**; inactive vs Cryptococcus and Mucor; anidulafungin needs no hepatic/renal adjustment. **Terbinafine** = squalene epoxidase inhibitor, fungicidal, DOC onychomycosis (6 weeks fingers, 12 weeks toes); taste loss, hepatotoxicity; SQLE mutations in Indian T. indotineae. **Griseofulvin** = microtubule binder, DOC tinea capitis in children, fatty meal; porphyria, OCP failure, disulfiram-like. **Flucytosine** → 5-FU in fungus, never alone, marrow suppression. Amorolfine (Δ14-reductase) and ciclopirox (iron chelator) = nail lacquers."
+    },
+    {
+      "title": "Disease-wise treatment of fungal infections",
+      "disease": "Superficial (tinea, pityriasis versicolor, mucocutaneous candidiasis) and deep/systemic mycoses (invasive candidiasis, cryptococcal meningitis, mucormycosis, aspergillosis, histoplasmosis), Pneumocystis pneumonia",
+      "intro": "Superficial infections → topical agents first; oral drugs for extensive disease, hair (tinea capitis) and nail involvement. Deep mycoses → IV polyene/echinocandin/triazole according to organism, plus **source control** (surgery, catheter removal) and **correction of risk factors** (diabetes control, reduce steroids, recover neutrophils, ART in HIV).",
+      "hindi": "भारत में दाद (tinea) का बड़ा epidemic — steroid वाली क्रीम (जैसे clobetasol मिश्रण) का गलत इस्तेमाल मुख्य कारण; इनसे बचें। Itraconazole 4–8 हफ़्ते, cure के बाद 2 हफ़्ते और। Black fungus (mucormycosis) — surgery + liposomal AmB + sugar control।",
+      "drugs": [],
+      "extra_tables": [
+        {
+          "caption": "Fungal infections — disease-wise drug choice",
+          "headers": ["Disease (organism)", "First-line treatment", "Alternative / notes"],
+          "rows": [
+            ["**Tinea corporis / cruris** (Trichophyton rubrum, T. mentagrophytes/indotineae)", "Localised: **topical azole (luliconazole, clotrimazole, sertaconazole) or terbinafine 1% / amorolfine** OD–BID x 4 weeks, continue **2 weeks after clinical cure**. Extensive/recurrent: **itraconazole 100–200 mg/day** (≈5 mg/kg) x 4–8 weeks or terbinafine 250 mg/day", "**Never use topical steroid combination creams**; keep skin dry, loose cotton clothes, wash/iron clothes, treat all family members"],
+            ["**Indian recalcitrant dermatophytosis** (epidemic since ~2014; **Trichophyton indotineae**)", "**Itraconazole 200 mg/day** (conventional or SUBA equivalent) for 6–8 weeks or longer (till cure + 2 weeks) **plus topical azole**; IADVL consensus", "Terbinafine failure due to **SQLE mutations**; drivers: **OTC steroid–antifungal–antibiotic FDC creams**, poor compliance, short courses, hot humid climate, sharing clothes; check family"],
+            ["**Tinea capitis** (Microsporum, Trichophyton) — children", "**Oral griseofulvin 20–25 mg/kg/day (microsize) x 6–8 weeks** (best for Microsporum) or **terbinafine 4 weeks** (best for Trichophyton)", "Topical therapy alone ineffective; add **ketoconazole 2% or selenium sulfide shampoo** to reduce spore shedding; kerion — oral antifungal ± short steroid; itraconazole/fluconazole alternatives"],
+            ["**Tinea unguium / onychomycosis**", "**Terbinafine 250 mg OD — 6 weeks (fingernails), 12 weeks (toenails)**, or **itraconazole pulse 200 mg BID x 1 week/month** (2 pulses fingers, 3 toes)", "Mild distal disease: **amorolfine 5% weekly** or **ciclopirox 8% daily** lacquer; combine topical + oral for better cure; fluconazole 150–300 mg weekly (alternative); check LFT"],
+            ["**Pityriasis versicolor** (Malassezia furfur)", "**Ketoconazole 2% shampoo** (5 min daily x 5 days) or **selenium sulfide 2.5%**, topical azole creams", "Extensive/recurrent: **fluconazole 300 mg weekly x 2** or **itraconazole 200 mg OD x 5–7 days**; monthly prophylaxis; **oral terbinafine and griseofulvin ineffective**; hypopigmentation takes months to recover"],
+            ["**Oral (oropharyngeal) candidiasis**", "Mild: **clotrimazole troche 10 mg 5x/day**, **nystatin suspension 4–6 mL QID** or **miconazole oral gel** x 7–14 days", "Moderate–severe/HIV: **fluconazole 200 mg load then 100–200 mg OD x 7–14 days**; oesophageal: fluconazole 200–400 mg x 14–21 days (echinocandin/AmB if refractory). Rinse mouth after inhaled steroids"],
+            ["**Vulvovaginal candidiasis**", "**Fluconazole 150 mg single oral dose** or **clotrimazole 500 mg vaginal pessary single dose** (or 100 mg x 6–7 nights)", "Severe: fluconazole 150 mg repeated after 72 h. **Recurrent (≥3–4/yr)**: fluconazole 150 mg every 72 h x 3 doses, then **weekly x 6 months**. **Pregnancy: topical clotrimazole/miconazole x 7 days — avoid oral fluconazole**. C. glabrata: boric acid vaginal. Do not treat male partner routinely"],
+            ["**Candidaemia / invasive candidiasis** (incl. C. auris)", "**Echinocandin**: caspofungin 70 → 50 mg, micafungin 100 mg, or anidulafungin 200 → 100 mg IV OD", "**Remove central venous catheter**; step-down to fluconazole 400 mg after 5–7 days if stable and susceptible; treat **14 days after first negative blood culture**; **dilated eye exam**; L-AmB alternative; fluconazole for CNS/urinary sites"],
+            ["**Cryptococcal meningitis** (Cryptococcus neoformans; HIV with CD4 <100)", "**WHO 2022 (also NACO)**: **single dose liposomal AmB 10 mg/kg + flucytosine 100 mg/kg/day + fluconazole 1200 mg/day for 14 days** (induction); then **fluconazole 800 mg/day x 8 weeks** (consolidation), then **200 mg/day** maintenance (secondary prophylaxis) till CD4 >100–200 and suppressed VL on ART (≥1 year)", "Alternative: AmB-d 1 mg/kg + 5-FC x 1 week, then fluconazole 1200 mg x 1 week; if no 5-FC — AmB + fluconazole. **Therapeutic lumbar punctures** for raised ICP (no steroids, mannitol or acetazolamide); **delay ART 4–6 weeks**. Screen CrAg if CD4 <200 → pre-emptive fluconazole"],
+            ["**Mucormycosis** ('black fungus'; Rhizopus, Mucor — rhino-orbito-cerebral, pulmonary)", "**Urgent surgical debridement + liposomal AmB 5 mg/kg/day (10 mg/kg/day if CNS)** for 3–6 weeks (ICMR/AIIMS 2021); conventional AmB 1–1.5 mg/kg/day if L-AmB unavailable", "**Control diabetes/ketoacidosis**, taper steroids, stop unnecessary immunosuppressants/iron; step-down/salvage **posaconazole DR 300 mg OD or isavuconazole 200 mg OD** x 3–6 months. **Post-COVID epidemic in India (2021)** — linked to uncontrolled diabetes and steroid misuse; declared a notifiable disease. **Voriconazole and echinocandins are ineffective**"],
+            ["**Aspergillosis**", "**Invasive**: **voriconazole** (6 → 4 mg/kg IV BID or 200 mg oral BID) or **isavuconazole** x ≥6–12 weeks. **ABPA**: **oral prednisolone** (0.5 mg/kg) ± **itraconazole** 200 mg BID x 16 weeks. **Aspergilloma**: surgery (if haemoptysis); CPA: itraconazole/voriconazole ≥6 months", "Alternatives: **liposomal AmB 3 mg/kg**, posaconazole; salvage — caspofungin/micafungin, combination voriconazole + echinocandin; reduce immunosuppression, recover neutrophils; galactomannan monitoring"],
+            ["**Histoplasmosis** (Histoplasma capsulatum; HIV, Gangetic belt)", "Mild–moderate: **itraconazole 200 mg TID x 3 days, then 200 mg BID x 6–12 weeks** (12 months in HIV/disseminated). Severe/disseminated: **liposomal AmB 3 mg/kg/day x 1–2 weeks**, then itraconazole ≥12 months", "Fluconazole less effective; itraconazole level monitoring; secondary prophylaxis in HIV until CD4 >150 on ART; adrenal involvement common in India (check cortisol)"],
+            ["**Pneumocystis jirovecii pneumonia (PCP)** (fungus lacking ergosterol)", "**Cotrimoxazole: TMP 15–20 mg/kg/day + SMX 75–100 mg/kg/day** in 3–4 divided doses (oral/IV) **x 21 days**; add **prednisolone if PaO2 <70 mmHg or A–a gradient ≥35** (40 mg BID x 5 days, 40 mg OD x 5 days, 20 mg OD x 11 days) started within 72 h", "Alternatives: **clindamycin + primaquine** (check G6PD), **IV pentamidine** 4 mg/kg/day, **atovaquone** (mild), trimethoprim + dapsone. **Prophylaxis**: cotrimoxazole DS OD (CD4 <200/350 per NACO). **Azoles, AmB and echinocandins are not used** (no ergosterol)"]
+          ]
+        }
+      ],
+      "exam_points": "Tinea: topical for limited disease; itraconazole for Indian recalcitrant dermatophytosis (**T. indotineae, terbinafine resistance, steroid-cream misuse**). **Tinea capitis → griseofulvin (oral, not topical)**. Onychomycosis → terbinafine 6/12 weeks. Versicolor → ketoconazole shampoo; oral terbinafine useless. Vaginal candidiasis → fluconazole 150 mg single dose (topical in pregnancy). Candidaemia → **echinocandin + catheter removal**. Cryptococcal meningitis → **single-dose L-AmB 10 mg/kg + 5-FC + fluconazole**, therapeutic LPs, delay ART. Mucormycosis → **surgery + L-AmB**. Invasive aspergillosis → **voriconazole**. PCP → **cotrimoxazole x 21 days + steroids if hypoxic**."
+    }
+  ],
+  "summary": [
+    "Polyenes (amphotericin B, nystatin) bind **ergosterol → pores**; azoles inhibit **14α-demethylase**; terbinafine inhibits **squalene epoxidase**; echinocandins inhibit **β-(1,3)-glucan synthase** (cell wall); flucytosine → **5-FU**; griseofulvin binds **microtubules**; amorolfine inhibits Δ14-reductase/Δ7–Δ8 isomerase; ciclopirox chelates iron.",
+    "Amphotericin B: 0.5–1 mg/kg/day in **5% dextrose**; toxicity — infusion reactions, **nephrotoxicity, hypokalaemia, hypomagnesaemia, anaemia**; saline loading reduces nephrotoxicity. Safest systemic antifungal in pregnancy.",
+    "**Liposomal AmB** (5 mg/kg; 10 mg/kg CNS) = **DOC for mucormycosis**; single 10 mg/kg dose for kala-azar (India) and cryptococcal meningitis (WHO 2022, with 5-FC + fluconazole).",
+    "**Fluconazole**: renal excretion, excellent CSF penetration, **150 mg single dose for vaginal candidiasis**; no activity against Aspergillus, Mucor, C. krusei; avoid high doses in 1st trimester.",
+    "**Itraconazole**: needs food/acid (SUBA improves absorption), **avoid in CHF**; drug of choice for Indian recalcitrant tinea, histoplasmosis, ABPA. **Voriconazole** = DOC invasive aspergillosis (visual disturbance, photosensitivity, skin cancer, periostitis).",
+    "**Posaconazole and isavuconazole** are the only azoles active against **Mucorales**; isavuconazole **shortens QT**. Voriconazole and echinocandins do not cover Mucor.",
+    "Oral **ketoconazole** restricted/withdrawn (hepatotoxicity, adrenal insufficiency, gynaecomastia) — topical/shampoo only. **Miconazole oral gel + warfarin → bleeding**.",
+    "Echinocandins: IV only, **first line for candidaemia and C. auris**, inactive vs Cryptococcus/Mucor; anidulafungin — no renal/hepatic adjustment.",
+    "**Terbinafine**: DOC onychomycosis (6 weeks fingernails, 12 weeks toenails), taste loss, hepatotoxicity. **Griseofulvin**: tinea capitis in children (20–25 mg/kg/day x 6–8 weeks with fatty meal); porphyria, OCP failure, disulfiram-like reaction, teratogenic.",
+    "**Flucytosine never alone** (resistance); combined with AmB in cryptococcal meningitis; marrow suppression. **PCP** is treated with **cotrimoxazole x 21 days** (+ prednisolone if PaO2 <70 mmHg), not antifungals."
+  ]
+}
