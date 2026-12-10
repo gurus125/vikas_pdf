@@ -1,0 +1,588 @@
+{
+  "chapter_no": 3,
+  "part": "A",
+  "title": "Cardiovascular System",
+  "hindi_title": "हृदय एवं रक्त वाहिका तंत्र (Heart and blood vessels)",
+  "classification": [
+    "**Calcium channel blockers (CCBs)**: Dihydropyridines - Amlodipine, Nifedipine (ER), Cilnidipine, Nicardipine; Non-DHP - Verapamil, Diltiazem",
+    "**ARBs**: Telmisartan, Losartan, Olmesartan, Valsartan",
+    "**ACE inhibitors**: Enalapril, Ramipril, Lisinopril, Captopril",
+    "**Thiazide / thiazide-like diuretics**: Chlorthalidone, Hydrochlorothiazide, Indapamide",
+    "**Beta blockers**: Cardioselective - Metoprolol, Atenolol, Bisoprolol, Nebivolol; Non-selective with alpha block - Carvedilol, Labetalol",
+    "**Alpha-1 blocker**: Prazosin; **Central sympatholytics**: Clonidine, Methyldopa",
+    "**Drugs for hypertensive emergency**: Labetalol IV, Nicardipine IV, Sodium nitroprusside, Esmolol, Nitroglycerin IV, Hydralazine, Phentolamine",
+    "**Anti-anginal**: Nitrates (Nitroglycerin, Isosorbide dinitrate, Isosorbide mononitrate), K-ATP opener (Nicorandil), Late Na+ current blocker (Ranolazine), Metabolic modulator (Trimetazidine), Beta blockers, CCBs, Ivabradine",
+    "**Heart failure**: Loop diuretics (Furosemide, Torsemide), MRAs (Spironolactone, Eplerenone), ARNI (Sacubitril-valsartan), SGLT2 inhibitors (Dapagliflozin, Empagliflozin), Beta blockers (Carvedilol, Metoprolol succinate, Bisoprolol), Digoxin, Ivabradine",
+    "**Antiarrhythmics (Vaughan Williams)**: Class I Na+ blockers (IB Lignocaine), Class II Beta blockers, Class III K+ blockers (Amiodarone), Class IV CCBs (Verapamil, Diltiazem); Others - Adenosine, Digoxin, Atropine (bradycardia)",
+    "**Hypolipidaemics**: Statins (Atorvastatin, Rosuvastatin), Cholesterol absorption inhibitor (Ezetimibe), Fibrates (Fenofibrate), PCSK9 inhibitors (Evolocumab), Bempedoic acid",
+    "**Vasopressors / inotropes**: Noradrenaline, Adrenaline, Dopamine, Dobutamine, Vasopressin"
+  ],
+  "sections": [
+    {
+      "title": "Antihypertensive drugs",
+      "disease": "Essential hypertension, hypertension in pregnancy, hypertensive emergency",
+      "intro": "First-line drug groups for most adults: **ACEi/ARB, CCB (amlodipine), thiazide-like diuretic** (often as single-pill combinations). Beta blockers are preferred when there is a compelling indication (post-MI, angina, heart failure, tachyarrhythmia). Never combine ACEi + ARB. In pregnancy use **labetalol, nifedipine ER or methyldopa**; ACEi/ARBs are contraindicated.",
+      "hindi": "BP की पहली दवाएँ: ACEi/ARB + Amlodipine + Thiazide (A + C + D)। ACEi = सूखी खाँसी; Amlodipine = पैरों में सूजन। गर्भावस्था में ACEi/ARB बिल्कुल नहीं - Labetalol, Nifedipine, Methyldopa दें।",
+      "drugs": [
+        {
+          "generic": "Amlodipine",
+          "class_form": "dihydropyridine CCB, long-acting; tablet 2.5, 5, 10 mg",
+          "brands": "Amlong, Amlopres, Stamlo",
+          "dose": "Oral 5 mg OD (2.5 mg in elderly/hepatic impairment), max 10 mg OD",
+          "indications": "Hypertension (first line), chronic stable and vasospastic angina",
+          "contraindications": "Cardiogenic shock, severe aortic stenosis, unstable angina (alone). Caution hepatic impairment; CYP3A4 inhibitors raise levels; limit simvastatin to 20 mg",
+          "moa": "Blocks L-type Ca2+ channels in vascular smooth muscle → arteriolar dilatation → decreased peripheral resistance. Little effect on SA/AV node. Long t1/2 (35-50 h) gives smooth 24 h control",
+          "adverse": "**Ankle oedema** (dose-related, not due to fluid retention), flushing, headache, palpitation, gum hyperplasia",
+          "pregnancy": "Limited data; nifedipine preferred. Lactation: probably compatible",
+          "exam": "Ankle oedema reduced by adding ACEi/ARB. Longest-acting DHP; no reflex tachycardia of note"
+        },
+        {
+          "generic": "Nifedipine",
+          "class_form": "dihydropyridine CCB; retard/SR tablet 10, 20 mg; ER/XL 30, 60 mg",
+          "brands": "Depin, Calcigard Retard, Nicardia",
+          "dose": "Retard 10-20 mg BD; ER 30-60 mg OD (max 90-120 mg/day). Pregnancy severe HT: immediate-release 10 mg oral, repeat after 20-30 min per protocol. Never use sublingual capsule for BP",
+          "indications": "Hypertension, hypertension in pregnancy, vasospastic angina, Raynaud's, tocolysis (preterm labour, off-label)",
+          "contraindications": "Cardiogenic shock, unstable angina/acute MI (short-acting form ↑ mortality), severe aortic stenosis. CYP3A4 inducers (rifampicin) markedly lower levels",
+          "moa": "L-type Ca2+ channel blockade in arteriolar smooth muscle → vasodilatation; short-acting forms cause reflex sympathetic tachycardia",
+          "adverse": "Headache, flushing, reflex tachycardia, ankle oedema, gum hyperplasia; precipitous hypotension with sublingual IR form",
+          "pregnancy": "Used (ER form) for chronic and severe HT in pregnancy; compatible with breastfeeding",
+          "exam": "Sublingual nifedipine for hypertensive urgency is **obsolete** (stroke, MI). Used as tocolytic"
+        },
+        {
+          "generic": "Telmisartan",
+          "class_form": "ARB (AT1 blocker); tablet 20, 40, 80 mg",
+          "brands": "Telma, Telsartan; combos Telma-H (with HCTZ), Telma-AM (with amlodipine)",
+          "dose": "Oral 40 mg OD (20-80 mg). Hepatic impairment: max 40 mg",
+          "indications": "Hypertension, CV risk reduction in high-risk patients, diabetic nephropathy",
+          "contraindications": "**Pregnancy**, bilateral renal artery stenosis, hyperkalaemia, combination with ACEi or aliskiren (in diabetes). Biliary obstruction (biliary excretion). Caution with K+ supplements, spironolactone, NSAIDs",
+          "moa": "Selective blockade of angiotensin II AT1 receptor → decreased vasoconstriction, aldosterone and sympathetic activity. Partial PPAR-gamma agonist. Longest t1/2 of ARBs (~24 h)",
+          "adverse": "Dizziness, hyperkalaemia, rise in creatinine, hypotension; no dry cough (bradykinin not raised); angioedema rare",
+          "pregnancy": "**Contraindicated** (fetotoxic: oligohydramnios, renal failure, skull hypoplasia). Avoid in lactation if alternative",
+          "exam": "Most prescribed ARB in India. ARB preferred if ACEi cough"
+        },
+        {
+          "generic": "Losartan",
+          "class_form": "ARB, prototype; tablet 25, 50, 100 mg",
+          "brands": "Losar, Repace, Covance",
+          "dose": "Oral 50 mg OD (25 mg if volume depleted/hepatic), max 100 mg OD",
+          "indications": "Hypertension, diabetic nephropathy, HF if ACEi intolerant, HT with LVH, HT with gout",
+          "contraindications": "Pregnancy, bilateral renal artery stenosis, hyperkalaemia; avoid with ACEi; caution NSAIDs, K+-sparing diuretics, lithium",
+          "moa": "AT1 receptor antagonist; active metabolite EXP-3174 is more potent and longer acting. **Uricosuric** effect",
+          "adverse": "Dizziness, hyperkalaemia, raised creatinine, hypotension; angioedema rare",
+          "pregnancy": "Contraindicated in pregnancy",
+          "exam": "Only ARB with **uricosuric** action → useful in hypertensive gout patients"
+        },
+        {
+          "generic": "Enalapril",
+          "class_form": "ACE inhibitor, prodrug (→ enalaprilat); tablet 2.5, 5, 10 mg",
+          "brands": "Envas, Enam",
+          "dose": "HT: 5 mg OD (2.5 mg with diuretic/elderly), usual 10-20 mg/day in 1-2 doses, max 40 mg. HF: 2.5 mg BD titrated to 10-20 mg BD. Reduce in renal impairment",
+          "indications": "Hypertension, HFrEF, post-MI LV dysfunction, diabetic/CKD proteinuria",
+          "contraindications": "**Pregnancy**, history of angioedema, bilateral renal artery stenosis, hyperkalaemia; with sacubitril (36 h gap); caution NSAIDs, K+-sparing drugs, lithium",
+          "moa": "Inhibits ACE (kininase II) → decreased angiotensin II and aldosterone, ↑ bradykinin → vasodilatation, natriuresis; reverses LV/vascular remodelling",
+          "adverse": "**Dry cough** (bradykinin), first-dose hypotension, hyperkalaemia, rise in creatinine, **angioedema**, taste disturbance, rash",
+          "pregnancy": "Contraindicated (2nd/3rd trimester fetotoxic). Compatible in lactation",
+          "exam": "ACEi mnemonic CAPTOPRIL: Cough, Angioedema, Proteinuria, Taste, hypOtension, Pregnancy CI, Rash, Increased K+, Leucopenia"
+        },
+        {
+          "generic": "Ramipril",
+          "class_form": "ACE inhibitor, prodrug (→ ramiprilat); capsule/tablet 1.25, 2.5, 5, 10 mg",
+          "brands": "Cardace",
+          "dose": "HT: 2.5 mg OD, usual 2.5-10 mg OD. Post-MI/HF: 1.25-2.5 mg BD titrated to 5 mg BD. CV prevention: 10 mg OD. CrCl < 30: start 1.25 mg",
+          "indications": "Hypertension, CV risk reduction (HOPE trial), post-MI, HFrEF, diabetic nephropathy",
+          "contraindications": "Pregnancy, angioedema history, bilateral renal artery stenosis, hyperkalaemia; avoid ACEi + ARB",
+          "moa": "ACE inhibition → decreased angiotensin II, aldosterone; ↑ bradykinin; high tissue-ACE affinity",
+          "adverse": "Dry cough, hypotension, hyperkalaemia, raised creatinine, angioedema",
+          "pregnancy": "Contraindicated",
+          "exam": "HOPE trial: ramipril reduces CV events in high-risk patients even without HT. Check K+ and creatinine 1-2 wk after starting"
+        },
+        {
+          "generic": "Chlorthalidone / Hydrochlorothiazide",
+          "class_form": "thiazide-like (chlorthalidone) and thiazide (HCTZ) diuretics; tablets 6.25, 12.5, 25 mg",
+          "brands": "HCTZ: Aquazide; mostly used in combos (Telma-H, Losar-H); chlorthalidone: many generics and ARB combos",
+          "dose": "Chlorthalidone 12.5-25 mg OD; HCTZ 12.5-25 mg OD (morning). Higher doses add little BP effect but more metabolic AEs",
+          "indications": "Hypertension (first line, esp. elderly, isolated systolic HT), oedema, calcium stone prevention (hypercalciuria), nephrogenic DI",
+          "contraindications": "Anuria, hypokalaemia, hyponatraemia, gout, sulfonamide allergy. Ineffective if eGFR < 30 (except chlorthalidone partly). Lithium toxicity; digoxin toxicity due to hypokalaemia",
+          "moa": "Inhibit Na+-Cl- symporter in the early distal convoluted tubule → natriuresis; long-term BP fall due to decreased peripheral resistance. Chlorthalidone t1/2 40-60 h",
+          "adverse": "**Hypokalaemia, hyponatraemia, hyperuricaemia (gout), hyperglycaemia, hyperlipidaemia, hypercalcaemia**, hypomagnesaemia, erectile dysfunction, photosensitivity",
+          "pregnancy": "Not for gestational HT/pre-eclampsia (reduces plasma volume); continue only if pre-existing and needed",
+          "exam": "Hyper-GLUC: hyperGlycaemia, hyperLipidaemia, hyperUricaemia, hyperCalcaemia. Chlorthalidone preferred (longer acting, outcome data)"
+        },
+        {
+          "generic": "Metoprolol",
+          "class_form": "cardioselective beta-1 blocker; tartrate tablet 25, 50 mg; succinate ER 12.5-100 mg; IV 5 mg",
+          "brands": "Met XL, Metolar XR, Betaloc",
+          "dose": "HT: succinate 25-100 mg OD (max 200 mg). HFrEF: succinate 12.5-25 mg OD titrated every 2 wk to 200 mg OD. Tartrate 25-100 mg BD. IV (acute tachyarrhythmia/MI): 5 mg slow IV, may repeat ×3",
+          "indications": "Hypertension with compelling indication, angina, post-MI, HFrEF (succinate), AF/SVT rate control, thyrotoxicosis, migraine prophylaxis",
+          "contraindications": "Asthma (relative), 2nd/3rd degree AV block, sick sinus, severe bradycardia, cardiogenic shock, acute decompensated HF. Verapamil/diltiazem (heart block)",
+          "moa": "Blocks beta-1 receptors → decreased HR, contractility, renin release, myocardial O2 demand",
+          "adverse": "Bradycardia, fatigue, cold extremities, bronchospasm (less), masks hypoglycaemia, sexual dysfunction, rebound angina on abrupt stop",
+          "pregnancy": "Usable; may cause fetal growth restriction and neonatal bradycardia/hypoglycaemia",
+          "exam": "Only succinate (ER) form, carvedilol, bisoprolol (and nebivolol) have mortality benefit in HFrEF. Never stop abruptly"
+        },
+        {
+          "generic": "Atenolol",
+          "class_form": "cardioselective beta-1 blocker, hydrophilic; tablet 25, 50, 100 mg",
+          "brands": "Aten, Tenormin",
+          "dose": "Oral 25-100 mg OD. Renal: CrCl 15-35 max 50 mg/day; < 15 max 25 mg/day",
+          "indications": "Hypertension (not preferred first line), angina, arrhythmia, post-MI",
+          "contraindications": "As for beta blockers: asthma, heart block, bradycardia, shock. Renal impairment needs dose cut",
+          "moa": "Selective beta-1 blockade; hydrophilic → renal excretion, fewer CNS effects (nightmares)",
+          "adverse": "Bradycardia, fatigue, cold extremities, dyslipidaemia, glucose intolerance",
+          "pregnancy": "Avoid esp. 1st trimester: **fetal growth restriction**",
+          "exam": "Poorer stroke prevention than other first-line drugs (LIFE trial). Less CNS side effects (water soluble)"
+        },
+        {
+          "generic": "Carvedilol",
+          "class_form": "non-selective beta + alpha-1 blocker, antioxidant; tablet 3.125, 6.25, 12.5, 25 mg",
+          "brands": "Carloc, Cardivas",
+          "dose": "HFrEF: 3.125 mg BD, double every 2 wk to 25 mg BD (50 mg BD if > 85 kg). HT: 6.25 mg BD, max 25 mg BD. Take with food",
+          "indications": "HFrEF (stable, euvolaemic), hypertension, post-MI LV dysfunction, portal HT (variceal prophylaxis)",
+          "contraindications": "Asthma, decompensated HF needing IV inotropes, heart block, severe bradycardia, severe hepatic impairment",
+          "moa": "Blocks beta-1, beta-2 and alpha-1 receptors → decreased HR and afterload (vasodilatation); antioxidant, anti-remodelling",
+          "adverse": "Dizziness, postural hypotension, bradycardia, fatigue, transient worsening of HF during titration, weight gain",
+          "pregnancy": "Limited data; use only if needed",
+          "exam": "Start low, go slow in HF; start only when patient is euvolaemic"
+        },
+        {
+          "generic": "Prazosin",
+          "class_form": "selective alpha-1 blocker; tablet 1, 2, 5 mg; XL 2.5, 5 mg",
+          "brands": "Minipress XL, Prazopress",
+          "dose": "First dose 0.5-1 mg **at bedtime**; then 1 mg BD-TDS titrated to 6-15 mg/day (max 20 mg). XL 2.5-5 mg OD",
+          "indications": "Resistant hypertension (add-on), pheochromocytoma (pre-op with phenoxybenzamine alternative), BPH, Raynaud's, scorpion sting envenomation (India), PTSD nightmares",
+          "contraindications": "History of micturition syncope, orthostatic hypotension; caution with PDE5 inhibitors, other antihypertensives",
+          "moa": "Blocks post-synaptic alpha-1 receptors → arteriolar and venous dilatation; does not block alpha-2 so less reflex tachycardia",
+          "adverse": "**First-dose hypotension/syncope**, dizziness, nasal stuffiness, fluid retention, impotence less common; favourable lipid effect",
+          "pregnancy": "Limited data; used in pheochromocytoma in pregnancy",
+          "exam": "First-dose phenomenon → give at bedtime. **Drug of choice in scorpion sting** (Indian red scorpion) - reverses catecholamine-mediated pulmonary oedema"
+        },
+        {
+          "generic": "Clonidine",
+          "class_form": "central alpha-2 agonist (imidazoline); tablet 0.1 mg (100 mcg); injection",
+          "brands": "Arkamin, Catapres",
+          "dose": "HT: 0.1 mg BD, increase to 0.2-0.6 mg/day in divided doses (max 2.4 mg/day rarely). Taper over 2-4 days when stopping",
+          "indications": "Resistant hypertension (add-on), opioid/alcohol/nicotine withdrawal, ADHD, menopausal flushes, adjunct in anaesthesia/sedation",
+          "contraindications": "Poor compliance (rebound), sick sinus/AV block, depression. Tricyclic antidepressants reduce effect; additive with beta blockers (bradycardia)",
+          "moa": "Stimulates central alpha-2A (and imidazoline I1) receptors in medulla (NTS) → decreased sympathetic outflow → decreased HR and peripheral resistance",
+          "adverse": "Sedation, **dry mouth**, constipation, bradycardia, impotence, **rebound hypertension** on abrupt withdrawal",
+          "pregnancy": "Limited data; not first choice",
+          "exam": "Abrupt stop → rebound hypertensive crisis (treat with labetalol or clonidine restart). Beta blocker worsens rebound"
+        },
+        {
+          "generic": "Methyldopa",
+          "class_form": "central alpha-2 agonist, prodrug (→ alpha-methylnorepinephrine); tablet 250, 500 mg",
+          "brands": "Aldomet, Alphadopa",
+          "dose": "250 mg BD-TDS, increase every 2 days; usual 0.5-2 g/day, max 3 g/day in divided doses",
+          "indications": "**Hypertension in pregnancy** (chronic and gestational)",
+          "contraindications": "Active liver disease, depression, pheochromocytoma, MAO inhibitor use, history of methyldopa haemolytic anaemia",
+          "moa": "Converted in brain to alpha-methylnorepinephrine (false transmitter) → stimulates central alpha-2 receptors → decreased sympathetic outflow",
+          "adverse": "Sedation, depression, dry mouth, **positive Coombs test (~20%)**, autoimmune haemolytic anaemia (rare), hepatitis, hyperprolactinaemia/galactorrhoea, fever",
+          "pregnancy": "Long safety record in pregnancy (with labetalol and nifedipine). Postpartum switch to other drug (depression risk)",
+          "exam": "Positive direct Coombs test but haemolysis is rare. Classic 'safe in pregnancy' antihypertensive"
+        },
+        {
+          "generic": "Labetalol",
+          "class_form": "non-selective beta + alpha-1 blocker; tablet 100, 200 mg; injection 5 mg/mL",
+          "brands": "Lobet",
+          "dose": "Oral: 100 mg BD, titrate to 200-400 mg BD-TDS (max 2400 mg/day). IV (severe HT/emergency): 20 mg over 2 min, then 40 mg, then 80 mg every 10 min (max 300 mg cumulative), or infusion 1-2 mg/min",
+          "indications": "**Hypertension in pregnancy (first line)**, severe pre-eclampsia, hypertensive emergencies, clonidine withdrawal",
+          "contraindications": "Asthma, 2nd/3rd degree heart block, bradycardia, cardiogenic shock, decompensated HF",
+          "moa": "Beta:alpha blockade ratio about 3:1 (oral) and 7:1 (IV) → decreased peripheral resistance without reflex tachycardia",
+          "adverse": "Postural hypotension, scalp tingling, fatigue, bronchospasm, hepatotoxicity (rare), neonatal bradycardia/hypoglycaemia",
+          "pregnancy": "**First-line** in pregnancy; compatible with breastfeeding",
+          "exam": "Pregnancy HT drugs: Labetalol, Nifedipine, Methyldopa, Hydralazine (IV). Contraindicated: ACEi, ARB, aliskiren"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Hypertensive emergency (severe BP, usually > 180/120, with acute target-organ damage) - IV drugs",
+          "headers": ["Drug", "IV dose", "Onset / notes", "Preferred in"],
+          "rows": [
+            ["Labetalol", "20 mg IV over 2 min, then 40-80 mg every 10 min (max 300 mg) or 1-2 mg/min infusion", "5-10 min; avoid in asthma, heart block, acute HF", "Pre-eclampsia/eclampsia, aortic dissection, stroke, most emergencies"],
+            ["Nicardipine", "5 mg/h infusion, increase by 2.5 mg/h every 5-15 min, max 15 mg/h", "5-15 min; reflex tachycardia, headache", "Stroke, most emergencies, post-op HT"],
+            ["Sodium nitroprusside", "0.3-0.5 mcg/kg/min, titrate; max 10 mcg/kg/min for ≤ 10 min. Protect from light", "Seconds; arterial + venous dilator (NO donor). **Cyanide/thiocyanate toxicity** (antidote hydroxocobalamin, sodium thiosulfate); needs arterial line", "Acute LVF, aortic dissection (with beta blocker); avoid in pregnancy, renal/hepatic failure"],
+            ["Esmolol", "500 mcg/kg over 1 min, then 50-300 mcg/kg/min", "1-2 min, t1/2 9 min (RBC esterases)", "**Aortic dissection** (target SBP < 120 and HR < 60 within 20 min), peri-operative HT"],
+            ["Nitroglycerin", "5 mcg/min, increase by 5 mcg/min every 3-5 min, max 200 mcg/min", "2-5 min; venodilator; headache, tolerance", "Acute coronary syndrome, acute pulmonary oedema"],
+            ["Hydralazine", "5-10 mg IV slow, repeat every 20-30 min (max 20-30 mg)", "10-20 min; unpredictable fall, reflex tachycardia", "Pre-eclampsia (alternative)"],
+            ["Phentolamine", "5 mg IV bolus, repeat every 10 min as needed", "Immediate; alpha blocker", "**Pheochromocytoma crisis**, cocaine/MAOI-cheese reaction, clonidine withdrawal (with labetalol)"],
+            ["Target", "Reduce MAP by ≤ 25% in first hour, then to 160/100-110 over next 2-6 h, then normal over 24-48 h", "Exceptions: aortic dissection, severe pre-eclampsia/eclampsia, pheochromocytoma (faster lowering)", "Hypertensive urgency (no organ damage): oral drugs, lower over 24-48 h"]
+          ]
+        }
+      ],
+      "exam_points": "**Compelling indications**: Diabetes/CKD with proteinuria → ACEi/ARB; post-MI/HFrEF → ACEi + beta blocker + MRA; elderly/ISH → CCB or thiazide; BPH → alpha blocker; pregnancy → labetalol/nifedipine/methyldopa; gout → losartan (avoid thiazide). ACEi + ARB combination is contraindicated. Sublingual nifedipine is obsolete. Scorpion sting → prazosin. Clonidine withdrawal → rebound HT."
+    },
+    {
+      "title": "Anti-anginal drugs and acute MI",
+      "disease": "Stable angina, vasospastic (Prinzmetal) angina, acute coronary syndrome / STEMI",
+      "intro": "Angina = O2 demand > supply. Drugs reduce demand (decreased HR, preload, afterload, contractility) or increase supply (coronary dilatation). Symptom relief: sublingual GTN for every patient. Prevention: beta blocker or CCB first line; long-acting nitrates, nicorandil, ranolazine, ivabradine, trimetazidine as add-on. Prognosis: aspirin + statin (+ ACEi) for all.",
+      "hindi": "सीने में दर्द (angina) में तुरंत जीभ के नीचे Sorbitrate/GTN, 5 मिनट बाद दोहराएँ (3 बार तक)। Nitrate के साथ Sildenafil (Viagra) कभी नहीं - BP बहुत गिर जाता है। Nitrate-free interval ज़रूरी (tolerance)।",
+      "drugs": [
+        {
+          "generic": "Nitroglycerin (Glyceryl trinitrate, GTN)",
+          "class_form": "organic nitrate; sublingual tablet 0.5 mg, spray 0.4 mg/dose, oral CR 2.6/6.4 mg, transdermal patch, IV infusion 5 mg/mL",
+          "brands": "Angised (SL), Nitrocontin (CR oral)",
+          "dose": "Acute angina: 0.3-0.6 mg SL (or 1-2 sprays), repeat every 5 min, max 3 doses in 15 min → if no relief treat as ACS. IV: 5-10 mcg/min, titrate to 200 mcg/min. Patch 5-15 mg/day with 10-12 h patch-free interval",
+          "indications": "Acute anginal attack, pre-exercise prophylaxis, ACS (pain, HT, pulmonary oedema), acute LVF, hypertensive emergency, oesophageal spasm, biliary colic",
+          "contraindications": "**PDE5 inhibitors** (sildenafil/vardenafil within 24 h, tadalafil within 48 h), SBP < 90, RV infarction, HOCM, severe aortic stenosis, raised ICP, angle-closure glaucoma (relative)",
+          "moa": "Denitrated to **nitric oxide** → activates guanylyl cyclase → ↑ cGMP → myosin light-chain dephosphorylation → venodilatation (decreased preload) > arteriolar dilatation; relieves coronary spasm. High first-pass so SL/transdermal used",
+          "adverse": "**Throbbing headache**, flushing, postural hypotension, syncope, reflex tachycardia, **tolerance**, methaemoglobinaemia (high dose), Monday disease in workers",
+          "pregnancy": "Use if needed (short term); limited data",
+          "exam": "Store SL tablets in airtight glass bottle (volatile). Tolerance → nitrate-free interval of 8-12 h. Nitrate + sildenafil → severe hypotension"
+        },
+        {
+          "generic": "Isosorbide dinitrate (ISDN) and Isosorbide mononitrate (ISMN)",
+          "class_form": "long-acting nitrates; ISDN SL 5 mg, oral 10 mg; ISMN tablet 10, 20 mg, SR 30, 60 mg",
+          "brands": "ISDN: Sorbitrate, Isordil; ISMN: Monotrate, Monotrate OD",
+          "dose": "ISDN: 5-10 mg SL for attack; 10-40 mg oral BD-TDS (eccentric dosing). ISMN: 20 mg BD at 8 am and 2 pm (asymmetric, 7 h apart), or SR 30-60 mg OD morning, max 120-240 mg/day",
+          "indications": "Prophylaxis of chronic stable angina, HFrEF in Black patients (ISDN + hydralazine), oesophageal spasm; ISDN SL for acute attack",
+          "contraindications": "As GTN: PDE5 inhibitors, hypotension, HOCM, severe aortic stenosis, RV infarct",
+          "moa": "NO donors → ↑ cGMP → venodilatation (decreased preload, wall tension, O2 demand), coronary dilatation. ISMN: no first-pass metabolism, 100% bioavailable; ISDN metabolised to ISMN",
+          "adverse": "Headache, flushing, hypotension, reflex tachycardia, tolerance",
+          "pregnancy": "Use only if needed",
+          "exam": "ISMN does not undergo first-pass metabolism → most consistent bioavailability. Asymmetric dosing avoids tolerance. Do not reduce mortality"
+        },
+        {
+          "generic": "Nicorandil",
+          "class_form": "K-ATP channel opener with nitrate moiety; tablet 5, 10 mg; injection",
+          "brands": "Korandil, Nikoran",
+          "dose": "5-10 mg BD (start 5 mg BD if prone to headache), usual 10-20 mg BD, max 30 mg BD",
+          "indications": "Chronic stable angina (add-on / when other drugs contraindicated), microvascular angina",
+          "contraindications": "Cardiogenic shock, hypotension, acute LVF, PDE5 inhibitors (severe hypotension), hypovolaemia",
+          "moa": "Opens ATP-sensitive K+ channels → hyperpolarisation → arteriolar dilatation; nitrate moiety → ↑ cGMP → venodilatation. Also ischaemic preconditioning",
+          "adverse": "Headache (first days), flushing, dizziness; **oral, anal, GI and skin ulcers** (stop drug), hyperkalaemia",
+          "pregnancy": "Avoid (no data)",
+          "exam": "Dual mechanism (K-ATP opener + nitrate). Mouth/anal/GI ulceration is a classic warning; no tolerance"
+        },
+        {
+          "generic": "Ranolazine",
+          "class_form": "late Na+ current (I-Na late) inhibitor; ER tablet 500, 1000 mg",
+          "brands": "Ranozex",
+          "dose": "500 mg BD, increase to 1000 mg BD if needed. Max 500 mg BD with moderate CYP3A4 inhibitors (diltiazem, verapamil)",
+          "indications": "Chronic stable angina (add-on when symptoms persist on beta blocker/CCB/nitrate)",
+          "contraindications": "Strong CYP3A4 inhibitors (ketoconazole, clarithromycin) or inducers (rifampicin), hepatic cirrhosis, severe renal failure (CrCl < 30), QT prolongation. Raises digoxin, simvastatin, metformin levels",
+          "moa": "Inhibits late inward Na+ current in ischaemic myocytes → decreased intracellular Na+ and Ca2+ overload → improved diastolic relaxation and decreased O2 demand. **No change in HR or BP**",
+          "adverse": "Dizziness, constipation, nausea, headache, **QT prolongation**",
+          "pregnancy": "Avoid (limited data)",
+          "exam": "Anti-anginal that does not alter HR/BP - useful when BP or HR is low. Watch QT"
+        },
+        {
+          "generic": "Trimetazidine",
+          "class_form": "metabolic modulator (pFOX inhibitor); MR tablet 35 mg",
+          "brands": "Flavedon MR, Trivedon MR",
+          "dose": "35 mg MR BD with meals. Moderate renal impairment (CrCl 30-60): 35 mg OD",
+          "indications": "Stable angina as **add-on only** when first-line drugs are inadequate or not tolerated",
+          "contraindications": "**Parkinson's disease**, parkinsonian symptoms, tremor, restless legs, severe renal impairment (CrCl < 30)",
+          "moa": "Inhibits mitochondrial long-chain 3-ketoacyl-CoA thiolase → shifts myocardial energy use from fatty acid to glucose oxidation (more ATP per O2). No haemodynamic effect",
+          "adverse": "Drug-induced **parkinsonism**, tremor, gait instability, falls (elderly), GI upset",
+          "pregnancy": "Avoid",
+          "exam": "EMA (2012) restricted use to add-on in angina; removed for tinnitus/vertigo/ophthalmic uses because of parkinsonism"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "STEMI acute management (MONA-BASH + reperfusion)",
+          "headers": ["Step", "Drug and dose", "Timing / target", "Notes"],
+          "rows": [
+            ["Aspirin", "150-325 mg chewed (non-enteric coated) loading, then 75-150 mg OD lifelong", "Immediately, at first contact", "Avoid only in true aspirin allergy"],
+            ["P2Y12 inhibitor (DAPT)", "Ticagrelor 180 mg then 90 mg BD, OR prasugrel 60 mg then 10 mg OD (PCI only), OR clopidogrel 600 mg (PCI) / 300 mg (fibrinolysis; 75 mg no load if > 75 y) then 75 mg OD", "With aspirin; continue DAPT 12 months", "Clopidogrel is the P2Y12 of choice with fibrinolysis"],
+            ["Morphine", "2-4 mg IV, repeat every 5-15 min as needed (with antiemetic)", "Only for pain not relieved by nitrates", "May delay oral P2Y12 absorption; respiratory depression"],
+            ["Oxygen", "Only if SpO2 < 90%", "Routine O2 not recommended", "Hyperoxia may increase infarct size"],
+            ["Nitrates", "GTN 0.4-0.5 mg SL every 5 min ×3, then IV if ongoing pain/HT/pulmonary oedema", "For pain, HT, LVF", "Avoid: SBP < 90, RV infarct (inferior MI), PDE5 inhibitor use"],
+            ["Beta blocker", "Oral metoprolol 25-50 mg within 24 h", "If no HF, shock, bradycardia or heart block", "IV only if hypertensive/ongoing ischaemia"],
+            ["ACEi/ARB", "Ramipril 2.5 mg BD (or other ACEi) within 24 h", "Esp. anterior MI, EF ≤ 40%, diabetes, HT", "Check BP, K+, creatinine"],
+            ["Statin", "Atorvastatin 80 mg OD (or rosuvastatin 20-40 mg)", "Start early, continue lifelong", "Target LDL < 55 mg/dL"],
+            ["Heparin (anticoagulant)", "PCI: UFH 70-100 U/kg IV bolus. With fibrinolysis: enoxaparin 30 mg IV + 1 mg/kg SC q12h (< 75 y), or UFH 60 U/kg (max 4000 U) then 12 U/kg/h (max 1000 U/h)", "Up to revascularisation or 8 days", "Reduce enoxaparin in ≥ 75 y (0.75 mg/kg, no bolus) and CrCl < 30"],
+            ["Reperfusion: primary PCI", "-", "Preferred if achievable within 120 min of diagnosis (door-to-balloon ≤ 90 min)", "Symptoms < 12 h (or later if ongoing ischaemia/shock)"],
+            ["Reperfusion: fibrinolysis", "Tenecteplase single weight-based bolus 30-50 mg (half dose ≥ 75 y), or streptokinase 1.5 MU over 60 min, or alteplase accelerated regimen", "If PCI not possible within 120 min; door-to-needle ≤ 30 min; within 12 h of symptoms", "Then transfer for angiography within 2-24 h (pharmaco-invasive). See Blood chapter for contraindications"]
+          ]
+        }
+      ],
+      "exam_points": "MONA-BASH = Morphine, Oxygen, Nitrates, Aspirin, Beta blocker, ACEi, Statin, Heparin. Drugs that **reduce mortality** after MI: aspirin, P2Y12 inhibitor, beta blocker, ACEi/ARB, statin, MRA (if EF ≤ 40%). Nitrates and CCBs give symptom relief only. Vasospastic angina: CCB + nitrate; avoid non-selective beta blockers. Short-acting nifedipine is harmful in ACS."
+    },
+    {
+      "title": "Drugs for heart failure",
+      "disease": "Heart failure with reduced ejection fraction (HFrEF, EF ≤ 40%), acute decompensated HF, HF with AF",
+      "intro": "**Four pillars of HFrEF (GDMT)** that reduce mortality: (1) ARNI (sacubitril-valsartan) or ACEi/ARB, (2) evidence-based beta blocker (carvedilol, metoprolol succinate, bisoprolol), (3) MRA (spironolactone/eplerenone), (4) SGLT2 inhibitor (dapagliflozin/empagliflozin). Loop diuretics relieve congestion but do not reduce mortality. Digoxin and ivabradine reduce hospitalisation.",
+      "hindi": "Heart failure के 4 स्तंभ: ARNI/ACEi + Beta blocker + Spironolactone + Dapagliflozin - ये उम्र बढ़ाते हैं। Furosemide सिर्फ़ सूजन/साँस फूलने में राहत देता है। Digoxin में K+ कम हो तो toxicity जल्दी होती है।",
+      "drugs": [
+        {
+          "generic": "Furosemide (cross-reference)",
+          "class_form": "loop diuretic; tablet 40 mg, injection 10 mg/mL",
+          "brands": "Lasix",
+          "dose": "Acute HF: 20-40 mg IV (or 1-2.5 × usual oral dose IV). Chronic: 20-80 mg oral OD-BD, titrate to dry weight",
+          "indications": "Pulmonary/peripheral congestion in HF, acute pulmonary oedema (see Diuretics/Renal chapter for full details)",
+          "contraindications": "Anuria, severe hypokalaemia/hyponatraemia, hypovolaemia, sulfonamide allergy (caution); ototoxicity with aminoglycosides; hypokalaemia potentiates digoxin toxicity",
+          "moa": "Inhibits Na+-K+-2Cl- cotransporter in thick ascending limb; IV also causes early venodilatation (decreased preload) before diuresis",
+          "adverse": "Hypokalaemia, hypomagnesaemia, hyponatraemia, hypovolaemia, hyperuricaemia, ototoxicity (fast IV), hyperglycaemia",
+          "pregnancy": "Avoid unless clear indication (pulmonary oedema)",
+          "exam": "Symptom relief only, no mortality benefit. Venodilatation before diuresis in acute LVF"
+        },
+        {
+          "generic": "Spironolactone",
+          "class_form": "mineralocorticoid receptor antagonist (MRA), K+-sparing; tablet 25, 50, 100 mg",
+          "brands": "Aldactone",
+          "dose": "HFrEF: 12.5-25 mg OD, max 50 mg OD. Start only if K+ < 5.0 mmol/L and eGFR > 30. Check K+ and creatinine at 1 wk, 4 wk, then regularly",
+          "indications": "HFrEF (NYHA II-IV, RALES), primary hyperaldosteronism, resistant hypertension, ascites in cirrhosis, PCOS hirsutism",
+          "contraindications": "Hyperkalaemia (K+ > 5.0), eGFR < 30, Addison's disease. Avoid K+ supplements; caution with ACEi/ARB/ARNI, NSAIDs, trimethoprim",
+          "moa": "Competitively blocks aldosterone receptor in collecting duct → Na+ excretion, K+ retention; blocks aldosterone-mediated myocardial fibrosis",
+          "adverse": "**Hyperkalaemia**, **gynaecomastia**, impotence, menstrual irregularity (anti-androgenic), renal dysfunction",
+          "pregnancy": "Avoid (anti-androgenic effect on male fetus)",
+          "exam": "Gynaecomastia → switch to **eplerenone** (selective MRA). RALES trial: 30% mortality reduction"
+        },
+        {
+          "generic": "Sacubitril-valsartan",
+          "class_form": "ARNI (angiotensin receptor-neprilysin inhibitor); tablet 24/26, 49/51, 97/103 mg",
+          "brands": "Vymada, Azmarda",
+          "dose": "24/26 mg BD (49/51 mg BD if already on moderate-high ACEi/ARB dose), double every 2-4 wk to target **97/103 mg BD**. **Stop ACEi 36 h before** starting",
+          "indications": "HFrEF (preferred over ACEi/ARB, PARADIGM-HF), symptomatic HF",
+          "contraindications": "**History of angioedema**, concurrent ACEi (within 36 h), pregnancy, severe hepatic impairment, aliskiren in diabetes, bilateral renal artery stenosis",
+          "moa": "Sacubitril (prodrug) inhibits **neprilysin** → ↑ natriuretic peptides (ANP, BNP), bradykinin → natriuresis, vasodilatation, anti-fibrotic; valsartan blocks AT1 to counter ↑ angiotensin II",
+          "adverse": "Hypotension, hyperkalaemia, renal dysfunction, angioedema, cough (less than ACEi)",
+          "pregnancy": "Contraindicated",
+          "exam": "BNP rises with ARNI (neprilysin substrate) → use **NT-proBNP** for monitoring. ACEi + neprilysin inhibitor → angioedema, hence 36 h washout"
+        },
+        {
+          "generic": "Dapagliflozin / Empagliflozin",
+          "class_form": "SGLT2 inhibitors (gliflozins); tablet 5, 10 mg (dapagliflozin), 10, 25 mg (empagliflozin)",
+          "brands": "Dapagliflozin: Forxiga, Oxra; Empagliflozin: Jardiance, Gibtulio",
+          "dose": "**10 mg OD** (both) for HF and CKD, with or without diabetes. Do not start for HF if eGFR < 20-25 (label); may continue till dialysis",
+          "indications": "HFrEF and HFpEF (DAPA-HF, EMPEROR trials), CKD (with or without diabetes), type 2 diabetes",
+          "contraindications": "Type 1 diabetes (DKA), history of DKA, dialysis, recurrent genital infections; hold 3 days before major surgery and during acute illness (sick-day rule)",
+          "moa": "Inhibit SGLT2 in proximal tubule → glycosuria, natriuresis, osmotic diuresis → decreased preload and afterload; improved myocardial energetics, decreased intraglomerular pressure",
+          "adverse": "Genital mycotic infections, UTI, volume depletion, **euglycaemic DKA**, small initial eGFR dip; Fournier's gangrene (rare)",
+          "pregnancy": "Avoid in pregnancy (2nd/3rd trimester renal development) and lactation",
+          "exam": "Only drug class with proven benefit in **both HFrEF and HFpEF**. Benefit independent of diabetes. Euglycaemic DKA is a classic warning"
+        },
+        {
+          "generic": "Digoxin",
+          "class_form": "cardiac glycoside (Digitalis lanata); tablet 0.25 mg, paediatric elixir, injection 0.25 mg/mL",
+          "brands": "Lanoxin, many generics",
+          "dose": "Maintenance 0.125-0.25 mg OD (0.0625-0.125 mg in elderly/renal impairment). Loading (rapid AF control) 0.5 mg then 0.25 mg 6-hourly to 0.75-1 mg total. Target serum level **0.5-0.9 ng/mL** in HF",
+          "indications": "AF with fast ventricular rate (esp. with HF), HFrEF with persistent symptoms despite GDMT (reduces hospitalisation)",
+          "contraindications": "2nd/3rd degree AV block, WPW with AF (↑ accessory conduction), HOCM, ventricular tachycardia. **Hypokalaemia, hypomagnesaemia, hypercalcaemia** and renal impairment increase toxicity. Levels raised by **amiodarone, verapamil, quinidine, clarithromycin**",
+          "moa": "Inhibits myocardial **Na+/K+-ATPase** → ↑ intracellular Na+ → decreased Na+/Ca2+ exchange → ↑ intracellular Ca2+ → positive inotropy. Vagomimetic → slows AV conduction",
+          "adverse": "Narrow therapeutic index. Toxicity: anorexia, nausea, vomiting (earliest), **yellow-green vision (xanthopsia)**, confusion, any arrhythmia - **bidirectional VT**, atrial tachycardia with block, ventricular bigeminy; hyperkalaemia in acute overdose; gynaecomastia",
+          "pregnancy": "Can be used (crosses placenta; monitor levels)",
+          "exam": "Toxicity treatment: stop drug, correct K+ (avoid if hyperkalaemic), **digoxin-specific Fab antibodies**, lignocaine/phenytoin for ventricular arrhythmia; avoid DC cardioversion. Reverse-tick (scooped ST) = digoxin effect, not toxicity. No mortality benefit (DIG trial)"
+        },
+        {
+          "generic": "Ivabradine",
+          "class_form": "If (funny current, HCN) channel blocker; tablet 5, 7.5 mg",
+          "brands": "Ivabrad",
+          "dose": "5 mg BD with meals (2.5 mg BD if ≥ 75 y), adjust after 2 wk to max 7.5 mg BD to keep resting HR 50-60/min",
+          "indications": "HFrEF (EF ≤ 35%) in **sinus rhythm with HR ≥ 70/min** despite max tolerated beta blocker (SHIFT trial); chronic stable angina when beta blockers not tolerated",
+          "contraindications": "AF or other non-sinus rhythm, resting HR < 60 before treatment, sick sinus, 3rd degree block, acute decompensated HF, hypotension < 90/50, severe hepatic impairment. Strong CYP3A4 inhibitors, verapamil, diltiazem",
+          "moa": "Selectively blocks I-f current in SA node → slows diastolic depolarisation → decreased HR **without** decreasing contractility or BP",
+          "adverse": "**Luminous phenomena (phosphenes)** due to retinal Ih block, bradycardia, AF, blurred vision, headache",
+          "pregnancy": "Contraindicated (teratogenic in animals); women must use contraception",
+          "exam": "Works only in **sinus rhythm**. Phosphenes are classic. Pure HR-lowering drug"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Mortality-reducing drugs in HFrEF: ARNI/ACEi/ARB, beta blockers (carvedilol, bisoprolol, metoprolol succinate), MRAs, SGLT2 inhibitors (and hydralazine + ISDN in selected patients). Symptom-only: loop diuretics, digoxin. Avoid in HF: non-DHP CCBs (verapamil, diltiazem), NSAIDs, pioglitazone, class IC antiarrhythmics. Acute pulmonary oedema: sit up, O2 if hypoxic, IV furosemide, IV nitrate (if SBP > 110), NIV."
+    },
+    {
+      "title": "Antiarrhythmic drugs",
+      "disease": "SVT/PSVT, atrial fibrillation/flutter, ventricular tachycardia/fibrillation, symptomatic bradycardia",
+      "intro": "Vaughan Williams classes: **I** Na+ channel blockers (IA quinidine/procainamide, IB lignocaine/mexiletine, IC flecainide/propafenone), **II** beta blockers, **III** K+ channel blockers (amiodarone, sotalol, dofetilide), **IV** CCBs (verapamil, diltiazem). Unclassified: adenosine, digoxin, magnesium (torsades), atropine (bradycardia). Unstable tachyarrhythmia (shock, syncope, chest pain, acute HF) → synchronised DC cardioversion first.",
+      "hindi": "PSVT में पहले vagal manoeuvre, फिर Adenosine तेज़ी से IV (6 mg, फिर 12 mg)। Amiodarone सबसे असरदार पर thyroid, फेफड़े, लिवर पर साइड इफेक्ट - नियमित जाँच करें। धीमी धड़कन में Atropine 1 mg IV।",
+      "drugs": [
+        {
+          "generic": "Amiodarone",
+          "class_form": "Class III antiarrhythmic (also class I, II, IV actions), iodinated benzofuran; tablet 100, 200 mg; injection 50 mg/mL",
+          "brands": "Cordarone X, Tachyra",
+          "dose": "**Cardiac arrest (VF/pulseless VT)**: 300 mg IV bolus after 3rd shock, then 150 mg. Stable VT/AF: 150 mg IV over 10 min, then 1 mg/min for 6 h, then 0.5 mg/min for 18 h. Oral loading: 200 mg TDS ×1 wk, 200 mg BD ×1 wk, then 100-200 mg OD",
+          "indications": "VF/pulseless VT (shock-refractory), haemodynamically stable VT, AF rhythm/rate control (esp. with structural heart disease/HF), prevention of recurrent VT",
+          "contraindications": "Sinus bradycardia, sick sinus, 2nd/3rd degree block (without pacemaker), thyroid dysfunction, iodine allergy, QT-prolonging drugs. **Inhibits CYP and P-gp**: raises warfarin (halve dose), digoxin (halve dose), statins (simvastatin max 20 mg)",
+          "moa": "Blocks K+ channels (IKr) → prolongs APD and refractory period; also blocks Na+ channels, Ca2+ channels, beta receptors. Very lipophilic, **t1/2 25-100 days**",
+          "adverse": "**Pulmonary fibrosis**, **hypo/hyperthyroidism**, hepatotoxicity, **corneal microdeposits**, optic neuritis, **blue-grey skin discolouration**, photosensitivity, peripheral neuropathy, bradycardia, QT prolongation (torsades rare), IV: hypotension, phlebitis",
+          "pregnancy": "Avoid (fetal hypothyroidism, goitre); only for life-threatening arrhythmia. Avoid breastfeeding",
+          "exam": "Baseline and 6-monthly TFT, LFT, chest X-ray/PFT, eye exam. Least pro-arrhythmic despite QT prolongation. Safe in HF"
+        },
+        {
+          "generic": "Adenosine",
+          "class_form": "endogenous purine nucleoside; injection 3 mg/mL (2 mL vial)",
+          "brands": "Adenocor",
+          "dose": "**6 mg rapid IV push** over 1-2 s into large proximal vein followed by 20 mL saline flush; if no response after 1-2 min, 12 mg, may repeat 12 mg once. Use 3 mg with central line, dipyridamole, carbamazepine or post heart transplant",
+          "indications": "**Drug of choice to terminate PSVT** (AVNRT, AVRT) after vagal manoeuvres fail; diagnostic in broad/narrow complex tachycardia (unmasks flutter waves); pharmacological stress testing",
+          "contraindications": "**Asthma/COPD with bronchospasm**, 2nd/3rd degree AV block, sick sinus (without pacemaker), pre-excited AF (WPW with AF). Theophylline/caffeine block effect; dipyridamole potentiates",
+          "moa": "Acts on **A1 receptors** in AV node → opens K+ (IK-Ado) channels, decreased cAMP → hyperpolarisation → transient AV block; breaks re-entry circuit through AV node. **t1/2 < 10 seconds** (taken up by RBCs/endothelium)",
+          "adverse": "Transient flushing, chest discomfort, dyspnoea, **sense of impending doom**, bronchospasm, brief asystole, AF",
+          "pregnancy": "Safe; preferred drug for SVT in pregnancy",
+          "exam": "Very short t1/2 → rapid push + flush. Warn patient of transient chest discomfort. In asthma use verapamil/diltiazem instead"
+        },
+        {
+          "generic": "Verapamil / Diltiazem",
+          "class_form": "non-dihydropyridine CCBs (Class IV); verapamil tablet 40, 80, 120 mg, SR 240 mg, injection 2.5 mg/mL; diltiazem tablet 30, 60, 90 mg, SR, injection",
+          "brands": "Verapamil: Calaptin; Diltiazem: Dilzem, Angizem",
+          "dose": "Verapamil IV: 5-10 mg over 2-3 min, repeat 10 mg after 30 min; oral 40-120 mg TDS or SR 240 mg OD. Diltiazem IV: 0.25 mg/kg over 2 min, then 0.35 mg/kg; oral 30-90 mg TDS or SR 90-180 mg BD",
+          "indications": "PSVT (when adenosine fails/contraindicated, e.g. asthma), rate control in AF/flutter, angina (incl. vasospastic), hypertension; verapamil for cluster headache, HOCM",
+          "contraindications": "**HFrEF**, hypotension, sick sinus, 2nd/3rd degree AV block, **WPW with AF**, **VT** (wide-complex tachycardia → collapse), with IV beta blocker (asystole). Inhibit CYP3A4 and P-gp (raise digoxin, statins)",
+          "moa": "Block L-type Ca2+ channels in SA/AV node and myocardium → decreased AV conduction, ↑ AV refractory period, decreased HR and contractility; coronary/peripheral vasodilatation",
+          "adverse": "Bradycardia, AV block, hypotension, worsening HF; **constipation (verapamil)**, gum hyperplasia, ankle oedema",
+          "pregnancy": "Verapamil used for SVT in pregnancy when adenosine fails; diltiazem avoid in 1st trimester",
+          "exam": "Never give IV verapamil for a broad-complex tachycardia (assume VT). Verapamil + beta blocker → heart block/asystole"
+        },
+        {
+          "generic": "Lignocaine (Lidocaine)",
+          "class_form": "Class IB antiarrhythmic, amide local anaesthetic; injection 2% (20 mg/mL), preservative-free for IV",
+          "brands": "Xylocard (IV antiarrhythmic), Xylocaine",
+          "dose": "**1-1.5 mg/kg IV bolus**, repeat 0.5-0.75 mg/kg every 5-10 min up to 3 mg/kg; then infusion 1-4 mg/min. Reduce in HF, liver disease, elderly",
+          "indications": "Ventricular arrhythmias: VT/VF (alternative to amiodarone in cardiac arrest), digitalis-induced ventricular arrhythmias, post-MI VT",
+          "contraindications": "Heart block, sinus node dysfunction, Adams-Stokes, hypersensitivity to amides. **Not for oral use** (high first-pass). Cimetidine, propranolol reduce clearance",
+          "moa": "Blocks Na+ channels, esp. in depolarised **ischaemic** tissue with fast on-off kinetics → shortens APD in normal tissue, suppresses ectopic automaticity; little effect on atria",
+          "adverse": "CNS toxicity: perioral numbness, tinnitus, drowsiness, confusion, muscle twitching, **seizures**, respiratory arrest; hypotension, bradycardia at high dose",
+          "pregnancy": "Safe at usual doses",
+          "exam": "Class IB acts on ventricles only, useful in ischaemic and digoxin-induced arrhythmias. Prophylactic lignocaine in MI is not recommended (↑ asystole)"
+        },
+        {
+          "generic": "Atropine",
+          "class_form": "antimuscarinic (belladonna alkaloid); injection 0.6 mg/mL, 1 mg/mL",
+          "brands": "many generics (Atropine sulphate inj)",
+          "dose": "Symptomatic bradycardia: **1 mg IV** every 3-5 min, max 3 mg (ACLS 2020; older regimen 0.5 mg up to 3 mg). Doses < 0.5 mg may cause paradoxical bradycardia. OP poisoning: 1.8-3 mg IV, doubled every 5 min till atropinised",
+          "indications": "Symptomatic sinus bradycardia, AV nodal block (esp. inferior MI), vagal reactions; organophosphate/carbamate poisoning; pre-anaesthetic (decrease secretions)",
+          "contraindications": "Angle-closure glaucoma, BPH/urinary retention, paralytic ileus, tachyarrhythmia (relative; ignored in emergencies). Ineffective in heart transplant (denervated), infranodal (Mobitz II, 3rd degree with wide QRS) block → pacing",
+          "moa": "Competitive antagonist at muscarinic M2 receptors on SA/AV node → removes vagal tone → ↑ HR and AV conduction",
+          "adverse": "Tachycardia, dry mouth, mydriasis, blurred vision, urinary retention, hot dry skin, delirium (central anticholinergic syndrome)",
+          "pregnancy": "Use in emergencies; crosses placenta (fetal tachycardia)",
+          "exam": "Atropine is not part of the cardiac arrest (asystole/PEA) algorithm now. If atropine fails → adrenaline 2-10 mcg/min or dopamine 5-20 mcg/kg/min infusion, or transcutaneous pacing"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "PSVT: vagal manoeuvre → adenosine 6-12-12 mg → verapamil/diltiazem/beta blocker → DC cardioversion. AF rate control: beta blocker or diltiazem/verapamil (digoxin if HF); rhythm: amiodarone, flecainide (no structural disease). Torsades de pointes: **IV magnesium sulphate 2 g**. Digoxin-induced VT: lignocaine/phenytoin + Fab. WPW with AF: avoid AV nodal blockers (adenosine, verapamil, digoxin, beta blockers) → procainamide/ibutilide or cardioversion."
+    },
+    {
+      "title": "Hypolipidaemic drugs",
+      "disease": "Dyslipidaemia, atherosclerotic CV disease (ASCVD) prevention, familial hypercholesterolaemia, hypertriglyceridaemia",
+      "intro": "LDL cholesterol is the main target. **Statins** are first line for all with ASCVD, diabetes (40-75 y), LDL ≥ 190 mg/dL or high risk. Add ezetimibe, then PCSK9 inhibitor if LDL target not reached. Fibrates and omega-3 for severe hypertriglyceridaemia (> 500 mg/dL, pancreatitis risk). Indian targets (LAI): very high risk LDL < 55 mg/dL; high risk < 70 mg/dL.",
+      "hindi": "Statin रात में (atorvastatin/rosuvastatin कभी भी) - LDL घटाता है और heart attack रोकता है। मांसपेशियों में दर्द हो तो CK जाँचें। गर्भावस्था में Statin नहीं।",
+      "drugs": [
+        {
+          "generic": "Atorvastatin",
+          "class_form": "HMG-CoA reductase inhibitor (statin), lipophilic; tablet 10, 20, 40, 80 mg",
+          "brands": "Atorva, Lipicure, Storvas, Tonact",
+          "dose": "10-80 mg OD, any time of day. High intensity: 40-80 mg (post-ACS 80 mg). Moderate: 10-20 mg. No renal dose adjustment",
+          "indications": "Primary and secondary prevention of ASCVD, hypercholesterolaemia, mixed dyslipidaemia, ACS (early high dose), diabetes",
+          "contraindications": "**Pregnancy, lactation**, active liver disease or unexplained persistent raised transaminases. Strong CYP3A4 inhibitors (clarithromycin, itraconazole, HIV protease inhibitors), cyclosporine, gemfibrozil → myopathy risk",
+          "moa": "Competitively inhibits HMG-CoA reductase (rate-limiting step of cholesterol synthesis) → decreased hepatic cholesterol → **upregulation of LDL receptors** → ↑ LDL clearance. Pleiotropic: plaque stabilisation, anti-inflammatory",
+          "adverse": "Myalgia, **myopathy, rhabdomyolysis** (rare), raised transaminases, new-onset diabetes (small risk), GI upset, headache",
+          "pregnancy": "**Contraindicated** (cholesterol needed for fetal development); stop 3 months before planned conception. Avoid in lactation",
+          "exam": "LDL reduction: atorvastatin 40-80 mg ≈ 50% or more. Check baseline LFT, lipid profile at 4-12 wk; CK only if symptoms"
+        },
+        {
+          "generic": "Rosuvastatin",
+          "class_form": "statin, hydrophilic, most potent; tablet 5, 10, 20, 40 mg",
+          "brands": "Rosuvas, Rozavel, Crestor",
+          "dose": "5-40 mg OD, any time. High intensity: 20-40 mg. Start 5 mg in Asians and CrCl < 30 (max 10 mg in severe renal impairment)",
+          "indications": "As atorvastatin; familial hypercholesterolaemia; primary prevention with high CRP (JUPITER trial)",
+          "contraindications": "Pregnancy, lactation, active liver disease, severe renal impairment (40 mg dose), cyclosporine. Asian patients have ~2× higher levels (start low)",
+          "moa": "HMG-CoA reductase inhibition → ↑ LDL receptor expression; minimal CYP metabolism (CYP2C9 minor) → fewer CYP3A4 interactions",
+          "adverse": "Myalgia, myopathy, proteinuria/haematuria at high dose, raised transaminases, new-onset diabetes",
+          "pregnancy": "Contraindicated",
+          "exam": "Most potent statin; not metabolised by CYP3A4. Lower start dose in Asians"
+        },
+        {
+          "generic": "Ezetimibe",
+          "class_form": "cholesterol absorption inhibitor; tablet 10 mg; combos with statins",
+          "brands": "Ezedoc; Rosuvas EZ (with rosuvastatin)",
+          "dose": "10 mg OD, any time; usually with a statin",
+          "indications": "Add-on when LDL target not reached on max tolerated statin (IMPROVE-IT), statin intolerance, homozygous FH, sitosterolaemia",
+          "contraindications": "Moderate-severe hepatic impairment; with statin: pregnancy, active liver disease. Cyclosporine ↑ levels; bile acid sequestrants decrease absorption (separate by 2 h before/4 h after)",
+          "moa": "Blocks **NPC1L1** transporter on enterocyte brush border → decreased intestinal cholesterol absorption → ↑ hepatic LDL receptors. LDL fall about 20%",
+          "adverse": "Generally well tolerated; diarrhoea, headache, myalgia, raised transaminases (with statin)",
+          "pregnancy": "Avoid (limited data; never with statin)",
+          "exam": "Target = NPC1L1. Statin + ezetimibe is the standard second step before PCSK9 inhibitors"
+        },
+        {
+          "generic": "Fenofibrate",
+          "class_form": "fibric acid derivative (PPAR-alpha agonist); micronised capsule 160, 200 mg, nanoparticle tablet 145 mg",
+          "brands": "Lipicard",
+          "dose": "145 mg (nano) or 160-200 mg (micronised) OD with food. Reduce dose in renal impairment; avoid if eGFR < 30",
+          "indications": "**Severe hypertriglyceridaemia** (TG > 500 mg/dL; pancreatitis prevention), mixed dyslipidaemia, type III dysbetalipoproteinaemia; slows diabetic retinopathy (FIELD)",
+          "contraindications": "Severe renal or hepatic impairment, gallbladder disease, pancreatitis not due to TG, pregnancy. Warfarin effect ↑ (reduce warfarin). Statin combination: myopathy risk (less than gemfibrozil)",
+          "moa": "Activates **PPAR-alpha** → ↑ lipoprotein lipase, decreased apo C-III, ↑ fatty acid oxidation → decreased VLDL/TG (40-50%), ↑ HDL",
+          "adverse": "GI upset, **gallstones** (cholesterol), myopathy, raised transaminases, reversible rise in creatinine, DVT/PE (rare)",
+          "pregnancy": "Avoid",
+          "exam": "Gemfibrozil + statin = highest rhabdomyolysis risk (inhibits statin glucuronidation); fenofibrate is the fibrate of choice with statins"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Statins: most effective LDL-lowering, reduce mortality. Short-acting statins (simvastatin) are best given at night; atorvastatin and rosuvastatin any time. Myopathy risk ↑ with: CYP3A4 inhibitors, gemfibrozil, niacin, hypothyroidism, elderly, renal failure. PCSK9 inhibitors (evolocumab, alirocumab, inclisiran siRNA) for very high-risk patients not at target. Bile acid sequestrants raise TG."
+    },
+    {
+      "title": "Drugs for shock: vasopressors and inotropes",
+      "disease": "Septic shock, cardiogenic shock, anaphylactic shock, hypotension after fluid resuscitation",
+      "intro": "First give fluids (septic shock: 30 mL/kg crystalloid in first 3 h). Vasopressors when MAP < 65 mmHg despite fluids. Give through central line when possible (can start peripherally in large vein short-term). Titrate to **MAP ≥ 65 mmHg**, urine output ≥ 0.5 mL/kg/h, falling lactate.",
+      "hindi": "Septic shock में पहले IV fluid, फिर Noradrenaline (पहली पसंद)। Cardiogenic shock में Dobutamine से दिल की पंपिंग बढ़ती है। Anaphylaxis में Adrenaline 0.5 mg IM जांघ में - तुरंत।",
+      "drugs": [
+        {
+          "generic": "Noradrenaline (Norepinephrine)",
+          "class_form": "catecholamine, alpha-1 >> beta-1 agonist; injection 2 mg/2 mL (as bitartrate, 1 mg/mL base)",
+          "brands": "Adrenor",
+          "dose": "IV infusion 0.05-0.5 mcg/kg/min (about 2-20 mcg/min), titrate to MAP ≥ 65 mmHg; dilute in 5% dextrose or NS. Central line preferred",
+          "indications": "**First-line vasopressor in septic shock**, other distributive/vasodilatory shock, cardiogenic shock with severe hypotension",
+          "contraindications": "Uncorrected hypovolaemia, mesenteric/peripheral vascular thrombosis. MAO inhibitors and tricyclics potentiate pressor response; halothane/cyclopropane anaesthesia (arrhythmias)",
+          "moa": "Stimulates alpha-1 (vasoconstriction → ↑ SVR and BP) and beta-1 (modest ↑ contractility); reflex bradycardia may occur; no significant beta-2 action",
+          "adverse": "Peripheral/digital ischaemia, **extravasation necrosis** (treat with local phentolamine 5-10 mg in 10 mL saline), arrhythmias, hypertension, decreased renal/splanchnic flow at high doses",
+          "pregnancy": "Use if life-threatening shock (may decrease uterine blood flow)",
+          "exam": "Septic shock: noradrenaline first; add vasopressin 0.03 U/min, then adrenaline. Extravasation antidote = phentolamine"
+        },
+        {
+          "generic": "Dopamine",
+          "class_form": "catecholamine, dose-dependent D1/beta-1/alpha-1 agonist; injection 40 mg/mL",
+          "brands": "many generics",
+          "dose": "IV infusion 2-20 mcg/kg/min: low (1-3) D1 effect; moderate (3-10) beta-1 inotropy; high (> 10) alpha-1 vasoconstriction",
+          "indications": "Symptomatic bradycardia unresponsive to atropine (alternative to adrenaline/pacing), shock with bradycardia (selected); largely replaced by noradrenaline in septic shock",
+          "contraindications": "Pheochromocytoma, uncorrected tachyarrhythmia/VF, hypovolaemia. MAO inhibitors (reduce dose to 1/10). Phenytoin IV → hypotension",
+          "moa": "Low dose: D1 → renal/mesenteric vasodilatation; medium: beta-1 → ↑ contractility and HR; high: alpha-1 → vasoconstriction. Also releases NA from nerve endings",
+          "adverse": "**Tachyarrhythmias** (more than noradrenaline), nausea, angina, extravasation necrosis, ischaemia at high dose",
+          "pregnancy": "Use only if clearly needed",
+          "exam": "'Renal dose dopamine' does **not** prevent AKI - obsolete concept. More arrhythmias than noradrenaline in shock (SOAP II)"
+        },
+        {
+          "generic": "Dobutamine",
+          "class_form": "synthetic catecholamine, predominantly beta-1 agonist (inotrope); injection 250 mg/20 mL",
+          "brands": "Cardiject, many generics",
+          "dose": "IV infusion 2-20 mcg/kg/min (usual 2.5-10), titrate to cardiac output/perfusion",
+          "indications": "**Cardiogenic shock / low-output acute HF** with adequate BP, septic shock with myocardial dysfunction (added to noradrenaline), dobutamine stress echocardiography",
+          "contraindications": "HOCM (outflow obstruction), severe hypotension alone (needs vasopressor), tachyarrhythmias; beta blockers reduce effect",
+          "moa": "Racemic mixture: stimulates beta-1 (↑ contractility > HR), mild beta-2 and alpha-1 effects cancel → little change in BP; decreased afterload slightly; ↑ cardiac output",
+          "adverse": "Tachycardia, arrhythmias, angina, hypotension (beta-2), **tolerance** after 72 h",
+          "pregnancy": "Use if clearly needed",
+          "exam": "Inotrope of choice in cardiogenic shock with BP not severely low. Does not act on dopamine receptors"
+        },
+        {
+          "generic": "Adrenaline (Epinephrine) (cross-reference)",
+          "class_form": "catecholamine, alpha + beta agonist; injection 1 mg/mL (1:1000), cardiac arrest 0.1 mg/mL (1:10,000), autoinjector",
+          "brands": "many generics (Adrenaline inj)",
+          "dose": "**Anaphylaxis: 0.5 mg IM (0.5 mL of 1:1000) in anterolateral thigh**, repeat every 5 min (child 0.01 mg/kg, max 0.5 mg). **Cardiac arrest**: 1 mg IV/IO every 3-5 min. Infusion (shock/bradycardia): 0.05-0.5 mcg/kg/min or 2-10 mcg/min",
+          "indications": "Anaphylaxis (drug of choice), cardiac arrest (VF/VT/asystole/PEA), septic shock (second line), bradycardia unresponsive to atropine, with local anaesthetics (see ANS chapter)",
+          "contraindications": "No absolute contraindication in anaphylaxis/arrest. Caution: IHD, hypertension, hyperthyroidism; non-selective beta blockers (unopposed alpha → severe HT); avoid with LA in end-arteries (digits, penis)",
+          "moa": "Alpha-1 → vasoconstriction (↑ BP, decreased mucosal oedema); beta-1 → ↑ HR, contractility; beta-2 → bronchodilatation, decreases mediator release from mast cells",
+          "adverse": "Tachycardia, arrhythmias, hypertension, anxiety, tremor, hyperglycaemia, lactic acidosis, myocardial ischaemia; tissue necrosis on extravasation",
+          "pregnancy": "Use in anaphylaxis/arrest (benefit outweighs risk)",
+          "exam": "Never give 1:1000 IV bolus (fatal arrhythmia). Anaphylaxis route = IM thigh. Glucagon for anaphylaxis in patients on beta blockers"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Septic shock: fluids → noradrenaline (MAP ≥ 65) → add vasopressin → adrenaline; hydrocortisone 200 mg/day if vasopressor-dependent. Cardiogenic shock: dobutamine (± noradrenaline if hypotensive), milrinone (PDE3 inhibitor) alternative. Anaphylaxis: IM adrenaline is first and most important. Extravasation of catecholamines → phentolamine infiltration."
+    }
+  ],
+  "summary": [
+    "First-line antihypertensives: **ACEi/ARB, CCB (amlodipine), thiazide-like diuretic**; never combine ACEi + ARB.",
+    "Pregnancy HT: **labetalol, nifedipine ER, methyldopa**; ACEi/ARB/ARNI contraindicated (fetotoxic).",
+    "ACEi → dry cough and angioedema (bradykinin); switch to ARB for cough. Losartan is uricosuric.",
+    "Hypertensive emergency: lower MAP ≤ 25% in first hour; labetalol/nicardipine; esmolol for aortic dissection; SNP → cyanide toxicity.",
+    "Nitrates act via NO → cGMP; tolerance → nitrate-free interval; **contraindicated with PDE5 inhibitors**.",
+    "Ranolazine and trimetazidine are anti-anginals without HR/BP change; trimetazidine causes parkinsonism.",
+    "STEMI: aspirin + P2Y12 inhibitor + high-intensity statin + anticoagulant + reperfusion (primary PCI < 120 min, else fibrinolysis within 30 min).",
+    "HFrEF four pillars: **ARNI/ACEi, beta blocker, MRA, SGLT2 inhibitor**; loop diuretic for congestion only.",
+    "Sacubitril-valsartan: 36 h washout after ACEi; monitor NT-proBNP (not BNP).",
+    "Digoxin toxicity ↑ by hypokalaemia, renal failure, amiodarone, verapamil; signs: vomiting, xanthopsia, bidirectional VT; antidote Fab fragments.",
+    "Ivabradine works only in sinus rhythm; causes phosphenes.",
+    "Amiodarone: pulmonary fibrosis, thyroid dysfunction, corneal deposits, blue-grey skin; halve warfarin and digoxin.",
+    "Adenosine: drug of choice for PSVT, 6 mg → 12 mg rapid IV push; t1/2 < 10 s; avoid in asthma.",
+    "Statins: ↑ LDL receptors; myopathy risk with gemfibrozil and CYP3A4 inhibitors; contraindicated in pregnancy.",
+    "Septic shock vasopressor of choice: **noradrenaline**; cardiogenic shock inotrope: dobutamine; anaphylaxis: adrenaline 0.5 mg IM."
+  ]
+}

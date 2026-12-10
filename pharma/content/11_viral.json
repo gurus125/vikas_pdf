@@ -1,0 +1,527 @@
+{
+  "chapter_no": 11,
+  "part": "B",
+  "title": "Viral Diseases & Antiviral Drugs",
+  "hindi_title": "वायरल रोग और एंटीवायरल दवाएँ (Viral infections)",
+  "classification": [
+    "**Anti-herpes (nucleoside analogues)**: Acyclovir, Valacyclovir, Famciclovir (prodrug of penciclovir); topical Penciclovir",
+    "**Anti-CMV**: Ganciclovir, Valganciclovir, Foscarnet, Cidofovir, Letermovir (prophylaxis), Maribavir",
+    "**Anti-influenza**: Neuraminidase inhibitors (Oseltamivir, Zanamivir, Peramivir); Cap-dependent endonuclease inhibitor (Baloxavir); M2 blockers (Amantadine, Rimantadine — not recommended, resistance)",
+    "**Anti-COVID-19**: Nirmatrelvir + ritonavir (3CL protease inhibitor), Remdesivir (RdRp inhibitor), Molnupiravir (not in Indian national guidance)",
+    "**Anti-orthopoxvirus (smallpox / mpox)**: Tecovirimat, Brincidofovir, Cidofovir; Vaccinia immune globulin (VIGIV)",
+    "**Anti-retroviral — NRTIs**: Zidovudine, Lamivudine, Emtricitabine, Abacavir, Tenofovir (TDF, TAF)",
+    "**Anti-retroviral — NNRTIs**: Efavirenz, Nevirapine, Rilpivirine, Etravirine, Doravirine",
+    "**Anti-retroviral — INSTIs**: Dolutegravir, Raltegravir, Bictegravir, Cabotegravir",
+    "**Anti-retroviral — Protease inhibitors (boosted)**: Lopinavir/ritonavir, Atazanavir/ritonavir, Darunavir/ritonavir",
+    "**Anti-retroviral — others**: Entry/fusion inhibitors (Maraviroc — CCR5, Enfuvirtide — gp41), Capsid inhibitor (Lenacapavir)",
+    "**Anti-hepatitis B**: Tenofovir (TDF, TAF), Entecavir; older — Lamivudine, Adefovir, Telbivudine; Peginterferon alfa",
+    "**Anti-hepatitis C (DAAs)**: NS5B inhibitor Sofosbuvir; NS5A inhibitors Velpatasvir, Daclatasvir, Ledipasvir; NS3/4A protease inhibitors Glecaprevir, Voxilaprevir; Ribavirin",
+    "**Immunoglobulins / vaccines**: VZIG, Rabies immunoglobulin (ERIG, HRIG, monoclonal), Varicella, Zoster (recombinant), MR, JE, Polio, Rabies, MVA-BN vaccines"
+  ],
+  "sections": [
+    {
+      "title": "Herpes group: Chickenpox, Herpes zoster, Herpes simplex, CMV",
+      "disease": "Varicella (chickenpox), herpes zoster (shingles), HSV-1/HSV-2 (labial, genital, keratitis, encephalitis), CMV retinitis/colitis/pneumonitis in immunocompromised",
+      "intro": "Acyclovir, valacyclovir and famciclovir are **guanosine analogue prodrugs** that need a **viral thymidine kinase (TK)** for the first phosphorylation; host kinases then form the triphosphate, which inhibits viral DNA polymerase and causes **chain termination**. Hence they act only in virus-infected cells (selective, low toxicity). Ganciclovir is first phosphorylated by the CMV kinase **UL97**. **TK-deficient** resistant HSV/VZV is treated with **foscarnet** or **cidofovir** (do not need TK). VZV is ~10 times less sensitive than HSV, so zoster/chickenpox doses are higher.",
+      "hindi": "चिकनपॉक्स में acyclovir rash आने के 24 घंटे के अंदर शुरू करें। बुखार के लिए सिर्फ़ paracetamol दें — aspirin बिल्कुल नहीं (Reye syndrome), NSAID भी नहीं (skin infection का ख़तरा)। Zoster dose = 800 mg दिन में 5 बार।",
+      "drugs": [
+        {
+          "generic": "Acyclovir (Aciclovir)",
+          "class_form": "guanosine analogue, anti-herpes; tablet 200/400/800 mg, suspension, IV infusion, 3% eye ointment, 5% cream",
+          "brands": "Zovirax, Acivir, Herpex",
+          "dose": "**Chickenpox**: adult 800 mg 5 times/day x 7 days; child (≥2 y) 20 mg/kg (max 800 mg) QID x 5 days — start within 24 h of rash. **Zoster**: **800 mg 5 times/day x 7–10 days** (within 72 h). Genital herpes first episode: 400 mg TID (or 200 mg 5x/day) x 7–10 days. **HSV encephalitis**: 10 mg/kg IV 8-hourly x 14–21 days",
+          "indications": "Chickenpox (adults, adolescents, immunocompromised, complicated), herpes zoster incl. ophthalmicus, genital and labial herpes, HSV keratitis (ointment), **HSV encephalitis (DOC)**, neonatal herpes, suppression of recurrent genital herpes (400 mg BID)",
+          "contraindications": "Hypersensitivity. Reduce dose in renal impairment; ensure good hydration with IV use (crystal nephropathy). Probenecid increases levels; additive nephrotoxicity with other nephrotoxins",
+          "moa": "Converted by viral TK to acyclovir monophosphate, then by host kinases to triphosphate → competitively inhibits viral DNA polymerase, incorporated into viral DNA → chain termination (no 3'-OH)",
+          "adverse": "Oral: nausea, headache, diarrhoea. IV: **crystalluria/acute kidney injury**, phlebitis (alkaline pH), neurotoxicity (confusion, tremor, seizures) esp. in renal failure/elderly",
+          "pregnancy": "Generally considered safe (large registry data); used for primary genital herpes and varicella pneumonia in pregnancy. Compatible with breastfeeding",
+          "exam": "Needs **viral thymidine kinase**; resistance by TK-deficient mutants → use foscarnet. Oral bioavailability only 15–20%, so frequent dosing (5 times/day). DOC for HSV encephalitis — start empirically"
+        },
+        {
+          "generic": "Valacyclovir (Valaciclovir)",
+          "class_form": "L-valyl ester prodrug of acyclovir; tablet 500 mg, 1 g",
+          "brands": "Valcivir, Valtrex",
+          "dose": "**Zoster**: 1 g TID x 7 days. Chickenpox (adult/adolescent): 1 g TID x 5–7 days. Genital herpes first episode 1 g BID x 7–10 days; recurrence 500 mg BID x 3 days; suppression 500 mg–1 g OD. Herpes labialis: 2 g BID x 1 day",
+          "indications": "Herpes zoster, genital herpes (episodic and suppressive), herpes labialis, chickenpox; CMV prophylaxis after transplant (high dose)",
+          "contraindications": "Hypersensitivity to acyclovir/valacyclovir. Renal impairment: reduce dose. High dose in immunocompromised (8 g/day) — rare TTP/HUS reported",
+          "moa": "Rapidly converted to acyclovir in gut wall/liver by first-pass hydrolysis (bioavailability ~55%, 3–5 times that of oral acyclovir); then same as acyclovir",
+          "adverse": "Headache, nausea, abdominal pain; neurotoxicity in renal failure/elderly; acute kidney injury (rare)",
+          "pregnancy": "Considered safe (acyclovir data); compatible with breastfeeding",
+          "exam": "Advantage over acyclovir: **better bioavailability → less frequent dosing (TID vs 5 times/day)**, better compliance; same spectrum and resistance"
+        },
+        {
+          "generic": "Famciclovir",
+          "class_form": "diacetyl prodrug of penciclovir (guanosine analogue); tablet 250/500 mg",
+          "brands": "Famtrex",
+          "dose": "**Zoster**: 500 mg TID x 7 days. Genital herpes first episode 250 mg TID x 7–10 days; recurrence 1 g BID x 1 day; suppression 250 mg BID",
+          "indications": "Herpes zoster (reduces duration of post-herpetic neuralgia), genital herpes, herpes labialis",
+          "contraindications": "Hypersensitivity (also to penciclovir). Dose reduction in renal impairment",
+          "moa": "Converted to penciclovir (bioavailability ~77%); phosphorylated by viral TK → penciclovir triphosphate inhibits viral DNA polymerase; NOT an obligate chain terminator; long intracellular half-life",
+          "adverse": "Headache, nausea, diarrhoea; confusion in elderly (rare)",
+          "pregnancy": "Limited data; acyclovir/valacyclovir preferred in pregnancy",
+          "exam": "Penciclovir 1% cream used topically for cold sores. Cross-resistance with acyclovir (TK mutants)"
+        },
+        {
+          "generic": "Ganciclovir",
+          "class_form": "guanosine analogue, anti-CMV; IV infusion 500 mg vial, 0.15% ophthalmic gel, intravitreal implant (older)",
+          "brands": "Cymevene",
+          "dose": "**CMV induction**: 5 mg/kg IV 12-hourly x 14–21 days; **maintenance**: 5 mg/kg IV OD (or switch to oral valganciclovir). Renal dose adjustment essential",
+          "indications": "**CMV retinitis** in AIDS, CMV colitis/oesophagitis/pneumonitis, CMV in transplant recipients (treatment, pre-emptive therapy), congenital CMV (neonates)",
+          "contraindications": "Neutrophils <500/µL or platelets <25,000/µL, pregnancy. Additive myelotoxicity with zidovudine, cotrimoxazole, mycophenolate; seizures with imipenem",
+          "moa": "First phosphorylated by **CMV-encoded protein kinase UL97** (and HSV TK), then host kinases → triphosphate inhibits viral DNA polymerase (UL54); 10x more active than acyclovir against CMV",
+          "adverse": "**Bone marrow suppression (neutropenia, thrombocytopenia)** — dose-limiting; renal toxicity, fever, rash, CNS effects; carcinogenic, teratogenic and **aspermatogenic** in animals",
+          "pregnancy": "Avoid — teratogenic/embryotoxic in animals; effective contraception during and after therapy (women 30 days, men 90 days). Avoid breastfeeding",
+          "exam": "Resistance by **UL97 mutation** (phosphorylation) or UL54 (polymerase) → foscarnet/cidofovir. Handle as cytotoxic drug. Weekly CBC monitoring"
+        },
+        {
+          "generic": "Valganciclovir",
+          "class_form": "L-valyl ester prodrug of ganciclovir; tablet 450 mg, oral solution",
+          "brands": "Valcyte",
+          "dose": "**Induction**: 900 mg BID with food x 21 days; **maintenance/prophylaxis**: 900 mg OD (prophylaxis usually 100–200 days after transplant). Renal dose adjustment",
+          "indications": "CMV retinitis (oral alternative to IV ganciclovir), prevention of CMV disease after solid-organ transplant, congenital CMV (6 months oral therapy in symptomatic neonates)",
+          "contraindications": "Severe cytopenias, pregnancy; same interactions as ganciclovir (zidovudine, mycophenolate)",
+          "moa": "Hydrolysed to ganciclovir (bioavailability ~60% vs <10% for oral ganciclovir); then as ganciclovir",
+          "adverse": "Neutropenia, anaemia, thrombocytopenia, diarrhoea, nausea, fever, renal impairment",
+          "pregnancy": "Avoid; contraception required (as ganciclovir); avoid breastfeeding",
+          "exam": "Oral valganciclovir 900 mg BID ≈ IV ganciclovir 5 mg/kg BID — allows outpatient CMV therapy. Alternatives for resistant CMV: foscarnet (nephrotoxic, hypocalcaemia), cidofovir, maribavir. **Letermovir** (terminase inhibitor) used for CMV prophylaxis in HSCT"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Chickenpox (varicella) management — who gets what",
+          "headers": ["Patient / problem", "Recommended treatment", "Notes"],
+          "rows": [
+            ["Healthy child <12 y, uncomplicated", "**Symptomatic only**; oral acyclovir optional (20 mg/kg QID x 5 days) if started within 24 h", "Most children recover in 7–10 days; isolate until all lesions crust"],
+            ["Adolescent ≥13 y, adult, smokers, chronic skin/lung disease, on steroids/aspirin, secondary household case", "**Oral acyclovir 800 mg 5 times/day x 7 days** (or valacyclovir 1 g TID) within 24 h of rash", "Adults have more severe disease (varicella pneumonia)"],
+            ["Immunocompromised, varicella pneumonia, encephalitis, severe/disseminated, neonatal", "**IV acyclovir 10 mg/kg 8-hourly** x 7–10 days", "Admit; watch for hepatitis, pneumonia"],
+            ["Pregnancy with chickenpox", "Oral acyclovir (IV if pneumonia)", "Risk of severe maternal pneumonia; fetal varicella syndrome (<20 wk); neonatal varicella if rash 5 days before–2 days after delivery"],
+            ["Itching", "**Calamine lotion** topically; oral sedating antihistamine (e.g. chlorpheniramine, cetirizine) at night; cool baths, trim nails", "Prevents scratching and secondary bacterial infection"],
+            ["Fever / pain", "**Paracetamol** 15 mg/kg/dose (adult 500 mg–1 g) 6-hourly", "**NO aspirin** (Reye syndrome in children); **avoid NSAIDs (ibuprofen)** — linked to severe invasive group A strep skin/soft-tissue infection (necrotising fasciitis)"],
+            ["Secondary bacterial skin infection", "Topical mupirocin/fusidic acid or oral anti-staphylococcal antibiotic (cloxacillin, cephalexin)", "Avoid topical steroids"]
+          ]
+        },
+        {
+          "caption": "Varicella-zoster prevention (brief)",
+          "headers": ["Product", "Type / dose", "Who", "Key points"],
+          "rows": [
+            ["Varicella vaccine (Varivax, Varilrix)", "Live attenuated (Oka strain); 0.5 mL SC, **2 doses** (IAP: 15 months and 3–6 months later / 4–6 y)", "Children; susceptible adolescents/adults (2 doses 4–8 weeks apart); post-exposure within 3–5 days", "**Contraindicated in pregnancy** (avoid conception for 1 month) and severe immunodeficiency; not in Indian UIP"],
+            ["VZIG (varicella-zoster immune globulin)", "125 U per 10 kg IM (max 625 U), ideally within 96 h, up to 10 days of exposure", "Exposed susceptible pregnant women, immunocompromised, neonates whose mother developed varicella 5 days before to 2 days after delivery", "Passive immunity; does not reliably prevent but modifies disease; acyclovir post-exposure is an alternative"],
+            ["Recombinant zoster vaccine (Shingrix)", "Non-live, adjuvanted gE subunit; 2 doses IM 2–6 months apart", "Adults ≥50 y, immunocompromised ≥18 y", "Prevents zoster and post-herpetic neuralgia; available in India"]
+          ]
+        }
+      ],
+      "exam_points": "Acyclovir needs viral **thymidine kinase** → selective toxicity; TK-deficient resistant strains → **foscarnet** (pyrophosphate analogue, nephrotoxic, hypocalcaemia/seizures). **Ganciclovir** activated by **UL97** kinase → main toxicity **myelosuppression**. Zoster dose 800 mg 5 times/day x 7 days; start within 72 h. Chickenpox: **no aspirin (Reye syndrome)**, avoid NSAIDs, paracetamol + calamine + antihistamine. Varicella vaccine is live → contraindicated in pregnancy."
+    },
+    {
+      "title": "Influenza & COVID-19",
+      "disease": "Seasonal influenza A/B, H1N1 (swine flu), avian influenza; COVID-19 (SARS-CoV-2)",
+      "intro": "Neuraminidase inhibitors (oseltamivir, zanamivir) block release of new virions from infected cells — they work best when started **within 48 h** of symptoms, but are given at any time to hospitalised/high-risk patients. Baloxavir blocks viral mRNA cap-snatching. For COVID-19, antivirals benefit mainly **early (within 5 days)** in high-risk patients; later disease is driven by inflammation (treated with steroids, anticoagulation, oxygen).",
+      "hindi": "Flu में oseltamivir 75 mg दिन में दो बार 5 दिन — 48 घंटे के अंदर शुरू करना सबसे अच्छा। Zanamivir inhaler है, asthma में न दें (bronchospasm)। Paxlovid में ritonavir है — बहुत सारे drug interactions।",
+      "drugs": [
+        {
+          "generic": "Oseltamivir",
+          "class_form": "neuraminidase inhibitor (ethyl ester prodrug); capsule 30/45/75 mg, oral suspension",
+          "brands": "Tamiflu, Fluvir, Antiflu",
+          "dose": "**Treatment**: adult 75 mg BID x 5 days. **Children ≥1 y**: ≤15 kg 30 mg BID; >15–23 kg 45 mg BID; >23–40 kg 60 mg BID; >40 kg 75 mg BID x 5 days. Infants <1 y: 3 mg/kg BID. **Prophylaxis**: same dose once daily x 10 days (post-exposure)",
+          "indications": "Influenza A and B incl. H1N1 and H5N1 — treatment (esp. high-risk: pregnancy, <5 y, ≥65 y, chronic disease, hospitalised) and post-exposure prophylaxis",
+          "contraindications": "Hypersensitivity. CrCl 10–30 mL/min: 75 mg OD (treatment). Avoid live attenuated influenza vaccine from 48 h before to 2 weeks after use",
+          "moa": "Active oseltamivir carboxylate is a sialic acid analogue → inhibits viral **neuraminidase** → new virions cannot be cleaved from host cell sialic acid receptors → clump on cell surface, spread limited",
+          "adverse": "**Nausea, vomiting** (take with food), headache; rare neuropsychiatric events (delirium, self-injury) mainly reported in children in Japan",
+          "pregnancy": "Recommended in pregnancy (pregnant women are high-risk group); compatible with breastfeeding",
+          "exam": "Start within 48 h — reduces illness by ~1 day and complications; oral, prodrug. H275Y mutation → resistance. Category B (H1N1) and C patients get oseltamivir per Indian MoHFW categorisation"
+        },
+        {
+          "generic": "Zanamivir",
+          "class_form": "neuraminidase inhibitor; dry powder for inhalation (Diskhaler 5 mg/blister)",
+          "brands": "Relenza",
+          "dose": "**Treatment**: 10 mg (2 inhalations of 5 mg) BID x 5 days (adults and children ≥7 y). **Prophylaxis**: 10 mg OD x 10 days (≥5 y)",
+          "indications": "Influenza A and B treatment/prophylaxis, incl. **oseltamivir-resistant (H275Y)** strains",
+          "contraindications": "**Asthma, COPD** (risk of bronchospasm) — not recommended; not for nebulisation of the powder (lactose clogs ventilators)",
+          "moa": "Sialic acid analogue → inhibits neuraminidase → blocks release and spread of virions; low oral bioavailability, so inhaled",
+          "adverse": "**Bronchospasm**, cough, sinusitis, nasal discomfort",
+          "pregnancy": "Probably safe (minimal systemic absorption); oseltamivir usually preferred",
+          "exam": "Inhaled neuraminidase inhibitor; avoid in airway disease. IV zanamivir/peramivir for severe hospitalised cases abroad"
+        },
+        {
+          "generic": "Baloxavir marboxil",
+          "class_form": "cap-dependent endonuclease inhibitor; tablet 20/40/80 mg",
+          "brands": "Xofluza (limited availability in India)",
+          "dose": "**Single oral dose**: 40 mg (40–<80 kg) or 80 mg (≥80 kg), within 48 h of symptoms; same single dose for post-exposure prophylaxis",
+          "indications": "Uncomplicated influenza A and B in patients ≥12 y (incl. high-risk outpatients); post-exposure prophylaxis",
+          "contraindications": "Do not co-administer with dairy, calcium, iron, magnesium, zinc, antacids (chelation reduces absorption); hypersensitivity",
+          "moa": "Prodrug → baloxavir acid inhibits the **PA subunit cap-dependent endonuclease** of viral RNA polymerase → blocks 'cap-snatching', so viral mRNA synthesis stops",
+          "adverse": "Diarrhoea, bronchitis, nausea; generally well tolerated",
+          "pregnancy": "Insufficient data — not recommended in pregnancy; oseltamivir preferred",
+          "exam": "**Single-dose** influenza drug; new mechanism (endonuclease); resistance via PA I38T mutation"
+        },
+        {
+          "generic": "Nirmatrelvir + ritonavir",
+          "class_form": "SARS-CoV-2 main protease (3CL/Mpro) inhibitor + pharmacokinetic booster; co-packaged tablets 150 mg + 100 mg",
+          "brands": "Paxlovid (generic nirmatrelvir-ritonavir packs also made in India)",
+          "dose": "**Nirmatrelvir 300 mg (2 tablets) + ritonavir 100 mg BID x 5 days**, started within 5 days of symptom onset. eGFR 30–<60: nirmatrelvir 150 mg + ritonavir 100 mg BID; not recommended eGFR <30 (per label)",
+          "indications": "Mild–moderate COVID-19 in adults at **high risk of progression** (elderly, immunocompromised, uncontrolled comorbidities, unvaccinated)",
+          "contraindications": "Severe hepatic impairment; drugs highly dependent on CYP3A (e.g. amiodarone, simvastatin, lovastatin, ergotamine, sildenafil for PAH, midazolam oral, colchicine in renal/hepatic impairment) and strong CYP3A inducers (rifampicin, carbamazepine, St John's wort)",
+          "moa": "Nirmatrelvir is a peptidomimetic covalent inhibitor of **Mpro (3CL protease)** → viral polyprotein cannot be cleaved → no replication. **Ritonavir** inhibits CYP3A4 to raise nirmatrelvir levels (no anti-COVID action)",
+          "adverse": "**Dysgeusia (metallic taste)**, diarrhoea, hypertension, myalgia; 'COVID rebound' of symptoms in some",
+          "pregnancy": "May be used if benefit outweighs risk (limited data); reduces efficacy of combined oral contraceptives (ritonavir) — use backup method",
+          "exam": "Ritonavir = **booster** via CYP3A4 inhibition → major **drug interactions** are the main exam point. Not for severe/hospitalised COVID needing oxygen"
+        },
+        {
+          "generic": "Remdesivir",
+          "class_form": "adenosine nucleotide analogue prodrug; IV lyophilised powder 100 mg",
+          "brands": "Covifor, Cipremi, Remdac",
+          "dose": "**200 mg IV on day 1, then 100 mg IV OD** — total 5 days (hospitalised on oxygen); outpatient high-risk: 3 days within 7 days of symptoms. Infuse over 30–120 min",
+          "indications": "COVID-19: hospitalised patients on low-flow/supplemental oxygen (not on ventilator) early in illness; high-risk non-hospitalised patients (3-day course)",
+          "contraindications": "ALT >5 x ULN (stop/avoid); hypersensitivity. Chloroquine/hydroxychloroquine reduce its activation (avoid together). Renal impairment — now permitted per updated labels (SBECD excipient)",
+          "moa": "Converted intracellularly to active triphosphate → competes with ATP for **RNA-dependent RNA polymerase (RdRp)** → **delayed chain termination** of viral RNA",
+          "adverse": "**Raised transaminases**, infusion reactions, bradycardia, nausea, hypersensitivity",
+          "pregnancy": "Used when benefit outweighs risk (reasonable safety data in pregnancy); limited lactation data",
+          "exam": "Originally developed for Ebola. Shortens recovery time; no proven mortality benefit in ventilated patients. Indian MoHFW: restricted/emergency use in moderate–severe disease within 10 days of onset; **not for home use**"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Status of other COVID-19 / influenza antivirals",
+          "headers": ["Drug", "Status / reason"],
+          "rows": [
+            ["**Molnupiravir**", "Oral RdRp mutagen (lethal mutagenesis); 800 mg BID x 5 days. Got restricted emergency approval in India (DCGI, Dec 2021) but **not included in ICMR/MoHFW national COVID-19 clinical guidance** because of modest efficacy and safety concerns (mutagenicity, teratogenicity, muscle/bone toxicity in animals). **Contraindicated in pregnancy**; not for <18 y. Largely obsolete"],
+            ["Favipiravir", "RdRp inhibitor; approved in India in 2020 for mild COVID; no convincing benefit, teratogenic; not in national guidance"],
+            ["Hydroxychloroquine, ivermectin, azithromycin, plasma", "Not recommended for COVID-19 — no benefit in trials"],
+            ["Amantadine, rimantadine", "M2 ion-channel blockers; **not recommended** for influenza because of widespread resistance (S31N); amantadine still used in Parkinsonism"],
+            ["Dexamethasone 6 mg OD x up to 10 days", "Not antiviral — for **hypoxic** (oxygen-requiring) COVID-19 only; harmful in mild disease and promotes mucormycosis"]
+          ]
+        }
+      ],
+      "exam_points": "Neuraminidase inhibitors: oseltamivir (oral prodrug, 75 mg BID x 5 days) and zanamivir (inhaled, avoid in asthma). Baloxavir = single-dose cap-dependent endonuclease inhibitor. Paxlovid = nirmatrelvir (3CL protease inhibitor) + ritonavir (CYP3A4 booster) → interactions. Remdesivir = RdRp inhibitor, 200 mg then 100 mg IV, watch LFTs. Molnupiravir not in Indian national guidance, contraindicated in pregnancy."
+    },
+    {
+      "title": "Smallpox & Mpox (Orthopoxviruses)",
+      "disease": "Smallpox (variola — eradicated), mpox (monkeypox, clade I and II), vaccinia vaccine complications",
+      "intro": "**Smallpox** was declared eradicated by the **World Health Organization (WHO) on 8 May 1980** — the first and only human disease eradicated (last natural case: Somalia, 1977; India declared smallpox-free in 1977). Antivirals are stockpiled for bioterrorism preparedness and are now used for severe **mpox**. Most mpox is self-limiting: **supportive care** (fluids, nutrition, analgesia, skin and eye care, treat secondary bacterial infection, isolation until lesions crust and new skin forms). WHO declared mpox a Public Health Emergency of International Concern in 2022 and again in 2024 (clade Ib).",
+      "hindi": "Smallpox (चेचक) 1980 में WHO द्वारा दुनिया से ख़त्म घोषित — पहली eradicated बीमारी। Mpox ज़्यादातर अपने आप ठीक होता है — सिर्फ़ supportive care; गंभीर मरीज़ में tecovirimat।",
+      "drugs": [
+        {
+          "generic": "Tecovirimat",
+          "class_form": "orthopoxvirus VP37 envelope-wrapping inhibitor; capsule 200 mg, IV",
+          "brands": "TPOXX (stockpile / special access; not routinely marketed in India)",
+          "dose": "Adults ≥40 kg: **600 mg BID x 14 days** orally, within 30 min of a **fatty meal**; children weight-based per label. IV 200 mg BID (≥35–120 kg) when oral not possible",
+          "indications": "Smallpox (FDA approved 2018, animal rule); severe or high-risk **mpox** (immunocompromised, eye/genital involvement, children, pregnancy) under protocol/expanded access",
+          "contraindications": "Hypersensitivity. IV form: severe renal impairment (CrCl <30, cyclodextrin). Interacts with repaglinide (hypoglycaemia) and midazolam (weak CYP3A inducer)",
+          "moa": "Inhibits viral protein **VP37 (p37)** → prevents formation of enveloped extracellular virions → blocks cell-to-cell and systemic spread",
+          "adverse": "Headache, nausea, abdominal pain, vomiting; IV: infusion-site pain",
+          "pregnancy": "No adequate human data; may be used for severe mpox if benefit outweighs risk",
+          "exam": "Randomised trials in mpox (PALM007 for clade I, STOMP for clade II, 2024) showed **no faster lesion resolution** — so use is reserved for severe disease/research. Resistance develops quickly (single mutation)"
+        },
+        {
+          "generic": "Brincidofovir",
+          "class_form": "lipid (hexadecyloxypropyl) conjugate prodrug of cidofovir; tablet 100 mg, suspension",
+          "brands": "Tembexa (stockpile; not marketed in India)",
+          "dose": "Adults >48 kg: **200 mg once weekly x 2 doses** (day 1 and day 8); weight-based in children",
+          "indications": "Smallpox (FDA 2021); considered for severe mpox not responding to/not eligible for tecovirimat",
+          "contraindications": "Hepatic impairment (raised transaminases), co-administration with IV cidofovir; OATP1B1/3 inhibitors increase levels",
+          "moa": "Lipid tail enters cells efficiently → released as cidofovir → cidofovir diphosphate inhibits viral DNA polymerase",
+          "adverse": "**Diarrhoea**, nausea, **raised transaminases/bilirubin**; increased mortality with longer use in a CMV trial",
+          "pregnancy": "Avoid — embryotoxic in animals; contraception during and after (women 2 months, men 4 months)",
+          "exam": "Oral, **less nephrotoxic** than cidofovir because it is not concentrated in renal tubules by OAT1"
+        },
+        {
+          "generic": "Cidofovir",
+          "class_form": "cytosine nucleotide (phosphonate) analogue; IV infusion",
+          "brands": "Vistide (not routinely marketed in India)",
+          "dose": "CMV retinitis: 5 mg/kg IV **once weekly x 2**, then every 2 weeks, **with probenecid** (2 g 3 h before, 1 g at 2 h and 8 h after) and 1 L normal saline. Orthopoxvirus: per specialist protocol",
+          "indications": "CMV retinitis in AIDS (ganciclovir/foscarnet-resistant), acyclovir-resistant HSV, adenovirus in transplant; reserve for smallpox/severe mpox",
+          "contraindications": "Renal impairment (creatinine >1.5 mg/dL, CrCl ≤55, proteinuria ≥2+); other nephrotoxins (aminoglycosides, amphotericin B, NSAIDs, foscarnet); probenecid/sulfa allergy",
+          "moa": "Phosphonate already carries one phosphate → **does NOT need viral kinase**; host kinases form diphosphate → inhibits viral DNA polymerase. Long intracellular half-life allows weekly dosing",
+          "adverse": "**Dose-dependent nephrotoxicity** (proximal tubule, Fanconi-like), **neutropenia**, ocular hypotony, uveitis, metabolic acidosis",
+          "pregnancy": "Avoid — carcinogenic, teratogenic in animals",
+          "exam": "Active against **TK-deficient** HSV/VZV and UL97-mutant CMV. Probenecid + saline reduce nephrotoxicity (block tubular OAT1 uptake)"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Orthopoxvirus vaccines and supportive care (brief)",
+          "headers": ["Item", "Details", "Notes"],
+          "rows": [
+            ["**MVA-BN** (Jynneos / Imvanex / Imvamune)", "**Non-replicating** live attenuated modified vaccinia Ankara; **2 doses 0.5 mL SC, 4 weeks apart**; intradermal dose-sparing 0.1 mL used in outbreaks", "Preferred for mpox pre- and post-exposure (within 4 days, up to 14 days); safe in HIV/immunocompromised and atopic dermatitis; WHO prequalified 2024"],
+            ["**ACAM2000**", "**Replicating** live vaccinia; single dose by **bifurcated needle** (scarification), 'take' lesion confirms success", "Smallpox (and mpox, US 2024); contraindicated in immunocompromised, pregnancy, eczema, heart disease — risk of eczema vaccinatum, progressive vaccinia, **myopericarditis**, autoinoculation"],
+            ["Vaccinia immune globulin IV (VIGIV)", "For severe vaccine complications", "Eczema vaccinatum, progressive vaccinia"],
+            ["Supportive care for mpox", "Paracetamol/NSAIDs for pain and fever, oral hygiene, sitz baths for genital/anal lesions, stool softeners for proctitis, fluids, nutrition, eye care (lubricants; ophthalmology review)", "Treat secondary bacterial infection; isolate until all scabs fall off; avoid touching/sharing items"]
+          ]
+        }
+      ],
+      "exam_points": "Smallpox eradicated — **WHO, 8 May 1980**. Tecovirimat inhibits **VP37**, 600 mg BID x 14 days with fatty meal. Cidofovir needs **no viral kinase**, nephrotoxic → give with **probenecid + saline**; brincidofovir is its oral lipid prodrug (less nephrotoxic, hepatotoxic). MVA-BN is non-replicating (2 doses); ACAM2000 is replicating (bifurcated needle)."
+    },
+    {
+      "title": "HIV / AIDS — Antiretroviral therapy (NACO 2021 onward)",
+      "disease": "HIV-1/HIV-2 infection, AIDS; post-exposure prophylaxis (PEP); prevention of parent-to-child transmission (PPTCT); opportunistic infection prophylaxis",
+      "intro": "**NACO National Guidelines for HIV Care and Treatment 2021**: '**Treat All**' — start ART in every person living with HIV irrespective of CD4 count or WHO stage, preferably on the same day/within 7 days (defer 4–8 weeks in cryptococcal/TB meningitis; start within 2 weeks of TB treatment otherwise). Preferred first line = **TLD** (Tenofovir DF 300 mg + Lamivudine 300 mg + Dolutegravir 50 mg) **one tablet once daily**. Monitoring by **viral load** (at 6 months, 12 months, then yearly); target <1000 copies/mL (ideally undetectable — U = U, undetectable = untransmittable). ART is lifelong and supplied free at ART centres.",
+      "hindi": "HIV में सबको ART — CD4 देखे बिना (Treat All)। First line = TLD (Tenofovir + Lamivudine + Dolutegravir) रोज़ एक गोली। PEP = TLD 28 दिन, 72 घंटे के अंदर (2 घंटे में सबसे अच्छा)। Abacavir से पहले HLA-B*5701 देखें।",
+      "drugs": [
+        {
+          "generic": "Tenofovir disoproxil fumarate (TDF)",
+          "class_form": "nucleotide reverse transcriptase inhibitor (NtRTI); tablet 300 mg; FDCs TL, TLD, TLE",
+          "brands": "Tenvir; TLD/TLE FDCs: many generics (free at ART centres)",
+          "dose": "**300 mg OD** with or without food. CrCl 30–49: 300 mg every 48 h (avoid if CrCl <50 in FDC; NACO: do not start TDF if CrCl <50)",
+          "indications": "HIV (backbone of first-line ART), **chronic hepatitis B** (also HIV–HBV co-infection), PrEP (with emtricitabine/lamivudine), PEP",
+          "contraindications": "CrCl <50 mL/min (avoid in FDC); other nephrotoxins (aminoglycosides, amphotericin B, high-dose NSAIDs); osteoporosis caution. Stopping in HBV co-infection → hepatitis flare",
+          "moa": "Acyclic adenosine monophosphate analogue (prodrug) → host kinases form tenofovir diphosphate → competes with dATP, inhibits HIV **reverse transcriptase** and HBV polymerase → **chain termination**",
+          "adverse": "**Nephrotoxicity** (proximal tubulopathy, Fanconi syndrome), **reduced bone mineral density**, GI upset; lactic acidosis (rare)",
+          "pregnancy": "Safe; preferred in pregnancy (part of TLD); compatible with breastfeeding",
+          "exam": "Active against **both HIV and HBV** — never use as only HBV-active drug in co-infection without HIV regimen. TAF (25 mg) has less renal/bone toxicity. Monitor creatinine"
+        },
+        {
+          "generic": "Lamivudine (3TC)",
+          "class_form": "NRTI (cytidine analogue); tablet 150/300 mg, oral solution; FDCs (TL, TLD, ZL, ABC/3TC)",
+          "brands": "Lamivir, Epivir",
+          "dose": "**300 mg OD (or 150 mg BID)**; children 4 mg/kg BID (weight bands). HBV monotherapy dose 100 mg OD (no longer preferred)",
+          "indications": "HIV (all regimens as backbone with TDF/AZT/ABC), HIV-PEP; HBV (older, high resistance)",
+          "contraindications": "Hypersensitivity; renal dose adjustment (CrCl <50). Do not combine with emtricitabine (same analogue). Hepatitis flare on stopping in HBV co-infection",
+          "moa": "Phosphorylated to lamivudine triphosphate → inhibits HIV reverse transcriptase and HBV polymerase → DNA chain termination",
+          "adverse": "Very well tolerated; headache, nausea, rarely pancreatitis (children), peripheral neuropathy, lactic acidosis",
+          "pregnancy": "Safe; compatible with breastfeeding (with maternal ART)",
+          "exam": "**M184V mutation** → high-level resistance but reduced viral fitness (and increased AZT/TDF susceptibility), so 3TC is often continued in second line. Best tolerated NRTI"
+        },
+        {
+          "generic": "Dolutegravir (DTG)",
+          "class_form": "integrase strand transfer inhibitor (INSTI); tablet 50 mg, paediatric dispersible 10 mg; TLD FDC",
+          "brands": "Tivicay; many generics; TLD FDC free at ART centres",
+          "dose": "**50 mg OD**; **50 mg BID with rifampicin** (TB co-treatment, continue BID for 2 weeks after rifampicin ends) and with INSTI resistance. Children: weight-band dosing (≥20 kg: 50 mg OD per NACO/WHO)",
+          "indications": "HIV-1 — **preferred first-line (TLD)** for adults, adolescents, pregnant women, children; second line with boosted PI failure; PEP",
+          "contraindications": "Dofetilide, **polyvalent cations** (Al/Mg antacids, Ca, Fe, Zn — give DTG 2 h before or 6 h after); **metformin** levels increase (limit metformin ~1 g/day); enzyme inducers (rifampicin, carbamazepine, phenytoin) reduce levels",
+          "moa": "Binds Mg2+ ions in the active site of HIV **integrase** → blocks **strand transfer** of proviral DNA into host chromosome",
+          "adverse": "Insomnia, headache, **weight gain**, hyperglycaemia; **small rise in serum creatinine** (blocks tubular OCT2 secretion, not true GFR fall); hypersensitivity (rare)",
+          "pregnancy": "Initial neural-tube-defect signal (Tsepamo, Botswana 2018) not confirmed on follow-up → **WHO/NACO: preferred in pregnancy and women of childbearing potential**; compatible with breastfeeding",
+          "exam": "**High genetic barrier to resistance**, rapid viral suppression, once daily, few interactions → replaced efavirenz as first line. Rifampicin → double DTG dose (BID)"
+        },
+        {
+          "generic": "Efavirenz (EFV)",
+          "class_form": "non-nucleoside reverse transcriptase inhibitor (NNRTI); tablet 200/600 mg; TLE FDC (EFV 400 or 600)",
+          "brands": "Efavir, Efcure",
+          "dose": "**600 mg OD at bedtime** on empty stomach (400 mg in TLE400); children weight-based",
+          "indications": "HIV-1 — alternative first line (TLE) when DTG not tolerated/contraindicated",
+          "contraindications": "**Psychiatric illness**, concurrent ergot derivatives, pimozide, midazolam; HIV-2 (intrinsically resistant); moderate–severe liver disease. CYP3A4/2B6 inducer — reduces levels of many drugs (OCP, artemether, PIs)",
+          "moa": "Binds non-competitively to a hydrophobic pocket near the active site of HIV-1 reverse transcriptase → conformational change → enzyme inhibited (no phosphorylation needed)",
+          "adverse": "**CNS effects** — vivid dreams, insomnia, dizziness, depression, suicidal ideation (first 2–4 weeks); **rash**, hepatotoxicity, **gynaecomastia**, dyslipidaemia, false-positive cannabinoid test",
+          "pregnancy": "Earlier concern for neural tube defects (primate data) not confirmed in humans; acceptable but DTG preferred",
+          "exam": "**Low genetic barrier** — single mutation (K103N) gives high-level resistance to EFV and nevirapine. Not active against **HIV-2**. Bedtime dosing reduces CNS effects"
+        },
+        {
+          "generic": "Zidovudine (AZT, ZDV)",
+          "class_form": "NRTI (thymidine analogue); tablet 300 mg, syrup; FDC ZL (AZT + 3TC)",
+          "brands": "Zidovir, Retrovir",
+          "dose": "**300 mg BID**; infant prophylaxis 4 mg/kg BID (high-risk infants per NACO). IV in labour (older PPTCT protocols)",
+          "indications": "HIV — second-line NRTI backbone (after TDF failure), when TDF contraindicated (renal disease); infant prophylaxis",
+          "contraindications": "**Hb <8 g/dL**, neutropenia. Avoid with **stavudine** (antagonism — compete for thymidine kinase) and other myelosuppressants (ganciclovir, cotrimoxazole high dose, chemotherapy)",
+          "moa": "Thymidine analogue → host kinases form AZT-triphosphate → inhibits reverse transcriptase → chain termination (lacks 3'-OH)",
+          "adverse": "**Bone marrow suppression — macrocytic anaemia, neutropenia** (monitor Hb), headache, nausea, myopathy, **nail hyperpigmentation**, lactic acidosis with hepatic steatosis, lipoatrophy",
+          "pregnancy": "Long safety record in pregnancy; used in PPTCT; compatible with breastfeeding with maternal ART",
+          "exam": "First antiretroviral drug (1987). Anaemia → check Hb before starting. Thymidine analogue mutations (TAMs) cause resistance"
+        },
+        {
+          "generic": "Abacavir (ABC)",
+          "class_form": "NRTI (guanosine analogue); tablet 300/600 mg, paediatric dispersible ABC/3TC 120/60 mg",
+          "brands": "Abamune, Ziagen",
+          "dose": "**600 mg OD or 300 mg BID**; children 8 mg/kg BID or weight bands",
+          "indications": "HIV — **preferred NRTI in children** (ABC + 3TC + DTG), adults with renal disease where TDF unsuitable",
+          "contraindications": "**HLA-B*5701 positive** (screen if available); previous hypersensitivity — **never rechallenge** (can be fatal); moderate–severe hepatic impairment",
+          "moa": "Converted intracellularly to carbovir triphosphate → inhibits reverse transcriptase → chain termination",
+          "adverse": "**Hypersensitivity reaction** (fever, rash, GI and respiratory symptoms; first 6 weeks), possible **increased MI risk**, nausea",
+          "pregnancy": "Acceptable in pregnancy (if HLA-B*5701 negative)",
+          "exam": "Classic pharmacogenetics question: **HLA-B*5701 → abacavir hypersensitivity**. Rechallenge after reaction is contraindicated"
+        },
+        {
+          "generic": "Lopinavir/ritonavir (LPV/r)",
+          "class_form": "boosted HIV protease inhibitor; tablet 200/50 mg, paediatric tablet 100/25 mg, pellets, syrup",
+          "brands": "Lopimune, Kaletra",
+          "dose": "**400/100 mg BID** (2 tablets BID); with rifampicin double dose (800/200 BID) or 'super-boosting' in children; children weight bands",
+          "indications": "HIV — second-line regimens (with AZT/3TC or TDF/3TC), children (where DTG not available/suitable)",
+          "contraindications": "Drugs dependent on CYP3A4 (simvastatin, lovastatin, midazolam, ergots, amiodarone, sildenafil for PAH), rifampicin (use rifabutin), hepatic impairment; QT/PR-prolonging drugs",
+          "moa": "Lopinavir is a peptidomimetic that inhibits **HIV protease** → gag-pol polyproteins not cleaved → **immature, non-infectious virions**. Ritonavir inhibits CYP3A4 to boost lopinavir levels",
+          "adverse": "**Diarrhoea**, nausea, **dyslipidaemia**, insulin resistance, lipodystrophy, hepatotoxicity, PR/QT prolongation, pancreatitis",
+          "pregnancy": "Can be used (may need dose increase in 3rd trimester); compatible with breastfeeding with maternal ART",
+          "exam": "Ritonavir 'boosting' via CYP3A4 inhibition; PIs cause metabolic syndrome (lipodystrophy, buffalo hump, hyperglycaemia). Syrup contains alcohol and propylene glycol — avoid in preterm neonates"
+        },
+        {
+          "generic": "Atazanavir/ritonavir (ATV/r)",
+          "class_form": "boosted HIV protease inhibitor; heat-stable FDC tablet 300/100 mg",
+          "brands": "Atazor (+ ritonavir), many generics",
+          "dose": "**300 mg + 100 mg ritonavir OD** with food",
+          "indications": "HIV — **preferred boosted PI in NACO second-line** regimens (e.g. after TLD failure: AZT/3TC + ATV/r or LPV/r)",
+          "contraindications": "**PPIs** (need acid for absorption — avoid; H2 blockers separate timing), rifampicin, CYP3A4 substrates as for LPV/r, severe hepatic impairment",
+          "moa": "Azapeptide inhibitor of HIV protease → no maturation of virions; ritonavir boosts via CYP3A4 inhibition",
+          "adverse": "**Unconjugated hyperbilirubinaemia/jaundice** (UGT1A1 inhibition — benign, Gilbert-like), **nephrolithiasis/cholelithiasis**, PR prolongation; fewer lipid effects than LPV/r",
+          "pregnancy": "Can be used; neonatal hyperbilirubinaemia monitoring",
+          "exam": "Once daily, fewer GI/lipid effects than LPV/r. Classic AE = **benign indirect hyperbilirubinaemia**; avoid with PPIs"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "NACO first-line ART (2021 onward)",
+          "headers": ["Population", "Preferred regimen", "Alternative", "Notes"],
+          "rows": [
+            ["Adults and adolescents (≥30 kg), incl. pregnant and breastfeeding women", "**TLD**: TDF 300 + 3TC 300 + DTG 50 mg OD (single tablet)", "**TLE**: TDF + 3TC + EFV (400/600); if CrCl <50 → ABC + 3TC + DTG (or AZT + 3TC + DTG)", "Start same day/within 7 days; screen for TB (4-symptom screen) and cryptococcal antigen if CD4 <200"],
+            ["Children <30 kg", "**ABC + 3TC + DTG** (weight-band dosing; DTG 10 mg dispersible or 50 mg if ≥20 kg)", "ABC + 3TC + LPV/r", "Avoid TDF in young children (bone); paediatric formulations"],
+            ["TB co-infection on rifampicin", "TLD **+ extra DTG 50 mg** 12 h later (i.e. DTG 50 mg BID)", "TLE (EFV 600 compatible with rifampicin)", "Start ART within 2 weeks of ATT (4–8 weeks delay in TB meningitis)"],
+            ["HIV–HBV co-infection", "TLD (TDF + 3TC active against HBV)", "—", "Never stop TDF suddenly (HBV flare)"],
+            ["HIV-2 or HIV-1+2", "TLD", "PI-based", "**NNRTIs (EFV, NVP) ineffective** against HIV-2"]
+          ]
+        },
+        {
+          "caption": "Post-exposure prophylaxis (PEP) — NACO",
+          "headers": ["Step", "What to do"],
+          "rows": [
+            ["First aid", "Wash wound with soap and running water (do not scrub, squeeze or use bleach); splash to eye/mucosa — irrigate with plenty of water/saline"],
+            ["Assess exposure and source", "Type of exposure (percutaneous, mucosal, non-intact skin), source HIV status/viral load; baseline HIV, HBsAg, HCV of exposed person"],
+            ["Regimen", "**TLD (TDF 300 + 3TC 300 + DTG 50) one tablet OD x 28 days**; alternative TDF + 3TC + LPV/r (or ATV/r)"],
+            ["Timing", "Start **as early as possible — ideally within 2 hours**, not later than **72 hours**"],
+            ["Follow-up", "HIV test at baseline, 6 weeks, 3 months (and 6 months as advised); avoid unprotected sex/blood donation; hepatitis B vaccine/HBIG as needed"]
+          ]
+        },
+        {
+          "caption": "Prevention of parent-to-child transmission (PPTCT) — NACO",
+          "headers": ["Component", "Recommendation"],
+          "rows": [
+            ["Mother", "**Lifelong TLD** for all pregnant/breastfeeding women with HIV, irrespective of CD4 or gestation ('Option B+'); start as soon as diagnosed; viral load monitoring"],
+            ["Delivery", "Institutional delivery; avoid unnecessary instrumentation and prolonged rupture of membranes; caesarean only for obstetric indication"],
+            ["Infant — low risk (mother on ART with suppressed viral load)", "**Nevirapine syrup OD for 6 weeks** from birth (dose by birth weight: ≥2500 g 15 mg; 2000–2499 g 10 mg; <2000 g 2 mg/kg)"],
+            ["Infant — high risk (mother not on ART/ART <4 weeks/high or unknown viral load/diagnosed at delivery)", "**Dual prophylaxis AZT + NVP for 6 weeks, then NVP alone for 6 more weeks (12 weeks total)**"],
+            ["Infant feeding", "Exclusive breastfeeding for 6 months with maternal ART (avoid mixed feeding); continue up to 12 months or more with complementary feeds"],
+            ["Infant testing (EID)", "HIV DNA PCR at 6 weeks (DBS), repeat at 6 months, 12 months; antibody test at 18 months and 3 months after stopping breastfeeding; **cotrimoxazole prophylaxis from 6 weeks**"]
+          ]
+        },
+        {
+          "caption": "Cotrimoxazole prophylaxis (CPT) in HIV — NACO",
+          "headers": ["Group", "When to start", "Dose", "When to stop"],
+          "rows": [
+            ["Adults and adolescents", "**CD4 <350 cells/mm³ or WHO clinical stage 3/4** (incl. all with active TB)", "**1 DS tablet (TMP 160 + SMX 800 mg) OD**", "When CD4 >350 for ≥6 months on ART with clinical improvement (continue in stage 3/4 per guideline)"],
+            ["HIV-exposed infants", "From **6 weeks of age**", "TMP 5 mg/kg OD (e.g. paediatric tablet/syrup weight band)", "When HIV infection excluded after cessation of breastfeeding"],
+            ["Children with HIV", "All children <5 y; ≥5 y as per adult criteria", "Weight-band dose", "Per CD4/clinical criteria"],
+            ["Purpose / notes", "Prevents **Pneumocystis jirovecii pneumonia (PCP), toxoplasmosis**, bacterial pneumonia, isosporiasis, malaria", "Rash/SJS, myelosuppression — check CBC", "Dapsone 100 mg OD if sulfa allergy (PCP only)"]
+          ]
+        }
+      ],
+      "exam_points": "**TLD** = preferred first line (NACO 2021) for all incl. pregnancy. DTG: give **BID with rifampicin**, separate from antacids/iron, raises metformin and creatinine (OCT2). **HLA-B*5701 → abacavir hypersensitivity**. AZT → anaemia; TDF → nephrotoxicity, bone loss; EFV → CNS effects, gynaecomastia, ineffective against HIV-2; ATV → benign indirect hyperbilirubinaemia; PIs → lipodystrophy. PEP = TLD x 28 days within 72 h (ideally 2 h). PPTCT: lifelong maternal ART + infant NVP 6 weeks (high risk: AZT + NVP). CPT if CD4 <350."
+    },
+    {
+      "title": "Hepatitis B & Hepatitis C",
+      "disease": "Chronic hepatitis B (HBV), chronic and acute hepatitis C (HCV) — National Viral Hepatitis Control Programme (NVHCP, 2018)",
+      "intro": "**Hepatitis B** cannot usually be cured (cccDNA persists) — oral nucleos(t)ide analogues give long-term suppression of HBV DNA; high-barrier drugs **tenofovir (TDF/TAF) and entecavir** are first line; lamivudine, adefovir, telbivudine are obsolete (resistance). Peginterferon alfa is a finite-duration option. **Hepatitis C** is **curable** (SVR12 >95%) with direct-acting antivirals (DAAs) for 12 weeks; NVHCP provides free testing and DAAs (sofosbuvir-based) across India.",
+      "hindi": "Hepatitis B — tenofovir या entecavir, लंबे समय तक (अक्सर lifelong); अचानक बंद करने पर flare। Hepatitis C — sofosbuvir + velpatasvir/daclatasvir 12 हफ़्ते से पूरी तरह ठीक (cure)। NVHCP में मुफ़्त दवा।",
+      "drugs": [
+        {
+          "generic": "Tenofovir (TDF and TAF) — for hepatitis B",
+          "class_form": "nucleotide analogue; TDF tablet 300 mg; TAF (tenofovir alafenamide) tablet 25 mg",
+          "brands": "TDF: Tenvir, Viread; TAF: Vemlidy, many Indian generics",
+          "dose": "**TDF 300 mg OD** or **TAF 25 mg OD** with food; long-term (until HBsAg loss/seroconversion per guidelines). Renal adjustment for TDF",
+          "indications": "Chronic hepatitis B (HBeAg + or −) with active disease/cirrhosis; HBV in pregnancy with high viral load (TDF from 24–28 weeks to prevent vertical transmission); prophylaxis during chemotherapy/rituximab; HIV–HBV co-infection",
+          "contraindications": "TDF: CrCl <50 (dose interval adjust), osteoporosis → prefer TAF; TAF: avoid with rifampicin/strong P-gp inducers. Abrupt stop → **severe hepatitis flare**",
+          "moa": "Tenofovir diphosphate inhibits **HBV polymerase (reverse transcriptase activity)** → chain termination of HBV DNA; TAF is more stable in plasma and concentrates in hepatocytes (lower plasma tenofovir)",
+          "adverse": "TDF: nephrotoxicity, Fanconi, bone loss; TAF: less renal/bone toxicity, may raise lipids and weight",
+          "pregnancy": "**TDF is drug of choice in pregnancy** (to reduce mother-to-child HBV transmission with HBIG + birth-dose vaccine to infant); TAF data growing; breastfeeding allowed",
+          "exam": "No/very rare resistance — high genetic barrier. TAF preferred in renal dysfunction or osteoporosis. Also active against HIV — check HIV status before HBV monotherapy"
+        },
+        {
+          "generic": "Entecavir",
+          "class_form": "guanosine nucleoside analogue; tablet 0.5 mg, 1 mg",
+          "brands": "Baraclude; many generics",
+          "dose": "**0.5 mg OD on empty stomach** (≥2 h after/before food) in nucleoside-naive; **1 mg OD** in lamivudine-refractory or decompensated cirrhosis. Renal dose adjustment",
+          "indications": "Chronic hepatitis B (first line, esp. where renal/bone disease precludes TDF)",
+          "contraindications": "Lamivudine-resistant HBV (higher resistance — prefer tenofovir); untreated HIV co-infection (selects M184V HIV resistance); renal impairment needs adjustment",
+          "moa": "Phosphorylated to triphosphate → inhibits all 3 functions of HBV polymerase: priming, reverse transcription and DNA-dependent DNA synthesis",
+          "adverse": "Headache, fatigue, dizziness, nausea; lactic acidosis (rare, esp. decompensated cirrhosis); hepatitis flare after stopping",
+          "pregnancy": "Not preferred — TDF used in pregnancy; limited data",
+          "exam": "High barrier in naive patients; resistance mainly in prior lamivudine exposure. Taken on **empty stomach**"
+        },
+        {
+          "generic": "Sofosbuvir",
+          "class_form": "HCV NS5B polymerase (nucleotide) inhibitor; tablet 400 mg; FDC with velpatasvir (400/100 mg) or with daclatasvir separately",
+          "brands": "Sovaldi, Hepcinat; SOF/VEL: Epclusa, Velpanat",
+          "dose": "**400 mg OD x 12 weeks** combined with an NS5A inhibitor (velpatasvir 100 mg or daclatasvir 60 mg); 24 weeks or + ribavirin in cirrhosis/decompensation (see table)",
+          "indications": "Chronic and acute hepatitis C, all genotypes (pangenotypic in combination); HCV in HIV co-infection, thalassaemia, dialysis (newer labels)",
+          "contraindications": "**Amiodarone (severe symptomatic bradycardia)**; strong P-gp inducers (rifampicin, carbamazepine, phenytoin, St John's wort). Check HBsAg — **HBV reactivation** with DAAs",
+          "moa": "Uridine nucleotide prodrug → active triphosphate incorporated by **NS5B RNA-dependent RNA polymerase** → chain termination of HCV RNA",
+          "adverse": "Fatigue, headache, nausea, insomnia; bradycardia with amiodarone",
+          "pregnancy": "Not approved in pregnancy (limited data; studies ongoing) — treat after delivery; avoid breastfeeding data-limited",
+          "exam": "**Pan-genotypic, high barrier** backbone of NVHCP regimens; >95% cure. Amiodarone interaction is the classic MCQ"
+        },
+        {
+          "generic": "Velpatasvir / Daclatasvir",
+          "class_form": "HCV NS5A inhibitors; velpatasvir 100 mg (only in FDC with sofosbuvir); daclatasvir tablet 60 mg",
+          "brands": "SOF/VEL: Epclusa, Velpanat; daclatasvir: Daklinza, Natdac",
+          "dose": "**Sofosbuvir 400 mg + velpatasvir 100 mg OD x 12 weeks**; **sofosbuvir 400 mg + daclatasvir 60 mg OD x 12 weeks** (non-cirrhotic) / 24 weeks (compensated cirrhosis). Daclatasvir 30 mg with strong CYP3A inhibitors; 90 mg with moderate inducers",
+          "indications": "Chronic hepatitis C — pangenotypic regimens used in NVHCP",
+          "contraindications": "Strong CYP3A/P-gp inducers (rifampicin, carbamazepine, phenytoin); velpatasvir: **acid suppressants reduce absorption** (avoid PPIs or give with food 4 h before omeprazole 20 mg); amiodarone (with sofosbuvir)",
+          "moa": "Inhibit **NS5A** protein required for HCV RNA replication and virion assembly",
+          "adverse": "Headache, fatigue, nausea; generally well tolerated",
+          "pregnancy": "Not recommended (insufficient data)",
+          "exam": "NS5A inhibitors end in **'-asvir'**; NS5B nucleotide inhibitors **'-buvir'**; NS3/4A protease inhibitors **'-previr'**"
+        },
+        {
+          "generic": "Ribavirin",
+          "class_form": "guanosine analogue (broad-spectrum antiviral); tablet/capsule 200 mg, aerosol (RSV, abroad)",
+          "brands": "Ribavin, Copegus",
+          "dose": "HCV (with DAAs, decompensated cirrhosis): weight-based **1000 mg/day (<75 kg) or 1200 mg/day (≥75 kg) in 2 divided doses** with food; lower start (600 mg) in decompensation",
+          "indications": "Adjunct to DAAs in decompensated cirrhosis or retreatment; chronic hepatitis E (transplant); Lassa fever, Crimean-Congo haemorrhagic fever; RSV (aerosol, rarely)",
+          "contraindications": "**Pregnancy (both partners)**, haemoglobinopathies (thalassaemia, sickle cell), CrCl <50, significant cardiac disease; didanosine (lactic acidosis), AZT (anaemia)",
+          "moa": "Inhibits inosine monophosphate dehydrogenase (depletes GTP), inhibits viral RNA polymerase and mRNA capping, causes lethal mutagenesis",
+          "adverse": "**Dose-dependent haemolytic anaemia**, cough, rash, pruritus, hyperuricaemia, fatigue; teratogenic",
+          "pregnancy": "**Contraindicated — highly teratogenic**; 2 forms of contraception during and for **6 months after** therapy for women and male partners",
+          "exam": "Haemolytic anaemia + teratogenicity (persists 6 months). Never used alone for HCV"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "NVHCP hepatitis C treatment regimens (adults ≥18 y)",
+          "headers": ["Patient group", "Regimen", "Duration"],
+          "rows": [
+            ["No cirrhosis", "Sofosbuvir 400 mg + Daclatasvir 60 mg OD, **or** Sofosbuvir 400 mg + Velpatasvir 100 mg OD", "**12 weeks**"],
+            ["Compensated cirrhosis", "Sofosbuvir + Velpatasvir OD", "12 weeks"],
+            ["Compensated cirrhosis (daclatasvir regimen)", "Sofosbuvir + Daclatasvir OD", "**24 weeks**"],
+            ["Decompensated cirrhosis", "Sofosbuvir + Velpatasvir + **Ribavirin** (weight-based)", "12 weeks; **24 weeks** (without ribavirin) if ribavirin intolerant"],
+            ["Cure assessment", "**SVR12** = undetectable HCV RNA 12 weeks after end of therapy", "Screen HBsAg before therapy; continue HCC surveillance in cirrhosis"]
+          ]
+        }
+      ],
+      "exam_points": "HBV: **tenofovir (TDF/TAF) or entecavir** — long-term, flare on stopping; TDF in pregnancy (+ HBIG and birth-dose vaccine to baby). HCV: curable with **sofosbuvir + velpatasvir/daclatasvir x 12 weeks** (NVHCP); SVR12 = cure. Sofosbuvir + **amiodarone → bradycardia**; DAAs can reactivate HBV. Ribavirin → haemolytic anaemia, teratogenic (6 months contraception both partners)."
+    },
+    {
+      "title": "Viral diseases with supportive treatment only (no specific antiviral)",
+      "disease": "Dengue, chikungunya, measles, mumps, rubella, rabies, Japanese encephalitis, hepatitis A and E, common cold, poliomyelitis, Nipah virus disease",
+      "intro": "For most common viral illnesses in India there is **no specific antiviral**; treatment is symptomatic and supportive (fluids, antipyretic, nutrition, monitoring for complications), and the main 'drugs' are **vaccines and immunoglobulins** for prevention. Key safety rule: in febrile illnesses where dengue is possible, **use only paracetamol — no aspirin/NSAIDs/IM injections**. Antibiotics have no role unless secondary bacterial infection.",
+      "hindi": "डेंगू में सिर्फ़ paracetamol और fluids — aspirin, ibuprofen, diclofenac बिल्कुल नहीं (bleeding)। Platelet तभी चढ़ाएँ जब <10,000 हो या bleeding हो। कुत्ते के काटने पर घाव को साबुन और बहते पानी से 15 मिनट धोएँ, फिर vaccine (और Category III में RIG)। Measles में vitamin A दें।",
+      "drugs": [],
+      "extra_tables": [
+        {
+          "caption": "Viral diseases treated supportively — treatment and prevention",
+          "headers": ["Disease", "Specific antiviral?", "Treatment", "Prevention"],
+          "rows": [
+            ["**Dengue** (DENV 1–4, Aedes aegypti)", "**None**", "**Paracetamol** (adult 500 mg–1 g 6-hourly, max 4 g/day; child 10–15 mg/kg/dose) + tepid sponging; **oral fluids** (ORS, juices). **No aspirin, NSAIDs (ibuprofen, diclofenac), steroids or IM injections** (bleeding, gastritis). Warning signs (abdominal pain, persistent vomiting, bleeding, lethargy, rising haematocrit with falling platelets) → admit, IV crystalloid (5–7 mL/kg/h, titrate by haematocrit/urine output). **Platelet transfusion NOT prophylactic** — only if **platelets <10,000/µL** or significant bleeding; shock → fluid boluses, blood if bleeding", "Aedes control (source reduction, nets, repellents, full sleeves); no dengue vaccine in Indian national programme (vaccines in trials/licensed abroad)"],
+            ["**Chikungunya** (Aedes)", "None", "Rest, fluids, **paracetamol**; NSAIDs only after dengue is excluded (for arthralgia); chronic arthritis: NSAIDs, short low-dose steroid, **hydroxychloroquine/methotrexate** (rheumatology)", "Mosquito control as for dengue"],
+            ["**Measles** (rubeola)", "None (ribavirin experimental in severe cases)", "Supportive: antipyretic, fluids, nutrition; **Vitamin A** 2 doses 24 h apart: **<6 months 50,000 IU; 6–11 months 1,00,000 IU; ≥12 months 2,00,000 IU** (3rd dose after 2–4 weeks if eye signs of deficiency); antibiotics for pneumonia/otitis", "**MR vaccine (UIP) at 9–12 months and 16–24 months**; post-exposure vaccine within 72 h or immunoglobulin within 6 days; isolation 4 days after rash"],
+            ["**Mumps**", "None", "Analgesic/antipyretic (paracetamol), soft diet, oral hygiene; orchitis: bed rest, scrotal support, ice packs, analgesics", "MMR vaccine (IAP schedule: 9 months, 15 months, 4–6 y; UIP uses MR)"],
+            ["**Rubella** (German measles)", "None", "Symptomatic; serology in pregnant contacts; counselling about **congenital rubella syndrome** (cataract, PDA, deafness)", "**MR vaccine** (UIP); vaccinate adolescent girls/women — avoid pregnancy for 1 month after; vaccine contraindicated in pregnancy"],
+            ["**Rabies**", "**None after symptoms** (almost 100% fatal; palliative care, sedation, isolation)", "**Post-exposure prophylaxis (NRCP)**: (1) **Wound wash** immediately with soap/detergent and **running water for 15 min**, then povidone-iodine/alcohol; avoid suturing (if unavoidable, after RIG, loose stitches). (2) **Category II** (minor scratch, nibbling of uncovered skin) → vaccine; **Category III** (transdermal bite, licks on broken skin/mucosa, bat exposure) → **vaccine + RIG**. (3) **ARV schedules**: **IM Essen — 1 dose (0.5/1 mL) deltoid on days 0, 3, 7, 14, 28**; IM Zagreb 2-1-1 (2 doses day 0, 1 each day 7 and 21); **ID updated Thai Red Cross — 0.1 mL at 2 sites on days 0, 3, 7, 28**. Never in gluteal region. (4) **RIG**: HRIG 20 IU/kg or ERIG 40 IU/kg (or rabies monoclonal antibody 3.33 IU/kg) — **infiltrate into and around all wounds** as much as possible, ideally on day 0 (up to day 7). Previously vaccinated: 2 doses (day 0, 3), no RIG", "Dog vaccination and population control; **pre-exposure prophylaxis** (vets, lab staff, children in endemic areas): IM/ID on days 0, 7, (21 or 28); observe dog for 10 days (do not delay PEP)"],
+            ["**Japanese encephalitis** (Culex; pigs/birds reservoir)", "None", "Supportive ICU care: airway, control seizures (benzodiazepine, phenytoin/levetiracetam), **raised ICP — mannitol**, head elevation, fluids, antipyretic, nutrition; rehabilitation", "**JE vaccine in UIP** in endemic districts — live attenuated SA 14-14-2 at **9–12 months and 16–24 months**; adult JE vaccination in high-burden districts; JENVAC (inactivated, Indian); mosquito control"],
+            ["**Hepatitis A and E** (faeco-oral)", "None (ribavirin for chronic HEV in transplant patients)", "Rest, nutrition, oral fluids; antiemetic; **avoid hepatotoxic drugs, alcohol, unnecessary paracetamol overdose, sedatives**; no steroids; watch for acute liver failure (encephalopathy, INR) → refer for liver transplant. **HEV in pregnancy (3rd trimester) → high mortality** — admit", "Safe water, sanitation, hand hygiene; **Hepatitis A vaccine** (inactivated 2 doses, or live attenuated single dose — IAP); no HEV vaccine in India"],
+            ["**Common cold** (rhinovirus, etc.)", "None", "Self-limiting (7–10 days): rest, warm fluids, steam/saline nasal drops, paracetamol; short-term decongestant/antihistamine in adults; zinc lozenges marginal; **no antibiotics**", "Hand hygiene, cough etiquette. CDSCO (2023): chlorpheniramine + phenylephrine FDC **not to be used in children <4 y**; avoid OTC cough/cold FDCs in young children"],
+            ["**Poliomyelitis**", "None", "Supportive: bed rest, analgesics, moist heat, **physiotherapy**, orthoses; bulbar/respiratory paralysis → ventilatory support; no IM injections during acute phase (provocation paralysis)", "**bOPV** at birth (zero dose), 6, 10, 14 weeks + booster 16–24 months; **fIPV** (fractional IPV, intradermal) at 6 and 14 weeks and 9 months; pulse polio; AFP surveillance. **India certified polio-free 27 March 2014** (last case Jan 2011, Howrah)"],
+            ["**Nipah virus** (fruit bats; Kerala outbreaks)", "**No approved antiviral** (ribavirin used in outbreaks — unproven; remdesivir and monoclonal antibody m102.4 experimental/compassionate)", "Intensive supportive care: ventilation for ARDS, seizure and ICP management; strict isolation and barrier nursing; contact tracing (21-day follow-up)", "Avoid raw date-palm sap and fruits bitten by bats; PPE, N95 for health workers; isolation of cases; no vaccine"]
+          ]
+        }
+      ],
+      "exam_points": "Dengue: **paracetamol only, NO NSAIDs/aspirin**, fluids guided by haematocrit; platelet transfusion only if <10,000/µL or bleeding. Measles: **vitamin A** 50,000/1,00,000/2,00,000 IU by age, 2 doses. Rabies PEP: **wound wash 15 min**, Category III = vaccine + **RIG infiltrated into wound** (HRIG 20 IU/kg, ERIG 40 IU/kg); **Essen IM 0-3-7-14-28**, **ID Thai Red Cross 0.1 mL x 2 sites on 0-3-7-28**. Polio-free India 2014; smallpox eradicated 1980."
+    }
+  ],
+  "summary": [
+    "Acyclovir needs **viral thymidine kinase**; zoster dose **800 mg 5 times/day x 7–10 days**; chickenpox adult 800 mg 5x/day x 7 days, child 20 mg/kg QID x 5 days; IV 10 mg/kg 8-hourly for HSV encephalitis (DOC).",
+    "Chickenpox: **no aspirin (Reye syndrome)**, avoid NSAIDs (invasive group A strep); calamine, antihistamine, paracetamol. Varicella vaccine is live → contraindicated in pregnancy; VZIG for exposed high-risk.",
+    "Ganciclovir (activated by CMV **UL97** kinase) → **myelosuppression**; valganciclovir is the oral prodrug (900 mg BID induction). Foscarnet and cidofovir do not need viral kinase (TK-deficient strains).",
+    "Influenza: **oseltamivir 75 mg BID x 5 days** (weight bands in children), zanamivir inhaled (avoid in asthma), baloxavir single dose (endonuclease inhibitor). Amantadine not recommended (resistance).",
+    "COVID-19: **nirmatrelvir + ritonavir** (Mpro inhibitor + CYP3A4 booster, interactions) within 5 days in high-risk; **remdesivir** (RdRp) 200 mg then 100 mg IV; molnupiravir not in Indian national guidance, contraindicated in pregnancy.",
+    "Smallpox eradicated (**WHO, 8 May 1980**); tecovirimat (**VP37 inhibitor**) for smallpox/severe mpox; cidofovir nephrotoxic → give with probenecid; MVA-BN non-replicating vaccine.",
+    "HIV (NACO 2021): Treat All; **TLD** (TDF + 3TC + DTG) first line incl. pregnancy; DTG BID with rifampicin; **HLA-B*5701 → abacavir hypersensitivity**; AZT anaemia; TDF nephrotoxicity; EFV CNS effects, not for HIV-2; ATV indirect hyperbilirubinaemia.",
+    "**PEP = TLD x 28 days**, start within 2 h (max 72 h). PPTCT: lifelong maternal TLD + infant nevirapine 6 weeks (high risk AZT + NVP). **Cotrimoxazole prophylaxis** if CD4 <350 or stage 3/4.",
+    "HBV: **tenofovir or entecavir**, long term, flare on stopping; TDF in pregnancy. HCV: **sofosbuvir + velpatasvir/daclatasvir 12 weeks** (NVHCP) — cure; sofosbuvir + amiodarone → bradycardia; ribavirin teratogenic, haemolysis.",
+    "Rabies PEP: wash 15 min, vaccine (Essen IM 0-3-7-14-28 or ID Thai Red Cross 0-3-7-28), **RIG into wound** for Category III. Dengue: paracetamol only, platelets <10,000 or bleeding. Measles: vitamin A."
+  ]
+}

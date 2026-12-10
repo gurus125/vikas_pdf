@@ -1,0 +1,591 @@
+{
+  "chapter_no": 5,
+  "part": "A",
+  "title": "Kidney & Urinary Tract",
+  "hindi_title": "गुर्दा एवं मूत्र तंत्र (Kidney & urinary system)",
+  "classification": [
+    "**Loop diuretics**: Furosemide, Torsemide, Bumetanide",
+    "**Thiazide and thiazide-like**: Hydrochlorothiazide, Chlorthalidone, Indapamide, Metolazone",
+    "**K+-sparing**: Aldosterone antagonists (Spironolactone, Eplerenone); ENaC blockers (Amiloride, Triamterene)",
+    "**Carbonic anhydrase inhibitor**: Acetazolamide; **Osmotic diuretic**: Mannitol",
+    "**Urinary antiseptics / UTI drugs**: Nitrofurantoin, Fosfomycin, Cotrimoxazole, oral cephalosporins (Cefixime, Cefuroxime), Fluoroquinolones (Ciprofloxacin, Levofloxacin); urinary analgesic Phenazopyridine",
+    "**BPH**: alpha-1 blockers (Tamsulosin, Silodosin, Alfuzosin); 5-alpha-reductase inhibitors (Finasteride, Dutasteride); Tadalafil",
+    "**Overactive bladder**: antimuscarinics (Oxybutynin, Tolterodine, Solifenacin, Darifenacin, Trospium); beta-3 agonist (Mirabegron)",
+    "**Enuresis / DI**: Desmopressin",
+    "**Stones**: Potassium citrate, Thiazides, Allopurinol, Tamsulosin (MET), Tiopronin",
+    "**Erectile dysfunction**: PDE5 inhibitors (Sildenafil, Tadalafil)"
+  ],
+  "sections": [
+    {
+      "title": "Diuretics",
+      "disease": "Oedema (CHF, cirrhosis, nephrotic syndrome), hypertension, raised ICP/IOP, glaucoma",
+      "intro": "Diuretics act on different nephron segments. Site decides efficacy: **loop (thick ascending limb, ~25% Na+ reabsorbed) = high ceiling**; thiazides (DCT, ~5-10%) = medium; K+-sparing (collecting duct, ~2%) = weak. Loop and thiazide cause **hypokalaemia**; K+-sparing cause **hyperkalaemia**. Mannitol and acetazolamide act on PCT.",
+      "hindi": "Loop diuretic = सबसे तेज़ (high ceiling), thiazide = BP के लिए, spironolactone = K+ बचाता है। Furosemide और thiazide से K+ कम होता है, spironolactone/amiloride से K+ बढ़ता है।",
+      "drugs": [
+        {
+          "generic": "Furosemide",
+          "class_form": "loop (high-ceiling) diuretic; tablet 40 mg, injection 10 mg/mL",
+          "brands": "Lasix",
+          "dose": "Oedema: 20-80 mg oral OD/BD; IV 20-40 mg slow (up to 4 mg/min). Acute pulmonary oedema: 40-80 mg IV. CKD may need higher doses",
+          "indications": "Acute pulmonary oedema (DOC), oedema of CHF, cirrhosis, nephrotic syndrome; hypercalcaemia (with saline); hyperkalaemia; forced diuresis",
+          "contraindications": "Anuria, severe hypovolaemia/hypokalaemia, hepatic coma; sulfonamide allergy (caution). Interactions: aminoglycosides (ototoxicity), lithium (toxicity), digoxin (hypoK -> toxicity), NSAIDs reduce effect",
+          "moa": "Inhibits **Na+-K+-2Cl- cotransporter (NKCC2)** in thick ascending limb of loop of Henle; abolishes medullary gradient. IV also causes venodilatation (relief in LVF before diuresis)",
+          "adverse": "**Hypokalaemia**, hyponatraemia, metabolic alkalosis, hypovolaemia, **ototoxicity** (rapid IV), hyperuricaemia, hyperglycaemia, **hypocalcaemia** and hypomagnesaemia",
+          "pregnancy": "Avoid unless essential (reduces placental perfusion); may suppress lactation",
+          "exam": "Loop diuretics cause **hypocalcaemia** (used in hypercalcaemia) whereas thiazides cause hypercalcaemia. Venodilatation in LVF occurs before diuresis"
+        },
+        {
+          "generic": "Torsemide",
+          "class_form": "loop diuretic; tablet 5, 10, 20 mg, injection",
+          "brands": "Dytor, Tide",
+          "dose": "Oedema: 5-20 mg oral OD (up to 100 mg in renal failure); hypertension 2.5-5 mg OD",
+          "indications": "Oedema of CHF, renal and hepatic disease; hypertension",
+          "contraindications": "Anuria, hepatic coma, sulfonamide allergy; same interactions as furosemide",
+          "moa": "NKCC2 inhibitor in thick ascending limb; also mild anti-aldosterone effect",
+          "adverse": "Hypokalaemia (less than furosemide), dehydration, ototoxicity (rare), hyperuricaemia",
+          "pregnancy": "Avoid unless essential",
+          "exam": "Longer acting and **~80-90% oral bioavailability** (furosemide ~60%, variable), so preferred for once-daily oral use in CHF"
+        },
+        {
+          "generic": "Hydrochlorothiazide",
+          "class_form": "thiazide diuretic; tablet 12.5, 25 mg; many FDCs with ARB/ACEI",
+          "brands": "Aquazide; FDC Telma-H, Losar-H",
+          "dose": "Hypertension: 12.5-25 mg OD; oedema: 25-50 mg OD",
+          "indications": "Hypertension (first-line, esp. elderly), mild oedema, **idiopathic hypercalciuria/calcium stones**, nephrogenic diabetes insipidus",
+          "contraindications": "Anuria, GFR <30 mL/min (ineffective), gout, hypokalaemia, sulfonamide allergy. Lithium toxicity; digoxin toxicity with hypoK",
+          "moa": "Inhibits **Na+-Cl- symporter (NCC)** in distal convoluted tubule; increases distal Ca2+ reabsorption",
+          "adverse": "Hypokalaemia, hyponatraemia, **hyperuricaemia, hyperglycaemia, hyperlipidaemia, hypercalcaemia** (mnemonic: hyperGLUC), erectile dysfunction, photosensitivity",
+          "pregnancy": "Not for pregnancy oedema/pre-eclampsia (reduces plasma volume); compatible with lactation in low dose",
+          "exam": "Thiazides **decrease urinary Ca2+** (used in hypercalciuria) and paradoxically reduce urine volume in **nephrogenic DI**. Ineffective when GFR <30 (except metolazone)"
+        },
+        {
+          "generic": "Chlorthalidone",
+          "class_form": "thiazide-like diuretic; tablet 6.25, 12.5, 25 mg",
+          "brands": "many generics; FDC Tenoric (with atenolol)",
+          "dose": "Hypertension: 12.5-25 mg OD (morning)",
+          "indications": "Hypertension (preferred thiazide-like in guidelines), oedema",
+          "contraindications": "As hydrochlorothiazide; anuria, gout, hypokalaemia",
+          "moa": "Inhibits Na+-Cl- symporter in DCT",
+          "adverse": "Hypokalaemia (more than HCTZ), hyponatraemia, hyperuricaemia, hyperglycaemia",
+          "pregnancy": "As thiazides; avoid in pregnancy for oedema",
+          "exam": "Long half-life (~40-60 h) -> 24-h BP control; outcome data from **ALLHAT/SHEP** trials"
+        },
+        {
+          "generic": "Spironolactone",
+          "class_form": "K+-sparing diuretic, aldosterone antagonist; tablet 25, 50, 100 mg",
+          "brands": "Aldactone; FDC Lasilactone (with furosemide)",
+          "dose": "Heart failure: 25-50 mg OD; cirrhotic ascites: 100 mg OD up to 400 mg (with furosemide 40:100 ratio); resistant HTN 25-50 mg; primary hyperaldosteronism 100-400 mg",
+          "indications": "**Cirrhotic ascites (DOC)**, HFrEF (reduces mortality - RALES), resistant hypertension, primary hyperaldosteronism (Conn), hirsutism/PCOS",
+          "contraindications": "Hyperkalaemia, Addison disease, severe renal failure (eGFR <30). Avoid with K+ supplements, ACEI/ARB without monitoring",
+          "moa": "**Competitive antagonist of aldosterone (mineralocorticoid) receptor** in late DCT and collecting duct -> less Na+ reabsorption and less K+/H+ secretion",
+          "adverse": "**Hyperkalaemia**, **gynaecomastia**, impotence, menstrual irregularity (anti-androgen), metabolic acidosis",
+          "pregnancy": "Avoid in pregnancy (anti-androgenic, feminisation of male fetus in animals); lactation: compatible",
+          "exam": "Only diuretic that acts from **blood side (interstitial)** and does not need tubular secretion. Gynaecomastia -> switch to **eplerenone**"
+        },
+        {
+          "generic": "Amiloride",
+          "class_form": "K+-sparing diuretic (ENaC blocker); tablet 5 mg, usually FDC with HCTZ/furosemide",
+          "brands": "Biduret (amiloride + HCTZ)",
+          "dose": "5-10 mg OD (with thiazide/loop)",
+          "indications": "With thiazide/loop to prevent hypokalaemia; **lithium-induced nephrogenic DI**; Liddle syndrome",
+          "contraindications": "Hyperkalaemia, renal failure, with K+ supplements/ACEI/ARB",
+          "moa": "Blocks **epithelial Na+ channel (ENaC)** in collecting duct principal cells; action independent of aldosterone",
+          "adverse": "Hyperkalaemia, nausea, metabolic acidosis",
+          "pregnancy": "Limited data; use only if needed",
+          "exam": "Amiloride is DOC for **Liddle syndrome** and **lithium-induced DI** (blocks Li+ entry through ENaC). Triamterene also blocks ENaC"
+        },
+        {
+          "generic": "Acetazolamide",
+          "class_form": "carbonic anhydrase inhibitor; tablet 250 mg, SR 250 mg",
+          "brands": "Diamox",
+          "dose": "Glaucoma: 250 mg 1-4 times daily; acute mountain sickness prophylaxis: 125-250 mg BD from 1 day before ascent",
+          "indications": "**Glaucoma** (acute angle closure, pre-op), **acute mountain sickness**, idiopathic intracranial hypertension, metabolic alkalosis, adjunct in epilepsy, periodic paralysis",
+          "contraindications": "Sulfonamide allergy, hepatic cirrhosis (hepatic encephalopathy: ammonia retention), hypokalaemia, metabolic acidosis, renal failure",
+          "moa": "Inhibits **carbonic anhydrase** in PCT -> loss of HCO3- (alkaline urine), Na+ and K+; reduces aqueous humour and CSF formation",
+          "adverse": "**Hyperchloraemic metabolic acidosis**, hypokalaemia, **paraesthesia**, calcium phosphate stones, drowsiness",
+          "pregnancy": "Avoid in first trimester (teratogenic in animals)",
+          "exam": "Self-limiting diuresis (acidosis -> less HCO3- filtered). Precipitates **hepatic encephalopathy** (alkaline urine traps NH3 as less NH4+ excreted)"
+        },
+        {
+          "generic": "Mannitol",
+          "class_form": "osmotic diuretic; IV infusion 10%, 20%",
+          "brands": "Mannitol 20% (many generics)",
+          "dose": "Raised ICP/IOP: 0.25-1 g/kg IV over 20-30 min, repeat 6-8 hourly as needed (monitor serum osmolality <320 mOsm/kg)",
+          "indications": "**Raised intracranial pressure** (cerebral oedema), **acute congestive glaucoma** (pre-op), forced diuresis in some poisonings",
+          "contraindications": "**Acute pulmonary oedema / CHF**, anuria (established renal failure), active intracranial bleeding (except during craniotomy), severe dehydration",
+          "moa": "Freely filtered, not reabsorbed -> retains water in PCT and loop by osmotic effect; draws water out of brain and eye by raising plasma osmolality",
+          "adverse": "**Pulmonary oedema** (ECF expansion), headache, nausea, hyponatraemia then hypernatraemia, rebound rise of ICP",
+          "pregnancy": "Use only if clearly needed",
+          "exam": "Given **IV only** (oral = osmotic purgative). Contraindicated in **CHF/pulmonary oedema** because it expands ECF first"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Diuretic sites, effect on electrolytes",
+          "headers": [
+            "Group",
+            "Site",
+            "Urine K+",
+            "Urine Ca2+",
+            "Blood pH"
+          ],
+          "rows": [
+            [
+              "Carbonic anhydrase inhibitor",
+              "PCT",
+              "Increased",
+              "No major change",
+              "Metabolic acidosis"
+            ],
+            [
+              "Osmotic (mannitol)",
+              "PCT, descending limb",
+              "Slightly increased",
+              "Slightly increased",
+              "-"
+            ],
+            [
+              "Loop",
+              "Thick ascending limb (NKCC2)",
+              "Increased",
+              "**Increased**",
+              "Metabolic alkalosis"
+            ],
+            [
+              "Thiazide",
+              "DCT (NCC)",
+              "Increased",
+              "**Decreased**",
+              "Metabolic alkalosis"
+            ],
+            [
+              "K+-sparing",
+              "Collecting duct",
+              "Decreased",
+              "-",
+              "Metabolic acidosis"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Furosemide = DOC acute pulmonary oedema; spironolactone = DOC cirrhotic ascites; mannitol = raised ICP; acetazolamide = mountain sickness. Loop -> hypocalcaemia & ototoxicity; thiazide -> hypercalcaemia, hyperuricaemia, hyperglycaemia. Spironolactone + ACEI = hyperkalaemia risk."
+    },
+    {
+      "title": "Urinary tract infection (UTI)",
+      "disease": "Acute cystitis, pyelonephritis, UTI in pregnancy, catheter-associated UTI, asymptomatic bacteriuria",
+      "intro": "Commonest organism is **E. coli** (70-80%), then Klebsiella, Proteus, Enterococcus, Staph saprophyticus (young women). Send urine culture in pyelonephritis, pregnancy, men, recurrence and complicated UTI. In India **fluoroquinolone and cotrimoxazole resistance in E. coli is high** (often >50%) and ESBL producers are common; ICMR prefers nitrofurantoin or fosfomycin for uncomplicated cystitis.",
+      "hindi": "पेशाब में जलन (cystitis) के लिए पहली पसंद nitrofurantoin या fosfomycin है। Ciprofloxacin में resistance बहुत ज़्यादा है, इसलिए सीधे मत दो। Pregnancy में asymptomatic bacteriuria का भी इलाज करना ज़रूरी है।",
+      "drugs": [
+        {
+          "generic": "Nitrofurantoin",
+          "class_form": "urinary antiseptic; capsule 50, 100 mg (macrocrystal/SR)",
+          "brands": "Niftran, Martifur",
+          "dose": "Cystitis: 100 mg BD (SR) x **5 days**; prophylaxis 50-100 mg at bedtime",
+          "indications": "**Uncomplicated cystitis (first-line)**, recurrent UTI prophylaxis, cystitis in pregnancy (2nd trimester)",
+          "contraindications": "**eGFR <30-45 mL/min** (ineffective, toxic), pyelonephritis/bacteraemia (no tissue levels), G6PD deficiency, term pregnancy (38-42 wk), neonates <1 month",
+          "moa": "Reduced by bacterial flavoproteins to reactive intermediates that **damage bacterial DNA, ribosomes**; bactericidal in urine only",
+          "adverse": "Nausea (take with food), brown urine, **acute pulmonary hypersensitivity**, chronic pulmonary fibrosis, peripheral neuropathy, hepatitis, haemolysis in G6PD",
+          "pregnancy": "Safe in 2nd trimester; avoid at **term** (neonatal haemolysis); avoid in lactation if infant G6PD-deficient",
+          "exam": "Achieves therapeutic levels **only in urine** - never use for pyelonephritis. Not active against Proteus and Pseudomonas"
+        },
+        {
+          "generic": "Fosfomycin trometamol",
+          "class_form": "phosphonic acid antibiotic; sachet 3 g granules",
+          "brands": "many generics (e.g. Fosirol)",
+          "dose": "**3 g single oral dose** dissolved in water, empty stomach (bedtime after emptying bladder)",
+          "indications": "Uncomplicated cystitis including **ESBL E. coli**; cystitis in pregnancy",
+          "contraindications": "Hypersensitivity; not for pyelonephritis; reduce use if CrCl <10",
+          "moa": "Inhibits **MurA (enolpyruvyl transferase)** -> blocks first step of peptidoglycan synthesis; bactericidal",
+          "adverse": "Diarrhoea, nausea, headache, vaginitis",
+          "pregnancy": "Considered safe in pregnancy",
+          "exam": "**Single-dose** therapy; useful for ESBL organisms. Slightly less effective than 5-day nitrofurantoin"
+        },
+        {
+          "generic": "Cotrimoxazole",
+          "class_form": "trimethoprim + sulfamethoxazole (1:5); tablet 80/400 (SS), 160/800 (DS)",
+          "brands": "Septran, Bactrim",
+          "dose": "Cystitis: 1 DS tablet BD x **3 days**; pyelonephritis 1 DS BD x 14 days (only if organism sensitive)",
+          "indications": "Cystitis **only if local resistance <20%** or culture-proven sensitive; UTI prophylaxis; also PCP, toxoplasma",
+          "contraindications": "Sulfa allergy, G6PD deficiency, megaloblastic anaemia, severe renal/hepatic failure, **first trimester and near term**, neonates. Warfarin, methotrexate, phenytoin interactions",
+          "moa": "**Sequential blockade** of folate synthesis: sulfamethoxazole inhibits dihydropteroate synthase; trimethoprim inhibits bacterial dihydrofolate reductase",
+          "adverse": "Rash, **Stevens-Johnson syndrome**, bone marrow suppression, **hyperkalaemia** (trimethoprim), crystalluria, kernicterus in neonates",
+          "pregnancy": "Avoid in 1st trimester (anti-folate) and at term (**kernicterus**); avoid in lactation with premature/jaundiced infants",
+          "exam": "High E. coli resistance in India limits empirical use. Trimethoprim blocks ENaC like amiloride -> hyperkalaemia"
+        },
+        {
+          "generic": "Cefixime / Cefuroxime axetil",
+          "class_form": "oral 3rd / 2nd generation cephalosporins; cefixime tablet 200 mg, cefuroxime tablet 250, 500 mg",
+          "brands": "Taxim-O, Zifi (cefixime); Ceftum, Zinnat (cefuroxime)",
+          "dose": "Cefixime 200 mg BD; cefuroxime 250-500 mg BD; 5-7 days cystitis, 10-14 days pyelonephritis (oral step-down)",
+          "indications": "Cystitis (alternative), step-down for pyelonephritis, **UTI in pregnancy**, paediatric UTI",
+          "contraindications": "Cephalosporin anaphylaxis (caution with penicillin anaphylaxis); ESBL producers resistant",
+          "moa": "Bind **penicillin-binding proteins** -> inhibit transpeptidation of cell wall; bactericidal",
+          "adverse": "Diarrhoea, rash, C. difficile colitis, rare hypersensitivity",
+          "pregnancy": "Safe in pregnancy and lactation",
+          "exam": "Beta-lactams are slightly less effective than nitrofurantoin for cystitis. **Ceftriaxone 1 g IV OD** for inpatient pyelonephritis; ESBL -> ertapenem/carbapenem"
+        },
+        {
+          "generic": "Ciprofloxacin / Levofloxacin",
+          "class_form": "fluoroquinolones; cipro tablet 250, 500 mg, IV; levo tablet 500, 750 mg, IV",
+          "brands": "Ciplox, Cifran (cipro); Levoflox, Glevo (levo)",
+          "dose": "Cipro 500 mg BD x 7 days (pyelonephritis); levofloxacin 750 mg OD x 5 days. Cystitis: 3 days (not first choice)",
+          "indications": "**Pyelonephritis** and complicated UTI if organism sensitive, prostatitis (good prostate penetration)",
+          "contraindications": "Pregnancy, children (cartilage), **QT prolongation**, myasthenia gravis, epilepsy, tendon disorders. Antacids/iron/calcium reduce absorption; theophylline toxicity (cipro)",
+          "moa": "Inhibit bacterial **DNA gyrase (topoisomerase II)** and topoisomerase IV -> bactericidal",
+          "adverse": "GI upset, CNS (seizures, dizziness), **tendinitis/tendon rupture**, QT prolongation, dysglycaemia, peripheral neuropathy, aortic aneurysm",
+          "pregnancy": "**Avoid in pregnancy**; avoid in lactation if possible",
+          "exam": "**Resistance note**: >50-60% of community E. coli in India are FQ-resistant (ICMR AMR data). Do not use for uncomplicated cystitis; reserve for culture-guided pyelonephritis/prostatitis"
+        },
+        {
+          "generic": "Phenazopyridine",
+          "class_form": "urinary analgesic (azo dye); tablet 100, 200 mg",
+          "brands": "Pyridium",
+          "dose": "200 mg TDS after meals for **maximum 2 days** (with antibiotic)",
+          "indications": "Symptomatic relief of dysuria, burning, urgency in cystitis or after urological procedures",
+          "contraindications": "Renal insufficiency, hepatic disease, G6PD deficiency",
+          "moa": "Local **anaesthetic/analgesic effect on urinary mucosa**; no antibacterial action",
+          "adverse": "**Orange-red urine** (stains contact lenses, clothes), headache, haemolytic anaemia and methaemoglobinaemia (G6PD), nephrotoxicity",
+          "pregnancy": "Limited data; avoid unless needed",
+          "exam": "Only symptomatic - does not treat infection. Short course to avoid masking disease. Note on **cranberry**: proanthocyanidins reduce E. coli adhesion; may modestly reduce recurrent UTI in women but **not a treatment** for active UTI"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "UTI types: drug of choice and duration",
+          "headers": [
+            "UTI type",
+            "Drug of choice (first-line)",
+            "Alternatives",
+            "Duration"
+          ],
+          "rows": [
+            [
+              "Acute uncomplicated cystitis (non-pregnant woman)",
+              "**Nitrofurantoin** 100 mg BD or **fosfomycin** 3 g single dose",
+              "Cotrimoxazole DS BD (if resistance <20%), cefixime/cefuroxime",
+              "Nitrofurantoin 5 days; fosfomycin single dose; cotrimoxazole 3 days; beta-lactam 5-7 days"
+            ],
+            [
+              "Acute pyelonephritis",
+              "Outpatient: oral FQ (cipro/levo) if local resistance <10% or culture-sensitive; Inpatient: **ceftriaxone 1-2 g IV OD**",
+              "Aminoglycoside (gentamicin/amikacin) OD; carbapenem (ertapenem) for ESBL; piperacillin-tazobactam",
+              "7 days (FQ), 10-14 days (beta-lactam)"
+            ],
+            [
+              "UTI in pregnancy (cystitis)",
+              "**Cefuroxime/cefixime/cephalexin** or nitrofurantoin (avoid at term)",
+              "Fosfomycin 3 g single dose; amoxicillin-clavulanate",
+              "5-7 days; repeat urine culture after therapy"
+            ],
+            [
+              "Pyelonephritis in pregnancy",
+              "Admit; **ceftriaxone IV**",
+              "Piperacillin-tazobactam; avoid FQ, aminoglycoside (ototoxic), tetracycline",
+              "10-14 days, then suppression till delivery if recurrent"
+            ],
+            [
+              "Catheter-associated UTI (symptomatic)",
+              "**Remove/replace catheter**; culture-guided therapy (e.g. ceftriaxone, pip-taz, carbapenem as per sensitivity)",
+              "-",
+              "7 days (10-14 days if delayed response)"
+            ],
+            [
+              "Asymptomatic bacteriuria",
+              "**Treat only in pregnancy** and before urological procedures with mucosal bleeding (culture-guided, e.g. cephalexin/nitrofurantoin)",
+              "Do NOT treat in non-pregnant women, elderly, diabetics, catheterised patients",
+              "Pregnancy: 4-7 days"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "E. coli = commonest uropathogen. Nitrofurantoin: urine-only levels, not for pyelonephritis, avoid if eGFR <30-45 and at term. Fosfomycin 3 g single dose. Asymptomatic bacteriuria treated only in pregnancy (risk of pyelonephritis, preterm labour). Phenazopyridine -> orange urine. Cranberry = prevention, not treatment."
+    },
+    {
+      "title": "Benign prostatic hyperplasia (BPH)",
+      "disease": "Lower urinary tract symptoms (LUTS) due to BPH; ureteric stone expulsion",
+      "intro": "BPH has a **dynamic component** (alpha-1A mediated smooth muscle tone of prostate and bladder neck) and a **static component** (gland size, DHT-driven). Alpha-1 blockers act in days and relieve symptoms; 5-alpha-reductase inhibitors (5-ARIs) shrink the gland over 6 months and reduce risk of retention/surgery. Combination is best for large prostate (>30-40 mL).",
+      "hindi": "BPH में tamsulosin तुरंत पेशाब की धार सुधारता है (dynamic), finasteride धीरे-धीरे prostate छोटा करता है (static, 6 महीने)। Tamsulosin रात को सोते समय दें - चक्कर (postural hypotension) का खतरा।",
+      "drugs": [
+        {
+          "generic": "Tamsulosin",
+          "class_form": "uroselective alpha-1A blocker; capsule MR 0.4 mg",
+          "brands": "Urimax, Contiflo OD",
+          "dose": "0.4 mg OD, 30 min after same meal daily (usually bedtime); may increase to 0.8 mg",
+          "indications": "**BPH/LUTS**, **medical expulsive therapy** for distal ureteric stones 5-10 mm",
+          "contraindications": "Postural hypotension; **planned cataract surgery** (inform surgeon); strong CYP3A4 inhibitors; sulfa allergy (caution)",
+          "moa": "Selective **alpha-1A (and 1D) blocker** -> relaxes smooth muscle of prostate, bladder neck and distal ureter",
+          "adverse": "**Abnormal/retrograde ejaculation**, dizziness, rhinitis, mild postural hypotension, **floppy iris syndrome (IFIS)**",
+          "pregnancy": "Not indicated in women for BPH; off-label for stone in women is used",
+          "exam": "**Intraoperative floppy iris syndrome** during cataract surgery is classic. Less hypotension than prazosin/terazosin due to alpha-1A selectivity"
+        },
+        {
+          "generic": "Silodosin",
+          "class_form": "highly selective alpha-1A blocker; capsule 4, 8 mg",
+          "brands": "Silodal, Rapilif",
+          "dose": "8 mg OD with food (4 mg if moderate renal impairment)",
+          "indications": "BPH/LUTS, ureteric stone expulsion",
+          "contraindications": "Severe renal (CrCl <30) or hepatic impairment; strong CYP3A4 inhibitors",
+          "moa": "Most **alpha-1A-selective** blocker -> relaxes prostate and bladder neck",
+          "adverse": "**Retrograde/anejaculation (very common, ~20-30%)**, dizziness, nasal congestion, IFIS",
+          "pregnancy": "Not for women (BPH)",
+          "exam": "Highest alpha-1A selectivity -> least hypotension but **most ejaculatory dysfunction**"
+        },
+        {
+          "generic": "Alfuzosin",
+          "class_form": "alpha-1 blocker (clinically uroselective); tablet ER 10 mg",
+          "brands": "Alfusin, Xatral",
+          "dose": "10 mg OD after same meal",
+          "indications": "BPH/LUTS; acute urinary retention (to help trial without catheter)",
+          "contraindications": "Moderate-severe hepatic impairment, strong CYP3A4 inhibitors (ketoconazole, ritonavir), QT prolongation",
+          "moa": "Non-subtype-selective alpha-1 blocker but concentrates in prostate (uroselective clinically)",
+          "adverse": "Dizziness, postural hypotension, headache; **less ejaculatory dysfunction**",
+          "pregnancy": "Not for women",
+          "exam": "Preferred when patient wants to preserve ejaculation; helps successful **trial without catheter** after acute retention"
+        },
+        {
+          "generic": "Finasteride",
+          "class_form": "5-alpha-reductase (type 2) inhibitor; tablet 1, 5 mg",
+          "brands": "Finast, Fincar",
+          "dose": "BPH: 5 mg OD (at least 6 months for effect); male pattern baldness: 1 mg OD",
+          "indications": "BPH with enlarged prostate (>30-40 mL), with alpha-blocker; **androgenic alopecia**; hirsutism (off-label)",
+          "contraindications": "**Women who are or may be pregnant** (should not handle crushed tablets), children",
+          "moa": "Inhibits **5-alpha-reductase type 2** -> blocks testosterone to **DHT** conversion; DHT falls ~70% -> prostate shrinks ~20-30%",
+          "adverse": "Decreased libido, erectile and ejaculatory dysfunction, gynaecomastia, depression (rare); persistent sexual side effects reported",
+          "pregnancy": "**Contraindicated** - causes ambiguous genitalia (**hypospadias**) in male fetus",
+          "exam": "Reduces **PSA by ~50%** -> double the PSA value for cancer screening. Takes 6 months to act"
+        },
+        {
+          "generic": "Dutasteride",
+          "class_form": "dual (type 1 and 2) 5-alpha-reductase inhibitor; capsule 0.5 mg; FDC with tamsulosin",
+          "brands": "Dutas; Urimax-D (with tamsulosin)",
+          "dose": "0.5 mg OD",
+          "indications": "BPH with enlarged prostate, often with tamsulosin (CombAT trial)",
+          "contraindications": "Pregnant women (handling capsules), children, severe hepatic impairment",
+          "moa": "Inhibits **both type 1 and 2** 5-alpha-reductase -> DHT falls >90%",
+          "adverse": "Sexual dysfunction (libido, ejaculation), gynaecomastia; long half-life (~5 weeks)",
+          "pregnancy": "**Contraindicated** (feminisation of male fetus); men should not donate blood for 6 months after stopping",
+          "exam": "Dual inhibitor with very long half-life; halves PSA. Combination alpha-blocker + 5-ARI reduces acute retention and need for surgery"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Alpha-blockers act fast (dynamic component); 5-ARIs act slowly (static, 6 months) and halve PSA. Tamsulosin -> floppy iris syndrome; silodosin -> most retrograde ejaculation. Finasteride/dutasteride contraindicated for pregnant women to handle. Avoid anticholinergics/decongestants in BPH (retention)."
+    },
+    {
+      "title": "Overactive bladder & nocturnal enuresis",
+      "disease": "Overactive bladder (urge incontinence, frequency, nocturia), nocturnal enuresis in children, central diabetes insipidus",
+      "intro": "Detrusor contraction is mediated by **M3 muscarinic receptors** (parasympathetic). Antimuscarinics reduce urgency; **beta-3 agonist mirabegron** relaxes detrusor during filling. First do bladder training and pelvic floor exercises. Enuresis: alarm therapy is first-line; desmopressin reduces night urine production.",
+      "hindi": "बार-बार पेशाब (overactive bladder) में oxybutynin/solifenacin (anticholinergic) देते हैं - मुँह सूखना, कब्ज़ आम है। बुज़ुर्गों में mirabegron बेहतर (confusion नहीं)। बच्चों में रात को बिस्तर गीला करने पर desmopressin, पर रात में पानी कम पिलाएँ।",
+      "drugs": [
+        {
+          "generic": "Oxybutynin",
+          "class_form": "antimuscarinic (non-selective) with direct antispasmodic action; tablet 2.5, 5 mg; ER; transdermal",
+          "brands": "Cystran, Oxyspas",
+          "dose": "Adult: 2.5-5 mg BD-TDS (max 20 mg/day); child >5 y: 2.5 mg BD (max 15 mg/day)",
+          "indications": "Overactive bladder, urge incontinence, bladder spasm after urological surgery/catheter, neurogenic bladder",
+          "contraindications": "**Angle-closure glaucoma**, urinary retention, BPH with obstruction, GI obstruction, myasthenia gravis, severe ulcerative colitis",
+          "moa": "Blocks **M1/M3 muscarinic receptors** in detrusor -> increases bladder capacity, reduces involuntary contractions; also direct smooth muscle relaxant",
+          "adverse": "**Dry mouth** (most), constipation, blurred vision, **cognitive impairment/confusion in elderly**, urinary retention, tachycardia",
+          "pregnancy": "Avoid in pregnancy unless needed; may suppress lactation",
+          "exam": "Highest CNS side effects (crosses BBB) - avoid in elderly (Beers criteria; anticholinergic burden -> dementia risk)"
+        },
+        {
+          "generic": "Tolterodine",
+          "class_form": "antimuscarinic (bladder-selective functionally); tablet 1, 2 mg; ER capsule 4 mg",
+          "brands": "Roliten",
+          "dose": "2 mg BD or 4 mg ER OD; 1 mg BD in hepatic/renal impairment or with CYP3A4 inhibitors",
+          "indications": "Overactive bladder",
+          "contraindications": "Urinary retention, angle-closure glaucoma, myasthenia gravis, GI obstruction; QT prolongation caution",
+          "moa": "Competitive **muscarinic antagonist**; greater selectivity for bladder than salivary glands in vivo",
+          "adverse": "Dry mouth (less than oxybutynin), constipation, headache, blurred vision",
+          "pregnancy": "Avoid in pregnancy/lactation",
+          "exam": "Less dry mouth than oxybutynin; metabolised by CYP2D6 to active 5-hydroxymethyl metabolite"
+        },
+        {
+          "generic": "Solifenacin",
+          "class_form": "M3-selective antimuscarinic; tablet 5, 10 mg",
+          "brands": "Soliten, Vesicare",
+          "dose": "5 mg OD; may increase to 10 mg (max 5 mg in severe renal impairment or with ketoconazole)",
+          "indications": "Overactive bladder; with tamsulosin for BPH with storage symptoms",
+          "contraindications": "Urinary retention, angle-closure glaucoma, severe hepatic impairment, GI obstruction, myasthenia gravis",
+          "moa": "**Selective M3 receptor antagonist** -> relaxes detrusor",
+          "adverse": "Dry mouth, **constipation** (dose-related), blurred vision, QT prolongation (high dose)",
+          "pregnancy": "Avoid in pregnancy/lactation",
+          "exam": "M3-selective; once-daily; less cognitive effect than oxybutynin. Darifenacin is also M3-selective; **trospium** (quaternary) does not cross BBB"
+        },
+        {
+          "generic": "Mirabegron",
+          "class_form": "beta-3 adrenergic agonist; tablet ER 25, 50 mg",
+          "brands": "many generics",
+          "dose": "25 mg OD; may increase to 50 mg after 4-8 weeks",
+          "indications": "Overactive bladder, especially **elderly** or when antimuscarinics not tolerated; with solifenacin in refractory cases",
+          "contraindications": "**Severe uncontrolled hypertension (>=180/110)**, end-stage renal disease, severe hepatic impairment",
+          "moa": "Stimulates **beta-3 receptors** in detrusor -> relaxation during storage phase -> increases bladder capacity",
+          "adverse": "**Raised BP**, tachycardia, headache, UTI, nasopharyngitis; inhibits CYP2D6 (raises metoprolol, desipramine levels)",
+          "pregnancy": "Avoid in pregnancy and lactation",
+          "exam": "No anticholinergic side effects (no dry mouth/confusion) -> preferred in elderly; **monitor BP**. Vibegron is another beta-3 agonist"
+        },
+        {
+          "generic": "Desmopressin",
+          "class_form": "synthetic vasopressin (V2-selective) analogue; tablet 0.1, 0.2 mg; melt 120 mcg; nasal spray; injection",
+          "brands": "Minirin",
+          "dose": "Enuresis: 0.2-0.4 mg oral (or 120-240 mcg melt) at bedtime; central DI: 0.1-0.2 mg oral TDS or nasal 10-40 mcg/day",
+          "indications": "**Primary nocturnal enuresis** (child >5-6 y), **central diabetes insipidus**, nocturia, haemophilia A / von Willebrand disease type 1 (IV 0.3 mcg/kg)",
+          "contraindications": "**Hyponatraemia**, habitual/psychogenic polydipsia, heart failure, eGFR <50, SIADH, type 2B vWD. Nasal spray not used for enuresis (hyponatraemia risk)",
+          "moa": "Acts on **V2 receptors** of collecting duct -> inserts **aquaporin-2** -> water reabsorption; also releases factor VIII and vWF from endothelium",
+          "adverse": "**Water intoxication / hyponatraemia** (seizures), headache, nasal irritation (spray), facial flushing",
+          "pregnancy": "Can be used in pregnancy for DI; minimal transfer to milk",
+          "exam": "**Restrict fluids 1 h before to 8 h after** the bedtime dose. Ineffective in **nephrogenic DI** (use thiazide/amiloride). Minimal V1 (pressor) effect"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Antimuscarinics contraindicated in angle-closure glaucoma and urinary retention. Oxybutynin causes most CNS effects; trospium does not cross BBB. Mirabegron (beta-3 agonist) raises BP but spares cognition. Desmopressin: V2 agonist; restrict fluid -> avoid hyponatraemia; DOC central DI."
+    },
+    {
+      "title": "Kidney stones & urinary alkalinisers",
+      "disease": "Urolithiasis (calcium oxalate, uric acid, cystine, struvite), renal colic, hypocitraturia",
+      "intro": "All stones: **fluid intake >2.5-3 L/day** (urine output >2-2.5 L), less salt and animal protein, normal dietary calcium. Renal colic: NSAID (**diclofenac 75 mg IM**) is first-line analgesic. Stones <5 mm usually pass; 5-10 mm distal ureteric stones -> **medical expulsive therapy (MET)** with tamsulosin.",
+      "hindi": "पथरी में सबसे ज़रूरी - दिन में 3 लीटर पानी। Potassium citrate पेशाब को alkaline करता है - uric acid और cystine पथरी घुलती है, calcium पथरी बनना रुकता है। Tamsulosin से ureter की पथरी जल्दी निकलती है।",
+      "drugs": [
+        {
+          "generic": "Potassium citrate",
+          "class_form": "urinary alkaliniser; oral solution (1.1 g/5 mL), tablet ER 5, 10, 15 mEq; often FDC with magnesium citrate/B6",
+          "brands": "Alkasol, Urikind-KM (with magnesium citrate + B6)",
+          "dose": "Stone prevention: 30-60 mEq/day in 2-3 divided doses with meals (target urine pH 6.0-6.5; 6.5-7 for uric acid; >7 for cystine)",
+          "indications": "**Hypocitraturic calcium stones**, **uric acid stones** (dissolution), cystine stones, renal tubular acidosis (distal), UTI symptom relief (alkalinise urine)",
+          "contraindications": "**Hyperkalaemia**, renal failure, K+-sparing diuretics/ACEI/ARB, active peptic ulcer or delayed gastric emptying (tablets), struvite/infection stones",
+          "moa": "Citrate is metabolised to bicarbonate -> **alkaline urine**; urinary citrate **chelates calcium** and inhibits Ca oxalate crystal growth; uric acid more soluble at higher pH",
+          "adverse": "GI upset (take with food, dilute), hyperkalaemia, metabolic alkalosis",
+          "pregnancy": "Safe if serum K+ normal",
+          "exam": "Potassium salt preferred over sodium citrate because sodium increases urinary calcium. Alkaline urine can favour **calcium phosphate** stones if overdone"
+        },
+        {
+          "generic": "Tamsulosin (MET - see BPH section)",
+          "class_form": "alpha-1A blocker; capsule 0.4 mg",
+          "brands": "Urimax, Contiflo OD",
+          "dose": "0.4 mg OD for up to 4 weeks (with analgesic)",
+          "indications": "**Medical expulsive therapy** of distal ureteric stones **5-10 mm**",
+          "contraindications": "Postural hypotension, planned cataract surgery; refer if infection, obstruction with AKI, uncontrolled pain",
+          "moa": "Relaxes **distal ureteric smooth muscle** (alpha-1A/1D) -> reduces spasm and increases stone passage",
+          "adverse": "Dizziness, retrograde ejaculation, hypotension",
+          "pregnancy": "Off-label in pregnancy; use only with specialist advice",
+          "exam": "Cross-ref Section 3. Increases passage rate and reduces colic episodes for distal stones >5 mm"
+        },
+        {
+          "generic": "Allopurinol (urate stones - see Musculoskeletal/Gout chapter)",
+          "class_form": "xanthine oxidase inhibitor; tablet 100, 300 mg",
+          "brands": "Zyloric, Ciploric",
+          "dose": "100-300 mg OD (start 100 mg; adjust to renal function)",
+          "indications": "**Uric acid stones** with hyperuricosuria; **calcium oxalate stones with hyperuricosuria**; prevention of tumour lysis syndrome",
+          "contraindications": "Acute gout attack (do not start during attack), with **azathioprine/6-mercaptopurine** (reduce their dose by 75%); HLA-B*5801 carriers (SJS risk)",
+          "moa": "Inhibits **xanthine oxidase** -> less uric acid formation; oxypurinol (active metabolite)",
+          "adverse": "Rash, **SJS/TEN, DRESS**, acute gout flare at start, hepatotoxicity",
+          "pregnancy": "Avoid in pregnancy unless essential",
+          "exam": "Cross-ref Gout chapter. First-line for uric acid stone prevention is alkalinisation (K citrate) + fluids; add allopurinol if hyperuricosuria persists"
+        },
+        {
+          "generic": "Hydrochlorothiazide / Chlorthalidone (hypercalciuria - see Section 1)",
+          "class_form": "thiazide diuretic; tablet 25 mg",
+          "brands": "Aquazide (HCTZ); chlorthalidone many generics",
+          "dose": "HCTZ 25-50 mg OD or chlorthalidone 25 mg OD (with K citrate to prevent hypokalaemia and hypocitraturia)",
+          "indications": "Recurrent **calcium stones with idiopathic hypercalciuria**",
+          "contraindications": "Gout, hypokalaemia, anuria",
+          "moa": "Increases distal tubular Ca2+ reabsorption -> **reduces urinary calcium**",
+          "adverse": "Hypokalaemia (which lowers urinary citrate), hyperuricaemia, hyperglycaemia",
+          "pregnancy": "Avoid in pregnancy for this indication",
+          "exam": "Cross-ref Section 1. Opposite of loop diuretics, which increase urinary calcium. Combine with dietary salt restriction"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Stone type vs drug therapy",
+          "headers": [
+            "Stone type",
+            "Urine / features",
+            "Drug for prevention or dissolution",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Calcium oxalate (commonest, ~70-80%)",
+              "Hypercalciuria, hyperoxaluria, hypocitraturia; radio-opaque",
+              "**Thiazide** (hypercalciuria), **potassium citrate** (hypocitraturia), allopurinol (if hyperuricosuria)",
+              "Do not restrict dietary calcium; reduce salt, oxalate-rich food"
+            ],
+            [
+              "Calcium phosphate",
+              "Alkaline urine; distal RTA, hyperparathyroidism",
+              "Thiazide; treat RTA with citrate cautiously",
+              "Parathyroidectomy if primary hyperparathyroidism"
+            ],
+            [
+              "Uric acid",
+              "Acidic urine (pH <5.5); **radiolucent**; gout, myeloproliferative disease",
+              "**Potassium citrate** (urine pH 6.5-7) -> dissolution; allopurinol/febuxostat if hyperuricosuria",
+              "Only stone that can be **dissolved** reliably by oral therapy"
+            ],
+            [
+              "Struvite (Mg-NH4-PO4, staghorn)",
+              "Urease-producing bacteria (**Proteus**, Klebsiella); alkaline urine",
+              "Surgical removal + culture-guided antibiotics; **acetohydroxamic acid** (urease inhibitor) rarely",
+              "Do NOT alkalinise urine"
+            ],
+            [
+              "Cystine",
+              "Cystinuria (autosomal recessive); hexagonal crystals",
+              "High fluids (>3-4 L), **potassium citrate** (pH >7), **tiopronin** or D-penicillamine",
+              "Thiol drugs form soluble cystine-drug disulfide"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Renal colic: diclofenac IM first-line. Tamsulosin MET for distal ureteric stones 5-10 mm. Uric acid stones are radiolucent and dissolvable by alkalinisation. Thiazides reduce urinary calcium; loop diuretics increase it. Struvite stones -> Proteus (urease)."
+    },
+    {
+      "title": "Erectile dysfunction (ED)",
+      "disease": "Erectile dysfunction; pulmonary arterial hypertension; BPH-LUTS (tadalafil)",
+      "intro": "Erection: sexual stimulation -> NO release from nerves and endothelium -> guanylyl cyclase -> **cGMP** -> smooth muscle relaxation of corpus cavernosum. PDE5 breaks down cGMP. PDE5 inhibitors need **sexual stimulation** to work. Look for cardiovascular disease, diabetes, drugs (beta-blockers, thiazides, SSRIs) as causes.",
+      "hindi": "Sildenafil/tadalafil तभी काम करते हैं जब sexual stimulation हो। Nitrate (sorbitrate, NTG) के साथ कभी नहीं - BP बहुत गिर सकता है, जान जा सकती है।",
+      "drugs": [
+        {
+          "generic": "Sildenafil",
+          "class_form": "PDE5 inhibitor; tablet 25, 50, 100 mg; (20 mg for PAH)",
+          "brands": "Penegra, Manforce, Suhagra",
+          "dose": "ED: 50 mg about **1 h before** sex (range 25-100 mg, max once daily); 25 mg in elderly/hepatic/renal impairment. PAH: 20 mg TDS",
+          "indications": "**Erectile dysfunction**, **pulmonary arterial hypertension**",
+          "contraindications": "**Nitrates** (any form, incl. nicorandil) - severe hypotension; riociguat; recent MI/stroke (<6 months), unstable angina, hypotension <90/50, NAION, retinitis pigmentosa. Caution with alpha-blockers, CYP3A4 inhibitors (ritonavir)",
+          "moa": "Inhibits **phosphodiesterase-5** -> prevents cGMP breakdown -> prolongs NO-mediated relaxation of corpus cavernosum and pulmonary vessels",
+          "adverse": "Headache, flushing, dyspepsia, nasal congestion, **blue-tinged vision** (PDE6 inhibition), hypotension, **priapism**, sudden hearing loss, NAION",
+          "pregnancy": "Not indicated in women for ED; used in pregnancy only for PAH under specialist",
+          "exam": "Fatty meal delays absorption. **Blue vision** due to retinal PDE6 inhibition. Erection >4 h = priapism -> emergency"
+        },
+        {
+          "generic": "Tadalafil",
+          "class_form": "long-acting PDE5 inhibitor; tablet 2.5, 5, 10, 20 mg",
+          "brands": "Tadacip, Megalis, Forzest",
+          "dose": "ED: 10 mg (up to 20 mg) PRN at least 30 min before sex, or **5 mg daily**; BPH-LUTS: 5 mg daily; PAH: 40 mg OD",
+          "indications": "Erectile dysfunction, **BPH with LUTS** (with or without ED), pulmonary arterial hypertension",
+          "contraindications": "Same as sildenafil: **nitrates within 48 h**, riociguat, recent MI/stroke, severe hypotension; reduce dose in renal/hepatic impairment",
+          "moa": "Selective **PDE5 inhibitor** with half-life ~17.5 h; increases cGMP in penis, prostate/bladder smooth muscle and pulmonary vessels",
+          "adverse": "Headache, dyspepsia, **back pain and myalgia** (PDE11 inhibition), flushing; less visual disturbance than sildenafil",
+          "pregnancy": "Not for women (ED)",
+          "exam": "**'Weekend pill'** - effect lasts up to 36 h; food does not affect absorption. Only PDE5 inhibitor approved for BPH. Nitrates must be avoided for **48 h** (24 h for sildenafil)"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "PDE5 inhibitors + nitrates = absolute contraindication (profound hypotension). Sildenafil -> blue vision (PDE6); tadalafil -> back pain (PDE11), longest acting, also for BPH. Both used in PAH."
+    }
+  ],
+  "summary": [
+    "**Furosemide** = DOC acute pulmonary oedema; causes hypokalaemia, hypocalcaemia, ototoxicity.",
+    "**Thiazides** = first-line HTN; cause hyperglycaemia, hyperuricaemia, hyperlipidaemia, hypercalcaemia; used in hypercalciuric stones and nephrogenic DI.",
+    "**Spironolactone** = DOC cirrhotic ascites; hyperkalaemia and gynaecomastia; reduces mortality in HFrEF.",
+    "**Mannitol** for raised ICP; contraindicated in CHF/pulmonary oedema. **Acetazolamide** for glaucoma and mountain sickness; causes metabolic acidosis.",
+    "Uncomplicated cystitis: **nitrofurantoin 5 days** or **fosfomycin 3 g single dose**; avoid empirical fluoroquinolones (high resistance in India).",
+    "Asymptomatic bacteriuria: treat **only in pregnancy** (and before urological procedures).",
+    "BPH: **tamsulosin** (fast, floppy iris syndrome) + **finasteride/dutasteride** (slow, halves PSA, teratogenic).",
+    "OAB: antimuscarinics (dry mouth, avoid in glaucoma/retention); **mirabegron** preferred in elderly but raises BP.",
+    "**Desmopressin**: V2 agonist for enuresis and central DI; restrict fluids to prevent hyponatraemia.",
+    "Uric acid stones are radiolucent and dissolve with **potassium citrate**; struvite stones due to Proteus.",
+    "**PDE5 inhibitors + nitrates = never**; tadalafil long-acting and approved for BPH."
+  ]
+}

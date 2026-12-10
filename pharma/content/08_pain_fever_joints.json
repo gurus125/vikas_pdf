@@ -1,0 +1,541 @@
+{
+  "chapter_no": 8,
+  "part": "A",
+  "title": "Fever, Pain, Inflammation & Joints",
+  "hindi_title": "बुखार, दर्द, सूजन और जोड़ (Fever, pain, inflammation & joints)",
+  "classification": [
+    "**Antipyretic-analgesics**: Paracetamol (acetaminophen), Ibuprofen, Mefenamic acid (Nimesulide banned < 12 y; Metamizole/analgin restricted)",
+    "**Non-selective NSAIDs**: Aspirin (irreversible), Diclofenac, Aceclofenac, Naproxen, Ketorolac, Ibuprofen, Indomethacin, Piroxicam",
+    "**Selective COX-2 inhibitors (coxibs)**: Etoricoxib, Celecoxib (Rofecoxib, Valdecoxib withdrawn - CV risk)",
+    "**Opioid analgesics**: Strong - Morphine, Fentanyl; Weak/atypical - Tramadol, Tapentadol (mu agonist + monoamine reuptake inhibition)",
+    "**Neuropathic pain drugs**: Pregabalin, Gabapentin (alpha2-delta ligands), Amitriptyline (TCA), Duloxetine, Carbamazepine (trigeminal neuralgia)",
+    "**Acute gout**: NSAIDs (naproxen, etoricoxib), Colchicine, Corticosteroids",
+    "**Chronic gout (urate-lowering)**: Xanthine oxidase inhibitors - Allopurinol, Febuxostat; Uricosurics - Probenecid (Benzbromarone, Lesinurad); Uricase - Rasburicase, Pegloticase",
+    "**Conventional synthetic DMARDs**: Methotrexate (anchor drug), Hydroxychloroquine, Sulfasalazine, Leflunomide",
+    "**Targeted synthetic DMARDs**: JAK inhibitors - Tofacitinib, Baricitinib, Upadacitinib",
+    "**Biological DMARDs**: Anti-TNF - Adalimumab, Etanercept, Infliximab, Certolizumab, Golimumab; Others - Tocilizumab (IL-6R), Rituximab (CD20), Abatacept (CTLA4-Ig)",
+    "**Centrally acting muscle relaxants**: Thiocolchicoside, Tizanidine, Baclofen, Chlorzoxazone, Diazepam (Dantrolene acts directly on muscle)"
+  ],
+  "sections": [
+    {
+      "title": "Fever: Antipyretics",
+      "disease": "Fever (viral fever, dengue, malaria, typhoid), mild-moderate pain, dysmenorrhoea",
+      "intro": "Fever is reset of the hypothalamic set-point by **PGE2** (produced in response to pyrogens such as IL-1, IL-6, TNF). Antipyretics inhibit **COX in the hypothalamus** -> lower PGE2 -> set-point returns to normal -> heat loss by sweating and vasodilatation. They do NOT lower normal body temperature and do not treat the cause. Treat the cause; use antipyretic for comfort (usually if temperature > 38.5 °C or distressing) plus tepid sponging and fluids.",
+      "hindi": "बुखार में पहली पसंद **पैरासिटामोल** है (बच्चों में 10–15 mg/kg हर 4–6 घंटे)। डेंगू में Aspirin/Ibuprofen बिल्कुल नहीं (खून बहने का खतरा), और बच्चों में Aspirin नहीं (Reye syndrome)। Nimesulide 12 साल से कम उम्र में बैन है।",
+      "drugs": [
+        {
+          "generic": "Paracetamol (Acetaminophen)",
+          "class_form": "para-aminophenol derivative; weak peripheral COX inhibitor; tablet 500/650 mg, syrup 120 mg/5 mL and 250 mg/5 mL, drops 100 mg/mL, suppository, IV infusion 1 g/100 mL",
+          "brands": "Crocin, Calpol, Dolo 650; P-125/P-250 (paediatric); Perfalgan (IV)",
+          "dose": "**Adult**: 500–1000 mg every 4–6 h; **max 4 g/day** (max 2–3 g/day in chronic alcoholism, liver disease, malnutrition, weight < 50 kg). IV: 1 g every 6 h (15 mg/kg if < 50 kg). **Child**: **10–15 mg/kg every 4–6 h**, max 4–5 doses or **60 mg/kg/day** (not above adult dose).",
+          "indications": "Drug of choice for **fever** in all ages, including **dengue, malaria, typhoid, pregnancy, children**; mild-moderate pain (headache, toothache, musculoskeletal pain); osteoarthritis (first step); post-operative pain (IV), with opioids to reduce opioid need",
+          "contraindications": "Severe hepatic impairment, active liver disease; caution in chronic alcohol use, malnutrition, G6PD deficiency. Interaction: enzyme inducers (rifampicin, phenytoin, carbamazepine, alcohol) increase NAPQI formation; regular high dose increases INR with warfarin. Avoid hidden double dosing in cold/flu combinations",
+          "moa": "Weak inhibitor of COX in peripheral tissues (high peroxide tone at inflamed sites) but effective in **CNS** (low peroxide tone) -> antipyretic and analgesic with **negligible anti-inflammatory and antiplatelet action**. Also central serotonergic descending pathway and TRPV1/cannabinoid (AM404 metabolite) effects proposed",
+          "adverse": "Very safe at therapeutic dose; rash rarely. **Overdose (> 150 mg/kg or > 7.5–10 g in adult)**: excess **NAPQI** (CYP2E1) depletes glutathione -> **centrilobular hepatic necrosis** (zone 3) at 24–72 h, renal tubular necrosis. Early nausea/vomiting only; LFT rise at 24–48 h",
+          "pregnancy": "**Safest analgesic-antipyretic in pregnancy** and lactation; use lowest effective dose for shortest time",
+          "exam": "Antidote: **N-acetylcysteine** (replenishes glutathione) - most effective within **8 h**, IV 21-h regimen (150 mg/kg in 1 h, 50 mg/kg over 4 h, 100 mg/kg over 16 h); plot level on **Rumack-Matthew nomogram from 4 h**. Activated charcoal within 1 h. No anti-inflammatory action -> not for RA"
+        },
+        {
+          "generic": "Ibuprofen",
+          "class_form": "propionic acid derivative; non-selective NSAID; tablet 200/400/600 mg, suspension 100 mg/5 mL, gel",
+          "brands": "Brufen, Ibugesic; Combiflam (with paracetamol)",
+          "dose": "**Adult**: 200–400 mg every 6–8 h after food (analgesic/antipyretic); anti-inflammatory up to 2.4 g/day in divided doses (max 3.2 g/day under supervision). **Child (> 3 months)**: **5–10 mg/kg every 6–8 h**, max 40 mg/kg/day",
+          "indications": "Fever (second choice, especially in children not responding to paracetamol), pain (headache, dental, musculoskeletal), dysmenorrhoea, osteoarthritis, RA, juvenile arthritis; closure of PDA (IV)",
+          "contraindications": "**Dengue and other haemorrhagic fevers**, active peptic ulcer/GI bleed, severe renal/hepatic/heart failure, **dehydration** (AKI), aspirin-sensitive asthma, **chickenpox** (risk of severe skin/soft-tissue infection), third trimester. Interactions: warfarin, other NSAIDs, ACE inhibitors/ARB/diuretics (triple whammy AKI), lithium, methotrexate; reduces cardioprotective effect of aspirin if taken before it",
+          "moa": "**Reversible non-selective inhibition of COX-1 and COX-2** -> decreases prostaglandin synthesis -> antipyretic, analgesic, anti-inflammatory",
+          "adverse": "Dyspepsia, GI bleed (lowest GI risk among traditional NSAIDs at low dose), AKI, fluid retention, hypertension, rash, bronchospasm in aspirin-sensitive",
+          "pregnancy": "Avoid from **20 weeks** (fetal renal dysfunction, oligohydramnios) and especially third trimester (premature closure of **ductus arteriosus**, prolonged labour). Compatible with breastfeeding",
+          "exam": "Safest traditional NSAID for GI tract at OTC dose; preferred NSAID in children. Combiflam = ibuprofen 400 + paracetamol 325 mg"
+        },
+        {
+          "generic": "Mefenamic acid",
+          "class_form": "fenamate (anthranilic acid derivative); NSAID; tablet 250/500 mg, suspension 50 mg/5 mL and 100 mg/5 mL (with paracetamol)",
+          "brands": "Meftal, Meftal-Spas (with dicyclomine), Meftal-P (paediatric, with paracetamol)",
+          "dose": "Adult: 250–500 mg TDS after food, **max 7 days**. Dysmenorrhoea: 500 mg TDS starting with onset of pain/menses for 2–3 days. Child (> 6 months): about 6.5 mg/kg TDS short term, per label",
+          "indications": "**Primary dysmenorrhoea**, menorrhagia, mild-moderate pain; fever in children (commonly prescribed in India, but paracetamol preferred)",
+          "contraindications": "Peptic ulcer, inflammatory bowel disease, renal or hepatic impairment, dengue, asthma with NSAID sensitivity, pregnancy (third trimester). Interactions as for other NSAIDs (warfarin, lithium)",
+          "moa": "Non-selective COX inhibitor; also blocks prostaglandin receptor action (fenamates) -> useful in dysmenorrhoea",
+          "adverse": "**Diarrhoea** (stop drug), dyspepsia, **autoimmune haemolytic anaemia**, rash, nephrotoxicity, seizures in overdose. **DRESS** syndrome - IPC/PvPI drug safety alert (2023)",
+          "pregnancy": "Avoid, especially after 20 weeks",
+          "exam": "Fenamate with weak anti-inflammatory action; classic use in dysmenorrhoea; diarrhoea and haemolytic anaemia are typical adverse effects; PvPI alert for DRESS"
+        },
+        {
+          "generic": "Nimesulide (for awareness - restricted)",
+          "class_form": "sulfonanilide; preferential COX-2 inhibitor; tablet 100 mg",
+          "brands": "Nise (adult use only)",
+          "dose": "Adult only: 100 mg BD after food, max 15 days. **Banned in children < 12 years** in India",
+          "indications": "Short-term acute pain, dysmenorrhoea in adults (not first line)",
+          "contraindications": "**Children < 12 y (banned in India since 2011)**, liver disease, alcohol use, other hepatotoxic drugs, pregnancy, lactation. Oral immediate-release products above 100 mg have been prohibited in India (2025 notification)",
+          "moa": "Preferential COX-2 inhibition; also inhibits neutrophil free radical generation",
+          "adverse": "**Fulminant hepatotoxicity** (hepatitis, liver failure), GI upset",
+          "pregnancy": "Contraindicated",
+          "exam": "Never in children (banned < 12 y in India); withdrawn/restricted in many countries for hepatotoxicity"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Fever approach: which antipyretic in special situations",
+          "headers": ["Situation", "Preferred antipyretic", "Avoid", "Reason / note"],
+          "rows": [
+            ["**Dengue** (and other viral haemorrhagic fevers)", "**Paracetamol only** (adult 500–1000 mg q6h, max 4 g/day; child 10–15 mg/kg)", "Aspirin, ibuprofen, diclofenac, all NSAIDs; IM injections", "Thrombocytopenia + platelet dysfunction -> bleeding; NSAIDs may also cause AKI and gastritis. Give oral/IV fluids per warning signs"],
+            ["**Malaria**", "Paracetamol + tepid sponging", "Aspirin (in children and severe malaria)", "Fever usually settles with antimalarial; high fever increases risk of febrile seizures in children"],
+            ["**Typhoid (enteric fever)**", "Paracetamol", "Aspirin and NSAIDs", "Risk of GI bleeding and perforation from Peyer's patch ulcers; aspirin may cause hypothermia/shock"],
+            ["**Child** (incl. viral fever, chickenpox, influenza)", "**Paracetamol** 10–15 mg/kg q4–6h; ibuprofen 5–10 mg/kg q6–8h if > 3 months, hydrated, not dengue/varicella", "**Aspirin < 16 y (Reye syndrome)**, nimesulide (< 12 y banned), metamizole", "Do not alternate drugs routinely; antipyretics do not prevent febrile seizures; treat for comfort"],
+            ["**Pregnancy**", "**Paracetamol** (lowest effective dose)", "NSAIDs from 20 weeks; especially third trimester; high-dose aspirin", "NSAIDs -> oligohydramnios, premature ductus closure, delayed labour. Low-dose aspirin (75–150 mg) is used only for pre-eclampsia prophylaxis, not for fever"],
+            ["**Liver disease / chronic alcohol**", "Paracetamol at reduced dose (max 2–3 g/day)", "NSAIDs in cirrhosis (renal failure, bleeding), nimesulide", "NSAIDs precipitate hepatorenal syndrome and variceal bleed"],
+            ["**CKD / heart failure / elderly**", "Paracetamol", "NSAIDs", "Fluid retention, AKI, hyperkalaemia"]
+          ]
+        }
+      ],
+      "exam_points": "Paracetamol max 4 g/day adult, 60 mg/kg/day child; toxic dose > 150 mg/kg; antidote N-acetylcysteine. **Reye syndrome** (acute encephalopathy + fatty liver) with aspirin in children with viral infection (influenza, varicella). Dengue: only paracetamol. Nimesulide banned below 12 years in India. Analgin (metamizole) restricted - agranulocytosis."
+    },
+    {
+      "title": "NSAIDs (Non-steroidal anti-inflammatory drugs)",
+      "disease": "Pain, inflammation, osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, acute gout, dysmenorrhoea, renal/biliary colic, antiplatelet (aspirin)",
+      "intro": "Common mechanism: inhibition of **cyclooxygenase (COX)** -> decreased prostaglandins (PGE2, PGI2) and thromboxane A2. **COX-1** is constitutive (gastric mucosa, platelets, kidney); **COX-2** is inducible at inflammation (also constitutive in kidney, endothelium, brain). Effects: analgesic, antipyretic, anti-inflammatory; **aspirin** in low dose is antiplatelet. Class adverse effects: **gastritis/peptic ulcer/GI bleed** (COX-1), **renal** (Na and water retention, oedema, hypertension, AKI, papillary necrosis, hyperkalaemia), **CV thrombotic risk** (COX-2 selective and diclofenac > naproxen), bronchospasm in **aspirin-exacerbated respiratory disease**, hypersensitivity. Give with food; add a **PPI** in high-risk patients (age > 65, ulcer history, steroids, anticoagulants).",
+      "hindi": "NSAIDs दर्द और सूजन कम करते हैं पर पेट में **अल्सर/खून** और **किडनी** को नुकसान कर सकते हैं - खाने के बाद दें, ज़रूरत हो तो PPI साथ में। दिल के मरीज़ में Naproxen सबसे सुरक्षित, Coxibs और Diclofenac से हार्ट अटैक का खतरा।",
+      "drugs": [
+        {
+          "generic": "Aspirin (Acetylsalicylic acid)",
+          "class_form": "salicylate; irreversible non-selective COX inhibitor; tablet 75/150/325/350 mg, dispersible, enteric-coated",
+          "brands": "Disprin (350 mg dispersible), Ecosprin (75/150 mg)",
+          "dose": "**Antiplatelet**: 75–150 mg OD; ACS/acute ischaemic stroke loading 150–325 mg (often 300 mg) chewed. **Analgesic/antipyretic**: 300–900 mg every 4–6 h, max 4 g/day. **Anti-inflammatory** (rheumatic fever, now rare): 75–100 mg/kg/day in divided doses",
+          "indications": "Antiplatelet: secondary prevention of MI and stroke, ACS, after PCI, TIA; pre-eclampsia prophylaxis (75–150 mg from 12 weeks); Kawasaki disease; acute rheumatic fever (older use); pain and fever in adults (rarely now)",
+          "contraindications": "**Children and adolescents < 16 y** (except Kawasaki), dengue, active peptic ulcer, bleeding disorders, haemophilia, **aspirin-sensitive asthma/nasal polyps**, gout (low dose raises urate), G6PD deficiency, severe renal/hepatic disease. Interactions: warfarin, other NSAIDs (ibuprofen blocks its antiplatelet effect), methotrexate (toxicity), probenecid (antagonises uricosuric effect), corticosteroids",
+          "moa": "**Irreversible acetylation of COX (serine 530)** -> platelets (no nucleus) cannot make new COX -> **TXA2 inhibited for the platelet lifespan (7–10 days)**. Low dose selectively spares endothelial PGI2. Higher doses analgesic/anti-inflammatory",
+          "adverse": "Dyspepsia, **GI bleed**, bleeding tendency, bronchospasm, angioedema, **Reye syndrome** in children. **Salicylism** (tinnitus, deafness, vertigo, headache, confusion). Overdose: **respiratory alkalosis then metabolic acidosis**, hyperthermia, hypoglycaemia; zero-order kinetics at high dose",
+          "pregnancy": "Low dose (75–150 mg) safe and used for pre-eclampsia prevention; avoid analgesic doses in third trimester (bleeding, ductus closure, prolonged labour). Avoid regular high dose in lactation",
+          "exam": "Stop 7 days before elective surgery (if not for stents). Salicylate poisoning: activated charcoal, **IV sodium bicarbonate** (urinary alkalinisation), haemodialysis in severe cases. Aspirin triad (Samter): asthma + nasal polyps + aspirin sensitivity"
+        },
+        {
+          "generic": "Diclofenac",
+          "class_form": "phenylacetic acid derivative; non-selective (slightly COX-2 preferential) NSAID; tablet 50 mg, SR 100 mg, injection 75 mg/3 mL, gel 1%, suppository, transdermal patch",
+          "brands": "Voveran, Voveran SR, Dynapar, Voveran Emulgel; Volini (with other ingredients)",
+          "dose": "Oral: 50 mg BD–TDS after food or SR 100 mg OD; **max 150 mg/day**. IM: 75 mg once (max twice daily for 2 days) deep gluteal. Topical gel: apply 3–4 times daily",
+          "indications": "Musculoskeletal pain, sprains, osteoarthritis, RA, ankylosing spondylitis, acute gout, **renal colic**, post-operative pain, dysmenorrhoea, dental pain",
+          "contraindications": "**Ischaemic heart disease, cerebrovascular disease, peripheral arterial disease, heart failure (NYHA II–IV)**, active peptic ulcer, severe renal or hepatic impairment, dengue, third trimester, aspirin-sensitive asthma. Interactions: warfarin, ACEI/ARB/diuretics, lithium, methotrexate, cyclosporine",
+          "moa": "Inhibits COX-1 and COX-2 (COX-2 preferential); accumulates in synovial fluid -> prolonged action in joints",
+          "adverse": "Dyspepsia, GI bleed, **raised transaminases (hepatotoxicity)**, **CV thrombotic risk similar to coxibs**, AKI, injection-site abscess/nerve injury (IM), Kounis syndrome rarely",
+          "pregnancy": "Avoid from 20 weeks and in third trimester; short-term use compatible with breastfeeding",
+          "exam": "Most widely used NSAID in India. **Veterinary diclofenac banned in India (2006)** - caused mass death of vultures. Higher CV risk than naproxen"
+        },
+        {
+          "generic": "Aceclofenac",
+          "class_form": "phenylacetic acid derivative (prodrug of diclofenac); preferential COX-2 NSAID; tablet 100 mg, CR 200 mg",
+          "brands": "Hifenac, Zerodol; Zerodol-P / Hifenac-P (with paracetamol)",
+          "dose": "100 mg BD after food (or CR 200 mg OD); max 200 mg/day",
+          "indications": "Osteoarthritis, RA, ankylosing spondylitis, low back pain, dental pain, musculoskeletal pain",
+          "contraindications": "Same as diclofenac: IHD, stroke, PAD, heart failure, peptic ulcer, severe renal/hepatic failure, dengue, third trimester. Same NSAID interactions",
+          "moa": "Partly converted to **diclofenac** and 4-hydroxy-diclofenac; inhibits COX (COX-2 preferential); also reduces IL-1 and TNF in synovium",
+          "adverse": "Dyspepsia (claimed better GI tolerance), raised liver enzymes, oedema, CV risk similar to diclofenac",
+          "pregnancy": "Avoid",
+          "exam": "Very commonly prescribed in India as Aceclofenac + Paracetamol (+ Serratiopeptidase / Thiocolchicoside FDCs); CV warnings same as diclofenac"
+        },
+        {
+          "generic": "Naproxen",
+          "class_form": "propionic acid derivative; non-selective NSAID; tablet 250/500 mg",
+          "brands": "Naprosyn",
+          "dose": "250–500 mg BD after food; max 1.25 g/day short term. **Acute gout**: 750 mg then 250 mg every 8 h until attack resolves. Dysmenorrhoea: 500 mg then 250 mg every 6–8 h",
+          "indications": "RA, OA, ankylosing spondylitis, **acute gout**, dysmenorrhoea, musculoskeletal pain, migraine (acute)",
+          "contraindications": "Active peptic ulcer/GI bleed, severe renal/hepatic/heart failure, dengue, third trimester, aspirin-sensitive asthma. NSAID interactions (warfarin, lithium, methotrexate, ACEI/ARB)",
+          "moa": "Reversible non-selective COX inhibition; long half-life (about 14 h) -> twice-daily dosing",
+          "adverse": "Dyspepsia, GI bleed (moderate-high GI risk), fluid retention, rash, headache",
+          "pregnancy": "Avoid from 20 weeks",
+          "exam": "**NSAID with lowest cardiovascular (thrombotic) risk** -> preferred NSAID if patient has CV risk (but still avoid in established CV disease). Long half-life"
+        },
+        {
+          "generic": "Ketorolac",
+          "class_form": "pyrrolo-pyrrole (acetic acid) derivative; potent analgesic NSAID; tablet 10 mg, DT, injection 30 mg/mL, eye drops 0.4/0.5%",
+          "brands": "Ketorol; Acular (eye drops)",
+          "dose": "IM/IV: 30 mg every 6 h (15 mg if > 65 y, < 50 kg or renal impairment), **max 120 mg/day**. Oral: 10 mg every 4–6 h, **max 40 mg/day**. **Total duration (IV + oral) not more than 5 days**",
+          "indications": "Short-term moderate-severe **acute pain** (post-operative, renal colic, trauma) as opioid-sparing analgesic; eye drops for post-cataract inflammation and allergic conjunctivitis",
+          "contraindications": "Peptic ulcer, GI bleed, **renal impairment / hypovolaemia**, bleeding risk, pre-operative or intra-operative use where haemostasis critical, labour and delivery, with other NSAIDs or aspirin, probenecid, pentoxifylline",
+          "moa": "Potent non-selective COX inhibition; analgesic efficacy comparable to moderate doses of morphine; weak anti-inflammatory use",
+          "adverse": "**High GI bleed risk**, AKI, bleeding, injection-site pain, oedema",
+          "pregnancy": "Contraindicated in labour and third trimester",
+          "exam": "Most potent analgesic NSAID; use **max 5 days** (GI bleed, AKI). Opioid-sparing; no respiratory depression"
+        },
+        {
+          "generic": "Etoricoxib",
+          "class_form": "selective COX-2 inhibitor (coxib); tablet 60/90/120 mg",
+          "brands": "Nucoxia, Etoshine",
+          "dose": "OA: 30–60 mg OD; RA and ankylosing spondylitis: 60–90 mg OD; **acute gout: 120 mg OD for max 8 days**; acute pain/dysmenorrhoea: 90 mg OD (short term)",
+          "indications": "OA, RA, ankylosing spondylitis, **acute gouty arthritis**, dysmenorrhoea, dental/post-op pain; when GI risk is high and CV risk low",
+          "contraindications": "**Uncontrolled hypertension (BP > 140/90)**, IHD, stroke/TIA, peripheral arterial disease, heart failure NYHA II–IV, severe hepatic impairment, CrCl < 30 mL/min, active peptic ulcer. Raises levels of ethinyl estradiol; interacts with warfarin (INR), rifampicin reduces levels",
+          "moa": "**Highly selective COX-2 inhibition** -> anti-inflammatory/analgesic with less gastric toxicity; does **not inhibit platelet TXA2** (no antiplatelet effect) but reduces endothelial PGI2 -> prothrombotic imbalance",
+          "adverse": "**Hypertension**, oedema, **MI/stroke risk**, renal toxicity similar to NSAIDs, dyspepsia less than non-selective",
+          "pregnancy": "Avoid; avoid in lactation",
+          "exam": "Coxibs: less GI ulcer but **more CV events** (rofecoxib withdrawn 2004 - VIGOR/APPROVe). No antiplatelet action -> cannot replace aspirin. Check BP before starting etoricoxib"
+        },
+        {
+          "generic": "Celecoxib",
+          "class_form": "selective COX-2 inhibitor (sulfonamide-containing coxib); capsule 100/200 mg",
+          "brands": "Celebrex; many generics",
+          "dose": "OA: 200 mg OD or 100 mg BD; RA: 100–200 mg BD; acute pain/dysmenorrhoea: 400 mg then 200 mg, then 200 mg BD; reduce by 50% in moderate hepatic impairment",
+          "indications": "OA, RA, ankylosing spondylitis, acute pain, dysmenorrhoea (where GI risk high)",
+          "contraindications": "**Sulfonamide allergy**, IHD, stroke, heart failure, CABG peri-operative pain, severe hepatic impairment, active peptic ulcer, third trimester. Interactions: warfarin, fluconazole (CYP2C9 inhibition raises level), lithium",
+          "moa": "Selective reversible COX-2 inhibition (about 10–20 fold selectivity)",
+          "adverse": "Dyspepsia, oedema, hypertension, CV thrombotic events (dose related), sulfonamide-type rash (SJS rarely)",
+          "pregnancy": "Avoid",
+          "exam": "Contains sulfonamide group -> avoid in sulfa allergy. PRECISION trial: CV safety non-inferior to ibuprofen/naproxen at moderate dose"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Choosing an NSAID by patient risk",
+          "headers": ["Patient profile", "Suggested choice", "Avoid"],
+          "rows": [
+            ["Low GI and low CV risk", "Any non-selective NSAID at lowest dose (ibuprofen, naproxen)", "Long-term high doses"],
+            ["High GI risk, low CV risk", "Coxib alone, or non-selective NSAID + PPI", "Ketorolac, piroxicam"],
+            ["High CV risk, low GI risk", "Naproxen (+ PPI if on aspirin) or paracetamol", "Coxibs, diclofenac, aceclofenac"],
+            ["High GI and high CV risk", "Avoid NSAIDs; paracetamol, topical NSAID, non-drug measures", "All systemic NSAIDs"],
+            ["CKD, heart failure, cirrhosis, dengue", "Paracetamol", "All NSAIDs"]
+          ]
+        }
+      ],
+      "exam_points": "Aspirin is the only NSAID that irreversibly inhibits COX. Low-dose aspirin = antiplatelet; ibuprofen taken before aspirin blocks its antiplatelet effect. Naproxen = lowest CV risk; ibuprofen = lowest GI risk (low dose); ketorolac and piroxicam = highest GI risk. Coxibs spare the stomach but raise MI/stroke risk; celecoxib contraindicated in sulfa allergy. Veterinary diclofenac banned in India (vultures)."
+    },
+    {
+      "title": "Opioids and Drugs for Neuropathic Pain",
+      "disease": "Moderate-severe acute pain, cancer pain (WHO ladder), myocardial infarction pain, acute pulmonary oedema (morphine), anaesthesia (fentanyl), neuropathic pain (diabetic neuropathy, post-herpetic neuralgia, fibromyalgia)",
+      "intro": "Opioids act on **mu (MOP), kappa (KOP) and delta (DOP)** G-protein coupled receptors -> inhibit adenylyl cyclase, **open K+ channels** (hyperpolarisation) and **close voltage-gated Ca2+ channels** (less transmitter release) in the dorsal horn, brainstem and limbic system. Mu effects: analgesia, euphoria, **respiratory depression**, **miosis**, constipation, nausea, urinary retention, dependence. Tolerance develops to most effects but **not to miosis and constipation**. Antidote: **naloxone** 0.4–2 mg IV, repeat every 2–3 min (short-acting, so re-sedation can occur). Opioids are Schedule X / NDPS-controlled in India. Neuropathic pain responds poorly to NSAIDs; first-line drugs are **pregabalin/gabapentin, amitriptyline, duloxetine**; **carbamazepine** for trigeminal neuralgia.",
+      "hindi": "तेज़ दर्द में Morphine सबसे असरदार है, पर साँस धीमी कर सकता है - antidote **Naloxone**। नस के दर्द (diabetic neuropathy) में साधारण दर्द की गोली काम नहीं करती; Pregabalin, Gabapentin या Amitriptyline देते हैं।",
+      "drugs": [
+        {
+          "generic": "Tramadol",
+          "class_form": "atypical (weak) opioid; capsule/tablet 50 mg, SR 100 mg, injection 50 mg/mL; FDC tramadol 37.5 + paracetamol 325 mg",
+          "brands": "Contramal, Tramazac; Ultracet (with paracetamol)",
+          "dose": "Oral/IM/IV: 50–100 mg every 4–6 h, **max 400 mg/day** (300 mg/day if > 75 y). CrCl < 30: every 12 h, max 200 mg/day. Tramadol-paracetamol: 1–2 tablets every 4–6 h, max 8/day",
+          "indications": "Moderate pain (WHO step 2): post-operative, musculoskeletal, cancer pain, osteoarthritis pain not controlled by NSAIDs, neuropathic pain (second line)",
+          "contraindications": "**Epilepsy/seizure history**, with **MAO inhibitors, SSRIs/SNRIs, TCAs, linezolid** (serotonin syndrome, seizures), acute alcohol/opioid intoxication, children < 12 y and post-tonsillectomy < 18 y, CYP2D6 ultra-rapid metabolisers, severe renal/hepatic impairment",
+          "moa": "Weak **mu agonist** (mainly via active metabolite O-desmethyltramadol formed by **CYP2D6**) + **inhibits reuptake of serotonin and noradrenaline** -> activates descending inhibitory pain pathways",
+          "adverse": "Nausea, vomiting, dizziness, sweating, constipation, **seizures**, **serotonin syndrome**, hypoglycaemia, dependence and misuse; less respiratory depression than morphine",
+          "pregnancy": "Avoid if possible (neonatal withdrawal, seizures); avoid in breastfeeding (infant respiratory depression in ultra-rapid metabolisers)",
+          "exam": "Dual mechanism (opioid + SNRI); **naloxone only partly reverses** it. Controlled under NDPS Act in India since 2018 (widespread misuse). Lowers seizure threshold"
+        },
+        {
+          "generic": "Morphine",
+          "class_form": "natural phenanthrene opium alkaloid; strong pure mu agonist; injection 10/15 mg/mL, tablet IR 10/20 mg, SR 10/30/60 mg",
+          "brands": "Morcontin (SR tablet); morphine sulfate injection (generics)",
+          "dose": "**IV**: 2–5 mg slowly (0.05–0.1 mg/kg), titrate every 5–15 min to pain relief. **IM/SC**: 5–10 mg every 4 h. **Oral (cancer pain)**: IR 5–10 mg every 4 h, titrate (no ceiling dose); convert to SR BD; breakthrough dose = one-sixth of 24-h dose. Oral:parenteral potency about 3:1. Always prescribe a laxative",
+          "indications": "Severe acute pain (trauma, burns, post-operative, **MI**), **cancer and palliative pain (WHO step 3)**, acute left ventricular failure/pulmonary oedema (now selectively), dyspnoea in palliative care, pre-anaesthetic medication",
+          "contraindications": "**Respiratory depression**, acute severe asthma, COPD with CO2 retention, **head injury / raised ICP** (CO2 retention raises ICP, masks pupils/consciousness), **biliary colic** (sphincter of Oddi spasm - relative), paralytic ileus, hypothyroidism, adrenal insufficiency, infants. Caution renal failure (active M6G accumulates), liver disease, elderly. Interactions: benzodiazepines, alcohol (additive respiratory depression), MAOIs",
+          "moa": "**Full mu-opioid receptor agonist** -> opens K+ channels and closes Ca2+ channels -> inhibits release of substance P and glutamate in dorsal horn; activates descending inhibitory pathways; alters emotional response to pain",
+          "adverse": "**Respiratory depression**, sedation, nausea/vomiting (CTZ), **constipation** (no tolerance), **miosis (pin-point pupils)**, urinary retention, pruritus (histamine release), hypotension, bronchospasm, biliary spasm, tolerance, dependence, withdrawal",
+          "pregnancy": "Use only if needed; given in labour causes **neonatal respiratory depression** (reverse with naloxone); chronic use -> **neonatal abstinence syndrome**. Small amounts in milk",
+          "exam": "Opioid poisoning triad: **coma + pin-point pupils + respiratory depression** -> naloxone. Morphine is metabolised to M6G (more potent, renally excreted). No ceiling dose in cancer pain. Cough suppression and constipation are mu effects"
+        },
+        {
+          "generic": "Fentanyl",
+          "class_form": "synthetic phenylpiperidine; potent mu agonist; injection 50 mcg/mL, transdermal patch 12/25/50/75/100 mcg/h",
+          "brands": "Fentanyl citrate injection (generics); transdermal patches (Durogesic and generics)",
+          "dose": "Anaesthesia/analgesia: **1–2 mcg/kg IV** (higher doses for cardiac anaesthesia, ventilated patients). Patch: 12–100 mcg/h changed every **72 h**, only in **opioid-tolerant** patients with stable chronic pain",
+          "indications": "Intra-operative and ICU analgesia, sedation in ventilated patients, procedural pain, chronic cancer pain (patch), breakthrough cancer pain (transmucosal forms)",
+          "contraindications": "Opioid-naive patients (patch), acute or post-operative pain (patch), respiratory depression; avoid heat over patch (fever, heating pads increase absorption). CYP3A4 inhibitors (ritonavir, ketoconazole, clarithromycin) increase levels",
+          "moa": "Highly lipid-soluble full mu agonist; about **100 times more potent than morphine**; fast onset, short duration after single IV dose (redistribution)",
+          "adverse": "Respiratory depression, **chest wall (truncal) rigidity** with rapid high IV dose, bradycardia, nausea; less histamine release (more CV stable)",
+          "pregnancy": "Used in labour epidurals; neonatal respiratory depression possible; avoid chronic use",
+          "exam": "100x morphine; **muscle (chest wall) rigidity**; no histamine release -> preferred in haemodynamically unstable patients. Related: sufentanil, remifentanil (esterase metabolised), alfentanil. Patch takes 12–24 h to reach effect"
+        },
+        {
+          "generic": "Tapentadol",
+          "class_form": "centrally acting synthetic analgesic; mu agonist + noradrenaline reuptake inhibitor (MOR-NRI); tablet IR 50/75/100 mg, ER 50–250 mg",
+          "brands": "Tydol; many generics",
+          "dose": "IR: 50–100 mg every 4–6 h; **max 700 mg on day 1, then 600 mg/day**. ER: 50 mg BD titrated, max 500 mg/day. Avoid in severe renal/hepatic impairment",
+          "indications": "Moderate-severe acute pain; chronic musculoskeletal pain; **painful diabetic peripheral neuropathy** (ER)",
+          "contraindications": "Respiratory depression, acute asthma, paralytic ileus, **MAO inhibitors** (within 14 days), severe renal/hepatic impairment; caution with SSRIs/SNRIs and seizure history; benzodiazepines/alcohol (additive CNS depression)",
+          "moa": "**Mu-opioid agonist + noradrenaline reuptake inhibition** (minimal serotonin effect); does not require metabolic activation (no CYP2D6 dependence, unlike tramadol)",
+          "adverse": "Nausea, dizziness, somnolence, constipation (less than equianalgesic pure opioids), headache, dependence, seizures (rare), serotonin syndrome (rare)",
+          "pregnancy": "Avoid; not recommended in breastfeeding",
+          "exam": "Compare with tramadol: tapentadol is active itself (no prodrug), mainly NA reuptake (not 5-HT), fewer drug interactions; both have abuse potential"
+        },
+        {
+          "generic": "Pregabalin",
+          "class_form": "gabapentinoid (GABA analogue); capsule 50/75/150 mg, SR 75/150 mg; often FDC with methylcobalamin in India",
+          "brands": "Lyrica; many generics (Pregabalin + Methylcobalamin FDCs common)",
+          "dose": "Start 75 mg BD (or 75 mg at night in elderly), increase to 150 mg BD after 3–7 days; **max 600 mg/day**. Reduce dose in renal impairment (CrCl < 60). Taper over at least 1 week when stopping",
+          "indications": "**Diabetic peripheral neuropathy**, **post-herpetic neuralgia**, fibromyalgia, neuropathic pain of spinal cord injury, adjunct in focal seizures, generalised anxiety disorder",
+          "contraindications": "Hypersensitivity; caution in renal impairment, heart failure (oedema), history of substance misuse; additive respiratory/CNS depression with **opioids**, alcohol and benzodiazepines",
+          "moa": "Binds **alpha2-delta subunit of voltage-gated Ca2+ channels** in dorsal horn -> reduced Ca2+ influx -> less release of glutamate, substance P and noradrenaline -> reduced central sensitisation. Not active at GABA receptors despite the name",
+          "adverse": "Dizziness, somnolence, **weight gain**, **peripheral oedema**, blurred vision, ataxia, euphoria, misuse/dependence; respiratory depression with opioids",
+          "pregnancy": "Avoid unless clearly needed (limited data); avoid in breastfeeding",
+          "exam": "Linear kinetics, renally excreted unchanged, no hepatic metabolism or CYP interactions. Schedule H1 in India due to misuse"
+        },
+        {
+          "generic": "Gabapentin",
+          "class_form": "gabapentinoid; capsule/tablet 100/300/400 mg",
+          "brands": "Gabapin, Neurontin",
+          "dose": "Day 1: 300 mg OD, day 2: 300 mg BD, day 3: 300 mg TDS; titrate to **900–3600 mg/day in 3 divided doses**. Reduce dose in renal impairment",
+          "indications": "Post-herpetic neuralgia, diabetic neuropathy, other neuropathic pain, adjunct in focal seizures, restless legs syndrome (gabapentin enacarbil)",
+          "contraindications": "Hypersensitivity; caution renal impairment, elderly, with opioids (respiratory depression); antacids reduce absorption (separate by 2 h)",
+          "moa": "Binds **alpha2-delta subunit of voltage-gated Ca2+ channels** -> reduced excitatory neurotransmitter release (same as pregabalin)",
+          "adverse": "Somnolence, dizziness, ataxia, fatigue, weight gain, peripheral oedema, nystagmus, misuse",
+          "pregnancy": "Limited data; use only if benefit outweighs risk",
+          "exam": "Saturable absorption (non-linear, dose-dependent bioavailability) vs pregabalin (linear, faster titration). Both excreted unchanged by kidney"
+        },
+        {
+          "generic": "Amitriptyline (cross-ref: Psychiatry chapter)",
+          "class_form": "tricyclic antidepressant (tertiary amine); tablet 10/25/50/75 mg",
+          "brands": "Tryptomer",
+          "dose": "Neuropathic pain / migraine prophylaxis: **10–25 mg at bedtime**, increase gradually to 50–75 mg at night (lower than antidepressant doses)",
+          "indications": "Diabetic neuropathy, post-herpetic neuralgia, fibromyalgia, chronic tension-type headache, **migraine prophylaxis**, IBS (low dose), depression (higher dose)",
+          "contraindications": "**Recent MI, arrhythmia, heart block**, angle-closure glaucoma, BPH/urinary retention, MAOI use (within 14 days), severe liver disease, mania; caution in elderly (falls, anticholinergic), epilepsy, suicidal patients (dispense small quantity)",
+          "moa": "Inhibits reuptake of **noradrenaline and serotonin** -> enhances descending inhibitory pain pathways; also blocks Na+ channels; analgesic effect independent of mood and occurs at low dose",
+          "adverse": "**Anticholinergic** (dry mouth, constipation, urinary retention, blurred vision), sedation, weight gain, postural hypotension, **QT prolongation/arrhythmias**; overdose fatal (wide QRS, seizures, coma -> sodium bicarbonate)",
+          "pregnancy": "Avoid in first trimester if possible; low doses acceptable in breastfeeding with infant monitoring",
+          "exam": "Low-dose amitriptyline at night = classic neuropathic pain and migraine prophylaxis drug. TCA overdose treatment: **IV sodium bicarbonate**"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "WHO analgesic ladder (cancer pain; also used as general principle)",
+          "headers": ["Step", "Pain severity", "Drugs", "Notes"],
+          "rows": [
+            ["Step 1", "Mild", "Non-opioid: paracetamol, NSAID ± adjuvant", "Adjuvants: amitriptyline, pregabalin, steroids, bisphosphonates for bone pain"],
+            ["Step 2", "Moderate", "Weak opioid: tramadol (or codeine, tapentadol) ± non-opioid ± adjuvant", "Ceiling effect for weak opioids"],
+            ["Step 3", "Severe", "Strong opioid: morphine (drug of choice), fentanyl patch, oxycodone, methadone ± non-opioid ± adjuvant", "By mouth, by the clock, by the ladder; no ceiling dose; always give laxative ± antiemetic"]
+          ]
+        }
+      ],
+      "exam_points": "Naloxone = pure opioid antagonist (short-acting; repeat doses). Tolerance does not develop to miosis and constipation. Morphine contraindicated in head injury and bronchial asthma. Tramadol: seizures + serotonin syndrome; partly reversed by naloxone. Fentanyl: 100x morphine, chest wall rigidity. Pregabalin/gabapentin act on alpha2-delta subunit of Ca2+ channels. Carbamazepine is drug of choice for trigeminal neuralgia."
+    },
+    {
+      "title": "Drugs for Gout",
+      "disease": "Acute gouty arthritis, chronic tophaceous gout, hyperuricaemia, prevention of tumour lysis syndrome, uric acid stones",
+      "intro": "Gout = deposition of **monosodium urate crystals** due to hyperuricaemia (serum urate > 6.8 mg/dL). Crystals activate the **NLRP3 inflammasome -> IL-1beta -> neutrophil influx**. **Acute attack**: treat inflammation (NSAID, colchicine or corticosteroid) - do not start or stop urate-lowering therapy during attack. **Chronic gout**: urate-lowering therapy (ULT) to target serum urate **< 6 mg/dL** (< 5 mg/dL in tophaceous gout), start low and go slow, with **colchicine or NSAID prophylaxis for 3–6 months** (ULT mobilises crystals and can trigger flares). Lifestyle: weight loss, reduce alcohol (beer), red meat, seafood, fructose drinks; review thiazides and low-dose aspirin.",
+      "hindi": "गठिया के अचानक दर्द (acute attack) में NSAID या Colchicine देते हैं; Allopurinol attack के बीच में शुरू नहीं करते। लंबे इलाज में Allopurinol/Febuxostat से यूरिक एसिड 6 mg/dL से कम रखते हैं।",
+      "drugs": [
+        {
+          "generic": "Colchicine",
+          "class_form": "plant alkaloid (Colchicum autumnale); anti-mitotic anti-inflammatory; tablet 0.5 mg",
+          "brands": "Zycolchin",
+          "dose": "**Acute attack (low-dose regimen)**: 1 mg at once, then 0.5 mg after 1 h (max 1.5 mg on day 1, ideally within 12–36 h of onset); then 0.5 mg OD–BD until attack resolves. **Prophylaxis** (when starting ULT): 0.5 mg OD–BD for 3–6 months. Reduce dose in CKD and elderly; do not repeat a treatment course within 3 days",
+          "indications": "Acute gout (when NSAIDs contraindicated), prophylaxis of flares during ULT initiation, **familial Mediterranean fever** (drug of choice), pericarditis (recurrent, adjunct), Behcet's disease, pseudogout",
+          "contraindications": "Severe renal or hepatic impairment, blood dyscrasias; **with strong CYP3A4/P-gp inhibitors** (clarithromycin, erythromycin, ketoconazole, ritonavir, cyclosporine, verapamil, diltiazem) in renal/hepatic impairment - fatal toxicity; caution with statins (myopathy)",
+          "moa": "Binds **tubulin** -> inhibits **microtubule polymerisation** -> impaired **neutrophil migration, phagocytosis** and degranulation; inhibits NLRP3 inflammasome and IL-1beta release. **Not analgesic, does not lower urate**",
+          "adverse": "**Diarrhoea** (first sign of toxicity), nausea, vomiting, abdominal pain; **myopathy/neuromyopathy**, bone marrow suppression, alopecia, azoospermia (long-term). Overdose: multiorgan failure (no specific antidote)",
+          "pregnancy": "Generally avoid in gout; may be continued in FMF; compatible with breastfeeding",
+          "exam": "Narrow therapeutic index; **diarrhoea = dose-limiting**. Old high-dose hourly regimen abandoned (AGREE trial: low dose equally effective, fewer adverse effects). Specific for gout -> was used as diagnostic test"
+        },
+        {
+          "generic": "Allopurinol",
+          "class_form": "purine analogue; xanthine oxidase inhibitor (urate synthesis inhibitor); tablet 100/300 mg",
+          "brands": "Zyloric",
+          "dose": "Start **100 mg OD** (50 mg OD if CKD stage 4 or more), increase by 100 mg every 2–4 weeks to reach target urate < 6 mg/dL; usual 300 mg OD; **max 800–900 mg/day** (in divided doses if > 300 mg). Tumour lysis prophylaxis: 300–600 mg/day starting 1–2 days before chemotherapy. Take after food with plenty of fluids",
+          "indications": "**Chronic gout** (recurrent attacks >= 2/year, tophi, urate arthropathy, urate stones), **prevention of tumour lysis syndrome**, uric acid and calcium oxalate stones with hyperuricosuria, Lesch-Nyhan syndrome",
+          "contraindications": "**Acute gout attack** (do not start during attack, but do not stop if already taking), hypersensitivity, HLA-B*58:01 positive (high risk of severe reaction). Interactions: **azathioprine and 6-mercaptopurine** (reduce their dose to one-quarter - XO metabolises them -> marrow toxicity), ampicillin/amoxicillin (rash), warfarin, cyclophosphamide",
+          "moa": "Allopurinol and its active metabolite **oxypurinol (alloxanthine)** inhibit **xanthine oxidase** (oxypurinol is a suicide/non-competitive inhibitor) -> decreased conversion of hypoxanthine -> xanthine -> uric acid; increased soluble hypoxanthine and xanthine excreted",
+          "adverse": "Precipitation of acute gout at start (give prophylaxis), **skin rash** (stop drug), **SJS/TEN, DRESS (allopurinol hypersensitivity syndrome)** especially with **HLA-B*58:01** (common in Han Chinese, Thai, Korean), renal impairment, high starting dose; GI upset, hepatitis, xanthine stones (rare)",
+          "pregnancy": "Avoid unless essential; limited data in lactation (oxypurinol passes into milk)",
+          "exam": "Do not start during acute attack; start low (100 mg) - go slow; **azathioprine/6-MP dose cut to 25%**. Screen HLA-B*58:01 in high-risk Asian populations. Febuxostat is the alternative"
+        },
+        {
+          "generic": "Febuxostat",
+          "class_form": "non-purine selective xanthine oxidase inhibitor; tablet 40/80 mg",
+          "brands": "Febutaz; many generics",
+          "dose": "Start **40 mg OD**, increase to 80 mg OD after 2–4 weeks if urate > 6 mg/dL (up to 120 mg in some countries). No dose change in mild-moderate renal impairment. Flare prophylaxis for at least 6 months",
+          "indications": "Chronic gout/hyperuricaemia when **allopurinol not tolerated or contraindicated** (allopurinol hypersensitivity, renal impairment limiting allopurinol dose); tumour lysis prophylaxis (selected cases)",
+          "contraindications": "**Azathioprine and mercaptopurine (contraindicated)**, theophylline caution; **established cardiovascular disease** (avoid unless no alternative); acute attack (do not start), severe hepatic impairment",
+          "moa": "**Non-purine selective inhibitor of xanthine oxidase** (both oxidised and reduced forms); does not affect other purine/pyrimidine enzymes; hepatic metabolism",
+          "adverse": "Gout flare on initiation, raised liver enzymes, diarrhoea, nausea, rash, **increased CV death** (CARES trial; FDA boxed warning 2019), hypersensitivity (rare)",
+          "pregnancy": "Avoid (no human data)",
+          "exam": "More potent urate lowering than allopurinol; useful in CKD (no renal dose change in mild-moderate). **Boxed warning: CV death** compared with allopurinol"
+        },
+        {
+          "generic": "Probenecid",
+          "class_form": "uricosuric agent (sulfonamide derivative); tablet 500 mg",
+          "brands": "Limited availability in India (Benemid internationally)",
+          "dose": "250 mg BD for 1 week, then 500 mg BD; increase by 500 mg every 4 weeks to max 2 g/day. With penicillin: 500 mg QID (adult) or 1 g single dose with procaine penicillin/cefoxitin (older STD regimens). Drink >= 2–3 L water/day; alkalinise urine",
+          "indications": "Chronic gout in **under-excretors** of uric acid with normal renal function (add-on or when XO inhibitor not tolerated); to **prolong plasma levels of penicillins/cephalosporins** (e.g. neurosyphilis regimen); with cidofovir (reduces nephrotoxicity)",
+          "contraindications": "**Uric acid kidney stones**, overproducers (high urinary urate), renal impairment (CrCl < 50 mL/min - ineffective), acute gout attack, blood dyscrasias, children < 2 y. **Salicylates antagonise the uricosuric effect**. Increases levels of methotrexate, NSAIDs, penicillins, zidovudine, ketorolac",
+          "moa": "Inhibits **URAT1** (and OAT) in proximal tubule -> **blocks reabsorption of urate** -> uricosuria. Also inhibits tubular **secretion** of weak acids (penicillin) via OAT -> higher, prolonged penicillin levels",
+          "adverse": "**Uric acid stone formation** (prevent with fluids, urine alkalinisation), precipitation of acute gout, GI upset, rash, headache, nephrotic syndrome (rare)",
+          "pregnancy": "Has been used with penicillins in pregnancy; generally acceptable",
+          "exam": "Uricosurics need adequate fluids and alkaline urine; **aspirin antagonises** them (low-dose salicylate raises urate). Probenecid prolongs action of penicillin by blocking its tubular secretion"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Acute gout vs chronic gout: drug approach",
+          "headers": ["Feature", "Acute gouty arthritis (flare)", "Chronic gout / hyperuricaemia"],
+          "rows": [
+            ["Aim", "Relieve pain and inflammation quickly (within 24 h of onset)", "Lower serum urate < 6 mg/dL (< 5 if tophi) to dissolve crystals and prevent attacks"],
+            ["First-line drugs", "**NSAID** (naproxen 750 mg then 250 mg q8h; etoricoxib 120 mg OD up to 8 days; indomethacin), **colchicine** low dose, or **corticosteroid** (prednisolone 30–35 mg/day for 5 days; intra-articular triamcinolone)", "**Allopurinol** (start 100 mg, titrate); febuxostat if allopurinol not suitable; probenecid in under-excretors with good renal function"],
+            ["Drugs NOT used", "Allopurinol, febuxostat, probenecid should not be STARTED (can worsen/prolong attack); aspirin (alters urate)", "Analgesics alone do not modify disease"],
+            ["If already on ULT", "Continue ULT at same dose; treat flare separately", "Continue lifelong; titrate to target"],
+            ["Prophylaxis", "Not applicable", "Colchicine 0.5 mg OD–BD or low-dose NSAID for 3–6 months after starting ULT"],
+            ["Supportive", "Rest, elevation, ice packs", "Weight loss, reduce alcohol (beer), red meat, seafood, fructose; switch thiazide to losartan (uricosuric) if possible"],
+            ["Refractory/special", "IL-1 blockers (anakinra, canakinumab) in selected cases", "Pegloticase (refractory tophaceous gout); rasburicase for tumour lysis (contraindicated in G6PD deficiency)"]
+          ]
+        }
+      ],
+      "exam_points": "Acute gout: NSAID/colchicine/steroid; never start allopurinol during attack. Allopurinol + azathioprine/6-MP -> marrow toxicity (reduce dose to 25%). HLA-B*58:01 -> allopurinol SJS/TEN. Febuxostat: boxed warning for CV death. Probenecid: avoid in stones and CKD; aspirin antagonises; prolongs penicillin. Losartan and fenofibrate have mild uricosuric effect; thiazides, loop diuretics, low-dose aspirin, pyrazinamide, ethambutol, cyclosporine raise urate."
+    },
+    {
+      "title": "Rheumatoid Arthritis and DMARDs",
+      "disease": "Rheumatoid arthritis (RA), juvenile idiopathic arthritis, psoriatic arthritis, ankylosing spondylitis, SLE (hydroxychloroquine), inflammatory bowel disease (sulfasalazine, anti-TNF)",
+      "intro": "NSAIDs and steroids relieve symptoms but do not stop joint destruction. **Disease-modifying antirheumatic drugs (DMARDs)** slow erosions and should be started **early (within 3 months of diagnosis - 'window of opportunity')**. **Methotrexate** is the anchor drug; low-dose glucocorticoid as **bridge therapy** while DMARDs act (6–12 weeks). If target (remission/low disease activity) not reached in 3–6 months: combination csDMARDs (triple therapy: MTX + SSZ + HCQ) or add a biological/JAK inhibitor. **Before biologics/JAK inhibitors: screen for latent TB (IGRA or Mantoux + chest X-ray), hepatitis B, hepatitis C, HIV; update vaccines (no live vaccines during therapy)**.",
+      "hindi": "RA में जल्दी DMARD शुरू करना ज़रूरी है ताकि जोड़ खराब न हों। **Methotrexate हफ्ते में एक बार** दिया जाता है (रोज़ नहीं!) और साथ में Folic acid। Biologics से पहले TB की जाँच ज़रूर करें।",
+      "drugs": [
+        {
+          "generic": "Methotrexate (+ Folic acid)",
+          "class_form": "folate antagonist (antimetabolite); csDMARD; tablet 2.5/5/7.5/10/15 mg, injection (SC/IM)",
+          "brands": "Folitrax; Folvite (folic acid 5 mg)",
+          "dose": "**ONCE WEEKLY** (same day each week): start 7.5–15 mg/week oral, increase by 2.5–5 mg every 2–4 weeks to **15–25 mg/week**; switch to SC if poor response/GI upset. **Folic acid 5 mg once weekly** (on a different day, e.g. 24 h after MTX) or 1 mg daily except MTX day. Reduce dose if CrCl 30–60; avoid if < 30",
+          "indications": "**First-line DMARD (anchor drug) in RA**; psoriatic arthritis, psoriasis, JIA, SLE, vasculitis, Crohn's disease; high dose: leukaemia (ALL), lymphoma, choriocarcinoma, osteosarcoma; medical abortion and ectopic pregnancy",
+          "contraindications": "**Pregnancy (teratogenic, abortifacient) - stop at least 3 months before conception**, breastfeeding, **liver disease, alcohol excess**, severe renal impairment (CrCl < 30), bone marrow suppression, active infection/TB, immunodeficiency, pre-existing lung disease. Interactions: **trimethoprim/co-trimoxazole** (pancytopenia), high-dose NSAIDs, aspirin, probenecid, PPIs (high dose MTX), penicillins (reduce excretion), live vaccines",
+          "moa": "Inhibits **dihydrofolate reductase** (high dose: blocks DNA synthesis). At low weekly dose the main anti-inflammatory action is inhibition of **AICAR transformylase -> accumulation of adenosine** (anti-inflammatory via A2A receptors), reduced T-cell proliferation and cytokines",
+          "adverse": "Nausea, **stomatitis/mouth ulcers**, hair loss (reduced by folic acid), **hepatotoxicity/fibrosis**, **bone marrow suppression**, **pneumonitis** (dry cough, dyspnoea - stop drug), infections, teratogenicity. Daily dosing error -> fatal toxicity",
+          "pregnancy": "**Contraindicated** (category X); both partners use contraception during and for 3 months after (men - recent guidance less strict); contraindicated in lactation",
+          "exam": "Weekly, not daily (common fatal prescribing error). Monitor **CBC, LFT, creatinine** every 4–12 weeks; baseline chest X-ray. Toxicity antidote: **folinic acid (leucovorin)** - bypasses DHFR. Folic acid reduces side effects without loss of efficacy"
+        },
+        {
+          "generic": "Hydroxychloroquine",
+          "class_form": "4-aminoquinoline antimalarial; csDMARD; tablet 200/300/400 mg",
+          "brands": "HCQS",
+          "dose": "200–400 mg/day orally with food, **not more than 5 mg/kg/day (actual body weight)**; response takes 2–6 months",
+          "indications": "Mild RA (alone or with MTX in triple therapy), **SLE (all patients unless contraindicated)**, discoid lupus, Sjögren syndrome, antiphospholipid syndrome (adjunct), malaria (older use), photodermatoses",
+          "contraindications": "Pre-existing **maculopathy/retinopathy**, hypersensitivity to 4-aminoquinolines; caution in **QT prolongation** or with QT-prolonging drugs, G6PD deficiency, psoriasis (may worsen), epilepsy, hepatic/renal impairment, myasthenia gravis. Antacids reduce absorption",
+          "moa": "Weak base -> accumulates in lysosomes and **raises lysosomal pH** -> impairs antigen processing and MHC-II presentation; inhibits **Toll-like receptor (TLR7/9)** signalling -> reduced cytokines (IL-1, IL-6, IFN)",
+          "adverse": "Usually well tolerated: GI upset, rash, skin hyperpigmentation; **irreversible retinopathy ('bull's-eye' maculopathy)** - dose and duration dependent; corneal deposits (reversible), **QT prolongation**, cardiomyopathy (rare), hypoglycaemia, myopathy",
+          "pregnancy": "**Safe in pregnancy and breastfeeding**; should be continued in lupus pregnancy (reduces flares and congenital heart block risk)",
+          "exam": "Safest DMARD in pregnancy; no marrow/liver monitoring needed. **Baseline eye exam, then annual screening after 5 years** (earlier if risk factors) with OCT and visual fields"
+        },
+        {
+          "generic": "Sulfasalazine",
+          "class_form": "salicylate-sulfonamide conjugate (5-ASA + sulfapyridine); csDMARD; enteric-coated tablet 500 mg",
+          "brands": "Saaz, Saaz-DS (1 g)",
+          "dose": "RA: start 500 mg OD, increase weekly by 500 mg to **1 g BD** (max 3 g/day). Ulcerative colitis: 1 g TDS–QID for active disease, 1 g BD–TDS maintenance",
+          "indications": "RA (mild-moderate, in triple therapy), **seronegative spondyloarthropathy with peripheral arthritis**, psoriatic arthritis, reactive arthritis, **ulcerative colitis** (and colonic Crohn's)",
+          "contraindications": "**Sulfonamide or salicylate allergy**, **G6PD deficiency** (haemolysis), porphyria, intestinal/urinary obstruction, children < 2 y. Caution renal/hepatic impairment. Reduces folate and digoxin absorption",
+          "moa": "Split by colonic bacteria (azoreductase) into **5-aminosalicylic acid** (local anti-inflammatory in colon) and **sulfapyridine** (absorbed; main active moiety in RA). Inhibits NF-kB, cytokines and leukocyte migration; increases adenosine",
+          "adverse": "Nausea, headache, rash, **orange-yellow urine/skin and staining of contact lenses**, **reversible oligospermia**, agranulocytosis, haemolytic anaemia (G6PD), hepatitis, DRESS, folate deficiency (megaloblastic anaemia)",
+          "pregnancy": "**Compatible with pregnancy and breastfeeding** (give folic acid 5 mg/day); caution in premature or G6PD-deficient infants",
+          "exam": "Safe in pregnancy; causes **reversible male infertility (oligospermia)**; monitor CBC and LFT (first 3 months frequently). Sulfapyridine moiety causes most side effects"
+        },
+        {
+          "generic": "Leflunomide",
+          "class_form": "isoxazole derivative; pyrimidine synthesis inhibitor; csDMARD; tablet 10/20 mg",
+          "brands": "Many generics",
+          "dose": "**20 mg OD** (optional loading 100 mg daily for 3 days, often omitted to reduce GI effects); 10 mg OD if poorly tolerated",
+          "indications": "Active RA (alternative or add-on to methotrexate), psoriatic arthritis",
+          "contraindications": "**Pregnancy** (and women not using reliable contraception), breastfeeding, **liver disease**, severe immunodeficiency, bone marrow dysplasia, serious infection, severe renal impairment, severe hypoproteinaemia. Caution with methotrexate (additive hepatotoxicity), warfarin; avoid live vaccines",
+          "moa": "Active metabolite **teriflunomide** inhibits **dihydroorotate dehydrogenase (DHODH)** -> blocks de novo **pyrimidine synthesis** -> arrests activated T-lymphocytes in G1 phase",
+          "adverse": "**Diarrhoea**, nausea, **hepatotoxicity**, **hypertension**, alopecia, rash, weight loss, peripheral neuropathy, interstitial lung disease, marrow suppression, infections",
+          "pregnancy": "**Contraindicated (teratogenic)**; very long half-life (enterohepatic recycling) -> before conception do **washout with cholestyramine 8 g TDS for 11 days** and confirm plasma level < 0.02 mg/L",
+          "exam": "DHODH inhibitor; **cholestyramine washout** for pregnancy or toxicity. Monitor BP, LFT, CBC. Teriflunomide itself is used in multiple sclerosis"
+        },
+        {
+          "generic": "Tofacitinib",
+          "class_form": "Janus kinase (JAK) inhibitor; targeted synthetic DMARD (tsDMARD); tablet 5 mg, XR 11 mg",
+          "brands": "Xeljanz; Indian generics available",
+          "dose": "**5 mg BD** orally (or XR 11 mg OD); 5 mg OD in moderate-severe renal or moderate hepatic impairment or with strong CYP3A4 inhibitors. Ulcerative colitis induction 10 mg BD for 8 weeks then 5 mg BD",
+          "indications": "Moderate-severe RA with inadequate response to methotrexate (with MTX or alone), psoriatic arthritis, ankylosing spondylitis, ulcerative colitis, polyarticular JIA",
+          "contraindications": "Active serious infection, **active or untreated latent TB**, severe hepatic impairment, pregnancy/lactation, with biologic DMARDs or potent immunosuppressants. Caution: **age >= 65, smokers, history of MI/stroke, VTE risk, malignancy** (use only if no alternative). Strong CYP3A4 inhibitors raise and rifampicin lowers levels",
+          "moa": "Inhibits **JAK1 and JAK3** (less JAK2) -> blocks **JAK-STAT signalling** of cytokines (IL-2, IL-6, IL-7, IL-15, IL-21, IFN) -> reduced lymphocyte activation and inflammation; oral small molecule",
+          "adverse": "**Serious infections, TB reactivation, herpes zoster** (high), **venous thromboembolism/PE**, **MACE**, malignancy (lymphoma, lung cancer), raised lipids, raised LFT, lymphopenia, neutropenia, anaemia, GI perforation",
+          "pregnancy": "Avoid; use contraception; not in breastfeeding",
+          "exam": "Oral DMARD acting intracellularly (JAK-STAT). **Boxed warnings**: serious infections, mortality, malignancy, MACE, thrombosis (ORAL Surveillance trial). Screen TB and consider **zoster vaccination (recombinant)** before start"
+        },
+        {
+          "generic": "Adalimumab / Etanercept (anti-TNF biologicals)",
+          "class_form": "biological DMARDs: **Adalimumab** = fully human anti-TNF-alpha IgG1 monoclonal antibody; **Etanercept** = soluble TNF receptor (p75)–Fc fusion protein; SC prefilled syringe/pen",
+          "brands": "Adalimumab: Humira, Exemptia (Indian biosimilar); Etanercept: Enbrel, Intacept (Indian biosimilar)",
+          "dose": "**Adalimumab 40 mg SC every 2 weeks** (with MTX; may increase to weekly if monotherapy). **Etanercept 50 mg SC once weekly** (or 25 mg twice weekly)",
+          "indications": "Moderate-severe RA not responding to MTX/csDMARDs (combine with MTX), psoriatic arthritis, **ankylosing spondylitis**, plaque psoriasis, JIA; adalimumab also **Crohn's disease, ulcerative colitis**, hidradenitis suppurativa, uveitis (etanercept is not effective in IBD)",
+          "contraindications": "**Active infection, active/latent untreated TB**, sepsis, **heart failure (NYHA III–IV)**, demyelinating disease (multiple sclerosis, optic neuritis), recent malignancy, hepatitis B (reactivation - screen), **live vaccines**, combination with other biologics (anakinra, abatacept)",
+          "moa": "Bind and neutralise **TNF-alpha** (etanercept also binds TNF-beta/lymphotoxin) -> prevent it from activating its receptors -> reduced cytokine cascade (IL-1, IL-6), endothelial adhesion molecules and osteoclast activation; adalimumab also lyses TNF-bearing cells",
+          "adverse": "Injection-site reactions, **serious infections and TB reactivation** (often extrapulmonary/disseminated), opportunistic infections (histoplasmosis, listeria), hepatitis B reactivation, lymphoma/skin cancers, drug-induced lupus, demyelination, worsening heart failure, anti-drug antibodies (adalimumab), cytopenias",
+          "pregnancy": "Can be continued in pregnancy when needed (IgG crosses placenta in third trimester -> avoid live vaccines like BCG/rotavirus in infant for 6 months); certolizumab has least placental transfer; compatible with breastfeeding",
+          "exam": "**Screen for latent TB before any anti-TNF** (IGRA/Mantoux + CXR); treat latent TB (e.g. isoniazid 6–9 months) at least 1 month before starting. Infliximab = chimeric IV mAb; etanercept = fusion protein (not antibody), not for IBD. Suffix -mab = monoclonal antibody, -cept = receptor fusion protein"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "DMARD monitoring and pregnancy summary",
+          "headers": ["Drug", "Key monitoring", "Pregnancy", "Signature toxicity"],
+          "rows": [
+            ["Methotrexate", "CBC, LFT, creatinine every 4–12 weeks; baseline CXR", "Contraindicated (stop 3 months before)", "Hepatotoxicity, marrow suppression, pneumonitis, mouth ulcers"],
+            ["Hydroxychloroquine", "Baseline eye exam; annual after 5 years", "Safe; continue", "Retinopathy (bull's-eye maculopathy)"],
+            ["Sulfasalazine", "CBC, LFT (frequent in first 3 months)", "Safe (with folic acid 5 mg)", "Agranulocytosis, oligospermia, orange urine"],
+            ["Leflunomide", "BP, LFT, CBC", "Contraindicated; cholestyramine washout", "Diarrhoea, hepatotoxicity, hypertension"],
+            ["Tofacitinib", "CBC, lipids, LFT; TB and zoster screening", "Avoid", "Herpes zoster, VTE, MACE"],
+            ["Anti-TNF (adalimumab, etanercept)", "TB, HBV, HCV screening; infection watch", "Can continue if needed; infant no live vaccine 6 months", "TB reactivation, infections, demyelination"]
+          ]
+        }
+      ],
+      "exam_points": "Methotrexate is the anchor DMARD, given once weekly with folic acid; antidote leucovorin. HCQ and sulfasalazine are safe in pregnancy; MTX and leflunomide are teratogenic. Leflunomide inhibits DHODH (washout with cholestyramine). Tofacitinib inhibits JAK1/3. Screen for TB before anti-TNF and JAK inhibitors. Triple therapy = MTX + SSZ + HCQ. Glucocorticoids used as short bridge therapy."
+    },
+    {
+      "title": "Centrally Acting Skeletal Muscle Relaxants",
+      "disease": "Painful muscle spasm (low back pain, neck pain, sprains), spasticity (multiple sclerosis, spinal cord injury, cerebral palsy, stroke), tetanus (diazepam, baclofen)",
+      "intro": "These drugs reduce skeletal muscle tone by acting in the **spinal cord and brainstem** (depress polysynaptic reflexes) without affecting the neuromuscular junction or consciousness at usual doses (unlike neuromuscular blockers used in anaesthesia). Two uses: (1) **acute painful muscle spasm** - short-term use, usually with an NSAID/paracetamol (many FDCs in India); (2) **spasticity** of upper motor neuron lesions - baclofen, tizanidine, diazepam, dantrolene. All cause sedation; warn against driving and alcohol.",
+      "hindi": "कमर/गर्दन की मांसपेशियों की ऐंठन में Thiocolchicoside या Chlorzoxazone कुछ दिनों के लिए देते हैं। स्पास्टिसिटी (लकवा, MS, spinal injury) में Baclofen या Tizanidine; Baclofen अचानक बंद न करें (दौरे पड़ सकते हैं)।",
+      "drugs": [
+        {
+          "generic": "Thiocolchicoside",
+          "class_form": "semi-synthetic sulfurated colchicoside derivative; muscle relaxant; tablet 4/8 mg, injection 4 mg/2 mL, gel; FDCs with aceclofenac/diclofenac/etoricoxib",
+          "brands": "Myoril; FDCs (e.g. Zerodol-TH)",
+          "dose": "Oral: **8 mg every 12 h, max 16 mg/day for max 7 days**. IM: 4 mg every 12 h for **max 5 days**",
+          "indications": "Adjuvant short-term treatment of **painful muscle contractures** in acute spinal pathology (low back pain, torticollis) in adults and adolescents >= 16 y",
+          "contraindications": "**Pregnancy, breastfeeding, women of child-bearing potential not using contraception**, children < 16 y, **epilepsy/seizure risk**, flaccid paralysis, muscle hypotonia",
+          "moa": "Acts on **GABA-A and glycine (strychnine-sensitive) receptors** in the CNS (it is actually a competitive GABA-A antagonist; muscle relaxant mechanism not fully clear) -> reduces muscle tone; has no colchicine-like anti-gout action",
+          "adverse": "Diarrhoea, nausea, gastralgia, drowsiness (less than others), allergic reactions, **seizures** (pro-convulsant); metabolite **3-demethylthiocolchicine causes aneuploidy** (abnormal chromosome number) -> risk of teratogenicity, male infertility, cancer at high dose",
+          "pregnancy": "**Contraindicated** (aneugenic metabolite)",
+          "exam": "**EMA 2013 restriction**: max 16 mg/day oral for 7 days, 8 mg/day IM for 5 days, only as adjuvant; not in pregnancy, lactation, children. Widely used in Indian FDCs"
+        },
+        {
+          "generic": "Tizanidine",
+          "class_form": "imidazoline; central alpha2-adrenergic agonist; tablet 2/4 mg; FDCs with NSAIDs",
+          "brands": "Sirdalud",
+          "dose": "Spasticity: start **2 mg once daily (night)**, increase by 2 mg every 3–4 days to usual 12–24 mg/day in 3–4 divided doses; **max 36 mg/day**. Painful spasm: 2–4 mg TDS short term. Taper when stopping",
+          "indications": "**Spasticity** (multiple sclerosis, spinal cord injury, stroke); acute painful muscle spasm (low back pain, neck pain) - short term; tension headache",
+          "contraindications": "**With strong CYP1A2 inhibitors - fluvoxamine, ciprofloxacin (contraindicated)**; also caution with oral contraceptives, other antihypertensives, alcohol; significant hepatic impairment",
+          "moa": "**Central alpha2-adrenergic agonist** -> presynaptic inhibition of excitatory amino acid (glutamate) release from spinal interneurons -> depresses polysynaptic reflexes -> reduced spasticity",
+          "adverse": "Drowsiness, **dry mouth**, dizziness, **hypotension, bradycardia**, muscle weakness (less than baclofen), **hepatotoxicity** (monitor LFT first 6 months), hallucinations; **rebound hypertension/tachycardia** on abrupt withdrawal",
+          "pregnancy": "Avoid unless clearly needed; avoid in lactation",
+          "exam": "Clonidine-like (alpha2 agonist) muscle relaxant; **ciprofloxacin and fluvoxamine (CYP1A2 inhibitors) contraindicated** - severe hypotension and sedation"
+        },
+        {
+          "generic": "Baclofen",
+          "class_form": "GABA derivative; GABA-B receptor agonist; tablet 5/10/20 mg, intrathecal injection",
+          "brands": "Liofen, Lioresal",
+          "dose": "Oral: **5 mg TDS**, increase by 5 mg per dose every 3 days; usual 30–60 mg/day; **max 80–100 mg/day** in divided doses. Intrathecal via pump for severe spasticity. Reduce dose in renal impairment. **Taper over 1–2 weeks**",
+          "indications": "**Spasticity** due to multiple sclerosis, spinal cord injury, cerebral palsy; trigeminal neuralgia (second line), intractable hiccups; alcohol use disorder (off-label, maintenance of abstinence)",
+          "contraindications": "Hypersensitivity; caution in **epilepsy**, renal impairment (accumulates -> encephalopathy), psychosis, peptic ulcer, elderly; additive CNS depression with alcohol, opioids, benzodiazepines",
+          "moa": "**GABA-B agonist** in spinal cord -> opens K+ channels (post-synaptic hyperpolarisation) and reduces Ca2+ influx in presynaptic terminals -> **decreased release of excitatory transmitters** -> inhibits mono- and polysynaptic reflexes",
+          "adverse": "Sedation, drowsiness, **muscle weakness/hypotonia**, dizziness, confusion, ataxia, nausea, urinary frequency, lowers seizure threshold; overdose: coma, respiratory depression. **Abrupt withdrawal: seizures, hallucinations, hyperthermia** (dangerous especially with intrathecal pump failure)",
+          "pregnancy": "Avoid if possible (neonatal withdrawal seizures reported); small amounts in milk",
+          "exam": "Only GABA-B agonist in clinical use; **never stop abruptly**. Best for spinal origin spasticity. Diazepam acts on GABA-A; dantrolene acts directly on muscle (ryanodine receptor) - also used for malignant hyperthermia"
+        },
+        {
+          "generic": "Chlorzoxazone",
+          "class_form": "benzoxazole derivative; centrally acting muscle relaxant; tablet 250/500 mg; FDCs with paracetamol and diclofenac/aceclofenac",
+          "brands": "FDCs: Mobizox (with diclofenac + paracetamol); many generics",
+          "dose": "250–500 mg TDS–QID orally (max 750 mg TDS–QID) for short-term use (about 1 week)",
+          "indications": "Adjunct to rest, physiotherapy and analgesics for **acute painful musculoskeletal conditions** (low back pain, sprains, strains, torticollis)",
+          "contraindications": "**Liver disease** (idiosyncratic hepatotoxicity), hypersensitivity, porphyria; additive CNS depression with alcohol and sedatives; disulfiram and isoniazid (CYP2E1) may increase levels",
+          "moa": "Acts mainly at **spinal cord and subcortical levels** -> **inhibits polysynaptic reflex arcs** involved in muscle spasm; sedative action contributes",
+          "adverse": "Drowsiness, dizziness, GI upset, **orange-red discoloration of urine** (harmless metabolite), rare **idiosyncratic hepatotoxicity** (stop if jaundice, dark urine), allergic reactions",
+          "pregnancy": "Safety not established; avoid",
+          "exam": "Used in Indian FDCs with paracetamol + NSAID; warn about hepatotoxicity and avoid long-term use. Efficacy of all spasm relaxants is modest; NSAID + rest + exercise remain the mainstay of back pain"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Baclofen = GABA-B agonist (do not stop suddenly); diazepam = GABA-A; tizanidine = central alpha2 agonist (avoid with ciprofloxacin/fluvoxamine); dantrolene = ryanodine receptor blocker acting directly on muscle (malignant hyperthermia). Thiocolchicoside: max 7 days oral, contraindicated in pregnancy (aneuploidy). Chlorzoxazone: orange urine, hepatotoxicity."
+    }
+  ],
+  "summary": [
+    "**Paracetamol** is the antipyretic of choice in children, pregnancy, dengue, malaria and typhoid: adult max **4 g/day**, child **10–15 mg/kg every 4–6 h** (max 60 mg/kg/day); overdose -> NAPQI -> hepatic necrosis; antidote **N-acetylcysteine**.",
+    "**Aspirin** is avoided in children < 16 y (**Reye syndrome**) and in **dengue** (bleeding); nimesulide is **banned below 12 years** in India.",
+    "Aspirin irreversibly acetylates COX; low dose (75–150 mg) is antiplatelet because platelets cannot make new COX.",
+    "NSAID adverse effects: GI ulcer/bleed, AKI, fluid retention, hypertension, bronchospasm; **naproxen** has lowest CV risk; **coxibs and diclofenac** raise MI/stroke risk; ketorolac max 5 days.",
+    "Opioid toxicity triad: coma, pin-point pupils, respiratory depression -> **naloxone**; tolerance does not develop to miosis and constipation; tramadol causes seizures and serotonin syndrome.",
+    "Neuropathic pain: **pregabalin/gabapentin** (alpha2-delta subunit of Ca2+ channels), **amitriptyline**, duloxetine; carbamazepine for trigeminal neuralgia.",
+    "Acute gout: NSAID, **low-dose colchicine** (diarrhoea first sign of toxicity) or steroid; **never start allopurinol during an attack**; target urate < 6 mg/dL.",
+    "Allopurinol + **azathioprine/6-MP** -> marrow toxicity; **HLA-B*58:01** -> SJS/TEN; febuxostat carries CV death warning; probenecid is avoided in stones/CKD and is antagonised by aspirin.",
+    "**Methotrexate once weekly + folic acid** is the anchor DMARD; antidote leucovorin; HCQ and sulfasalazine are safe in pregnancy; leflunomide inhibits DHODH (cholestyramine washout).",
+    "Before **anti-TNF biologics** (adalimumab, etanercept) and **JAK inhibitors** (tofacitinib) screen for latent TB, HBV and HCV; avoid live vaccines.",
+    "Muscle relaxants: **baclofen** (GABA-B, do not stop abruptly), **tizanidine** (alpha2 agonist; avoid with ciprofloxacin/fluvoxamine), **thiocolchicoside** (max 7 days; contraindicated in pregnancy), chlorzoxazone (hepatotoxicity, orange urine)."
+  ]
+}
