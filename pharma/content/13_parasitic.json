@@ -1,0 +1,871 @@
+{
+ "chapter_no": 13,
+ "part": "B",
+ "title": "Parasitic Diseases: Malaria, Protozoa & Worms",
+ "hindi_title": "परजीवी रोग: मलेरिया, प्रोटोज़ोआ और कृमि (Parasitic diseases)",
+ "classification": [
+  "**Antimalarials – blood schizonticides**: Chloroquine, Quinine, Mefloquine, Lumefantrine, Artemisinins (artesunate, artemether, arteether), Sulfadoxine-pyrimethamine, Doxycycline (slow)",
+  "**Tissue schizonticide / anti-relapse (hypnozoites)**: Primaquine, Tafenoquine",
+  "**Gametocide**: Primaquine (all species), Artemisinins; CQ/quinine (vivax gametocytes)",
+  "**ACTs (India)**: AS+SP (most states), Artemether-lumefantrine (North-East)",
+  "**Tissue amoebicides**: Metronidazole, Tinidazole, Ornidazole, Secnidazole (also Emetine, Chloroquine – liver only, old)",
+  "**Luminal amoebicides**: Diloxanide furoate, Paromomycin, Iodoquinol (old)",
+  "**Other antiprotozoals**: Nitazoxanide; Pyrimethamine + sulfadiazine (toxoplasma); Cotrimoxazole (PCP, isospora)",
+  "**Antileishmanials**: Liposomal amphotericin B, Miltefosine, Paromomycin, Sodium stibogluconate (obsolete in India)",
+  "**Anthelmintics – nematodes**: Albendazole, Mebendazole, Pyrantel, Ivermectin, Piperazine, DEC (filaria)",
+  "**Anthelmintics – cestodes/trematodes**: Praziquantel, Niclosamide, Albendazole (hydatid, NCC)"
+ ],
+ "sections": [
+  {
+   "title": "Antimalarial drugs (India NCVBDC 2023 guideline)",
+   "disease": "Malaria – P. vivax, P. falciparum, mixed, severe malaria, malaria in pregnancy, chemoprophylaxis",
+   "intro": "Diagnose every fever case in endemic areas by **RDT or microscopy** before treatment. **Vivax**: chloroquine 3 days + primaquine 0.25 mg/kg x 14 days. **Falciparum**: ACT (AS+SP; AL in North-East) x 3 days + primaquine 0.75 mg/kg single dose on day 2. **Mixed**: ACT + 14-day PQ. **Severe**: injectable artesunate. Life cycle: sporozoite → liver (tissue schizont; vivax/ovale hypnozoites) → RBC (blood schizont) → gametocytes (transmission).",
+   "hindi": "Vivax = क्लोरोक्वीन 3 दिन + प्राइमाक्वीन 14 दिन (relapse रोकने के लिए)। Falciparum = AS+SP (उत्तर-पूर्व में AL) + प्राइमाक्वीन एक dose। गंभीर मलेरिया में इंजेक्शन आर्टेसुनेट। G6PD कमी, गर्भावस्था और 1 साल से छोटे बच्चे में प्राइमाक्वीन नहीं।",
+   "drugs": [
+    {
+     "generic": "Chloroquine",
+     "class_form": "4-aminoquinoline blood schizonticide; tablets 250 mg salt = 150 mg base, syrup, injection (rarely)",
+     "brands": "Lariago, Resochin; free under NCVBDC",
+     "dose": "**25 mg base/kg over 3 days**: 10 mg/kg day 1, 10 mg/kg day 2, 5 mg/kg day 3. Adult: 600 mg base, 600 mg, 300 mg (4-4-2 tabs). Take after food",
+     "indications": "**P. vivax, P. ovale, P. malariae** (India 1st line for vivax); also amoebic liver abscess (old), RA/SLE (as HCQ)",
+     "contraindications": "Retinopathy, psoriasis, porphyria, epilepsy (caution), QT-prolonging drugs; antacids reduce absorption. Not for falciparum in India (resistance)",
+     "moa": "Concentrates in parasite food vacuole → inhibits **heme polymerase** → toxic free heme (ferriprotoporphyrin IX) kills trophozoite",
+     "adverse": "Bitter taste, nausea, **pruritus** (esp. dark skin), headache; high dose/long term: **retinopathy (bull's eye)**, QT prolongation, myopathy; overdose fatal in children",
+     "pregnancy": "**Safe in all trimesters** and lactation",
+     "exam": "Blood schizonticide only – no action on hypnozoites, so PQ must follow for radical cure. Falciparum resistant (PfCRT mutation)"
+    },
+    {
+     "generic": "Primaquine",
+     "class_form": "8-aminoquinoline tissue schizonticide + gametocide; tablets 2.5 mg, 7.5 mg base",
+     "brands": "many generics; free under NCVBDC",
+     "dose": "Vivax radical cure: **0.25 mg/kg/day x 14 days** (adult 15 mg/day). Falciparum: **single dose 0.75 mg/kg on day 2** (adult 45 mg) as gametocide. Give with food",
+     "indications": "**Radical cure of vivax/ovale** (kills liver hypnozoites → prevents relapse); **gametocidal** in falciparum (blocks transmission)",
+     "contraindications": "**G6PD deficiency** (haemolysis), **pregnancy**, **infants <1 y**, lactation of G6PD-unknown infant, quinacrine use, RA/SLE with granulocytopenia",
+     "moa": "Exact mechanism unclear: metabolites generate **reactive oxygen species** and interfere with parasite mitochondrial electron transport",
+     "adverse": "**Haemolytic anaemia in G6PD deficiency**, methaemoglobinaemia, abdominal cramps (take with food), leucopenia",
+     "pregnancy": "**Contraindicated in pregnancy** (foetal G6PD unknown): give weekly CQ prophylaxis till delivery, then PQ",
+     "exam": "Only drug (with tafenoquine) killing **hypnozoites**. Stop if dark urine. Ideally test G6PD; in G6PD def. 0.75 mg/kg weekly x 8 wk (per guideline)"
+    },
+    {
+     "generic": "Artesunate + Sulfadoxine-Pyrimethamine (AS+SP)",
+     "class_form": "ACT; blister combi-pack: artesunate 50 mg tabs + SP 500/25 mg tabs",
+     "brands": "free programme blister packs (age-coloured); generics",
+     "dose": "**Artesunate 4 mg/kg OD x 3 days + SP (25 mg/kg sulfadoxine / 1.25 mg/kg pyrimethamine) single dose day 1** + PQ 0.75 mg/kg day 2. Adult: AS 200 mg x 3 d + SP 1500/75 mg day 1",
+     "indications": "**Uncomplicated P. falciparum – 1st line in India (except North-East)**; mixed infection (+ 14-day PQ)",
+     "contraindications": "Sulfa allergy, **1st trimester** (SP), infants <6 wk (kernicterus), severe hepatic/renal disease, folate deficiency. Not for NE states (SP resistance)",
+     "moa": "Artesunate: endoperoxide bridge activated by heme iron → **free radicals** alkylate parasite proteins (fast-acting). SP: sequential block of folate synthesis (DHPS + DHFR)",
+     "adverse": "Nausea, dizziness; SP: rash, **Stevens-Johnson syndrome** (rare), megaloblastic anaemia; artesunate: delayed haemolysis (rare)",
+     "pregnancy": "Avoid in 1st trimester; usable in 2nd/3rd trimester",
+     "exam": "ACT = fast short-acting artemisinin + long-acting partner drug to prevent resistance. Never give artemisinin monotherapy"
+    },
+    {
+     "generic": "Artemether-Lumefantrine (AL)",
+     "class_form": "fixed-dose ACT; tablets 20/120 mg (also 40/240, 80/480)",
+     "brands": "Coartem; free programme packs",
+     "dose": "**Twice daily x 3 days** (0, 8 h, then BD) by weight: 5–14 kg 1 tab, 15–24 kg 2, 25–34 kg 3, ≥35 kg 4 tabs per dose. **Take with fatty food/milk**. + PQ day 2",
+     "indications": "**Uncomplicated falciparum in North-Eastern states** (SP resistance); all states for falciparum in 2nd/3rd trimester; follow-on after inj. artesunate",
+     "contraindications": "Infants <5 kg, 1st trimester (per national guideline – check current), QT prolongation, strong CYP3A4 inducers",
+     "moa": "Artemether: endoperoxide → free radicals. Lumefantrine (long t½): inhibits heme detoxification like CQ",
+     "adverse": "Headache, dizziness, GI upset, mild QT prolongation",
+     "pregnancy": "2nd and 3rd trimester; WHO (2022) also allows AL in 1st trimester",
+     "exam": "**NE states (Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura) = AL**; rest of India = AS+SP. Fatty food ↑ lumefantrine absorption"
+    },
+    {
+     "generic": "Artesunate injection",
+     "class_form": "water-soluble artemisinin; 60 mg vial (reconstitute with 5% bicarbonate then saline/dextrose); rectal suppository (pre-referral)",
+     "brands": "Falcigo, Larinate",
+     "dose": "**2.4 mg/kg IV/IM at 0, 12 and 24 h, then once daily** till patient can take oral (min 24 h), then **full 3-day oral ACT** + PQ. Children <20 kg: 3 mg/kg (WHO). Pre-referral rectal 10 mg/kg (<6 y)",
+     "indications": "**Severe/complicated malaria – drug of choice** (all trimesters per WHO); any species",
+     "contraindications": "Hypersensitivity to artemisinins. Monitor Hb for 4 wk",
+     "moa": "Rapid conversion to dihydroartemisinin → heme-iron activated **endoperoxide → free radicals**; kills ring stages → fastest parasite clearance",
+     "adverse": "**Post-artesunate delayed haemolysis** (1–3 wk), bradycardia, rash",
+     "pregnancy": "Use in all trimesters for severe malaria (benefit > risk)",
+     "exam": "Artesunate ↓ mortality vs quinine (SEAQUAMAT, AQUAMAT trials). No hypoglycaemia (unlike quinine)"
+    },
+    {
+     "generic": "Artemether / Arteether injection",
+     "class_form": "oil-soluble artemisinins; IM only",
+     "brands": "Larither (artemether), E-Mal (α/β arteether)",
+     "dose": "Artemether: **3.2 mg/kg IM day 1, then 1.6 mg/kg IM daily** x 4 days (or till oral). Arteether: 150 mg IM daily x 3 days (adults; ≈3 mg/kg)",
+     "indications": "Severe malaria **when IV/IM artesunate unavailable**; follow with full oral ACT",
+     "contraindications": "1st trimester (relative), hypersensitivity",
+     "moa": "Endoperoxide bridge → free radical damage to parasite proteins",
+     "adverse": "Injection-site pain, erratic absorption (oily), QT prolongation, neurotoxicity in animals",
+     "pregnancy": "Avoid in 1st trimester unless life-threatening",
+     "exam": "Second choice to artesunate because IM oil absorption is erratic. Arteether is an India-specific product"
+    },
+    {
+     "generic": "Quinine",
+     "class_form": "cinchona alkaloid blood schizonticide; tablets 300 mg salt, injection 300 mg/mL",
+     "brands": "many generics",
+     "dose": "Severe: **20 mg salt/kg loading** in 10 mL/kg 5% dextrose over 4 h, then **10 mg/kg 8-hourly** (infuse over 4 h; ↓ to 7 mg/kg after 48 h if still IV). Oral: 10 mg/kg TDS x 7 days **+ doxycycline or clindamycin**",
+     "indications": "Severe malaria **when artesunate unavailable**; **falciparum in 1st trimester** (per national guideline, with clindamycin 10 mg/kg BD x 7 d)",
+     "contraindications": "Tinnitus/optic neuritis, haemoglobinuria, myasthenia, QT prolongation, G6PD (caution); never IV bolus. Mefloquine shortly before",
+     "moa": "Like CQ: inhibits **heme polymerase** in food vacuole; also local anaesthetic, curare-like and oxytocic actions",
+     "adverse": "**Cinchonism** (tinnitus, deafness, vertigo, visual blur), **hypoglycaemia** (stimulates insulin), hypotension, QT prolongation, **blackwater fever** (haemolysis)",
+     "pregnancy": "Safe in all trimesters at therapeutic dose; monitor glucose",
+     "exam": "Hypoglycaemia is key toxicity, especially in pregnancy. Loading dose omitted if quinine/mefloquine received in last 24 h/12 h"
+    },
+    {
+     "generic": "Mefloquine",
+     "class_form": "quinoline methanol; tablets 250 mg",
+     "brands": "Lariam (global); limited in India",
+     "dose": "Prophylaxis: **250 mg once weekly**, start 2 wk before, continue 4 wk after leaving (children 5 mg/kg/week). Treatment (with artesunate): 25 mg/kg total in 2–3 doses",
+     "indications": "Chemoprophylaxis (CQ-resistant areas); partner of artesunate (AS+MQ) in ACT",
+     "contraindications": "**Neuropsychiatric disease (depression, psychosis, epilepsy)**, cardiac conduction defects, pilots/drivers (relative), with quinine/halofantrine",
+     "moa": "Blood schizonticide; long t½ (~3 wk); disrupts parasite heme handling / ribosome (80S) protein synthesis",
+     "adverse": "**Neuropsychiatric**: nightmares, anxiety, psychosis, seizures; dizziness, vomiting, bradycardia",
+     "pregnancy": "Can be used in 2nd/3rd trimester for prophylaxis (WHO); limited data in 1st",
+     "exam": "Long half-life → weekly dosing; avoid in psychiatric illness. Not used in India national treatment"
+    },
+    {
+     "generic": "Doxycycline",
+     "class_form": "tetracycline; capsules 100 mg",
+     "brands": "Doxy-1, Doxt, many generics",
+     "dose": "Prophylaxis: **100 mg daily**, start 1–2 days before, continue **4 weeks after** leaving (children >8 y: 1.5 mg/kg/day). Treatment adjunct: 100 mg BD x 7 days with quinine",
+     "indications": "**Short-term chemoprophylaxis** (<6 wk) for travellers/soldiers to high-risk areas; with quinine for falciparum; scrub typhus, leptospirosis",
+     "contraindications": "**Pregnancy, children <8 y**, lactation; antacids/iron/calcium reduce absorption",
+     "moa": "Binds **30S ribosome** → blocks aminoacyl-tRNA → slow blood schizonticide (affects apicoplast)",
+     "adverse": "Photosensitivity, oesophageal ulcer (take with water, upright), GI upset, candidiasis, tooth staining in children",
+     "pregnancy": "**Contraindicated** in pregnancy and lactation",
+     "exam": "Slow-acting: never used alone for treatment. Daily prophylaxis; continue 4 weeks after return"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "P. vivax / P. ovale – age-wise dose (NCVBDC). CQ 150 mg base tablets x 3 days; PQ 2.5 mg tablets daily x 14 days",
+     "headers": [
+      "Age",
+      "CQ Day 1",
+      "CQ Day 2",
+      "CQ Day 3",
+      "PQ daily x 14 days"
+     ],
+     "rows": [
+      [
+       "<1 year",
+       "½ tab (75 mg)",
+       "½ tab (75 mg)",
+       "¼ tab (37.5 mg)",
+       "**Nil** (contraindicated)"
+      ],
+      [
+       "1–4 years",
+       "1 (150 mg)",
+       "1 (150 mg)",
+       "½ (75 mg)",
+       "1 tab (2.5 mg)"
+      ],
+      [
+       "5–8 years",
+       "2 (300 mg)",
+       "2 (300 mg)",
+       "1 (150 mg)",
+       "2 tabs (5 mg)"
+      ],
+      [
+       "9–14 years",
+       "3 (450 mg)",
+       "3 (450 mg)",
+       "1½ (225 mg)",
+       "4 tabs (10 mg)"
+      ],
+      [
+       "≥15 years / adult",
+       "4 (600 mg)",
+       "4 (600 mg)",
+       "2 (300 mg)",
+       "6 tabs (15 mg)"
+      ],
+      [
+       "Pregnancy",
+       "As per age (full CQ)",
+       "",
+       "",
+       "**Nil** – weekly CQ till delivery, PQ after"
+      ]
+     ]
+    },
+    {
+     "caption": "P. falciparum (uncomplicated) – AS+SP age-wise blister packs + PQ single dose on day 2 (NCVBDC)",
+     "headers": [
+      "Age",
+      "Artesunate (OD x 3 days)",
+      "SP (Day 1 only)",
+      "PQ Day 2 (0.75 mg/kg)"
+     ],
+     "rows": [
+      [
+       "0–1 year",
+       "25 mg",
+       "250/12.5 mg",
+       "Nil"
+      ],
+      [
+       "1–4 years",
+       "50 mg",
+       "500/25 mg",
+       "7.5 mg"
+      ],
+      [
+       "5–8 years",
+       "100 mg",
+       "750/37.5 mg",
+       "15 mg"
+      ],
+      [
+       "9–14 years",
+       "150 mg",
+       "1000/50 mg",
+       "30 mg"
+      ],
+      [
+       "≥15 years / adult",
+       "200 mg",
+       "1500/75 mg",
+       "45 mg"
+      ]
+     ]
+    },
+    {
+     "caption": "Artemether-lumefantrine (20/120 mg) – North-East states and 2nd/3rd trimester; BD x 3 days with food",
+     "headers": [
+      "Weight (age approx.)",
+      "Tablets per dose",
+      "Schedule",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "5–14 kg (<3 y)",
+       "1",
+       "0 h, 8 h, then BD days 2–3 (6 doses)",
+       "+ PQ day 2 (age-wise)"
+      ],
+      [
+       "15–24 kg (3–8 y)",
+       "2",
+       "same",
+       "Fatty food/milk improves absorption"
+      ],
+      [
+       "25–34 kg (9–14 y)",
+       "3",
+       "same",
+       "Repeat dose if vomited within 30 min"
+      ],
+      [
+       "≥35 kg (≥15 y)",
+       "4",
+       "same",
+       "Not <5 kg"
+      ]
+     ]
+    },
+    {
+     "caption": "Severe (complicated) malaria – management",
+     "headers": [
+      "Step",
+      "What to do",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Recognise",
+       "Any of: impaired consciousness/coma, convulsions, prostration, shock, ARDS/pulmonary oedema, jaundice, Hb <7 g/dL, hypoglycaemia (<40 mg/dL), acidosis, AKI, haemoglobinuria, abnormal bleeding, hyperparasitaemia (>5%)",
+       "Mostly P. falciparum; P. vivax and P. knowlesi can also be severe"
+      ],
+      [
+       "Drug of choice",
+       "**Inj. artesunate 2.4 mg/kg IV/IM at 0, 12, 24 h, then daily**",
+       "Children <20 kg: 3 mg/kg"
+      ],
+      [
+       "Alternatives",
+       "Artemether 3.2 mg/kg IM then 1.6 mg/kg daily; arteether 150 mg IM x 3 d; **quinine** 20 mg/kg load then 10 mg/kg 8-hourly",
+       "Quinine: watch glucose, QT"
+      ],
+      [
+       "Switch to oral",
+       "After ≥24 h parenteral and able to swallow → **full 3-day ACT** (AS+SP or AL as per area) + PQ",
+       "Quinine course completed with doxy/clinda x 7 days"
+      ],
+      [
+       "Pre-referral",
+       "Rectal artesunate 10 mg/kg (children <6 y) or single IM artesunate/artemether",
+       "At sub-centre/ASHA level"
+      ],
+      [
+       "Supportive",
+       "Check glucose 4-hourly (10% dextrose), fluids carefully (avoid overload), paracetamol, anticonvulsant (diazepam/phenytoin), transfuse if Hb <5–7, dialysis for AKI, antibiotics if shock",
+       "**No steroids, no heparin, no mannitol**"
+      ]
+     ]
+    },
+    {
+     "caption": "Malaria in pregnancy (national guideline)",
+     "headers": [
+      "Situation",
+      "Treatment",
+      "Avoid"
+     ],
+     "rows": [
+      [
+       "P. vivax (any trimester)",
+       "Chloroquine 3 days; weekly CQ (300 mg base) prophylaxis till delivery; PQ after delivery/lactation",
+       "**Primaquine**"
+      ],
+      [
+       "P. falciparum, 1st trimester",
+       "**Quinine** 10 mg/kg TDS x 7 d + clindamycin (per national guideline); WHO 2022: AL acceptable",
+       "SP, primaquine, doxycycline"
+      ],
+      [
+       "P. falciparum, 2nd/3rd trimester",
+       "ACT as per area (AS+SP or **AL**)",
+       "Primaquine, doxycycline"
+      ],
+      [
+       "Severe malaria (any trimester)",
+       "**Inj. artesunate** (preferred); quinine if unavailable",
+       "Delay in treatment"
+      ],
+      [
+       "Key risks",
+       "Hypoglycaemia (esp. quinine), anaemia, abortion, IUGR, low birth weight, pulmonary oedema",
+       "—"
+      ]
+     ]
+    },
+    {
+     "caption": "Chemoprophylaxis (travellers, troops, short-term high-risk exposure)",
+     "headers": [
+      "Drug",
+      "Adult dose",
+      "Start / stop",
+      "Use / remarks"
+     ],
+     "rows": [
+      [
+       "**Doxycycline**",
+       "100 mg daily",
+       "1–2 days before → **4 weeks after** return",
+       "Short stays (<6 wk); not in pregnancy, <8 y"
+      ],
+      [
+       "**Mefloquine**",
+       "250 mg weekly",
+       "2 weeks before → 4 weeks after",
+       "Longer stays; avoid in psychiatric illness/epilepsy"
+      ],
+      [
+       "Chloroquine",
+       "300 mg base weekly",
+       "1 week before → 4 weeks after",
+       "Only where parasites CQ-sensitive; pregnancy (vivax)"
+      ],
+      [
+       "Atovaquone-proguanil",
+       "250/100 mg daily",
+       "1–2 days before → 7 days after",
+       "Causal prophylactic; costly, not in India programme"
+      ],
+      [
+       "Personal protection",
+       "LLIN/ITN bed nets, repellents, full sleeves",
+       "Always",
+       "Prevents all vector-borne disease"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "**Radical cure** = primaquine (hypnozoites). **Causal prophylaxis** (liver stage) = primaquine, atovaquone-proguanil. **Suppressive prophylaxis** = CQ, mefloquine, doxycycline. **Artemisinin monotherapy banned** in India (resistance). Quinine → hypoglycaemia; artesunate → delayed haemolysis. NE states use AL because of SP resistance (dhfr/dhps mutations). Malaria elimination target India: 2030."
+  },
+  {
+   "title": "Amoebiasis, giardiasis, trichomoniasis & other protozoa",
+   "disease": "Amoebic dysentery, amoebic liver abscess, cyst passers, giardiasis, trichomoniasis, bacterial vaginosis, cryptosporidiosis",
+   "intro": "**Nitroimidazoles** (metronidazole group) are prodrugs activated only in anaerobic cells (protozoa, anaerobic bacteria) → toxic radicals damage DNA. They are **tissue amoebicides**; because they are well absorbed, little drug reaches the colon lumen, so a **luminal amoebicide** (diloxanide/paromomycin) is added to clear cysts and prevent relapse.",
+   "hindi": "मेट्रोनिडाज़ोल पेट/लीवर के अमीबा को मारता है, फिर सिस्ट हटाने के लिए डाइलोक्सानाइड देते हैं। मेट्रोनिडाज़ोल के साथ शराब बिल्कुल नहीं (disulfiram जैसा reaction)। ट्राइकोमोनास में पति-पत्नी दोनों का इलाज करें।",
+   "drugs": [
+    {
+     "generic": "Metronidazole",
+     "class_form": "nitroimidazole; tablets 200/400 mg, suspension 200 mg/5 mL (benzoyl), IV 500 mg/100 mL, gel",
+     "brands": "Flagyl, Metrogyl",
+     "dose": "Intestinal amoebiasis: **400–800 mg TDS x 5–10 days**; liver abscess **800 mg TDS x 10 days** (or 500 mg IV 8-hourly). Giardiasis: 400 mg TDS x 5–7 days. Trichomoniasis: **2 g single** or 400 mg BD x 7 d. Child 7.5 mg/kg TDS (amoebiasis 10–15 mg/kg)",
+     "indications": "Amoebiasis (all tissue forms), giardiasis, **trichomoniasis**, bacterial vaginosis, anaerobic infections, C. difficile, H. pylori",
+     "contraindications": "**Alcohol** (disulfiram-like reaction; avoid till 48 h after), disulfiram (psychosis), warfarin (↑INR), lithium; reduce dose in severe liver disease",
+     "moa": "Prodrug: nitro group reduced in anaerobic organisms by ferredoxin → **toxic nitro radicals** → DNA strand breakage",
+     "adverse": "**Metallic taste**, nausea, dark urine, peripheral neuropathy (long use), seizures, disulfiram-like reaction",
+     "pregnancy": "Avoid high single dose in 1st trimester; otherwise considered safe. Lactation: stop feeding 12–24 h after 2 g dose",
+     "exam": "Tissue amoebicide; **follow with luminal agent** (diloxanide/paromomycin) to eradicate cysts"
+    },
+    {
+     "generic": "Tinidazole",
+     "class_form": "nitroimidazole (longer t½ ~12 h); tablets 300/500 mg",
+     "brands": "Tiniba, Fasigyn",
+     "dose": "Amoebiasis: **2 g OD x 3 days** (liver abscess 3–5 days). Giardiasis/trichomoniasis: **2 g single dose**. Child 50 mg/kg OD",
+     "indications": "Same as metronidazole; single-dose convenience in giardiasis, trichomoniasis, BV",
+     "contraindications": "Alcohol, 1st trimester, blood dyscrasia",
+     "moa": "Same as metronidazole – reduced nitro radicals damage DNA",
+     "adverse": "Metallic taste, nausea (less than metronidazole), disulfiram reaction",
+     "pregnancy": "Avoid in 1st trimester",
+     "exam": "Longer t½ → single/short course; better tolerated"
+    },
+    {
+     "generic": "Ornidazole",
+     "class_form": "nitroimidazole; tablets 500 mg, IV",
+     "brands": "Dazolic, many generics (also with ofloxacin)",
+     "dose": "Amoebiasis: **500 mg BD x 5–10 days**; giardiasis/trichomoniasis: 1.5 g single",
+     "indications": "Amoebiasis, giardiasis, trichomoniasis, anaerobic infections",
+     "contraindications": "1st trimester, CNS disease, liver disease (reduce dose)",
+     "moa": "Nitro-reduction → DNA damage",
+     "adverse": "Dizziness, headache, GI upset; **no definite disulfiram reaction**",
+     "pregnancy": "Avoid in 1st trimester",
+     "exam": "Popular in India; FDC ofloxacin+ornidazole widely (over)used for diarrhoea – irrational"
+    },
+    {
+     "generic": "Secnidazole",
+     "class_form": "long-acting nitroimidazole (t½ ~17 h); tablets 500 mg/1 g, granules 2 g",
+     "brands": "Secnil",
+     "dose": "**2 g single dose** (child 30 mg/kg) for intestinal amoebiasis, giardiasis, trichomoniasis, BV; liver abscess 1.5 g/day x 5 days",
+     "indications": "Intestinal amoebiasis, giardiasis, BV, trichomoniasis",
+     "contraindications": "Alcohol, 1st trimester, blood dyscrasia",
+     "moa": "Nitro radicals → DNA damage",
+     "adverse": "Metallic taste, nausea, vulvovaginal candidiasis",
+     "pregnancy": "Avoid in 1st trimester",
+     "exam": "Longest t½ → single-dose therapy"
+    },
+    {
+     "generic": "Diloxanide furoate",
+     "class_form": "luminal amoebicide; tablets 500 mg (often with metronidazole)",
+     "brands": "Entamizole (with metronidazole), Furamide (global)",
+     "dose": "**500 mg TDS x 10 days** (child 20 mg/kg/day in 3 doses)",
+     "indications": "**Asymptomatic cyst passers**; after metronidazole to clear cysts",
+     "contraindications": "Pregnancy (avoid 1st trimester), hypersensitivity",
+     "moa": "Unknown; furoate hydrolysed in gut → diloxanide kills trophozoites in lumen (poorly absorbed → high luminal level)",
+     "adverse": "Flatulence, nausea, pruritus – mild",
+     "pregnancy": "Avoid in early pregnancy; delay till after delivery if asymptomatic",
+     "exam": "**Luminal amoebicide of choice** (with paromomycin). Not effective in tissue/liver abscess"
+    },
+    {
+     "generic": "Nitazoxanide",
+     "class_form": "thiazolide broad-spectrum antiparasitic; tablets 500 mg, suspension 100 mg/5 mL",
+     "brands": "Nizonide",
+     "dose": "Adult **500 mg BD x 3 days** with food; 1–3 y 100 mg BD, 4–11 y 200 mg BD x 3 days",
+     "indications": "**Cryptosporidium** and giardia diarrhoea (children), amoebiasis (alternative), rotavirus (off-label), tapeworms",
+     "contraindications": "Hypersensitivity; caution hepatic/renal disease",
+     "moa": "Active metabolite tizoxanide inhibits **pyruvate:ferredoxin oxidoreductase (PFOR)** → blocks anaerobic energy metabolism",
+     "adverse": "Abdominal pain, diarrhoea, headache, **greenish-yellow urine**",
+     "pregnancy": "Limited data; use only if needed",
+     "exam": "Drug of choice for cryptosporidiosis in immunocompetent"
+    },
+    {
+     "generic": "Paromomycin (oral)",
+     "class_form": "aminoglycoside, non-absorbed luminal amoebicide; capsules 250 mg",
+     "brands": "Humatin (global); limited availability",
+     "dose": "**25–35 mg/kg/day in 3 divided doses x 7 days**",
+     "indications": "Luminal amoebiasis (cyst passers); cryptosporidium (partial); injectable form for kala-azar",
+     "contraindications": "Intestinal obstruction, renal impairment (if ulcerated bowel → absorption)",
+     "moa": "Binds **30S ribosome** → misreading of mRNA (protein synthesis inhibition)",
+     "adverse": "Diarrhoea, nausea; absorbed systemically in ulcerated bowel → nephro/ototoxicity",
+     "pregnancy": "Preferred luminal agent in pregnancy (not absorbed)",
+     "exam": "Luminal agent safe in pregnancy"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "Protozoal infections – drug of choice",
+     "headers": [
+      "Infection",
+      "Drug of choice",
+      "Alternative / add-on",
+      "Remarks"
+     ],
+     "rows": [
+      [
+       "Asymptomatic amoebic cyst passer",
+       "Diloxanide furoate 500 mg TDS x 10 d",
+       "Paromomycin",
+       "Luminal agent only"
+      ],
+      [
+       "Amoebic dysentery (colitis)",
+       "Metronidazole 400–800 mg TDS x 5–10 d",
+       "Tinidazole 2 g x 3 d",
+       "Then luminal agent"
+      ],
+      [
+       "Amoebic liver abscess",
+       "Metronidazole 800 mg TDS x 10 d",
+       "Tinidazole; aspiration if large/left lobe",
+       "Then luminal agent"
+      ],
+      [
+       "Giardiasis",
+       "Tinidazole 2 g single / metronidazole 400 mg TDS x 5–7 d",
+       "Nitazoxanide, albendazole 400 mg x 5 d",
+       "Malabsorption, steatorrhoea"
+      ],
+      [
+       "Trichomoniasis",
+       "Metronidazole 2 g single or 500 mg BD x 7 d",
+       "Tinidazole/secnidazole 2 g single",
+       "**Treat sexual partner**; avoid alcohol"
+      ],
+      [
+       "Cryptosporidiosis",
+       "Nitazoxanide x 3 d",
+       "In HIV: ART is key",
+       "Self-limiting in normal host"
+      ],
+      [
+       "Toxoplasmosis",
+       "Pyrimethamine + sulfadiazine + folinic acid",
+       "Cotrimoxazole; spiramycin in pregnancy",
+       "See Kala-azar section"
+      ],
+      [
+       "Pneumocystis (PCP)",
+       "Cotrimoxazole high dose",
+       "Pentamidine, primaquine + clindamycin",
+       "Fungus, but treated with antiprotozoals"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "Metallic taste + disulfiram-like reaction = metronidazole. Ornidazole: no disulfiram reaction. Secnidazole has longest t½. Nitazoxanide = DOC for cryptosporidium. Emetine (cardiotoxic) and dehydroemetine are obsolete. Trichomoniasis: single 2 g dose + partner treatment."
+  },
+  {
+   "title": "Kala-azar (visceral leishmaniasis) & toxoplasmosis",
+   "disease": "Visceral leishmaniasis (kala-azar), post-kala-azar dermal leishmaniasis (PKDL), toxoplasmosis",
+   "intro": "Kala-azar (L. donovani, vector sand-fly Phlebotomus argentipes) is endemic in Bihar, Jharkhand, West Bengal and UP. Diagnosis by **rK39 RDT**. India uses **single-dose liposomal amphotericin B 10 mg/kg** under the elimination programme; antimonials were abandoned due to resistance.",
+   "hindi": "काला-अज़ार (बिहार, झारखंड) में लाइपोसोमल एम्फोटेरिसिन B की एक ही dose (10 mg/kg) देते हैं। मिल्टेफ़ोसीन मुँह से दी जाने वाली दवा है पर गर्भ में बच्चे को नुकसान करती है, इसलिए गर्भनिरोध ज़रूरी।",
+   "drugs": [
+    {
+     "generic": "Liposomal amphotericin B",
+     "class_form": "polyene in liposomes; IV infusion 50 mg vial",
+     "brands": "AmBisome; free under NCVBDC kala-azar programme",
+     "dose": "**India: single dose 10 mg/kg IV infusion** (over 2 h, in 5% dextrose). Alternative combination: L-AmB 5 mg/kg single + miltefosine 7 d / paromomycin 10 d",
+     "indications": "**Visceral leishmaniasis (kala-azar) – 1st line in India**; PKDL (multiple doses); fungal infections (mucormycosis)",
+     "contraindications": "Hypersensitivity; caution renal impairment, with nephrotoxic drugs",
+     "moa": "Binds **ergosterol-like sterols** in Leishmania membrane → pores → leakage of ions → death. Liposome targets macrophages (where parasites live)",
+     "adverse": "Infusion reactions (fever, chills, rigors), hypokalaemia, nephrotoxicity (much less than conventional), back pain",
+     "pregnancy": "**Drug of choice in pregnancy** for kala-azar",
+     "exam": "Single-dose L-AmB 10 mg/kg = India's elimination strategy. Never mix with saline (precipitates)"
+    },
+    {
+     "generic": "Miltefosine",
+     "class_form": "alkylphosphocholine; capsules 10/50 mg – **first oral antileishmanial**",
+     "brands": "Impavido (global); programme supply",
+     "dose": "**2.5 mg/kg/day x 28 days** (adult >25 kg: 50 mg BD; <25 kg 50 mg OD) with food. PKDL: 12 weeks. Combination: 7–10 days with L-AmB or paromomycin",
+     "indications": "Kala-azar (combination/second line), **PKDL**, cutaneous leishmaniasis",
+     "contraindications": "**Pregnancy (teratogenic)**, lactation, Sjögren-Larsson syndrome. Women: pregnancy test + **contraception during and 5 months after** (label)",
+     "moa": "Disrupts parasite **membrane phospholipid & signal transduction** → apoptosis-like death",
+     "adverse": "**Vomiting, diarrhoea** (very common), raised creatinine/liver enzymes, **ocular toxicity (keratitis)** in PKDL",
+     "pregnancy": "**Contraindicated** – teratogenic",
+     "exam": "Oral but long t½ → resistance risk; mandatory contraception"
+    },
+    {
+     "generic": "Paromomycin (injection)",
+     "class_form": "aminoglycoside; IM injection",
+     "brands": "programme supply",
+     "dose": "**11 mg/kg base (15 mg/kg sulfate) IM daily x 21 days**; in combination with miltefosine x 10 days",
+     "indications": "Kala-azar (combination therapy, low cost)",
+     "contraindications": "Renal impairment, hearing loss, myasthenia, pregnancy",
+     "moa": "Binds **30S ribosome** → inhibits protein synthesis; also affects mitochondrial potential",
+     "adverse": "Injection-site pain, **ototoxicity, nephrotoxicity**, raised transaminases",
+     "pregnancy": "Avoid in pregnancy (aminoglycoside)",
+     "exam": "Cheap; used in combination to reduce resistance"
+    },
+    {
+     "generic": "Sodium stibogluconate",
+     "class_form": "pentavalent antimonial; IM/IV",
+     "brands": "not used in Bihar now",
+     "dose": "20 mg Sb/kg/day x 30 days",
+     "indications": "Kala-azar (historical; still used in East Africa); cutaneous leishmaniasis",
+     "contraindications": "Cardiac, renal, hepatic disease; pregnancy",
+     "moa": "Inhibits parasite glycolysis and fatty-acid oxidation (trypanothione reductase)",
+     "adverse": "**Cardiotoxicity (QT, arrhythmia)**, pancreatitis, arthralgia",
+     "pregnancy": "Avoid",
+     "exam": "Abandoned in Bihar due to >60% **resistance**"
+    },
+    {
+     "generic": "Pyrimethamine + Sulfadiazine",
+     "class_form": "DHFR inhibitor + sulfonamide; tablets 25 mg / 500 mg",
+     "brands": "many generics",
+     "dose": "Pyrimethamine **200 mg load, then 50–75 mg/day** + sulfadiazine 1–1.5 g QID + **folinic acid 10–25 mg/day**, for ≥6 weeks",
+     "indications": "**Toxoplasmosis** (encephalitis in HIV, chorioretinitis, congenital)",
+     "contraindications": "Sulfa allergy, G6PD deficiency, megaloblastic anaemia, 1st trimester",
+     "moa": "Sequential folate block: sulfadiazine inhibits **dihydropteroate synthase**, pyrimethamine inhibits **DHFR** → synergistic",
+     "adverse": "Bone-marrow suppression, rash/SJS, **crystalluria** (hydrate well)",
+     "pregnancy": "1st trimester: **spiramycin** instead; later trimesters use with folinic acid",
+     "exam": "Folinic acid (not folic acid) protects human cells. Prophylaxis in HIV (CD4 <100) = cotrimoxazole"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "Kala-azar treatment in India (NCVBDC)",
+     "headers": [
+      "Option",
+      "Regimen",
+      "Use"
+     ],
+     "rows": [
+      [
+       "1st line",
+       "**Liposomal amphotericin B 10 mg/kg single IV infusion**",
+       "All, including pregnancy & HIV (HIV: multiple doses)"
+      ],
+      [
+       "Combination 1",
+       "L-AmB 5 mg/kg single + miltefosine x 7 days",
+       "Alternative"
+      ],
+      [
+       "Combination 2",
+       "L-AmB 5 mg/kg single + paromomycin x 10 days",
+       "Alternative"
+      ],
+      [
+       "Combination 3",
+       "Miltefosine + paromomycin x 10 days",
+       "Where L-AmB unavailable"
+      ],
+      [
+       "PKDL",
+       "Miltefosine x 12 weeks or L-AmB multiple doses",
+       "Skin reservoir – must treat"
+      ],
+      [
+       "Vector control",
+       "Indoor residual spraying (synthetic pyrethroid), sand-fly control",
+       "Elimination target <1 case/10,000 at block level"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "First oral drug for kala-azar = miltefosine (teratogenic). Single-dose L-AmB = India's 1st line. SSG resistance in Bihar. Toxoplasmosis = pyrimethamine + sulfadiazine + folinic acid; spiramycin in pregnancy; cotrimoxazole prophylaxis in HIV."
+  },
+  {
+   "title": "Anthelmintics (drugs for worms)",
+   "disease": "Intestinal nematodes, strongyloidiasis, tapeworms, neurocysticercosis, hydatid disease, lymphatic filariasis, schistosomiasis",
+   "intro": "Most anthelmintics act by **paralysing the worm** (pyrantel – spastic; piperazine – flaccid; ivermectin – Cl⁻ channel; praziquantel – Ca²⁺ influx) or **starving it** (benzimidazoles block β-tubulin → glucose uptake). **National Deworming Day** (10 Feb, 10 Aug): albendazole 200 mg (1–2 y) or 400 mg (2–19 y) chewable, school/anganwadi-based. Filaria elimination uses annual **MDA (DA/IDA)**.",
+   "hindi": "पेट के कीड़ों के लिए एल्बेंडाज़ोल 400 mg एक बार (1–2 साल के बच्चे को 200 mg)। फाइलेरिया में DEC + एल्बेंडाज़ोल (+ आइवरमेक्टिन = IDA) साल में एक बार। दिमाग के कीड़े (NCC) में एल्बेंडाज़ोल के साथ स्टेरॉयड ज़रूर दें।",
+   "drugs": [
+    {
+     "generic": "Albendazole",
+     "class_form": "benzimidazole; tablets 400 mg (chewable), suspension 200 mg/5 mL",
+     "brands": "Zentel, Bandy; free under National Deworming Day",
+     "dose": "**400 mg single dose** (ascaris, hookworm, pinworm – repeat in 2 wk). **NDD: 1–2 y 200 mg (½ tab), 2–19 y 400 mg** (biannual). Strongyloides 400 mg BD x 3–7 d. **NCC 15 mg/kg/day (max 800 mg) x 8–30 d**; hydatid 400 mg BD x 28-day cycles",
+     "indications": "Roundworm, hookworm, pinworm, whipworm, strongyloides, **neurocysticercosis, hydatid cyst**, giardiasis, filaria (MDA with DEC/ivermectin), cutaneous larva migrans",
+     "contraindications": "**1st trimester pregnancy**, children <1 y; ocular cysticercosis (inflammation); caution liver disease",
+     "moa": "Binds **β-tubulin** → inhibits microtubule polymerisation → impaired glucose uptake → glycogen depletion and death of worm",
+     "adverse": "Single dose: GI upset, headache. Long courses: **hepatotoxicity**, neutropenia, alopecia (monitor LFT, CBC)",
+     "pregnancy": "Avoid 1st trimester; WHO allows single dose in 2nd/3rd trimester",
+     "exam": "Take with **fatty meal** for tissue infections (↑ absorption); empty stomach for gut worms. NDD on 10 Feb & 10 Aug"
+    },
+    {
+     "generic": "Mebendazole",
+     "class_form": "benzimidazole; tablets 100 mg (chewable)/500 mg, suspension",
+     "brands": "Mebex, Wormin",
+     "dose": "**100 mg BD x 3 days** or 500 mg single (ascaris, hookworm, whipworm). **Pinworm: 100 mg single, repeat after 2 wk**. Same dose for children >1 y",
+     "indications": "Intestinal nematodes, pinworm (treat whole family), whipworm",
+     "contraindications": "1st trimester pregnancy, <1 y",
+     "moa": "Binds **β-tubulin** → blocks microtubule assembly → glucose uptake ↓",
+     "adverse": "Abdominal pain, diarrhoea; **expulsion of ascaris through mouth/nose** (rare); high dose: neutropenia, hepatitis",
+     "pregnancy": "Avoid in 1st trimester",
+     "exam": "Poorly absorbed (good for gut worms, poor for tissue). Albendazole preferred for tissue infections"
+    },
+    {
+     "generic": "Ivermectin",
+     "class_form": "macrocyclic lactone (avermectin); tablets 3/6/12 mg, lotion",
+     "brands": "Ivermectol, Scabo",
+     "dose": "**200 µg/kg single dose**: strongyloides (2 days), scabies (repeat after 7–14 days), filaria MDA (150–200 µg/kg by height), head lice. Empty stomach",
+     "indications": "**Strongyloidiasis (DOC)**, **onchocerciasis (DOC)**, crusted/resistant scabies, lymphatic filariasis (IDA), head lice, cutaneous larva migrans",
+     "contraindications": "**Children <15 kg/<5 y, pregnancy, lactation (1st wk)**, Loa loa coinfection (encephalopathy), meningitis (BBB breach)",
+     "moa": "Activates **glutamate-gated Cl⁻ channels** in nerve/muscle of invertebrates → hyperpolarisation → **paralysis**; does not cross intact human BBB (P-gp)",
+     "adverse": "Mazzotti reaction (fever, itch, rash, lymphadenitis from dying microfilariae), dizziness",
+     "pregnancy": "Avoid in pregnancy",
+     "exam": "Microfilaricide (not adult worms). Mass use in IDA triple therapy. Not effective against COVID-19"
+    },
+    {
+     "generic": "Praziquantel",
+     "class_form": "isoquinoline-pyrazine; tablets 600 mg",
+     "brands": "Cysticide, Biltricide (global)",
+     "dose": "**Schistosomiasis 40 mg/kg single** (or 20 mg/kg x 3 in one day). **Taeniasis 5–10 mg/kg single**. **Neurocysticercosis 50 mg/kg/day in 3 doses x 15 days** (+ steroid). Liver flukes 25 mg/kg TDS x 1 d",
+     "indications": "**Schistosomiasis (DOC)**, **tapeworms (T. solium, T. saginata, H. nana – DOC)**, flukes (Clonorchis, Paragonimus), NCC",
+     "contraindications": "**Ocular cysticercosis** (destruction of eye), with strong CYP3A4 inducers (rifampicin ↓ levels); caution in NCC (seizures)",
+     "moa": "↑ **Ca²⁺ permeability** of worm tegument → spastic paralysis, tegument vacuolisation → exposed to host immunity",
+     "adverse": "Dizziness, headache, abdominal pain, fever (dying worms); NCC: seizures, raised ICP",
+     "pregnancy": "WHO allows use in pregnancy (schistosomiasis); lactation: withhold 72 h",
+     "exam": "**Not effective against hydatid** (use albendazole). Dexamethasone ↓ praziquantel levels, but still used in NCC"
+    },
+    {
+     "generic": "Diethylcarbamazine (DEC)",
+     "class_form": "piperazine derivative; tablets 50/100 mg",
+     "brands": "Banocide Forte, Hetrazan; free under NCVBDC MDA",
+     "dose": "Treatment: **6 mg/kg/day x 12 days** (in divided doses). **MDA (single annual dose)**: 2–5 y 100 mg, 6–14 y 200 mg, ≥15 y 300 mg, with albendazole 400 mg (DA) ± ivermectin (IDA). Tropical eosinophilia: 6 mg/kg/day x 3 wk",
+     "indications": "**Lymphatic filariasis (W. bancrofti, B. malayi)**, **tropical pulmonary eosinophilia (DOC)**, loiasis",
+     "contraindications": "**Pregnancy, children <2 y, seriously ill, onchocerciasis** (severe Mazzotti; blindness)",
+     "moa": "Unclear: **sensitises microfilariae to phagocytosis** (alters surface, arachidonic acid metabolism); mainly microfilaricidal, partly macrofilaricidal",
+     "adverse": "Nausea, headache; **Mazzotti-like reaction** (fever, itching, lymphangitis) due to killed microfilariae",
+     "pregnancy": "Contraindicated in pregnancy (MDA excludes pregnant women)",
+     "exam": "Give after food. DEC-fortified salt used in past. Excluded groups in MDA: <2 y, pregnancy, seriously ill"
+    },
+    {
+     "generic": "Pyrantel pamoate",
+     "class_form": "tetrahydropyrimidine; suspension 250 mg/5 mL, tablets 250 mg",
+     "brands": "Nemocid",
+     "dose": "**10 mg/kg single dose** (max 1 g); pinworm: repeat after 2 weeks; hookworm 10 mg/kg x 3 days",
+     "indications": "Roundworm, pinworm, hookworm",
+     "contraindications": "With **piperazine** (antagonism), liver disease",
+     "moa": "**Depolarising neuromuscular blocker** (nicotinic agonist) → **spastic paralysis** → worm expelled alive",
+     "adverse": "Mild GI upset, headache",
+     "pregnancy": "Considered safe in pregnancy (poor absorption)",
+     "exam": "Piperazine causes flaccid paralysis (GABA agonist) → antagonises pyrantel"
+    },
+    {
+     "generic": "Niclosamide",
+     "class_form": "salicylamide; chewable tablets 500 mg",
+     "brands": "Niclosan",
+     "dose": "**2 g single dose chewed** on empty stomach (child 11–34 kg 1 g; <11 kg 500 mg); followed by purgative after 2 h for T. solium. H. nana: 2 g day 1 then 1 g x 6 days",
+     "indications": "Tapeworms (T. saginata, D. latum, H. nana) – alternative to praziquantel",
+     "contraindications": "None major; caution T. solium (theoretical risk of cysticercosis from released eggs)",
+     "moa": "Inhibits **mitochondrial oxidative phosphorylation** (uncoupler) in tapeworm → scolex and segments killed and digested",
+     "adverse": "Mild GI upset; not absorbed",
+     "pregnancy": "Considered safe (not absorbed)",
+     "exam": "Kills only adult worm – no action on cysticerci. Praziquantel now preferred"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "Worm vs drug of choice",
+     "headers": [
+      "Worm / disease",
+      "Drug of choice",
+      "Alternatives",
+      "Remarks"
+     ],
+     "rows": [
+      [
+       "Roundworm (Ascaris)",
+       "**Albendazole 400 mg single**",
+       "Mebendazole, pyrantel, ivermectin",
+       "Intestinal obstruction → avoid piperazine+pyrantel together"
+      ],
+      [
+       "Hookworm (Ancylostoma, Necator)",
+       "**Albendazole 400 mg single**",
+       "Mebendazole, pyrantel",
+       "Treat anaemia with iron"
+      ],
+      [
+       "Pinworm (Enterobius)",
+       "**Albendazole/mebendazole single, repeat after 2 wk**",
+       "Pyrantel",
+       "Treat whole family; nail hygiene"
+      ],
+      [
+       "Whipworm (Trichuris)",
+       "**Albendazole 400 mg x 3 days**",
+       "Mebendazole 100 mg BD x 3 d",
+       "Single dose less effective"
+      ],
+      [
+       "Strongyloides",
+       "**Ivermectin 200 µg/kg x 1–2 days**",
+       "Albendazole 400 mg BD x 7 d",
+       "Hyperinfection in steroid users/HTLV-1"
+      ],
+      [
+       "Tapeworm (Taenia, H. nana)",
+       "**Praziquantel** 5–10 mg/kg single (H. nana 25 mg/kg)",
+       "Niclosamide, albendazole",
+       "—"
+      ],
+      [
+       "Neurocysticercosis",
+       "**Albendazole 15 mg/kg/day x 8–30 d + dexamethasone/prednisolone**",
+       "Praziquantel (or combination for >2 cysts) + antiepileptic",
+       "Steroid starts before cysticidal drug; avoid in cysticercal encephalitis"
+      ],
+      [
+       "Hydatid cyst (Echinococcus)",
+       "**Albendazole 400 mg BD** (28-day cycles) + surgery/PAIR",
+       "Mebendazole",
+       "Praziquantel ineffective alone"
+      ],
+      [
+       "Lymphatic filariasis",
+       "**DEC 6 mg/kg/day x 12 d** (+ albendazole)",
+       "Doxycycline 6 wk (kills Wolbachia); MDA: IDA/DA",
+       "Ivermectin not used alone for adult worm"
+      ],
+      [
+       "Schistosoma",
+       "**Praziquantel 40 mg/kg single**",
+       "Oxamniquine (S. mansoni)",
+       "Rare in India"
+      ],
+      [
+       "Cutaneous larva migrans",
+       "Albendazole 400 mg x 3 d / ivermectin single",
+       "Topical thiabendazole",
+       "—"
+      ],
+      [
+       "Trichinella",
+       "Albendazole + steroid",
+       "Mebendazole",
+       "—"
+      ]
+     ]
+    },
+    {
+     "caption": "Lymphatic filariasis Mass Drug Administration (MDA) – India",
+     "headers": [
+      "Regimen",
+      "Drugs (single annual dose)",
+      "Where",
+      "Excluded"
+     ],
+     "rows": [
+      [
+       "DA (two-drug)",
+       "DEC (age-wise 100/200/300 mg) + albendazole 400 mg",
+       "Most endemic districts",
+       "<2 y, pregnant women, seriously ill"
+      ],
+      [
+       "IDA (triple drug)",
+       "**Ivermectin (by height, ~200 µg/kg) + DEC + albendazole**",
+       "Selected high-burden districts (since 2018)",
+       "Above + ivermectin: <5 y / height <90 cm, lactating mother <1 wk"
+      ],
+      [
+       "Morbidity care",
+       "Limb hygiene, hydrocele surgery (MMDP)",
+       "All",
+       "—"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "Pyrantel (spastic) and piperazine (flaccid) are antagonistic. Praziquantel ineffective in hydatid; contraindicated in ocular cysticercosis. Ivermectin = DOC strongyloides & onchocerciasis. DEC = DOC tropical pulmonary eosinophilia. Doxycycline kills Wolbachia (endosymbiont of filaria). Mazzotti reaction = dying microfilariae."
+  }
+ ],
+ "summary": [
+  "Vivax: **CQ 25 mg/kg over 3 days (10-10-5) + PQ 0.25 mg/kg/day x 14 days**; adult CQ 600-600-300 mg base, PQ 15 mg/day",
+  "Falciparum: **AS (4 mg/kg x 3 d) + SP (day 1) + PQ 0.75 mg/kg single dose day 2**; **AL in North-East states**",
+  "Severe malaria: **inj. artesunate 2.4 mg/kg at 0, 12, 24 h then daily** → full oral ACT; quinine only if artesunate unavailable",
+  "Primaquine contraindicated in **G6PD deficiency, pregnancy, infants <1 y**",
+  "Pregnancy: vivax – CQ (no PQ); falciparum 1st trimester – quinine + clindamycin (national guideline); 2nd/3rd – ACT",
+  "Prophylaxis: doxycycline 100 mg daily (continue 4 wk after return); mefloquine 250 mg weekly",
+  "Amoebiasis: metronidazole (tissue) **followed by diloxanide furoate (luminal)**; avoid alcohol",
+  "Giardiasis/trichomoniasis: tinidazole/metronidazole 2 g single dose; treat partner in trichomoniasis",
+  "Kala-azar (India): **single-dose liposomal amphotericin B 10 mg/kg**; miltefosine = oral, teratogenic",
+  "Albendazole 400 mg single for roundworm/hookworm; NDD 200 mg (1–2 y), 400 mg (2–19 y)",
+  "Neurocysticercosis: albendazole + steroid (+ antiepileptic); hydatid: albendazole + surgery",
+  "Strongyloides: ivermectin; tapeworm & schistosoma: praziquantel; filaria: DEC; MDA = DA/IDA"
+ ]
+}

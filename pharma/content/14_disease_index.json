@@ -1,0 +1,1033 @@
+{
+ "chapter_no": 14,
+ "part": "C",
+ "title": "Disease-wise Quick Index (A to Z)",
+ "hindi_title": "रोग-अनुसार त्वरित सूची (A से Z)",
+ "classification": [
+  "**Viral diseases**: chickenpox, zoster, dengue, chikungunya, hepatitis, HIV, influenza, COVID-19, rabies, measles, mumps, mpox",
+  "**Bacterial diseases**: TB, leprosy, typhoid, cholera, dysentery, pneumonia, UTI, meningitis, tetanus, diphtheria, pertussis, STIs, leptospirosis, scrub typhus",
+  "**Fungal diseases**: tinea, candidiasis, mucormycosis, cryptococcosis, aspergillosis",
+  "**Parasitic diseases**: malaria, amoebiasis, giardiasis, kala-azar, worms, filaria, scabies",
+  "**Organ-wise conditions**: GI, respiratory, CVS, blood, kidney/urinary, endocrine & reproductive, CNS, joints, skin/eye, emergencies & poisoning"
+ ],
+ "sections": [
+  {
+   "title": "Viral diseases",
+   "disease": "Viral diseases",
+   "intro": "",
+   "hindi": "वायरल बीमारियों में ज़्यादातर सिर्फ़ लक्षणों का इलाज (बुखार में पैरासिटामोल) होता है – एंटीबायोटिक नहीं। डेंगू में ब्रूफ़ेन/एस्पिरिन बिल्कुल नहीं। टीका (vaccine) सबसे बड़ा बचाव है।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Viral diseases – A to Z",
+     "headers": [
+      "Disease",
+      "Type / Cause",
+      "Drug of choice (generic)",
+      "Alternatives",
+      "Supportive care / Prevention",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Chickenpox (varicella)",
+       "Varicella-zoster virus",
+       "Acyclovir 800 mg 5x/day x 7 d (adults, high risk; start <24 h)",
+       "Valacyclovir; IV acyclovir if severe/immunocompromised",
+       "Calamine, paracetamol (**no aspirin** – Reye's); varicella vaccine, VZIG",
+       "11"
+      ],
+      [
+       "Chikungunya",
+       "Alphavirus (Aedes)",
+       "No antiviral – paracetamol",
+       "NSAIDs after dengue excluded; HCQ/short steroid for chronic arthritis",
+       "Rest, fluids; mosquito control",
+       "11"
+      ],
+      [
+       "COVID-19",
+       "SARS-CoV-2",
+       "Mild: symptomatic; severe: dexamethasone 6 mg x 10 d + LMWH + O2",
+       "Remdesivir (moderate-severe), tocilizumab/baricitinib",
+       "Prone position, vaccination, masks",
+       "11"
+      ],
+      [
+       "Dengue",
+       "Flavivirus (Aedes aegypti)",
+       "No antiviral – **paracetamol**",
+       "IV crystalloids by warning signs; platelets only if bleeding",
+       "**Avoid NSAIDs/aspirin**, no steroids; Aedes control",
+       "11"
+      ],
+      [
+       "Hepatitis A / E",
+       "Enteric RNA viruses (faeco-oral)",
+       "Supportive – no antiviral",
+       "Liver transplant in fulminant failure",
+       "Safe water; Hep A vaccine; Hep E dangerous in pregnancy",
+       "11"
+      ],
+      [
+       "Hepatitis B (chronic)",
+       "DNA virus (blood, sexual, perinatal)",
+       "**Tenofovir (TDF/TAF)** or entecavir",
+       "Peg-interferon α",
+       "Vaccine at birth + HBIG to newborn of HBsAg+ mother",
+       "11"
+      ],
+      [
+       "Hepatitis C",
+       "RNA virus (blood)",
+       "**Sofosbuvir + velpatasvir** x 12 wk (pan-genotypic)",
+       "Sofosbuvir + daclatasvir",
+       "No vaccine; safe injections (NVHCP free drugs)",
+       "11"
+      ],
+      [
+       "Herpes simplex (oral/genital)",
+       "HSV-1/HSV-2",
+       "Acyclovir 400 mg TDS x 7–10 d",
+       "Valacyclovir, famciclovir; foscarnet (resistant)",
+       "Encephalitis: IV acyclovir 10 mg/kg 8-hourly",
+       "11"
+      ],
+      [
+       "Herpes zoster (shingles)",
+       "Reactivated VZV",
+       "**Valacyclovir 1 g TDS x 7 d** / acyclovir 800 mg 5x/day",
+       "Famciclovir",
+       "Analgesics; PHN: gabapentin/pregabalin, amitriptyline; zoster vaccine",
+       "11"
+      ],
+      [
+       "HIV/AIDS",
+       "Retrovirus (HIV-1/2)",
+       "**TLD**: tenofovir + lamivudine + dolutegravir (NACO)",
+       "TLE (efavirenz), PI-based 2nd line",
+       "Cotrimoxazole + TB preventive therapy; PEP within 72 h",
+       "11"
+      ],
+      [
+       "Influenza",
+       "Influenza A/B (H1N1)",
+       "**Oseltamivir 75 mg BD x 5 d** (high risk, early)",
+       "Zanamivir, baloxavir",
+       "Paracetamol, fluids; annual vaccine",
+       "11"
+      ],
+      [
+       "Measles",
+       "Paramyxovirus",
+       "Supportive + **vitamin A** (2 doses)",
+       "Antibiotics for secondary pneumonia",
+       "MR vaccine (9–12 and 16–24 mo)",
+       "11"
+      ],
+      [
+       "Mpox (monkeypox)",
+       "Orthopoxvirus",
+       "Supportive; **tecovirimat** in severe cases",
+       "Cidofovir, brincidofovir",
+       "Isolation; MVA-BN vaccine (high-risk)",
+       "11"
+      ],
+      [
+       "Mumps",
+       "Paramyxovirus",
+       "Supportive (paracetamol)",
+       "—",
+       "Cold compress, scrotal support in orchitis; MMR vaccine",
+       "11"
+      ],
+      [
+       "Rabies",
+       "Lyssavirus (dog bite)",
+       "**Post-exposure prophylaxis**: wound wash + ARV (ID/IM) ± RIG (Cat III)",
+       "Monoclonal antibody (Rabishield) instead of RIG",
+       "Pre-exposure vaccine for high risk; once symptomatic ~100% fatal",
+       "11"
+      ],
+      [
+       "Smallpox (variola)",
+       "Orthopoxvirus – **eradicated (WHO 1980)**",
+       "Tecovirimat (stockpile)",
+       "Vaccinia vaccine",
+       "Historical; India free 1977",
+       "11"
+      ],
+      [
+       "Viral URTI / common cold",
+       "Rhinovirus etc.",
+       "Symptomatic – **no antibiotics**",
+       "Paracetamol, saline nasal drops, antihistamine",
+       "Steam, fluids, hand hygiene",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bacterial diseases",
+   "disease": "Bacterial diseases",
+   "intro": "",
+   "hindi": "बैक्टीरियल बीमारी में सही एंटीबायोटिक, सही dose, पूरा course। टीबी में NTEP का 6 महीने का इलाज; बीच में दवा छोड़ने से MDR-TB होती है। दस्त में सबसे पहले ORS + ज़िंक।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Bacterial diseases – A to Z",
+     "headers": [
+      "Disease",
+      "Type / Cause",
+      "Drug of choice (generic)",
+      "Alternatives",
+      "Supportive care / Prevention",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Cholera",
+       "Vibrio cholerae",
+       "**ORS** + doxycycline 300 mg single",
+       "Azithromycin 1 g single (children, pregnancy)",
+       "Zinc in children; safe water; oral cholera vaccine",
+       "10"
+      ],
+      [
+       "Diarrhoea (acute watery)",
+       "Viral/bacterial/toxin",
+       "**ORS + zinc** (20 mg x 14 d in children)",
+       "Antibiotics only for cholera/dysentery",
+       "Continue feeding; avoid antimotility in children",
+       "1"
+      ],
+      [
+       "Diphtheria",
+       "Corynebacterium diphtheriae",
+       "**Diphtheria antitoxin (ADS)** + penicillin/erythromycin",
+       "Azithromycin",
+       "Airway care; DPT/pentavalent vaccine; contacts: erythromycin",
+       "10"
+      ],
+      [
+       "Dysentery (bacillary)",
+       "Shigella",
+       "**Ciprofloxacin 500 mg BD x 3 d**",
+       "Azithromycin, ceftriaxone",
+       "ORS, zinc",
+       "10"
+      ],
+      [
+       "Gonorrhoea",
+       "Neisseria gonorrhoeae",
+       "**Ceftriaxone 500 mg IM single** (+ azithro/doxy for chlamydia)",
+       "Cefixime 800 mg oral, spectinomycin",
+       "Treat partner; syndromic kit (NACO)",
+       "10"
+      ],
+      [
+       "Leprosy",
+       "Mycobacterium leprae",
+       "**MDT**: rifampicin + dapsone + clofazimine (PB 6 mo, MB 12 mo)",
+       "Ofloxacin, minocycline",
+       "Single-dose rifampicin PEP to contacts; reactions – prednisolone",
+       "10"
+      ],
+      [
+       "Leptospirosis",
+       "Leptospira (rat urine)",
+       "Mild: **doxycycline 100 mg BD x 7 d**; severe: **penicillin G / ceftriaxone**",
+       "Azithromycin, amoxicillin",
+       "Dialysis in AKI; doxycycline 200 mg weekly prophylaxis in floods",
+       "10"
+      ],
+      [
+       "Meningitis (bacterial)",
+       "Pneumococcus, meningococcus, H. influenzae",
+       "**Ceftriaxone 2 g IV BD** (+ vancomycin) + dexamethasone",
+       "Ampicillin added for Listeria (>50 y, neonates)",
+       "Rifampicin/cipro prophylaxis to contacts; Hib, PCV vaccines",
+       "10"
+      ],
+      [
+       "Pertussis (whooping cough)",
+       "Bordetella pertussis",
+       "**Azithromycin** x 5 d",
+       "Clarithromycin, cotrimoxazole",
+       "DPT vaccine; prophylaxis to contacts",
+       "10"
+      ],
+      [
+       "Pneumonia (community-acquired)",
+       "S. pneumoniae, atypicals",
+       "OPD: **amoxicillin** ± azithromycin; ward: ceftriaxone + azithromycin",
+       "Respiratory FQ (levofloxacin) – avoid if TB suspected",
+       "O2, fluids; PCV, influenza vaccine",
+       "10"
+      ],
+      [
+       "Scrub typhus",
+       "Orientia tsutsugamushi (mite; eschar)",
+       "**Doxycycline 100 mg BD x 7 d**",
+       "Azithromycin (pregnancy, children); IV doxy/azithro if severe",
+       "Avoid bushes, protective clothing",
+       "10"
+      ],
+      [
+       "Syphilis",
+       "Treponema pallidum",
+       "**Benzathine penicillin 2.4 MU IM** (single; late: weekly x 3)",
+       "Doxycycline 100 mg BD x 14–28 d",
+       "Jarisch-Herxheimer reaction; antenatal VDRL screening",
+       "10"
+      ],
+      [
+       "Tetanus",
+       "Clostridium tetani toxin",
+       "**TIG 250–500 IU** + metronidazole + diazepam",
+       "Penicillin G; magnesium sulphate for spasms",
+       "Wound care, ICU; Td vaccine (pregnancy)",
+       "10"
+      ],
+      [
+       "Tuberculosis",
+       "Mycobacterium tuberculosis",
+       "**2HRZE + 4HRE** (daily, weight-band FDC; NTEP)",
+       "MDR: BPaLM (bedaquiline, pretomanid, linezolid, moxifloxacin)",
+       "Pyridoxine; Ni-kshay Poshan; TPT (3HP/6H) for contacts; BCG",
+       "10"
+      ],
+      [
+       "Typhoid (enteric fever)",
+       "Salmonella Typhi",
+       "**Azithromycin** 1 g OD x 7 d (uncomplicated) / **ceftriaxone** (severe)",
+       "Cefixime; FQ resistance common in India",
+       "Safe water; typhoid conjugate vaccine",
+       "10"
+      ],
+      [
+       "UTI (uncomplicated cystitis)",
+       "E. coli mostly",
+       "**Nitrofurantoin 100 mg BD x 5 d**",
+       "Fosfomycin 3 g single; cotrimoxazole (if sensitive)",
+       "Fluids; culture in pyelonephritis/pregnancy",
+       "5"
+      ],
+      [
+       "UTI – pyelonephritis",
+       "E. coli, Klebsiella",
+       "**Ceftriaxone** IV then oral per culture",
+       "Piperacillin-tazobactam, carbapenem (ESBL)",
+       "Hydration, culture before antibiotic",
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fungal diseases",
+   "disease": "Fungal diseases",
+   "intro": "",
+   "hindi": "दाद (tinea) में स्टेरॉयड वाली क्रीम (क्वाड्रिडर्म जैसी) न लगाएँ – बीमारी बिगड़ती है। म्यूकरमाइकोसिस में शुगर कंट्रोल + लाइपोसोमल एम्फोटेरिसिन B + सर्जरी।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Fungal diseases – A to Z",
+     "headers": [
+      "Disease",
+      "Type / Cause",
+      "Drug of choice (generic)",
+      "Alternatives",
+      "Supportive care / Prevention",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Aspergillosis (invasive)",
+       "Aspergillus",
+       "**Voriconazole**",
+       "Isavuconazole, liposomal AmB",
+       "Reduce immunosuppression",
+       "12"
+      ],
+      [
+       "Candidiasis – oral/vaginal",
+       "Candida albicans",
+       "Oral: clotrimazole troche/nystatin; vaginal: **fluconazole 150 mg single**",
+       "Clotrimazole pessary",
+       "Treat diabetes, stop unnecessary antibiotics/steroid",
+       "12"
+      ],
+      [
+       "Candidiasis – systemic (candidaemia)",
+       "Candida spp. incl. C. auris",
+       "**Echinocandin (caspofungin/micafungin)**",
+       "Fluconazole (sensitive), AmB",
+       "Remove central line",
+       "12"
+      ],
+      [
+       "Cryptococcal meningitis",
+       "Cryptococcus neoformans (HIV)",
+       "**AmB + flucytosine** induction, then fluconazole",
+       "AmB + fluconazole",
+       "Therapeutic LPs for raised ICP; delay ART 4–6 wk",
+       "12"
+      ],
+      [
+       "Mucormycosis",
+       "Rhizopus, Mucor (diabetes, steroids)",
+       "**Liposomal amphotericin B 5 mg/kg/day** + surgical debridement",
+       "Posaconazole, isavuconazole (step-down)",
+       "Control blood sugar, rational steroids",
+       "12"
+      ],
+      [
+       "Pityriasis versicolor",
+       "Malassezia",
+       "**Ketoconazole 2% shampoo/selenium sulfide**",
+       "Fluconazole oral",
+       "Recurrence common",
+       "12"
+      ],
+      [
+       "Tinea (dermatophytosis) – skin",
+       "Trichophyton, Microsporum",
+       "Topical **luliconazole/terbinafine**; extensive: **itraconazole 100–200 mg/day**",
+       "Terbinafine oral",
+       "Dry skin, loose cotton clothes; **avoid steroid-antifungal creams**",
+       "12"
+      ],
+      [
+       "Tinea capitis / onychomycosis",
+       "Dermatophytes",
+       "**Terbinafine** (nail 6–12 wk) / griseofulvin (capitis, children)",
+       "Itraconazole pulse",
+       "Long treatment; treat contacts",
+       "12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parasitic diseases",
+   "disease": "Parasitic diseases",
+   "intro": "",
+   "hindi": "मलेरिया की जाँच (RDT) करके ही दवा दें। पेट के कीड़ों के लिए एल्बेंडाज़ोल, खुजली (scabies) में पूरे परिवार का इलाज परमेथ्रिन से एक साथ।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Parasitic diseases (protozoa, worms, ectoparasites) – A to Z",
+     "headers": [
+      "Disease",
+      "Type / Cause",
+      "Drug of choice (generic)",
+      "Alternatives",
+      "Supportive care / Prevention",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Amoebiasis",
+       "Entamoeba histolytica",
+       "**Metronidazole** then **diloxanide furoate**",
+       "Tinidazole, ornidazole; paromomycin",
+       "Safe water; liver abscess may need aspiration",
+       "13"
+      ],
+      [
+       "Ascariasis (roundworm)",
+       "Ascaris lumbricoides",
+       "**Albendazole 400 mg single**",
+       "Mebendazole, pyrantel",
+       "National Deworming Day; sanitation",
+       "13"
+      ],
+      [
+       "Cysticercosis (neuro-)",
+       "Taenia solium larvae",
+       "**Albendazole + steroid** (+ antiepileptic)",
+       "Praziquantel",
+       "Pork hygiene, hand washing",
+       "13"
+      ],
+      [
+       "Filariasis (lymphatic)",
+       "W. bancrofti, B. malayi (Culex)",
+       "**DEC 6 mg/kg/day x 12 d**",
+       "Doxycycline; MDA = DA / IDA (ivermectin + DEC + albendazole)",
+       "Limb hygiene, hydrocele surgery",
+       "13"
+      ],
+      [
+       "Giardiasis",
+       "Giardia lamblia",
+       "**Tinidazole 2 g single**",
+       "Metronidazole, nitazoxanide",
+       "Safe water",
+       "13"
+      ],
+      [
+       "Head lice (pediculosis)",
+       "Pediculus humanus capitis",
+       "**Permethrin 1% lotion**, repeat at 7–10 d",
+       "Ivermectin lotion/oral, malathion",
+       "Fine comb, treat contacts",
+       "9"
+      ],
+      [
+       "Hookworm",
+       "Ancylostoma, Necator",
+       "**Albendazole 400 mg single**",
+       "Mebendazole, pyrantel",
+       "Iron for anaemia; footwear",
+       "13"
+      ],
+      [
+       "Hydatid cyst",
+       "Echinococcus granulosus",
+       "**Albendazole 400 mg BD** + surgery/PAIR",
+       "Mebendazole",
+       "Dog deworming",
+       "13"
+      ],
+      [
+       "Kala-azar (visceral leishmaniasis)",
+       "Leishmania donovani (sand-fly)",
+       "**Liposomal AmB 10 mg/kg single dose**",
+       "Miltefosine + paromomycin",
+       "Indoor residual spray; treat PKDL",
+       "13"
+      ],
+      [
+       "Malaria – falciparum (uncomplicated)",
+       "Plasmodium falciparum",
+       "**AS+SP x 3 d + PQ 0.75 mg/kg single** (AL in North-East)",
+       "AL; quinine + clindamycin (1st trimester)",
+       "Bed nets (LLIN), RDT before treatment",
+       "13"
+      ],
+      [
+       "Malaria – severe",
+       "Mostly P. falciparum",
+       "**Inj. artesunate 2.4 mg/kg 0, 12, 24 h then daily**",
+       "Artemether/arteether IM, quinine IV",
+       "Glucose monitoring, fluids, anticonvulsant",
+       "13"
+      ],
+      [
+       "Malaria – vivax",
+       "Plasmodium vivax",
+       "**Chloroquine 3 d + primaquine 0.25 mg/kg x 14 d**",
+       "ACT if CQ-resistant",
+       "Check G6PD; no PQ in pregnancy/<1 y",
+       "13"
+      ],
+      [
+       "Pinworm (threadworm)",
+       "Enterobius vermicularis",
+       "**Albendazole/mebendazole single, repeat at 2 wk**",
+       "Pyrantel",
+       "Treat family, cut nails",
+       "13"
+      ],
+      [
+       "Scabies",
+       "Sarcoptes scabiei (mite)",
+       "**Permethrin 5% cream** neck down, repeat at 1 wk",
+       "**Oral ivermectin 200 µg/kg** x 2 doses; benzyl benzoate",
+       "Treat all contacts, wash clothes/bedding; antihistamine",
+       "9"
+      ],
+      [
+       "Strongyloidiasis",
+       "Strongyloides stercoralis",
+       "**Ivermectin 200 µg/kg x 1–2 d**",
+       "Albendazole",
+       "Screen before steroids/immunosuppression",
+       "13"
+      ],
+      [
+       "Tapeworm (taeniasis)",
+       "Taenia saginata/solium",
+       "**Praziquantel 5–10 mg/kg single**",
+       "Niclosamide 2 g",
+       "Cook meat well",
+       "13"
+      ],
+      [
+       "Toxoplasmosis",
+       "Toxoplasma gondii",
+       "**Pyrimethamine + sulfadiazine + folinic acid**",
+       "Cotrimoxazole; spiramycin (pregnancy)",
+       "Cotrimoxazole prophylaxis in HIV",
+       "13"
+      ],
+      [
+       "Trichomoniasis",
+       "Trichomonas vaginalis",
+       "**Metronidazole 2 g single** / 500 mg BD x 7 d",
+       "Tinidazole, secnidazole",
+       "**Treat partner**; avoid alcohol",
+       "13"
+      ],
+      [
+       "Whipworm (trichuriasis)",
+       "Trichuris trichiura",
+       "**Albendazole 400 mg x 3 d**",
+       "Mebendazole",
+       "Sanitation",
+       "13"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Common symptoms & non-infective conditions (organ-wise)",
+   "disease": "Common symptoms & non-infective conditions (organ-wise)",
+   "intro": "",
+   "hindi": "हर बीमारी की पहली पसंद (drug of choice) याद रखें; साथ में जीवनशैली सुधार (नमक कम, व्यायाम, धूम्रपान बंद) उतना ही ज़रूरी है। इमरजेंसी: एनाफिलेक्सिस = एड्रेनालिन IM, OP ज़हर = एट्रोपिन, साँप काटना = ASV।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Symptoms & organ-system conditions – A to Z",
+     "headers": [
+      "Disease",
+      "Type / Cause",
+      "Drug of choice (generic)",
+      "Alternatives",
+      "Supportive care / Prevention",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Acne vulgaris",
+       "Skin – pilosebaceous",
+       "Topical **benzoyl peroxide + adapalene**; ± topical clindamycin",
+       "Oral doxycycline; isotretinoin (severe; teratogenic)",
+       "Non-comedogenic products",
+       "9"
+      ],
+      [
+       "Allergic rhinitis",
+       "ENT – IgE mediated",
+       "**Intranasal steroid (fluticasone/mometasone)**",
+       "Cetirizine/levocetirizine, montelukast",
+       "Allergen avoidance, saline wash",
+       "2"
+      ],
+      [
+       "Anaemia – iron deficiency",
+       "Blood",
+       "**Ferrous sulphate** (60 mg elemental iron OD/alternate day) + folic acid",
+       "IV ferric carboxymaltose / iron sucrose",
+       "Deworming; Anaemia Mukt Bharat IFA",
+       "4"
+      ],
+      [
+       "Anaemia – megaloblastic",
+       "Blood (B12/folate deficiency)",
+       "**Vitamin B12 (cyanocobalamin/methylcobalamin) IM** + folic acid",
+       "Oral B12 high dose",
+       "Never give folate alone in B12 deficiency",
+       "4"
+      ],
+      [
+       "Anaphylaxis",
+       "Emergency – type I hypersensitivity",
+       "**Adrenaline 0.5 mg IM (1:1000) anterolateral thigh**, repeat 5 min",
+       "IV fluids, salbutamol; adjunct hydrocortisone, chlorpheniramine",
+       "Lie flat, legs up; auto-injector for future",
+       "3"
+      ],
+      [
+       "Angina (stable)",
+       "CVS – coronary",
+       "**Sublingual nitroglycerin** (acute) + **β-blocker** + aspirin + statin",
+       "CCB, long-acting nitrate, ranolazine, nicorandil, ivabradine",
+       "Stop smoking, BP/lipid control",
+       "3"
+      ],
+      [
+       "Anxiety disorder",
+       "CNS – psychiatric",
+       "**SSRI (escitalopram, sertraline)**",
+       "Benzodiazepine short term, buspirone, propranolol (performance)",
+       "CBT",
+       "7"
+      ],
+      [
+       "Asthma",
+       "Respiratory",
+       "**ICS-formoterol** (reliever + maintenance, GINA)",
+       "Salbutamol PRN, LAMA, montelukast; biologics",
+       "Acute: salbutamol neb + ipratropium + steroid + O2",
+       "2"
+      ],
+      [
+       "Atrial fibrillation",
+       "CVS – arrhythmia",
+       "Rate: **β-blocker (metoprolol)**; anticoagulation (CHA₂DS₂-VASc): **DOAC/warfarin**",
+       "Diltiazem, digoxin; rhythm: amiodarone, DC cardioversion",
+       "Treat thyroid, BP",
+       "3"
+      ],
+      [
+       "Benign prostatic hyperplasia",
+       "Urinary – prostate",
+       "**Tamsulosin 0.4 mg** (α1A blocker)",
+       "Finasteride/dutasteride (large prostate), tadalafil",
+       "Avoid anticholinergics/decongestants",
+       "5"
+      ],
+      [
+       "Conjunctivitis – bacterial / allergic",
+       "Eye",
+       "Bacterial: **moxifloxacin eye drops**; allergic: **olopatadine**",
+       "Chloramphenicol, tobramycin; ketotifen; viral – supportive",
+       "Hand hygiene; avoid steroid drops without slit-lamp",
+       "9"
+      ],
+      [
+       "Constipation",
+       "GI",
+       "**Ispaghula (fibre)** / osmotic: lactulose, PEG",
+       "Bisacodyl, senna (stimulants), sodium picosulphate",
+       "Fluids, fibre, exercise",
+       "1"
+      ],
+      [
+       "Contraception",
+       "Reproductive",
+       "**Combined OC pill (levonorgestrel + EE)**; Cu-T 380A",
+       "DMPA (Antara), Chhaya (centchroman weekly), POP, implant",
+       "Emergency: levonorgestrel 1.5 mg within 72 h",
+       "6"
+      ],
+      [
+       "COPD",
+       "Respiratory",
+       "**LAMA (tiotropium)** ± LABA",
+       "LABA+LAMA+ICS (frequent exacerbations), roflumilast",
+       "Stop smoking, O2, vaccines, rehab",
+       "2"
+      ],
+      [
+       "Cough – dry",
+       "Respiratory symptom",
+       "Treat cause; **dextromethorphan** (short term)",
+       "Honey, codeine (avoid <12 y), levocloperastine",
+       "Avoid irrational cough FDCs",
+       "2"
+      ],
+      [
+       "Cough – productive",
+       "Respiratory symptom",
+       "Fluids/steam; **ambroxol/bromhexine** (limited benefit)",
+       "Guaifenesin; treat infection",
+       "Don't suppress productive cough",
+       "2"
+      ],
+      [
+       "Deep vein thrombosis / PE",
+       "Blood – venous thrombosis",
+       "**LMWH (enoxaparin) → DOAC (rivaroxaban/apixaban)** or warfarin x 3 mo",
+       "UFH; thrombolysis (massive PE)",
+       "Early mobilisation, prophylactic LMWH after surgery",
+       "4"
+      ],
+      [
+       "Depression",
+       "CNS – psychiatric",
+       "**SSRI (escitalopram/sertraline/fluoxetine)**",
+       "SNRI, mirtazapine, TCA, bupropion; ECT",
+       "Psychotherapy; suicide risk in early phase",
+       "7"
+      ],
+      [
+       "Diabetes mellitus – type 1",
+       "Endocrine – insulin deficiency",
+       "**Insulin (basal-bolus: glargine + regular/aspart)**",
+       "Insulin pump",
+       "Diet, glucose monitoring; DKA: IV insulin + fluids + K⁺",
+       "6"
+      ],
+      [
+       "Diabetes mellitus – type 2",
+       "Endocrine – insulin resistance",
+       "**Metformin**",
+       "SGLT2i (empagliflozin), GLP-1 RA, DPP-4i, sulfonylurea, insulin",
+       "Diet, exercise, weight loss",
+       "6"
+      ],
+      [
+       "Eclampsia / severe pre-eclampsia",
+       "Obstetric emergency",
+       "**Magnesium sulphate** (Pritchard: 4 g IV + 10 g IM load)",
+       "Antihypertensive: labetalol IV, nifedipine oral",
+       "Delivery is definitive; calcium gluconate antidote",
+       "6"
+      ],
+      [
+       "Epilepsy – focal",
+       "CNS",
+       "**Carbamazepine / oxcarbazepine** or levetiracetam",
+       "Lamotrigine, phenytoin",
+       "Status epilepticus: lorazepam/diazepam IV → phenytoin/levetiracetam",
+       "7"
+      ],
+      [
+       "Epilepsy – generalised (GTCS, absence, myoclonic)",
+       "CNS",
+       "**Sodium valproate** (absence: ethosuximide/valproate)",
+       "Levetiracetam, lamotrigine",
+       "Avoid valproate in women of child-bearing age",
+       "7"
+      ],
+      [
+       "Fever / PUO approach",
+       "Symptom – many causes",
+       "**Paracetamol** 15 mg/kg (adult 500–1000 mg 6-hourly, max 4 g/day)",
+       "Ibuprofen (if dengue excluded)",
+       "Test malaria (RDT), dengue, typhoid, scrub, TB, UTI before antibiotics; no empirical steroids",
+       "8"
+      ],
+      [
+       "Gastro-oesophageal reflux disease (GERD)",
+       "GI – acid",
+       "**PPI (pantoprazole 40 mg OD)** x 8 wk",
+       "H2 blocker, vonoprazan, antacid-alginate",
+       "Raise head of bed, avoid late meals, weight loss",
+       "1"
+      ],
+      [
+       "Glaucoma – acute angle closure",
+       "Eye emergency",
+       "**IV acetazolamide + pilocarpine + IV mannitol**",
+       "Timolol drops; laser iridotomy (definitive)",
+       "Avoid atropine/anticholinergics",
+       "9"
+      ],
+      [
+       "Glaucoma – open angle",
+       "Eye",
+       "**Latanoprost** (PG analogue) at night",
+       "Timolol, brimonidine, dorzolamide",
+       "Lifelong IOP monitoring",
+       "9"
+      ],
+      [
+       "Gout",
+       "Joint – urate",
+       "Acute: **NSAID (naproxen/indomethacin)** or colchicine; chronic: **allopurinol**",
+       "Febuxostat, steroids",
+       "Don't start allopurinol during attack; avoid alcohol, thiazides",
+       "8"
+      ],
+      [
+       "Heart failure (HFrEF)",
+       "CVS",
+       "**ARNI/ACEI + β-blocker + MRA + SGLT2i** (4 pillars); loop diuretic for congestion",
+       "ARB, ivabradine, digoxin, hydralazine-nitrate",
+       "Salt/fluid restriction",
+       "3"
+      ],
+      [
+       "Hypertension",
+       "CVS",
+       "**Amlodipine** or ACEI/ARB (telmisartan) or thiazide (chlorthalidone)",
+       "Combinations; β-blocker (specific indications)",
+       "Salt <5 g/day, exercise; pregnancy: labetalol, nifedipine, methyldopa",
+       "3"
+      ],
+      [
+       "Hyperthyroidism (Graves)",
+       "Endocrine",
+       "**Carbimazole/methimazole** + propranolol",
+       "Propylthiouracil (1st trimester, thyroid storm), radioiodine, surgery",
+       "Monitor CBC (agranulocytosis)",
+       "6"
+      ],
+      [
+       "Hypothyroidism",
+       "Endocrine",
+       "**Levothyroxine** 1.6 µg/kg/day empty stomach",
+       "—",
+       "Start low in elderly/IHD; check TSH 6 wk",
+       "6"
+      ],
+      [
+       "Inflammatory bowel disease",
+       "GI – UC / Crohn's",
+       "Mild UC: **mesalamine**; flare: **prednisolone**",
+       "Azathioprine, infliximab/adalimumab, vedolizumab",
+       "Nutrition, screen TB before anti-TNF",
+       "1"
+      ],
+      [
+       "Insomnia",
+       "CNS – sleep",
+       "**Sleep hygiene/CBT-I**; short-term **zolpidem**",
+       "Benzodiazepines (short), melatonin, low-dose doxepin",
+       "Avoid long-term hypnotics (dependence)",
+       "7"
+      ],
+      [
+       "Irritable bowel syndrome",
+       "GI – functional",
+       "Antispasmodic (**dicyclomine/mebeverine**)",
+       "Loperamide (IBS-D), fibre/PEG (IBS-C), amitriptyline",
+       "Diet (low FODMAP), reassurance",
+       "1"
+      ],
+      [
+       "Kidney stones (renal colic)",
+       "Urinary",
+       "Pain: **diclofenac IM/NSAID**; expulsion: **tamsulosin**",
+       "Opioid if NSAID contraindicated; lithotripsy/URS",
+       "Fluids >2.5 L/day; citrate for Ca stones",
+       "5"
+      ],
+      [
+       "Liver cirrhosis / ascites",
+       "GI – liver",
+       "**Spironolactone ± furosemide**; varices: **propranolol/carvedilol**",
+       "Encephalopathy: lactulose + rifaximin; terlipressin for HRS/bleed",
+       "Salt restriction, stop alcohol, albumin with large paracentesis",
+       "1"
+      ],
+      [
+       "Migraine",
+       "CNS – headache",
+       "Acute: **paracetamol/NSAID**, **sumatriptan**; prophylaxis: **propranolol**",
+       "Flunarizine, topiramate, amitriptyline; CGRP mAbs",
+       "Avoid triggers; avoid analgesic overuse",
+       "7"
+      ],
+      [
+       "Myocardial infarction (STEMI)",
+       "CVS – coronary emergency",
+       "**Aspirin 325 mg + clopidogrel/ticagrelor + statin + primary PCI** or **thrombolysis (tenecteplase/streptokinase)**",
+       "Heparin/enoxaparin, nitrates, morphine, β-blocker",
+       "Long term: aspirin, statin, β-blocker, ACEI",
+       "3"
+      ],
+      [
+       "Nausea & vomiting",
+       "GI symptom",
+       "**Ondansetron**",
+       "Domperidone, metoclopramide, prochlorperazine; pregnancy: doxylamine-pyridoxine",
+       "ORS; motion sickness: promethazine, scopolamine",
+       "1"
+      ],
+      [
+       "Organophosphate poisoning",
+       "Toxicology – AChE inhibition",
+       "**Atropine** (double dose till chest clear) + **pralidoxime** (early)",
+       "Glycopyrrolate",
+       "Decontamination, airway, ventilator",
+       "7"
+      ],
+      [
+       "Osteoarthritis",
+       "Joint – degenerative",
+       "**Paracetamol / topical NSAID**",
+       "Oral NSAID short term, duloxetine, intra-articular steroid",
+       "Weight loss, quadriceps exercise",
+       "8"
+      ],
+      [
+       "Osteoporosis",
+       "Bone",
+       "**Alendronate 70 mg weekly** + calcium + vitamin D",
+       "Zoledronic acid yearly, denosumab, teriparatide, raloxifene",
+       "Fall prevention, weight-bearing exercise",
+       "6"
+      ],
+      [
+       "Parkinson's disease",
+       "CNS – movement",
+       "**Levodopa + carbidopa**",
+       "Pramipexole/ropinirole, rasagiline, amantadine, entacapone",
+       "Physiotherapy; avoid metoclopramide/haloperidol",
+       "7"
+      ],
+      [
+       "Peptic ulcer / H. pylori",
+       "GI – acid",
+       "**PPI**; H. pylori: **PPI + amoxicillin + clarithromycin x 14 d**",
+       "Bismuth quadruple therapy",
+       "Stop NSAIDs, smoking",
+       "1"
+      ],
+      [
+       "Postpartum haemorrhage",
+       "Obstetric emergency",
+       "**Oxytocin 10 IU IM/IV** + tranexamic acid 1 g IV",
+       "Carboprost (avoid in asthma), misoprostol, methylergometrine (avoid in hypertension)",
+       "AMTSL: oxytocin after delivery (prevention); uterine massage",
+       "6"
+      ],
+      [
+       "Psoriasis",
+       "Skin – autoimmune",
+       "Topical **steroid + calcipotriol**",
+       "Methotrexate, cyclosporine, acitretin, phototherapy, biologics",
+       "Emollients; **avoid systemic steroids** (flare)",
+       "9"
+      ],
+      [
+       "Rheumatoid arthritis",
+       "Joint – autoimmune",
+       "**Methotrexate** (weekly + folic acid)",
+       "Sulfasalazine, HCQ, leflunomide; biologics/JAK inhibitors",
+       "Bridging low-dose steroid, NSAID for pain",
+       "8"
+      ],
+      [
+       "Schizophrenia",
+       "CNS – psychosis",
+       "**Atypical antipsychotic (risperidone/olanzapine)**",
+       "Haloperidol, aripiprazole; clozapine (resistant)",
+       "Depot injections for adherence; monitor metabolic profile",
+       "7"
+      ],
+      [
+       "Snake bite (envenomation)",
+       "Toxicology – big four",
+       "**Polyvalent anti-snake venom (ASV)** – 10 vials (neuro/vasculotoxic)",
+       "Neostigmine + atropine (neurotoxic); adrenaline for ASV reaction",
+       "Immobilise limb, no tourniquet/incision; 20-min WBCT",
+       "7"
+      ],
+      [
+       "Urticaria",
+       "Skin – allergic",
+       "**Non-sedating antihistamine (cetirizine, fexofenadine)** – up to 4x dose",
+       "Omalizumab, montelukast, short steroid",
+       "Avoid triggers, NSAIDs",
+       "9"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Fever: test first (malaria RDT, dengue NS1, typhoid, scrub) – **paracetamol** is the safe antipyretic; avoid NSAIDs till dengue excluded",
+  "Diarrhoea: **ORS + zinc**; antibiotics only for cholera, bloody dysentery",
+  "TB: **2HRZE/4HRE** (NTEP); leprosy: **MDT**; HIV: **TLD**",
+  "Malaria: vivax **CQ + PQ 14 d**; falciparum **AS+SP + PQ single** (AL in NE); severe **inj. artesunate**",
+  "Typhoid: azithromycin/ceftriaxone; scrub typhus & leptospirosis: **doxycycline**",
+  "Anaphylaxis: **adrenaline 0.5 mg IM**; OP poisoning: **atropine + pralidoxime**; snake bite: **ASV**; eclampsia: **MgSO₄**; PPH: **oxytocin**",
+  "Hypertension: amlodipine/ARB/thiazide; T2DM: **metformin**; asthma: **ICS-formoterol**; COPD: **LAMA**",
+  "Hypothyroid: levothyroxine; Graves: carbimazole (PTU in 1st trimester); osteoporosis: alendronate",
+  "Epilepsy: focal – carbamazepine; generalised – valproate (avoid in young women); Parkinson: levodopa-carbidopa",
+  "Smallpox eradicated (1980); never use topical steroid-antifungal combinations for tinea"
+ ]
+}
