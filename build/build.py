@@ -179,7 +179,8 @@ def disease_html(doc, d, num, chap_label):
 
     def row(no, label, content, cls=""):
         if content:
-            rows.append(f'<tr class="{cls}"><th><span class="no">{no}</span>{label}</th><td>{content}</td></tr>')
+            badge = f'<span class="no">{no}</span>' if no else ""
+            rows.append(f'<tr class="{cls}"><th>{badge}{label}</th><td>{content}</td></tr>')
     row("2", "Medical terminology / alternative names", esc(d.get("alt_names")))
     row("3", "Organ involved", esc(d.get("organ")))
     row("4", "Normal USG appearance", esc(d.get("normal")))
@@ -268,7 +269,7 @@ def part_terms(doc):
                     ("5", "In a report", f'<span class="report-inline">“{esc(t.get("report_example"))}”</span>' if t.get("report_example") else "")]
             if t.get("note"):
                 rows.append(("", "Note", esc(t["note"])))
-            body = "".join(f'<tr><th><span class="no">{a}</span>{b}</th><td>{c}</td></tr>' for a, b, c in rows if c)
+            body = "".join(f'<tr><th>{"<span class=no>" + a + "</span>" if a else ""}{b}</th><td>{c}</td></tr>' for a, b, c in rows if c)
             doc.add(f'<div class="term"><h4 id="t-{slug(t["term"])}-{n}">{esc(t["term"])}</h4><table class="tt">{body}</table></div>')
 
 
