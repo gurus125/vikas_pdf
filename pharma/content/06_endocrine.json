@@ -1,0 +1,887 @@
+{
+  "chapter_no": 6,
+  "part": "A",
+  "title": "Endocrine & Metabolic",
+  "hindi_title": "अंतःस्रावी एवं चयापचय तंत्र (Endocrine & metabolic system)",
+  "classification": [
+    "**Biguanide**: Metformin",
+    "**Sulfonylureas**: Glimepiride, Gliclazide, Glipizide, Glibenclamide",
+    "**DPP-4 inhibitors**: Sitagliptin, Vildagliptin, Teneligliptin, Saxagliptin, Linagliptin",
+    "**SGLT2 inhibitors**: Dapagliflozin, Empagliflozin, Canagliflozin",
+    "**Thiazolidinedione**: Pioglitazone; **Alpha-glucosidase inhibitors**: Acarbose, Voglibose, Miglitol",
+    "**GLP-1 receptor agonists**: Semaglutide (oral/SC), Liraglutide, Dulaglutide, Exenatide",
+    "**Insulins**: rapid (Aspart, Lispro, Glulisine), short (Regular), intermediate (NPH), long (Glargine, Detemir), ultra-long (Degludec)",
+    "**Thyroid**: Levothyroxine; thionamides (Carbimazole, Methimazole, Propylthiouracil); Iodides (Lugol iodine); Radioactive iodine I-131; beta-blocker (Propranolol)",
+    "**Glucocorticoids**: short (Hydrocortisone), intermediate (Prednisolone, Methylprednisolone, Triamcinolone), long (Dexamethasone, Betamethasone); mineralocorticoid Fludrocortisone",
+    "**Bone**: bisphosphonates (Alendronate, Risedronate, Ibandronate, Zoledronic acid), Denosumab, Teriparatide, Raloxifene, Calcium, Vitamin D3, Calcitriol",
+    "**Contraceptives**: combined OCP (Mala-N), progestin-only pill, DMPA (Antara), Centchroman (Chhaya), emergency LNG 1.5 mg, Ulipristal, IUCD",
+    "**Uterotonics**: Oxytocin, Carbetocin, Misoprostol, Methylergometrine, Carboprost; **Anticonvulsant in eclampsia**: Magnesium sulfate",
+    "**Ovulation induction**: Clomiphene, Letrozole, Gonadotropins"
+  ],
+  "sections": [
+    {
+      "title": "Diabetes mellitus - oral drugs and GLP-1 agonists",
+      "disease": "Type 2 diabetes mellitus (also obesity, ASCVD, heart failure, CKD with T2DM)",
+      "intro": "Metformin + lifestyle is first-line for most T2DM. Add-on choice depends on comorbidity (RSSDI/ADA 2024): **ASCVD -> GLP-1 RA or SGLT2i**; **heart failure or CKD -> SGLT2i**; obesity -> GLP-1 RA; cost-limited -> sulfonylurea (gliclazide/glimepiride). Target HbA1c generally <7%. Only sulfonylureas (and insulin) carry significant hypoglycaemia risk among oral agents.",
+      "hindi": "Type 2 diabetes में पहली दवा metformin है। Glimepiride से sugar बहुत कम (hypoglycaemia) हो सकती है। Dapagliflozin दिल और गुर्दे को बचाता है, पर पेशाब में infection हो सकता है। Semaglutide से वज़न कम होता है।",
+      "drugs": [
+        {
+          "generic": "Metformin",
+          "class_form": "biguanide; tablet 500, 850, 1000 mg; SR",
+          "brands": "Glycomet, Glyciphage, Obimet",
+          "dose": "Start 500 mg OD/BD with meals, increase weekly to 1-2 g/day (max 2.5 g IR, 2 g SR). eGFR 30-45: max 1 g/day; stop if eGFR <30",
+          "indications": "**First-line for T2DM**, prediabetes, PCOS (insulin resistance), gestational diabetes (second-line to insulin)",
+          "contraindications": "**eGFR <30**, conditions causing lactic acidosis (shock, sepsis, hypoxia, severe hepatic disease, alcoholism), **iodinated IV contrast** (withhold if eGFR <60 or acute illness), major surgery",
+          "moa": "Activates **AMP-kinase** -> decreases **hepatic gluconeogenesis**; increases peripheral glucose uptake; reduces intestinal glucose absorption",
+          "adverse": "GI upset (diarrhoea, metallic taste) - most common; **vitamin B12 deficiency**; **lactic acidosis** (rare, serious)",
+          "pregnancy": "Can be used in pregnancy (GDM) and lactation",
+          "exam": "**Does not cause hypoglycaemia** or weight gain (weight neutral/loss). Check B12 yearly. Phenformin withdrawn for lactic acidosis"
+        },
+        {
+          "generic": "Glimepiride",
+          "class_form": "2nd/3rd generation sulfonylurea; tablet 1, 2, 3, 4 mg; many FDCs with metformin",
+          "brands": "Amaryl, Glimy; FDC Amaryl-M, Glimisave-M",
+          "dose": "1-2 mg OD before breakfast; titrate to max 6 mg (8 mg per some labels) OD",
+          "indications": "T2DM (add-on to metformin; cost-effective)",
+          "contraindications": "Type 1 DM, DKA, severe hepatic/renal impairment (hypoglycaemia), sulfonamide allergy, pregnancy",
+          "moa": "Blocks **ATP-sensitive K+ channel (SUR1)** on beta cells -> depolarisation -> Ca2+ influx -> **insulin secretion**; needs functioning beta cells",
+          "adverse": "**Hypoglycaemia** (esp. elderly, renal failure, skipped meals), **weight gain**, rash, rare cholestatic jaundice",
+          "pregnancy": "Replace by insulin in pregnancy; avoid in lactation",
+          "exam": "Once daily; less hypoglycaemia than glibenclamide. Interactions raising hypoglycaemia: sulfonamides, fluconazole, beta-blockers mask warning signs"
+        },
+        {
+          "generic": "Gliclazide",
+          "class_form": "2nd generation sulfonylurea; tablet 40, 80 mg; MR 30, 60 mg",
+          "brands": "Diamicron, Glizid, Reclide",
+          "dose": "80 mg OD-BD (max 320 mg/day) or MR 30-120 mg OD with breakfast",
+          "indications": "T2DM, preferred SU in **elderly and mild-moderate CKD**",
+          "contraindications": "Type 1 DM, DKA, severe renal/hepatic failure, pregnancy",
+          "moa": "SUR1 K-ATP channel blocker -> insulin release; additional antiplatelet/antioxidant effects claimed",
+          "adverse": "Hypoglycaemia (least among SUs along with glimepiride), weight gain, GI upset",
+          "pregnancy": "Switch to insulin in pregnancy",
+          "exam": "**Lowest hypoglycaemia risk** among SUs; inactive metabolites (hepatic) -> safer in renal impairment. Glibenclamide has highest risk"
+        },
+        {
+          "generic": "DPP-4 inhibitors: Sitagliptin / Vildagliptin / Teneligliptin",
+          "class_form": "gliptins; sitagliptin 25, 50, 100 mg; vildagliptin 50 mg; teneligliptin 20 mg",
+          "brands": "Januvia, Istavel (sitagliptin); Galvus, Jalra (vildagliptin); teneligliptin many generics",
+          "dose": "Sitagliptin 100 mg OD (50 mg eGFR 30-45, 25 mg <30); vildagliptin 50 mg BD (50 mg OD if eGFR <50); teneligliptin 20 mg OD (max 40 mg, no renal adjustment)",
+          "indications": "T2DM add-on to metformin (esp. elderly, where hypoglycaemia must be avoided)",
+          "contraindications": "Type 1 DM, DKA, history of pancreatitis; vildagliptin - hepatic impairment (check LFT); teneligliptin - QT prolongation caution",
+          "moa": "Inhibit **dipeptidyl peptidase-4** -> raise endogenous **GLP-1 and GIP** -> glucose-dependent insulin secretion and glucagon suppression",
+          "adverse": "Nasopharyngitis, headache, **pancreatitis**, bullous pemphigoid, arthralgia; vildagliptin hepatotoxicity (rare)",
+          "pregnancy": "Avoid in pregnancy/lactation",
+          "exam": "**Weight neutral, no hypoglycaemia** alone. Teneligliptin is widely used in India (cheap). Saxagliptin/alogliptin - heart failure caution"
+        },
+        {
+          "generic": "SGLT2 inhibitors: Dapagliflozin / Empagliflozin",
+          "class_form": "gliflozins; dapagliflozin 5, 10 mg; empagliflozin 10, 25 mg",
+          "brands": "Forxiga (dapagliflozin); Jardiance, Gibtulio (empagliflozin)",
+          "dose": "Dapagliflozin 10 mg OD; empagliflozin 10 mg OD (25 mg for glycaemia). Start glycaemic use if eGFR >=25-30; continue for heart/kidney benefit",
+          "indications": "T2DM, **heart failure (HFrEF and HFpEF)** with or without diabetes, **CKD** (slow progression), T2DM with ASCVD",
+          "contraindications": "Type 1 DM, DKA, recurrent genital infections, volume depletion; **stop 3 days before surgery** (ketoacidosis), ketogenic diet",
+          "moa": "Inhibit **SGLT2 in PCT** -> block ~90% of renal glucose reabsorption -> **glycosuria** (~70 g/day) and natriuresis",
+          "adverse": "**Genital mycotic infections**, UTI, volume depletion/hypotension, **euglycaemic DKA**, Fournier gangrene (rare), increased LDL",
+          "pregnancy": "Avoid in pregnancy (2nd/3rd trimester) and lactation",
+          "exam": "Insulin-independent action; **cardio-renal protection** (EMPA-REG, DAPA-HF, DAPA-CKD). Cause **euglycaemic DKA** - check ketones in ill patients"
+        },
+        {
+          "generic": "Pioglitazone",
+          "class_form": "thiazolidinedione (glitazone); tablet 7.5, 15, 30 mg",
+          "brands": "Pioz",
+          "dose": "15-30 mg OD (max 45 mg)",
+          "indications": "T2DM with marked insulin resistance, NASH/MASH with diabetes",
+          "contraindications": "**Heart failure (NYHA III-IV)**, **bladder cancer** history or haematuria, active liver disease (ALT >2.5x), osteoporosis, type 1 DM",
+          "moa": "Agonist at nuclear **PPAR-gamma** receptor -> increases transcription of insulin-sensitive genes (GLUT4) -> **insulin sensitiser** in fat, muscle, liver",
+          "adverse": "**Weight gain, oedema/fluid retention -> heart failure**, **fractures** (women), bladder cancer risk, macular oedema",
+          "pregnancy": "Avoid in pregnancy/lactation",
+          "exam": "Sensitiser, not secretagogue (no hypoglycaemia alone). **Rosiglitazone** restricted (MI risk); **troglitazone** withdrawn (hepatotoxicity). Improves HDL and TG"
+        },
+        {
+          "generic": "Alpha-glucosidase inhibitors: Acarbose / Voglibose",
+          "class_form": "acarbose 25, 50, 100 mg; voglibose 0.2, 0.3 mg",
+          "brands": "Glucobay (acarbose); Volix (voglibose)",
+          "dose": "Acarbose 25-100 mg TDS with **first bite** of each meal; voglibose 0.2-0.3 mg TDS just before meals",
+          "indications": "T2DM with **postprandial hyperglycaemia** (high-carbohydrate Indian diet), add-on therapy",
+          "contraindications": "Inflammatory bowel disease, intestinal obstruction, chronic malabsorption, severe renal (CrCl <25) or hepatic impairment",
+          "moa": "Competitively inhibit **intestinal brush-border alpha-glucosidase** -> delay carbohydrate digestion and absorption -> reduce postprandial glucose",
+          "adverse": "**Flatulence, bloating, diarrhoea** (common), hepatotoxicity (rare, acarbose)",
+          "pregnancy": "Avoid in pregnancy",
+          "exam": "If hypoglycaemia occurs (with SU/insulin), treat with **glucose, not sucrose** (sucrose digestion is blocked)"
+        },
+        {
+          "generic": "Semaglutide",
+          "class_form": "GLP-1 receptor agonist; SC pen 0.25-2 mg weekly; oral tablet 3, 7, 14 mg (Rybelsus)",
+          "brands": "Rybelsus (oral); Ozempic, Wegovy (injectable)",
+          "dose": "SC: 0.25 mg once weekly x 4 weeks -> 0.5 mg -> 1 mg (up to 2 mg); obesity (Wegovy) titrate to 2.4 mg weekly. Oral: 3 mg OD x 30 days -> 7 mg -> 14 mg, empty stomach with <=120 mL water, 30 min before food",
+          "indications": "T2DM (especially with ASCVD, obesity), **chronic weight management**, CV risk reduction",
+          "contraindications": "**Personal/family history of medullary thyroid carcinoma or MEN-2**, history of pancreatitis, type 1 DM, diabetic retinopathy (rapid improvement may worsen), gastroparesis",
+          "moa": "**GLP-1 receptor agonist** -> glucose-dependent insulin secretion, suppressed glucagon, **delayed gastric emptying**, central satiety -> weight loss",
+          "adverse": "**Nausea, vomiting, diarrhoea** (dose-related), pancreatitis, gallstones, worsening retinopathy, injection-site reactions",
+          "pregnancy": "**Stop at least 2 months before planned pregnancy**; avoid in lactation",
+          "exam": "Only oral GLP-1 RA (Rybelsus). Weight loss ~10-15%. SUSTAIN-6/SELECT showed CV benefit. C-cell tumours in rodents -> MTC contraindication"
+        },
+        {
+          "generic": "Liraglutide",
+          "class_form": "GLP-1 receptor agonist; SC pen 6 mg/mL",
+          "brands": "Victoza (diabetes), Saxenda (obesity)",
+          "dose": "T2DM: 0.6 mg SC OD x 1 week, then 1.2 mg (max 1.8 mg) OD; obesity: titrate to 3 mg OD",
+          "indications": "T2DM with ASCVD (LEADER trial), obesity (adults and adolescents >=12 y)",
+          "contraindications": "MTC/MEN-2, pancreatitis history, type 1 DM",
+          "moa": "Long-acting **GLP-1 analogue** (albumin binding via fatty-acid chain); incretin effect as above",
+          "adverse": "Nausea, vomiting, diarrhoea, pancreatitis, gallbladder disease, tachycardia",
+          "pregnancy": "Avoid in pregnancy and lactation",
+          "exam": "Once-daily injection (semaglutide is once-weekly). Exenatide = first GLP-1 RA (from Gila monster saliva, exendin-4)"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Choosing an oral agent / GLP-1 RA in T2DM",
+          "headers": [
+            "Drug class",
+            "HbA1c fall",
+            "Hypoglycaemia",
+            "Weight",
+            "Key benefit / problem"
+          ],
+          "rows": [
+            [
+              "Metformin",
+              "1-1.5%",
+              "No",
+              "Neutral/loss",
+              "First-line, cheap; GI upset, B12 deficiency"
+            ],
+            [
+              "Sulfonylurea",
+              "1-1.5%",
+              "**Yes**",
+              "Gain",
+              "Cheap; hypoglycaemia"
+            ],
+            [
+              "DPP-4 inhibitor",
+              "0.5-0.8%",
+              "No",
+              "Neutral",
+              "Well tolerated; pancreatitis"
+            ],
+            [
+              "SGLT2 inhibitor",
+              "0.5-0.8%",
+              "No",
+              "Loss",
+              "**Heart failure and CKD benefit**; genital infections, euglycaemic DKA"
+            ],
+            [
+              "Pioglitazone",
+              "1-1.5%",
+              "No",
+              "Gain",
+              "Insulin sensitiser; oedema, HF, fractures"
+            ],
+            [
+              "Alpha-glucosidase inhibitor",
+              "0.5-0.8%",
+              "No",
+              "Neutral",
+              "Postprandial glucose; flatulence"
+            ],
+            [
+              "GLP-1 RA",
+              "1-1.8%",
+              "No",
+              "**Marked loss**",
+              "ASCVD benefit, weight loss; nausea, MTC contraindication"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Metformin: AMPK, no hypoglycaemia, lactic acidosis, stop eGFR <30 and before contrast. SU: K-ATP blockers, hypoglycaemia, weight gain. SGLT2i: glycosuria, cardio-renal benefit, euglycaemic DKA, genital infections. Pioglitazone: PPAR-gamma, contraindicated in HF and bladder cancer. Acarbose-induced hypoglycaemia -> treat with glucose. GLP-1 RA: contraindicated in MTC/MEN-2."
+    },
+    {
+      "title": "Insulins",
+      "disease": "Type 1 DM, T2DM uncontrolled on oral drugs, gestational diabetes, DKA, HHS, hyperkalaemia, perioperative and critical illness hyperglycaemia",
+      "intro": "Insulin binds a **receptor tyrosine kinase** -> IRS phosphorylation -> PI3-kinase -> **GLUT4** translocation to membrane (muscle, fat), glycogen synthesis, inhibits lipolysis and gluconeogenesis, drives K+ into cells. Regimens: **basal-bolus** (long-acting once daily + rapid-acting before meals) or premixed BD. Storage: unopened 2-8 degree C; in-use vial/pen at room temperature up to 28 days. Common Indian strength U-40 vials and U-100 pens/vials - **match syringe to strength**.",
+      "hindi": "Insulin अकेला DKA और type 1 diabetes में जीवन रक्षक है। Regular insulin ही IV दिया जाता है। Glargine दिन में एक बार basal के रूप में। Hypoglycaemia (पसीना, घबराहट, कांपना) होने पर तुरंत 15-20 g glucose दें।",
+      "drugs": [
+        {
+          "generic": "Regular (soluble) insulin",
+          "class_form": "short-acting human insulin; vial 40 IU/mL, 100 IU/mL; cartridge",
+          "brands": "Actrapid, Huminsulin R, Insugen-R",
+          "dose": "SC 30 min before meals, individualised (total daily dose ~0.5-1 U/kg/day); **DKA: 0.1 U/kg/h IV infusion**; hyperkalaemia: 10 U IV with 25 g glucose (50 mL 50% dextrose)",
+          "indications": "**DKA, HHS** (IV), bolus insulin before meals, perioperative and ICU hyperglycaemia, **hyperkalaemia**, gestational diabetes",
+          "contraindications": "Hypoglycaemia, hypokalaemia (correct K+ <3.3 mmol/L before starting in DKA)",
+          "moa": "Hexamers dissociate slowly after SC injection; onset 30-60 min, peak 2-4 h, duration 6-8 h",
+          "adverse": "**Hypoglycaemia**, hypokalaemia, weight gain, **lipohypertrophy** (rotate sites), allergy (rare), insulin oedema",
+          "pregnancy": "**Drug of choice in pregnancy** and lactation (does not cross placenta)",
+          "exam": "**Only regular insulin (and rapid analogues) can be given IV**; regular is the standard IV insulin. Must be injected 30 min before meal"
+        },
+        {
+          "generic": "NPH (isophane) insulin",
+          "class_form": "intermediate-acting human insulin (with protamine, cloudy); vial, pen; premix 30/70",
+          "brands": "Insulatard, Huminsulin N; premix Mixtard 30/70, Huminsulin 30/70",
+          "dose": "SC 0.1-0.2 U/kg at bedtime as basal or BD; premix 30/70 BD before breakfast and dinner",
+          "indications": "Basal insulin (T1DM, T2DM), **GDM**; cheap basal option",
+          "contraindications": "Hypoglycaemia; **never IV** (suspension)",
+          "moa": "Protamine-zinc complex delays absorption; onset 1-2 h, **peak 4-10 h**, duration 12-18 h",
+          "adverse": "**Nocturnal hypoglycaemia** (peak at night), weight gain, lipohypertrophy, protamine allergy",
+          "pregnancy": "Safe in pregnancy and lactation (widely used in GDM)",
+          "exam": "**Cloudy** - roll gently before use; NPH = Neutral Protamine Hagedorn. Mixing: draw clear (regular) before cloudy (NPH)"
+        },
+        {
+          "generic": "Insulin aspart / Insulin lispro",
+          "class_form": "rapid-acting insulin analogues; vial, pen 100 IU/mL; premix biphasic aspart 30/70, lispro 25/75",
+          "brands": "NovoRapid, Novomix 30 (aspart); Humalog, Humalog Mix 25 (lispro)",
+          "dose": "SC **0-15 min before meals** (or just after); usually 4-6 U per meal to start in basal-bolus, adjusted to carbohydrate and glucose; insulin pump",
+          "indications": "Prandial (bolus) insulin in T1DM/T2DM, insulin pumps, GDM",
+          "contraindications": "Hypoglycaemia, hypokalaemia",
+          "moa": "Amino acid change (lispro: Lys-Pro reversal at B28-B29; aspart: Pro B28 -> Asp) prevents hexamer formation -> **onset 10-15 min**, peak 1-2 h, duration 3-5 h",
+          "adverse": "Hypoglycaemia (less late post-meal hypo than regular), lipohypertrophy",
+          "pregnancy": "Aspart and lispro safe in pregnancy",
+          "exam": "Inject **just before** eating - convenient. Glulisine is the third rapid analogue"
+        },
+        {
+          "generic": "Insulin glargine",
+          "class_form": "long-acting basal analogue; pen/vial 100 IU/mL (U-300 Toujeo)",
+          "brands": "Lantus, Basalog, Glaritus",
+          "dose": "SC 0.1-0.2 U/kg (or 10 U) once daily at same time; titrate by 2 U every 3 days to fasting glucose 80-130 mg/dL",
+          "indications": "Basal insulin in T1DM and T2DM (add to oral drugs)",
+          "contraindications": "Hypoglycaemia; **do not mix** with other insulins; not for DKA/IV",
+          "moa": "Gly A21 + two Arg at B-chain -> isoelectric point pH 6.7 -> soluble at pH 4 but **precipitates in SC tissue** (microprecipitate) -> slow release; **peakless**, duration ~24 h",
+          "adverse": "Hypoglycaemia (less nocturnal than NPH), injection-site pain (acidic pH), weight gain",
+          "pregnancy": "Used in pregnancy (data reassuring)",
+          "exam": "**Clear but must not be mixed** (acidic pH). Peakless 24 h basal. Biosimilars (Basalog, Glaritus) common in India"
+        },
+        {
+          "generic": "Insulin degludec",
+          "class_form": "ultra-long-acting basal analogue; pen 100 IU/mL; FDC with aspart (Ryzodeg)",
+          "brands": "Tresiba; Ryzodeg (with aspart)",
+          "dose": "SC once daily at any time of day (minimum 8 h between doses); start 10 U in T2DM; titrate as glargine",
+          "indications": "Basal insulin in T1DM/T2DM, especially patients with **nocturnal hypoglycaemia** or variable schedules",
+          "contraindications": "Hypoglycaemia; not IV, not for DKA",
+          "moa": "Forms **multi-hexamer chains** in SC depot (fatty-diacid side chain, albumin binding) -> half-life ~25 h, duration >42 h, flat profile",
+          "adverse": "Hypoglycaemia (least nocturnal hypoglycaemia among basals), weight gain",
+          "pregnancy": "Approved in pregnancy (EXPECT trial)",
+          "exam": "**Longest-acting** insulin (>42 h) - flexible dosing time. DEVOTE trial: less severe hypoglycaemia than glargine"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "DKA management (adult) - key steps",
+          "headers": [
+            "Step",
+            "What to give",
+            "Target / monitoring",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "1. Fluids (first priority)",
+              "**0.9% NaCl 1-1.5 L (15-20 mL/kg) in first hour**, then 250-500 mL/h",
+              "Restore perfusion, urine output >0.5 mL/kg/h",
+              "Switch to 0.45% saline if corrected Na+ normal/high. **Add 5-10% dextrose when glucose <250 mg/dL** (continue insulin)"
+            ],
+            [
+              "2. Potassium (check before insulin)",
+              "K+ <3.3: hold insulin, give 20-40 mEq/h KCl; K+ 3.3-5.3: add **20-30 mEq KCl per litre** of fluid; K+ >5.3: no K+, recheck 2 h",
+              "Keep K+ 4-5 mmol/L",
+              "Insulin drives K+ into cells -> dangerous hypokalaemia"
+            ],
+            [
+              "3. Insulin",
+              "**Regular insulin IV infusion 0.1 U/kg/h** (optional bolus 0.1 U/kg), or 0.14 U/kg/h without bolus",
+              "Glucose fall 50-75 mg/dL/h; halve rate to 0.02-0.05 U/kg/h when glucose <200-250",
+              "Continue until **ketoacidosis resolves** (pH >7.3, HCO3- >=15-18, anion gap <=12), not just glucose"
+            ],
+            [
+              "4. Bicarbonate",
+              "Only if **pH <6.9**: 100 mmol NaHCO3 over 2 h with KCl",
+              "-",
+              "Routine use not recommended"
+            ],
+            [
+              "5. Transition",
+              "Start SC basal insulin and **overlap IV infusion for 1-2 h**",
+              "Patient eating",
+              "Treat precipitant (infection, missed insulin, MI)"
+            ]
+          ]
+        },
+        {
+          "caption": "Hypoglycaemia treatment (blood glucose <70 mg/dL)",
+          "headers": [
+            "Situation",
+            "Treatment",
+            "Repeat / follow-up"
+          ],
+          "rows": [
+            [
+              "Conscious, able to swallow",
+              "**15-20 g fast glucose**: glucose tablets/powder, 150-200 mL fruit juice, 3-4 tsp sugar in water (**rule of 15**)",
+              "Recheck after 15 min; repeat if <70; then give complex carbohydrate snack/meal"
+            ],
+            [
+              "Unconscious / cannot swallow (hospital)",
+              "**25% dextrose 50-100 mL IV** (or 50% dextrose 25-50 mL into large vein)",
+              "Follow with 10% dextrose infusion; monitor hourly"
+            ],
+            [
+              "Unconscious, no IV access (home/field)",
+              "**Glucagon 1 mg IM/SC** (0.5 mg if child <25 kg) or nasal glucagon 3 mg",
+              "Ineffective in alcoholics / starved (no glycogen); feed when awake"
+            ],
+            [
+              "Sulfonylurea-induced",
+              "IV dextrose + admit (prolonged); **octreotide** 50 mcg SC for refractory",
+              "Observe 24-72 h"
+            ],
+            [
+              "Patient on acarbose",
+              "Use **glucose** (not sucrose/table sugar)",
+              "-"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Regular insulin is the IV insulin (DKA 0.1 U/kg/h). In DKA give fluids first, check K+ before insulin, add dextrose at glucose 250 and continue insulin till acidosis clears. Glargine: peakless, do not mix. Degludec: longest acting. NPH: cloudy, nocturnal hypo. Insulin = DOC in pregnancy. Beta-blockers mask hypoglycaemia warning (except sweating)."
+    },
+    {
+      "title": "Thyroid disorders",
+      "disease": "Hypothyroidism, hyperthyroidism (Graves disease, toxic nodular goitre), thyroid storm, thyroid surgery preparation",
+      "intro": "Thyroid hormone synthesis: iodide trapping (NIS) -> oxidation and organification by **thyroid peroxidase (TPO)** -> coupling -> T4 (mainly) and T3 (active). T4 -> T3 by peripheral 5'-deiodinase. **Thionamides** block TPO; **PTU** also blocks peripheral T4->T3 conversion. Iodides inhibit hormone release (Wolff-Chaikoff effect). Beta-blockers control symptoms.",
+      "hindi": "Hypothyroidism में levothyroxine सुबह खाली पेट दें। Hyperthyroidism में carbimazole पहली पसंद, पर pregnancy के पहले 3 महीनों में PTU देते हैं। Carbimazole से agranulocytosis - गले में खराश + बुखार हो तो तुरंत blood count कराएँ।",
+      "drugs": [
+        {
+          "generic": "Levothyroxine (L-thyroxine, T4)",
+          "class_form": "synthetic T4; tablet 12.5-150 mcg; IV",
+          "brands": "Eltroxin, Thyronorm, Thyrox",
+          "dose": "Adult: **1.6 mcg/kg/day**; elderly or IHD: start 12.5-25 mcg/day, increase every 4-6 weeks. Take **empty stomach, 30-60 min before breakfast**. Check TSH after 6-8 weeks",
+          "indications": "**Hypothyroidism** (primary, post-thyroidectomy, post-RAI), congenital hypothyroidism (10-15 mcg/kg/day), TSH suppression in differentiated thyroid cancer, myxoedema coma (IV)",
+          "contraindications": "Uncorrected adrenal insufficiency (give steroid first), acute MI, thyrotoxicosis. Absorption reduced by **calcium, iron, PPIs, antacids, sucralfate** (separate 4 h); enzyme inducers increase need; potentiates warfarin",
+          "moa": "Converted to **T3**, which binds nuclear **thyroid hormone receptors** -> gene transcription -> increases BMR, protein synthesis, beta-receptor expression",
+          "adverse": "Over-replacement: palpitations, **atrial fibrillation**, angina, osteoporosis, weight loss, insomnia",
+          "pregnancy": "**Safe; dose increases by 25-30% in pregnancy** (increase as soon as pregnancy confirmed); safe in lactation",
+          "exam": "Half-life ~7 days -> once daily; steady state in 6 weeks. In **myxoedema coma give hydrocortisone first** then IV T4/T3"
+        },
+        {
+          "generic": "Carbimazole",
+          "class_form": "thionamide (pro-drug of methimazole); tablet 5, 10, 20 mg",
+          "brands": "Neo-Mercazole, Thyrocab, Anti-Thyrox",
+          "dose": "Initial 15-40 mg/day (in 1-3 doses) for 4-8 weeks, then maintenance 5-15 mg/day for **12-18 months**; or block-replace regimen",
+          "indications": "**Graves disease** (first-line drug in India/UK), toxic nodular goitre, preparation for surgery or RAI",
+          "contraindications": "**First trimester of pregnancy**, previous agranulocytosis, severe hepatic disease",
+          "moa": "Converted to methimazole -> inhibits **thyroid peroxidase** -> blocks iodination of tyrosine and **coupling** of iodotyrosines",
+          "adverse": "**Agranulocytosis** (0.2-0.5%, first 3 months), rash, pruritus, arthralgia, cholestatic jaundice, loss of taste",
+          "pregnancy": "**Avoid in 1st trimester** (aplasia cutis, choanal/oesophageal atresia - 'carbimazole embryopathy'); can use in 2nd-3rd trimester; safe in lactation at low dose",
+          "exam": "Warn patient: **sore throat, fever, mouth ulcers -> stop drug, check WBC**. Slow onset (stored hormone) - add propranolol for symptoms"
+        },
+        {
+          "generic": "Methimazole (thiamazole)",
+          "class_form": "thionamide (active form); tablet 5, 10 mg",
+          "brands": "many generics",
+          "dose": "10-30 mg/day once daily initially; maintenance 5-10 mg/day (10 mg carbimazole ~ 6 mg methimazole)",
+          "indications": "Graves disease, toxic nodular goitre (preferred thionamide in non-pregnant patients in ATA guidelines)",
+          "contraindications": "1st trimester of pregnancy, prior agranulocytosis",
+          "moa": "Inhibits **thyroid peroxidase** (oxidation, organification, coupling); no effect on peripheral conversion",
+          "adverse": "Agranulocytosis, rash, hepatotoxicity (cholestatic), arthralgia",
+          "pregnancy": "Avoid in 1st trimester; preferred from 2nd trimester; compatible with breastfeeding",
+          "exam": "~10 times more potent than PTU, long intrathyroidal action -> **once daily**. Carbimazole is its pro-drug"
+        },
+        {
+          "generic": "Propylthiouracil (PTU)",
+          "class_form": "thionamide; tablet 50, 100 mg",
+          "brands": "PTU (many generics)",
+          "dose": "Initial 100-150 mg **TDS** (8-hourly); maintenance 50-150 mg/day. Thyroid storm: 200-250 mg 4-hourly (loading 500-1000 mg)",
+          "indications": "**Hyperthyroidism in 1st trimester of pregnancy**, **thyroid storm**, patients allergic to carbimazole (not agranulocytosis)",
+          "contraindications": "Hepatic disease; avoid as routine first-line (hepatotoxicity); prior agranulocytosis",
+          "moa": "Inhibits **TPO** and also **peripheral 5'-deiodinase** (T4 -> T3 conversion)",
+          "adverse": "**Severe hepatotoxicity / fulminant hepatic failure** (boxed warning), agranulocytosis, ANCA-vasculitis, rash",
+          "pregnancy": "**Preferred in 1st trimester**; switch to methimazole/carbimazole in 2nd trimester; low transfer to milk",
+          "exam": "Blocks peripheral conversion -> **preferred in thyroid storm**. Short half-life -> TDS dosing"
+        },
+        {
+          "generic": "Radioactive iodine (I-131)",
+          "class_form": "radioisotope; oral capsule or solution (sodium iodide I-131)",
+          "brands": "Nuclear medicine preparation (BARC/BRIT supply)",
+          "dose": "Hyperthyroidism: about 5-15 mCi oral single dose (calculated or fixed); thyroid cancer ablation 30-150 mCi or more",
+          "indications": "Graves disease (esp. >40 y, relapse after drugs), toxic nodular goitre, **differentiated thyroid carcinoma** ablation and metastases",
+          "contraindications": "**Pregnancy and breastfeeding** (absolute), active **Graves ophthalmopathy** (may worsen; cover with prednisolone), inability to follow radiation safety",
+          "moa": "Concentrated by thyroid via NIS; **beta radiation** destroys follicular cells over 6-18 weeks (t1/2 8 days)",
+          "adverse": "**Hypothyroidism** (most patients eventually - lifelong T4), radiation thyroiditis, worsening of ophthalmopathy",
+          "pregnancy": "**Contraindicated in pregnancy** (fetal thyroid ablation); avoid pregnancy for **6 months** after; stop breastfeeding",
+          "exam": "Stop thionamides 3-7 days before RAI. Hypothyroidism is expected outcome, not a complication"
+        },
+        {
+          "generic": "Propranolol (in thyrotoxicosis / thyroid storm)",
+          "class_form": "non-selective beta-blocker; tablet 10, 20, 40 mg; IV 1 mg/mL",
+          "brands": "Inderal, Ciplar",
+          "dose": "Thyrotoxicosis: 20-40 mg 6-8 hourly; **thyroid storm: 60-80 mg oral 4-hourly** or 0.5-1 mg IV slowly (repeat), or esmolol infusion",
+          "indications": "Rapid symptom control in thyrotoxicosis (tremor, tachycardia, anxiety), **thyroid storm**, pre-operative preparation, before RAI",
+          "contraindications": "**Asthma/COPD** (use diltiazem or cardioselective agent), decompensated heart failure, heart block, Raynaud",
+          "moa": "Blocks beta-1/beta-2 receptors -> controls adrenergic symptoms; in high dose **inhibits peripheral T4 -> T3** conversion",
+          "adverse": "Bradycardia, bronchospasm, fatigue, masking of hypoglycaemia",
+          "pregnancy": "Can be used short-term in pregnancy (risk of fetal growth restriction with prolonged use)",
+          "exam": "Symptom control only - does not affect hormone synthesis. Thyroid storm regimen: **beta-blocker + PTU + iodine (1 h after PTU) + hydrocortisone + supportive care**"
+        },
+        {
+          "generic": "Lugol iodine (potassium iodide + iodine)",
+          "class_form": "iodide; Lugol solution 5% iodine + 10% KI (~6-8 mg iodine/drop); SSKI",
+          "brands": "Lugol's solution (hospital preparation)",
+          "dose": "Pre-operative: 5-10 drops (0.1-0.3 mL) TDS in milk/water for **7-10 days** before thyroidectomy; thyroid storm: 4-8 drops 6-8 hourly (**at least 1 h after PTU**)",
+          "indications": "**Preparation for thyroidectomy** (reduces vascularity), **thyroid storm**, radiation emergency (KI blocks I-131 uptake)",
+          "contraindications": "Iodine hypersensitivity, pregnancy (prolonged use - fetal goitre), toxic nodular goitre (Jod-Basedow), dermatitis herpetiformis",
+          "moa": "Large doses **inhibit hormone release** (fastest acting) and organification (**Wolff-Chaikoff effect**); reduce gland size and vascularity",
+          "adverse": "Iodism (metallic taste, salivary gland swelling, rhinorrhoea, rash), escape after 10-14 days (thyroid flares)",
+          "pregnancy": "Avoid prolonged use in pregnancy (fetal hypothyroidism/goitre)",
+          "exam": "**Fastest-acting** antithyroid agent but effect escapes in ~2 weeks. Give thionamide first so iodine is not used for new hormone synthesis"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Levothyroxine: empty stomach, 1.6 mcg/kg, check TSH in 6 weeks; steroid before T4 in myxoedema coma/adrenal insufficiency. Carbimazole -> agranulocytosis (sore throat), avoid in 1st trimester. PTU: 1st trimester and thyroid storm (blocks peripheral conversion), hepatotoxic. RAI contraindicated in pregnancy; hypothyroidism expected. Lugol iodine: fastest, pre-op 10 days, Wolff-Chaikoff."
+    },
+    {
+      "title": "Corticosteroids (glucocorticoids)",
+      "disease": "Adrenal insufficiency, inflammatory and autoimmune diseases, asthma/COPD exacerbation, allergy/anaphylaxis (adjunct), cerebral oedema, fetal lung maturation, transplant, malignancy",
+      "intro": "Glucocorticoids bind a **cytoplasmic glucocorticoid receptor** -> translocates to nucleus -> **transactivation** (lipocortin/annexin-1 -> inhibits phospholipase A2) and **transrepression** of NF-kB/AP-1 -> reduced cytokines, COX-2, adhesion molecules. Effects: anti-inflammatory, immunosuppressive, gluconeogenic, catabolic. **Prolonged use (>3 weeks, >=7.5 mg prednisolone) suppresses HPA axis -> taper, never stop abruptly**. Give as single morning dose to mimic circadian rhythm.",
+      "hindi": "Steroid लंबे समय तक देने पर अचानक बंद न करें (adrenal crisis) - धीरे-धीरे कम करें। Side effects: sugar बढ़ना, BP, हड्डी कमज़ोर, infection, मोतियाबिंद। Dexamethasone सबसे potent है, salt retention नहीं।",
+      "drugs": [
+        {
+          "generic": "Hydrocortisone (cortisol)",
+          "class_form": "short-acting glucocorticoid with mineralocorticoid activity; tablet 5, 10, 20 mg; injection 100 mg (sodium succinate)",
+          "brands": "Efcorlin, Lycortin-S (injection); Hisone (tablet)",
+          "dose": "**Adrenal crisis: 100 mg IV bolus, then 50 mg 6-hourly** (or 200 mg/24 h infusion); Addison replacement 15-25 mg/day in 2-3 divided doses (larger dose morning); septic shock 200 mg/day; anaphylaxis/asthma adjunct 100-200 mg IV",
+          "indications": "**Acute adrenal insufficiency/crisis**, Addison disease replacement (with fludrocortisone), congenital adrenal hyperplasia, septic shock (refractory), **thyroid storm, myxoedema coma**, anaphylaxis adjunct",
+          "contraindications": "Systemic fungal infection (relative), live vaccines with immunosuppressive doses; caution in diabetes, hypertension, peptic ulcer, TB, psychosis",
+          "moa": "Binds glucocorticoid and (at high dose) **mineralocorticoid receptors**; physiologic replacement",
+          "adverse": "**Sodium and water retention, hypokalaemia** (mineralocorticoid), hyperglycaemia, and all long-term steroid effects",
+          "pregnancy": "Safe in pregnancy (inactivated by placental 11-beta-HSD2); safe in lactation",
+          "exam": "**DOC for adrenal crisis** and replacement. Sick-day rule: double oral dose during illness; IV hydrocortisone cover for surgery"
+        },
+        {
+          "generic": "Prednisolone",
+          "class_form": "intermediate-acting glucocorticoid; tablet 5, 10, 20, 40 mg; syrup; eye drops",
+          "brands": "Wysolone, Omnacortil",
+          "dose": "Anti-inflammatory 5-60 mg/day single morning dose; asthma exacerbation 40-50 mg x 5 days; nephrotic syndrome child 2 mg/kg/day (max 60 mg); taper courses >3 weeks",
+          "indications": "Asthma/COPD exacerbation, **nephrotic syndrome**, autoimmune disease (SLE, RA, vasculitis, AIHA, ITP), IBD, rheumatic carditis, **lepra reaction (type 1/ENL)**, malignancy (ALL, lymphoma), allergic conditions",
+          "contraindications": "Untreated systemic infection (incl. latent TB without cover), live vaccines, peptic ulcer, uncontrolled diabetes/hypertension, osteoporosis, glaucoma, psychosis. NSAIDs (GI bleed), enzyme inducers (rifampicin reduces levels)",
+          "moa": "Glucocorticoid receptor agonist (4 times hydrocortisone potency); modest mineralocorticoid activity",
+          "adverse": "**Cushingoid features**, hyperglycaemia, hypertension, **osteoporosis**, avascular necrosis of femoral head, myopathy, **posterior subcapsular cataract**, glaucoma, peptic ulcer, infections, mood changes, growth retardation, **HPA suppression**",
+          "pregnancy": "Preferred oral steroid in pregnancy (~90% inactivated by placenta); compatible with lactation",
+          "exam": "Most commonly used oral steroid. **Prednisone** is a pro-drug activated in liver - prefer prednisolone in liver disease"
+        },
+        {
+          "generic": "Methylprednisolone",
+          "class_form": "intermediate-acting glucocorticoid; tablet 4, 8, 16 mg; injection 40, 125, 500, 1000 mg (sodium succinate); depot acetate",
+          "brands": "Medrol (tablet), Solu-Medrol (IV), Depo-Medrol (depot)",
+          "dose": "**Pulse therapy: 500-1000 mg IV OD x 3-5 days**; oral 4-48 mg/day; intra-articular depot 20-80 mg",
+          "indications": "**Pulse therapy**: acute transplant rejection, lupus nephritis, vasculitis, MS relapse, optic neuritis, severe autoimmune disease; severe COVID/ARDS (some regimens); intra-articular injection",
+          "contraindications": "As prednisolone; rapid high-dose infusion can cause arrhythmia (infuse over >=30-60 min)",
+          "moa": "Glucocorticoid receptor agonist (5 times hydrocortisone), minimal mineralocorticoid effect",
+          "adverse": "As prednisolone; pulse dose -> hyperglycaemia, arrhythmia, psychosis, infection, hypertension",
+          "pregnancy": "Use if needed; compatible with lactation",
+          "exam": "Drug of choice for **IV pulse therapy**. Optic neuritis: IV methylprednisolone then oral taper (oral alone increases recurrence - ONTT)"
+        },
+        {
+          "generic": "Dexamethasone",
+          "class_form": "long-acting, highly potent glucocorticoid; tablet 0.5, 4 mg; injection 4 mg/mL; eye drops",
+          "brands": "Decadron, Dexona",
+          "dose": "Cerebral oedema: 10 mg IV then 4 mg 6-hourly; **antenatal: 6 mg IM 12-hourly x 4 doses**; CINV 8-12 mg; COVID-19 hypoxaemic 6 mg/day x 10 days; croup 0.15-0.6 mg/kg single dose; dexamethasone suppression test 1 mg at 11 pm",
+          "indications": "**Cerebral oedema** (tumour), **antenatal fetal lung maturation (24-34 weeks)**, chemotherapy-induced nausea/vomiting, severe COVID-19, bacterial meningitis (before/with first antibiotic), croup, **dexamethasone suppression test** (Cushing)",
+          "contraindications": "As other steroids; systemic fungal infection; avoid prolonged use in children (growth)",
+          "moa": "Pure glucocorticoid receptor agonist (**25-30 times hydrocortisone**); **no mineralocorticoid** activity",
+          "adverse": "Profound **HPA suppression**, hyperglycaemia, psychosis, insomnia, infection, myopathy, osteoporosis",
+          "pregnancy": "Crosses placenta (not inactivated) -> **used for fetal lung maturity**; avoid otherwise as routine; compatible with lactation (short course)",
+          "exam": "No salt retention -> best for **cerebral oedema**. Betamethasone 12 mg IM x 2 doses 24 h apart is the alternative antenatal steroid"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Equivalent doses and relative potency of corticosteroids",
+          "headers": [
+            "Drug",
+            "Equivalent dose (mg)",
+            "Glucocorticoid (anti-inflammatory) potency",
+            "Mineralocorticoid potency",
+            "Duration (biological half-life)"
+          ],
+          "rows": [
+            [
+              "Hydrocortisone",
+              "20",
+              "1",
+              "1",
+              "Short (8-12 h)"
+            ],
+            [
+              "Cortisone",
+              "25",
+              "0.8",
+              "0.8",
+              "Short (8-12 h)"
+            ],
+            [
+              "Prednisolone / Prednisone",
+              "5",
+              "4",
+              "0.8",
+              "Intermediate (12-36 h)"
+            ],
+            [
+              "Methylprednisolone",
+              "4",
+              "5",
+              "0.5",
+              "Intermediate (12-36 h)"
+            ],
+            [
+              "Triamcinolone",
+              "4",
+              "5",
+              "0",
+              "Intermediate (12-36 h)"
+            ],
+            [
+              "Dexamethasone",
+              "0.75",
+              "25-30",
+              "0",
+              "Long (36-72 h)"
+            ],
+            [
+              "Betamethasone",
+              "0.6-0.75",
+              "25-30",
+              "0",
+              "Long (36-72 h)"
+            ],
+            [
+              "Fludrocortisone",
+              "-",
+              "10",
+              "**125-250**",
+              "Intermediate; used only as mineralocorticoid (0.05-0.2 mg/day)"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Hydrocortisone = DOC adrenal crisis (100 mg IV). Dexamethasone = most potent, no mineralocorticoid action; for cerebral oedema and fetal lung maturity (6 mg IM 12-hourly x 4). Methylprednisolone = pulse therapy. Prednisolone 5 mg = hydrocortisone 20 mg = dexamethasone 0.75 mg. Taper after >3 weeks; posterior subcapsular cataract and avascular necrosis are classic long-term effects."
+    },
+    {
+      "title": "Osteoporosis, calcium and vitamin D",
+      "disease": "Postmenopausal and steroid-induced osteoporosis, Paget disease, hypercalcaemia of malignancy, rickets/osteomalacia, vitamin D deficiency, hypoparathyroidism, CKD-mineral bone disease",
+      "intro": "All patients: **calcium 1000-1200 mg/day + vitamin D 800-1000 IU/day**, weight-bearing exercise, fall prevention, stop smoking/alcohol. **Antiresorptive** drugs (bisphosphonates, denosumab) reduce osteoclast activity; **anabolic** drug (teriparatide) builds bone. Bisphosphonates are first-line. Check and correct vitamin D and calcium before zoledronic acid/denosumab.",
+      "hindi": "Osteoporosis में alendronate हफ़्ते में एक बार, सुबह खाली पेट, पूरा गिलास पानी के साथ, और 30 मिनट तक सीधे बैठें/खड़े रहें। Calcium + vitamin D सभी को दें। Kidney failure में calcitriol (active vitamin D) देते हैं।",
+      "drugs": [
+        {
+          "generic": "Alendronate",
+          "class_form": "oral nitrogen-containing bisphosphonate; tablet 35, 70 mg",
+          "brands": "Osteofos",
+          "dose": "Treatment: **70 mg once weekly** (or 10 mg daily); prevention 35 mg weekly. Take on waking, **empty stomach, full glass (200 mL) plain water, stay upright 30 min**, no food/calcium for 30 min",
+          "indications": "Postmenopausal and male osteoporosis, **glucocorticoid-induced osteoporosis**, Paget disease (40 mg/day x 6 months)",
+          "contraindications": "**Oesophageal abnormalities** (stricture, achalasia), inability to sit/stand 30 min, **hypocalcaemia**, eGFR <35 mL/min",
+          "moa": "Binds hydroxyapatite; taken up by osteoclasts -> **inhibits farnesyl pyrophosphate synthase** -> loss of osteoclast function and apoptosis -> reduced bone resorption",
+          "adverse": "**Oesophagitis/oesophageal ulcer**, dyspepsia, musculoskeletal pain, **osteonecrosis of the jaw** (rare), **atypical femoral fracture** (long-term), hypocalcaemia",
+          "pregnancy": "Not used in pregnancy/lactation (retained in bone for years)",
+          "exam": "Poor oral bioavailability (<1%) -> strict administration rules. **Drug holiday** after 5 years oral (3 years IV) in lower-risk patients"
+        },
+        {
+          "generic": "Zoledronic acid",
+          "class_form": "IV bisphosphonate (most potent); infusion 4 mg/5 mL, 5 mg/100 mL",
+          "brands": "Zoldria, Zoldonat",
+          "dose": "Osteoporosis: **5 mg IV once a year** over >=15 min; Paget: 5 mg single dose; hypercalcaemia of malignancy: 4 mg IV over 15 min; bone metastases/myeloma: 4 mg every 3-4 weeks",
+          "indications": "Osteoporosis (poor oral tolerance/compliance, after hip fracture), **hypercalcaemia of malignancy (DOC)**, Paget disease, bone metastases, multiple myeloma",
+          "contraindications": "**Hypocalcaemia** (correct first), **CrCl <35 mL/min**, dehydration, pregnancy",
+          "moa": "Most potent N-bisphosphonate; inhibits farnesyl pyrophosphate synthase in osteoclasts",
+          "adverse": "**Acute-phase reaction** (fever, myalgia, flu-like - first infusion, give paracetamol), hypocalcaemia, nephrotoxicity, **osteonecrosis of jaw** (cancer doses), atrial fibrillation, atypical femur fracture",
+          "pregnancy": "Contraindicated in pregnancy and lactation",
+          "exam": "Once-yearly infusion; reduces mortality after hip fracture (HORIZON-RFT). Dental check-up before starting in cancer patients"
+        },
+        {
+          "generic": "Calcium + Vitamin D3 (cholecalciferol)",
+          "class_form": "calcium carbonate/citrate + cholecalciferol; tablets (e.g. 500 mg elemental Ca + 250-1000 IU D3); D3 sachet/granules 60,000 IU; injection 6 lakh IU",
+          "brands": "Shelcal, Calcimax (calcium + D3); Calcirol, Uprise-D3, D-Rise (cholecalciferol 60,000 IU)",
+          "dose": "Calcium 1000-1200 mg/day elemental (diet + supplement; <=500 mg per dose). Vitamin D deficiency: **60,000 IU once weekly x 8 weeks**, then 60,000 IU monthly (or 1000-2000 IU daily). Rickets: 60,000 IU weekly x 10 weeks or stoss 3-6 lakh IU single (per IAP)",
+          "indications": "**Prevention/treatment of osteoporosis** (with all antiresorptives), vitamin D deficiency, rickets, osteomalacia, hypocalcaemia, pregnancy/lactation supplementation",
+          "contraindications": "**Hypercalcaemia**, hypercalciuria, calcium stones, sarcoidosis (vitamin D), severe renal failure. Calcium reduces absorption of levothyroxine, iron, quinolones, tetracyclines, bisphosphonates",
+          "moa": "Cholecalciferol -> 25-OH D (liver) -> **1,25-(OH)2 D (calcitriol, kidney 1-alpha-hydroxylase)** -> increases intestinal Ca2+ and phosphate absorption, bone mineralisation",
+          "adverse": "Constipation, bloating (calcium carbonate), **hypercalcaemia and nephrocalcinosis** with vitamin D overdose (toxicity), kidney stones",
+          "pregnancy": "Safe; calcium and vitamin D supplementation recommended in pregnancy (national programme gives calcium 1 g/day in pregnancy)",
+          "exam": "Calcium carbonate needs acid (take with food); calcium citrate better with PPIs/achlorhydria. **Check 25-OH vitamin D** level; target >30 ng/mL"
+        },
+        {
+          "generic": "Calcitriol",
+          "class_form": "active vitamin D (1,25-dihydroxycholecalciferol); capsule 0.25 mcg; injection",
+          "brands": "Rocaltrol",
+          "dose": "0.25 mcg OD or alternate day; increase by 0.25 mcg every 2-4 weeks (usual 0.5-1 mcg/day); monitor serum calcium",
+          "indications": "**CKD (renal osteodystrophy, secondary hyperparathyroidism)**, **hypoparathyroidism**, vitamin D-dependent rickets type 1, hypophosphataemic rickets (with phosphate)",
+          "contraindications": "**Hypercalcaemia**, vitamin D toxicity, metastatic calcification",
+          "moa": "Active hormone - **does not need renal 1-alpha-hydroxylation**; binds vitamin D receptor -> increases Ca and phosphate absorption, suppresses PTH",
+          "adverse": "**Hypercalcaemia** (narrow margin), hyperphosphataemia, hypercalciuria, nephrocalcinosis",
+          "pregnancy": "Use only if needed with calcium monitoring",
+          "exam": "Short half-life -> hypercalcaemia resolves quickly after stopping. Not for routine nutritional vitamin D deficiency. Alfacalcidol (1-alpha-OH D3) needs only liver activation"
+        },
+        {
+          "generic": "Teriparatide",
+          "class_form": "recombinant PTH (1-34) - anabolic agent; prefilled pen 20 mcg/dose",
+          "brands": "Forteo; biosimilars available",
+          "dose": "**20 mcg SC once daily**, maximum **2 years** in lifetime (some labels), followed by antiresorptive",
+          "indications": "**Severe osteoporosis** (very high fracture risk, multiple vertebral fractures, failure of bisphosphonates), glucocorticoid-induced osteoporosis",
+          "contraindications": "**Paget disease**, unexplained high ALP, open epiphyses (children), **prior skeletal radiation**, bone metastases/malignancy, hypercalcaemia, hyperparathyroidism",
+          "moa": "**Intermittent** PTH-receptor stimulation stimulates **osteoblasts** more than osteoclasts -> new bone formation (continuous PTH causes resorption)",
+          "adverse": "Transient hypercalcaemia, orthostatic hypotension, nausea, leg cramps; **osteosarcoma** in rats",
+          "pregnancy": "Contraindicated in pregnancy and lactation",
+          "exam": "Only **anabolic** (bone-forming) agent here; daily injection; costly. Abaloparatide and romosozumab are other anabolics"
+        },
+        {
+          "generic": "Denosumab",
+          "class_form": "human monoclonal antibody against RANKL; prefilled syringe 60 mg (Prolia), 120 mg (Xgeva)",
+          "brands": "Prolia (osteoporosis), Xgeva (oncology); biosimilars available",
+          "dose": "Osteoporosis: **60 mg SC every 6 months**; bone metastases: 120 mg SC every 4 weeks (with calcium + vitamin D)",
+          "indications": "Postmenopausal osteoporosis (esp. **renal impairment** where bisphosphonates contraindicated), androgen-deprivation/aromatase inhibitor bone loss, bone metastases, giant cell tumour of bone",
+          "contraindications": "**Hypocalcaemia** (correct before), pregnancy",
+          "moa": "Binds **RANKL** -> prevents RANK activation on osteoclast precursors -> **inhibits osteoclast formation and function**",
+          "adverse": "**Hypocalcaemia** (esp. CKD), skin infections/cellulitis, eczema, osteonecrosis of jaw, atypical femoral fracture, **rebound vertebral fractures if stopped/delayed**",
+          "pregnancy": "Contraindicated in pregnancy; avoid in lactation",
+          "exam": "No renal dose adjustment (not renally cleared). **Do not stop abruptly** - follow with a bisphosphonate to prevent rebound bone loss"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Alendronate: empty stomach, full glass water, upright 30 min (oesophagitis). Zoledronic acid: once yearly, DOC hypercalcaemia of malignancy, acute-phase reaction. Bisphosphonates and denosumab -> osteonecrosis of jaw, atypical femur fracture. Teriparatide = only anabolic; intermittent PTH; avoid in Paget/radiation (osteosarcoma). Denosumab = anti-RANKL, no renal adjustment, rebound fractures on stopping. Calcitriol for CKD and hypoparathyroidism."
+    },
+    {
+      "title": "Female hormones, contraception and obstetric drugs",
+      "disease": "Contraception, emergency contraception, postpartum haemorrhage (PPH), labour induction, eclampsia, anovulatory infertility (PCOS)",
+      "intro": "India's National Family Planning Programme offers combined OCPs (**Mala-N**), centchroman (**Chhaya**, earlier Saheli), injectable DMPA (**Antara**), emergency pill (**E-pill**), condoms and IUCDs free of cost. Active management of third stage of labour (AMTSL): **oxytocin 10 IU IM** within 1 minute of delivery is the drug of choice for prevention of PPH. **Magnesium sulfate** is the anticonvulsant of choice in eclampsia.",
+      "hindi": "गर्भनिरोधक: Mala-N (रोज़), Chhaya (हफ़्ते में एक बार, hormone रहित), Antara (हर 3 महीने इंजेक्शन)। असुरक्षित संबंध के 72 घंटे के अंदर emergency pill। प्रसव के बाद ज़्यादा खून (PPH) में oxytocin पहली दवा। Eclampsia में magnesium sulfate - घुटने का reflex, साँस और पेशाब देखते रहें।",
+      "drugs": [
+        {
+          "generic": "Combined oral contraceptive (ethinylestradiol + levonorgestrel)",
+          "class_form": "estrogen + progestin; tablet EE 30 mcg + LNG 150 mcg (21 active + 7 ferrous fumarate)",
+          "brands": "**Mala-N** (Govt free), Mala-D (social marketing), Ovral-L",
+          "dose": "1 tablet daily starting day 1-5 of cycle, same time daily; 21 days active + 7 iron tablets. **Missed 1 pill: take as soon as remembered; missed >=2: take, use condom 7 days**",
+          "indications": "Contraception, dysmenorrhoea, menorrhagia, PCOS (cycle control, hirsutism), endometriosis, functional ovarian cysts, acne",
+          "contraindications": "**History of DVT/PE**, thrombophilia, **smoker >35 years**, migraine with aura, ischaemic heart disease/stroke, uncontrolled hypertension, breast cancer, active liver disease, <6 weeks postpartum (breastfeeding: avoid till 6 months), major surgery with immobilisation. **Enzyme inducers (rifampicin, carbamazepine, phenytoin) cause failure**",
+          "moa": "Estrogen + progestin **suppress FSH and LH (negative feedback) -> inhibit ovulation**; progestin thickens cervical mucus and makes endometrium unreceptive",
+          "adverse": "Nausea, breast tenderness, breakthrough bleeding, headache, **venous thromboembolism**, hypertension, cholestatic jaundice, hepatic adenoma, mood changes",
+          "pregnancy": "Not for use in pregnancy (but not teratogenic if taken inadvertently); **reduces milk supply** - avoid in breastfeeding (progestin-only preferred)",
+          "exam": "Reduces risk of **ovarian and endometrial cancer**. Rifampicin = commonest interaction causing contraceptive failure. Failure (Pearl index) ~0.3 perfect use"
+        },
+        {
+          "generic": "Progestin-only pill (POP / minipill)",
+          "class_form": "desogestrel 75 mcg or levonorgestrel/norethisterone daily, no hormone-free interval",
+          "brands": "desogestrel 75 mcg (few brands); many generics",
+          "dose": "1 tablet daily continuously **at the same time** (window 3 h for LNG/norethisterone, 12 h for desogestrel)",
+          "indications": "Contraception in **breastfeeding** women, women with estrogen contraindications (smokers >35, hypertension, migraine with aura, DVT history)",
+          "contraindications": "Current breast cancer, unexplained vaginal bleeding, severe liver disease; enzyme inducers reduce efficacy",
+          "moa": "Thickens **cervical mucus**, endometrial changes; desogestrel also consistently **inhibits ovulation**",
+          "adverse": "**Irregular bleeding/spotting** (main reason for discontinuation), amenorrhoea, functional ovarian cysts, acne",
+          "pregnancy": "**Safe during breastfeeding** (can start 6 weeks postpartum or earlier)",
+          "exam": "No estrogen -> no VTE risk. Strict timing; if late beyond window, use condom for 48 h"
+        },
+        {
+          "generic": "Emergency contraception: Levonorgestrel 1.5 mg",
+          "class_form": "progestin; tablet 1.5 mg single (or 0.75 mg x 2, 12 h apart)",
+          "brands": "**E-pill** (Govt), i-pill, Unwanted 72",
+          "dose": "**1.5 mg single dose within 72 h** of unprotected intercourse (as early as possible; some efficacy up to 120 h). Repeat if vomiting within 2-3 h. Double dose (3 mg) if on enzyme inducers",
+          "indications": "Emergency contraception after unprotected sex, condom rupture, missed pills, sexual assault",
+          "contraindications": "Established pregnancy (ineffective, not harmful). Not for regular contraception",
+          "moa": "**Delays or inhibits ovulation** (prevents LH surge); does **not** disrupt an implanted pregnancy (not an abortifacient)",
+          "adverse": "Nausea, irregular next period, breast tenderness, headache; ectopic pregnancy should be ruled out if missed period",
+          "pregnancy": "No harm if taken in early pregnancy; compatible with lactation",
+          "exam": "Efficacy falls with delay (95% within 24 h). Alternatives: **ulipristal 30 mg** (up to 120 h) and **copper IUCD within 5 days** (most effective EC)"
+        },
+        {
+          "generic": "Centchroman (Ormeloxifene)",
+          "class_form": "non-steroidal selective estrogen receptor modulator (SERM); tablet 30 mg",
+          "brands": "**Chhaya** (Govt, earlier Saheli), Novex-DS (60 mg for DUB)",
+          "dose": "Contraception: **30 mg twice weekly for first 3 months, then once weekly** (start day 1 of period). DUB: 60 mg twice weekly x 12 weeks",
+          "indications": "Oral contraception (non-hormonal, weekly), **dysfunctional uterine bleeding**, mastalgia/fibroadenoma (off-label)",
+          "contraindications": "**PCOS**, recent jaundice/liver disease, renal disease, tuberculosis, cervical hyperplasia, allergy",
+          "moa": "SERM: **anti-estrogenic on endometrium** -> asynchrony between ovulation and endometrial development -> **prevents implantation**; does not inhibit ovulation",
+          "adverse": "**Delayed/prolonged cycles** (scanty or delayed menstruation in ~8%), ovarian enlargement; no nausea, weight gain or VTE",
+          "pregnancy": "Not for use in pregnancy; **safe in lactation** (no effect on milk)",
+          "exam": "**Developed by CDRI Lucknow, India** - world's only non-steroidal once-a-week oral contraceptive. Provided free as Chhaya under national programme"
+        },
+        {
+          "generic": "DMPA (depot medroxyprogesterone acetate)",
+          "class_form": "injectable progestin; 150 mg/mL IM",
+          "brands": "**Antara** (Govt programme), Depo-Provera",
+          "dose": "**150 mg deep IM every 3 months** (12 weeks; grace period up to 4 weeks late), first dose within 7 days of period start",
+          "indications": "Long-acting reversible contraception, women who cannot use estrogen, breastfeeding (after 6 weeks), endometriosis, sickle cell disease, epilepsy",
+          "contraindications": "Current breast cancer, unexplained vaginal bleeding, severe cirrhosis, multiple cardiovascular risk factors, wish for pregnancy soon (delayed return)",
+          "moa": "High-dose progestin **suppresses LH surge -> inhibits ovulation**; thick cervical mucus, endometrial atrophy",
+          "adverse": "**Irregular bleeding then amenorrhoea**, **weight gain**, **reduced bone mineral density** (reversible), **delayed return of fertility (~7-10 months)**, mood changes",
+          "pregnancy": "Safe in breastfeeding",
+          "exam": "Fertility return is delayed - counsel. Bone density loss -> reassess after 2 years of use. Very effective (typical failure ~4%)"
+        },
+        {
+          "generic": "Oxytocin",
+          "class_form": "posterior pituitary hormone (synthetic); injection 5, 10 IU/mL",
+          "brands": "Pitocin, Syntocinon",
+          "dose": "**PPH prevention: 10 IU IM** (or slow IV) after delivery of baby (AMTSL). PPH treatment: 10 IU IM/IV + 20-40 IU in 1 L NS/RL at 40-60 drops/min. Labour induction/augmentation: 1-2 mIU/min IV infusion, increase every 30 min (max 20-32 mIU/min)",
+          "indications": "**Prevention and treatment of PPH (DOC)**, **induction and augmentation of labour**, incomplete/missed abortion, (breast milk let-down - nasal, not available)",
+          "contraindications": "Cephalopelvic disproportion, fetal distress, malpresentation, placenta praevia, previous classical caesarean, uterine hyperstimulation; avoid IV bolus (hypotension)",
+          "moa": "Acts on uterine **oxytocin (G-protein coupled, Gq) receptors** -> increases intracellular Ca2+ -> rhythmic contractions (fundal, physiological); uterine sensitivity increases at term",
+          "adverse": "Uterine hyperstimulation, **fetal distress**, uterine rupture, **water intoxication/hyponatraemia** (ADH-like effect with large volume of dextrose), hypotension with rapid IV bolus",
+          "pregnancy": "Used in labour; contraindicated in early pregnancy except abortion management",
+          "exam": "Store at 2-8 degree C. **Carbetocin** (heat-stable, 100 mcg) is a long-acting alternative. Not given orally (destroyed in GI tract)"
+        },
+        {
+          "generic": "Misoprostol",
+          "class_form": "PGE1 analogue; tablet 25, 100, 200 mcg",
+          "brands": "Cytolog, Misoprost",
+          "dose": "**PPH prevention (no oxytocin available/home birth): 600 mcg oral**; PPH treatment: 800 mcg sublingual; medical abortion: 800 mcg vaginal/sublingual/buccal 24-48 h after mifepristone 200 mg (up to 9 weeks); labour induction 25 mcg vaginal 4-6 hourly or 25 mcg oral 2-hourly",
+          "indications": "**PPH prevention and treatment** (where oxytocin not available, heat-stable), **medical termination of pregnancy** (with mifepristone), cervical ripening, missed/incomplete abortion, NSAID ulcer (GI)",
+          "contraindications": "Pregnancy if continuation desired (abortifacient), previous caesarean/uterine scar (higher doses for induction - risk of rupture), allergy to prostaglandins",
+          "moa": "Synthetic **PGE1 analogue** -> uterine contraction and **cervical ripening**; reduces gastric acid",
+          "adverse": "**Shivering and fever** (dose-related), diarrhoea, abdominal cramps, nausea, uterine hyperstimulation/rupture",
+          "pregnancy": "**Teratogenic** (Moebius syndrome, limb defects) if pregnancy continues after failed abortion",
+          "exam": "**Heat-stable, oral, cheap** - ideal for community PPH prevention (ASHA). Mifepristone + misoprostol = medical abortion (MTP Act)"
+        },
+        {
+          "generic": "Methylergometrine (methylergonovine)",
+          "class_form": "ergot alkaloid; tablet 0.125 mg; injection 0.2 mg/mL",
+          "brands": "Methergin",
+          "dose": "PPH: **0.2 mg IM or slow IV**; repeat every 2-4 h (max 5 doses / 1 mg); oral 0.125-0.25 mg TDS x 3-7 days for subinvolution",
+          "indications": "PPH due to uterine atony (after oxytocin), subinvolution of uterus, lochiometra",
+          "contraindications": "**Hypertension, pre-eclampsia/eclampsia**, heart disease, peripheral vascular disease, **Rh-negative mother** (relative), induction of labour, 1st and 2nd stage of labour (before delivery of anterior shoulder), HIV protease inhibitors (ergotism)",
+          "moa": "Partial agonist at **alpha-adrenergic and 5-HT2** receptors -> **sustained tetanic** contraction of uterus (both upper and lower segment); vasoconstriction",
+          "adverse": "**Hypertension**, nausea, vomiting, headache, coronary spasm, ergotism (peripheral gangrene)",
+          "pregnancy": "Never before delivery of baby; short postpartum use compatible with breastfeeding (may reduce milk)",
+          "exam": "Causes **sustained (tetanic) contraction**, so never used for induction. **Contraindicated in hypertension/pre-eclampsia**. Carboprost (15-methyl PGF2-alpha) 250 mcg IM is used next for refractory PPH (avoid in asthma)"
+        },
+        {
+          "generic": "Magnesium sulfate",
+          "class_form": "anticonvulsant / tocolytic; injection 50% w/v (1 g in 2 mL), 20%",
+          "brands": "Magnesium sulfate 50% (many generics)",
+          "dose": "**Pritchard regimen** (see table): 4 g IV (20%) + 10 g IM (5 g each buttock) loading, then 5 g IM 4-hourly for 24 h. **Zuspan**: 4-6 g IV over 15-20 min, then 1-2 g/h infusion for 24 h",
+          "indications": "**Eclampsia (DOC)** and prevention of eclampsia in severe pre-eclampsia, **fetal neuroprotection** (<32 weeks), severe asthma (2 g IV), torsades de pointes, hypomagnesaemia",
+          "contraindications": "**Myasthenia gravis**, heart block, severe renal failure (reduce/omit maintenance), respiratory depression. Potentiates neuromuscular blockers and calcium channel blockers (nifedipine - hypotension, neuromuscular blockade)",
+          "moa": "**Blocks NMDA receptors** and **calcium channels**; cerebral vasodilatation; reduces acetylcholine release at neuromuscular junction",
+          "adverse": "Flushing, warmth; toxicity: **loss of patellar reflex (>7-10 mEq/L) -> respiratory depression (>12) -> cardiac arrest**; hypotension",
+          "pregnancy": "Safe in pregnancy for this use; prolonged use (>5-7 days) -> fetal hypocalcaemia and bone changes",
+          "exam": "Before each dose check: **knee jerk present, RR >16/min, urine output >30 mL/h (100 mL/4 h)**. Antidote: **10% calcium gluconate 10 mL IV over 10 min**"
+        },
+        {
+          "generic": "Clomiphene citrate / Letrozole",
+          "class_form": "clomiphene: SERM, tablet 25, 50, 100 mg; letrozole: aromatase inhibitor, tablet 2.5 mg",
+          "brands": "Clomid, Fertyl, Siphene (clomiphene); Femara, Letroz (letrozole)",
+          "dose": "Clomiphene 50 mg OD on **day 2-5 to day 6-9** of cycle x 5 days (up to 150 mg); letrozole 2.5 mg OD day 3-7 (up to 7.5 mg) x 5 days. Max ~6 cycles; follicular monitoring",
+          "indications": "**Anovulatory infertility, PCOS (letrozole now first-line)**; letrozole also for breast cancer (post-menopausal, HR+)",
+          "contraindications": "Pregnancy, ovarian cysts (non-PCOS), liver disease, abnormal uterine bleeding, visual symptoms (clomiphene); letrozole - premenopausal use outside infertility",
+          "moa": "Clomiphene **blocks hypothalamic estrogen receptors** -> removes negative feedback -> increased GnRH, FSH, LH -> ovulation. Letrozole **inhibits aromatase** -> low estrogen -> increased FSH",
+          "adverse": "Clomiphene: **multiple pregnancy (~7-10%)**, ovarian hyperstimulation, hot flushes, **visual disturbance** (stop drug), thin endometrium; letrozole: fatigue, dizziness, hot flushes, fewer multiples",
+          "pregnancy": "Contraindicated in pregnancy (exclude before each cycle)",
+          "exam": "Letrozole gives higher live birth rate than clomiphene in PCOS (**PPCOS II trial**) with fewer multiples; letrozole is off-label for ovulation induction in India"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Magnesium sulfate - Pritchard regimen (eclampsia)",
+          "headers": [
+            "Phase",
+            "Dose",
+            "How",
+            "Monitoring / notes"
+          ],
+          "rows": [
+            [
+              "Loading dose (total 14 g)",
+              "**4 g IV** (20% solution: 8 mL of 50% diluted with 12 mL water/NS = 20 mL) over 3-5 min (some protocols 15-20 min)",
+              "Slow IV",
+              "Monitor BP, RR, reflexes"
+            ],
+            [
+              "",
+              "**+ 10 g IM** (50% solution, 5 g = 10 mL in each buttock, deep IM; may add 1 mL 2% lignocaine)",
+              "Deep IM, both buttocks",
+              "If convulsions recur after 15 min: extra 2 g IV (20%)"
+            ],
+            [
+              "Maintenance",
+              "**5 g IM (50%) every 4 hours** in alternate buttocks",
+              "Deep IM",
+              "Give only if **patellar reflex present, RR >16/min, urine output >=100 mL in last 4 h**"
+            ],
+            [
+              "Duration",
+              "Continue for **24 h after delivery or after last convulsion** (whichever later)",
+              "-",
+              "Withhold maintenance if any criterion fails; re-assess"
+            ],
+            [
+              "Toxicity antidote",
+              "**Calcium gluconate 10% 10 mL IV over 10 min**",
+              "Slow IV",
+              "Ventilatory support if respiratory arrest"
+            ],
+            [
+              "Therapeutic level",
+              "Serum Mg 4-7 mEq/L (4.8-8.4 mg/dL)",
+              "-",
+              "Reflex loss 10; respiratory paralysis 12-15; cardiac arrest >25 mEq/L"
+            ]
+          ]
+        },
+        {
+          "caption": "Contraceptives under National Family Planning Programme (India)",
+          "headers": [
+            "Method",
+            "Product (brand)",
+            "Schedule",
+            "Key point"
+          ],
+          "rows": [
+            [
+              "Combined OCP",
+              "Mala-N (EE 30 mcg + LNG 150 mcg)",
+              "Daily, 28-day pack",
+              "Avoid in smokers >35, DVT, breastfeeding <6 months"
+            ],
+            [
+              "Centchroman",
+              "Chhaya (30 mg)",
+              "Twice weekly x 3 months, then weekly",
+              "Non-steroidal; safe in lactation; avoid in PCOS"
+            ],
+            [
+              "Injectable DMPA",
+              "Antara (150 mg IM)",
+              "Every 3 months",
+              "Delayed return of fertility; BMD loss"
+            ],
+            [
+              "Emergency pill",
+              "E-pill (LNG 1.5 mg)",
+              "Single dose within 72 h",
+              "Not for regular use"
+            ],
+            [
+              "IUCD",
+              "Cu-T 380A (10 years), Cu-T 375 (5 years); PPIUCD",
+              "Insertion",
+              "Most effective EC within 5 days"
+            ]
+          ]
+        }
+      ],
+      "exam_points": "Combined OCP: inhibit ovulation; rifampicin failure; VTE; protects against ovarian/endometrial cancer. Centchroman (Chhaya) = Indian non-steroidal weekly pill, prevents implantation. DMPA (Antara) = 150 mg IM 3-monthly, delayed fertility. LNG 1.5 mg within 72 h. Oxytocin 10 IU IM = DOC PPH prevention; misoprostol is heat-stable alternative; methylergometrine contraindicated in hypertension. MgSO4 = DOC eclampsia (Pritchard 4 g IV + 10 g IM, then 5 g IM 4-hourly); antidote calcium gluconate. Letrozole first-line for PCOS ovulation induction."
+    }
+  ],
+  "summary": [
+    "**Metformin** = first-line T2DM; no hypoglycaemia; lactic acidosis; stop eGFR <30 and before iodinated contrast; B12 deficiency.",
+    "**SGLT2 inhibitors** protect heart and kidney; cause genital infections and **euglycaemic DKA**. **GLP-1 RAs** cause weight loss; contraindicated in MTC/MEN-2.",
+    "Sulfonylureas cause hypoglycaemia and weight gain; **gliclazide** safest in elderly. Pioglitazone contraindicated in heart failure and bladder cancer.",
+    "**Regular insulin** is the IV insulin; DKA: fluids first, check K+, insulin 0.1 U/kg/h, add dextrose when glucose <250 mg/dL.",
+    "Hypoglycaemia: rule of 15 (15 g glucose, recheck in 15 min); unconscious -> IV 25% dextrose or glucagon 1 mg IM.",
+    "**Levothyroxine** empty stomach; increase dose in pregnancy. **Carbimazole** -> agranulocytosis; **PTU** in 1st trimester and thyroid storm.",
+    "Lugol iodine: fastest antithyroid action (Wolff-Chaikoff), pre-op 7-10 days. RAI contraindicated in pregnancy.",
+    "Steroid equivalence: hydrocortisone 20 = prednisolone 5 = methylprednisolone 4 = dexamethasone 0.75 mg. Hydrocortisone 100 mg IV for adrenal crisis.",
+    "Dexamethasone (or betamethasone) for fetal lung maturity; taper steroids used >3 weeks.",
+    "**Alendronate**: weekly, empty stomach, upright 30 min. **Zoledronic acid** yearly; DOC hypercalcaemia of malignancy. **Teriparatide** = anabolic. **Denosumab** = anti-RANKL.",
+    "National programme: **Mala-N, Chhaya (centchroman), Antara (DMPA), E-pill (LNG 1.5 mg within 72 h)**.",
+    "**Oxytocin 10 IU IM** = DOC PPH prevention; methylergometrine contraindicated in hypertension; misoprostol heat-stable.",
+    "**MgSO4 Pritchard**: 4 g IV + 10 g IM, then 5 g IM 4-hourly x 24 h; check knee jerk, RR, urine output; antidote calcium gluconate."
+  ]
+}
