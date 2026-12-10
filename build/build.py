@@ -151,7 +151,7 @@ def img_html(doc, im, chap_label):
     src = "file://" + os.path.join(ROOT, im["file"])
     meta = " · ".join(x for x in [im.get("modality", ""), im.get("view", "") if im.get("view") not in ("", "unknown") else ""] if x)
     credit = (f'Image: {esc(im.get("author", "unknown"))}, <i>{esc(im.get("commons_title", ""))}</i>, Wikimedia Commons, '
-              f'licence {esc(im.get("license", ""))}. Unmodified except resizing.')
+              f'licence {esc(im.get("license", ""))}. ' + ("Cropped to the ultrasound panel and resized." if "crop" in (im.get("caption", "") + im.get("note", "")).lower() else "Resized only."))
     return (f'<figure class="fig fig-real"><img src="{src}"/><figcaption><b>Fig. {chap_label}.{n}</b> '
             f'<span class="pill pill-real">Real ultrasound image</span> {esc(im.get("caption", ""))}'
             f'{" <i>(" + esc(meta) + ")</i>" if meta else ""}<br/><span class="credit">{credit}</span></figcaption></figure>')
@@ -432,7 +432,7 @@ def part_refs(doc, label, all_refs=False):
     doc.add('<ol class="refs">' + "".join(f'<li><b>{k}</b> – {esc(REFS[k])}</li>' for k in keys) + "</ol>")
     if doc.used_images:
         doc.h(2, f"{label}.1 Image credits (real ultrasound images)", f"credits-{doc.vol}", "sec")
-        doc.add('<p>Real ultrasound images are reproduced from Wikimedia Commons under the licences stated (CC BY / CC BY-SA / CC0 / public domain). They were resized only. Licence texts: creativecommons.org/licenses.</p>')
+        doc.add('<p>Real ultrasound images are reproduced from Wikimedia Commons under the licences stated (CC BY / CC BY-SA / CC0 / public domain). They were resized (and in one case cropped, as stated in its credit). Licence texts: creativecommons.org/licenses.</p>')
         rows = "".join(f'<tr><td>{esc(im.get("commons_title"))}</td><td>{esc(im.get("author"))}</td><td>{esc(im.get("license"))}</td><td class="url">{esc(im.get("source_url"))}</td></tr>'
                        for im in doc.used_images)
         doc.add(f'<table class="grid small"><thead><tr><th>File</th><th>Author</th><th>Licence</th><th>Source</th></tr></thead><tbody>{rows}</tbody></table>')
