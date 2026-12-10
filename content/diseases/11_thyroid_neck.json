@@ -1,0 +1,1544 @@
+{
+  "chapter_id": "neck",
+  "chapter_no": 11,
+  "chapter_title": "Thyroid, Parathyroid, Salivary Glands and Neck",
+  "chapter_hindi": "थायरॉइड, पैराथायरॉइड, लार ग्रंथियाँ (salivary glands) और गर्दन",
+  "volume": 3,
+  "intro": "The neck is ideal for high-resolution ultrasound because its structures are superficial. A linear high-frequency transducer (typically 7–15 MHz, up to 18 MHz for superficial nodes) is used with the patient supine and the neck extended over a pillow; no preparation is needed. The thyroid lies in the visceral space, with two lobes joined by the isthmus anterior to the trachea. Each lobe is bordered medially by the trachea and oesophagus (left side), laterally by the common carotid artery and internal jugular vein, and anteriorly by the strap muscles and sternocleidomastoid. Normal thyroid parenchyma is homogeneous and hyperechoic relative to the strap muscles, with a thin echogenic capsule; commonly quoted normal lobe size is 4–6 cm long and 1.3–1.8 cm in AP and transverse dimension, with an isthmus of about 3–5 mm or less. Normal parathyroid glands (about 5 × 3 × 1 mm) are usually not visible. The parotid and submandibular glands are homogeneous and hyperechoic because of their fat content; the intraparotid facial nerve is usually not seen, and the retromandibular vein is the landmark dividing superficial and deep lobes. Normal cervical lymph nodes are oval, hypoechoic with an echogenic fatty hilum and hilar vascularity. The examination is systematic: thyroid in transverse and longitudinal planes, central and lateral compartments (levels I–VI), and salivary glands, with colour/power Doppler and, where available, elastography as adjuncts.",
+  "intro_hindi": "गर्दन की संरचनाएँ त्वचा के पास होती हैं, इसलिए हाई-फ्रीक्वेंसी linear probe से इनकी बहुत साफ़ जाँच होती है। सामान्य थायरॉइड पूरे में एक-समान (homogeneous) और strap muscles से अधिक चमकीली (hyperechoic) दिखती है। सामान्य lymph node अंडाकार होता है और उसके बीच में चमकीला fatty hilum होता है। जाँच में थायरॉइड, लिम्फ नोड के सभी level और लार ग्रंथियाँ क्रम से देखी जाती हैं।",
+  "technique_points": [
+    "Patient supine with neck extended (pillow under shoulders); turn head to the opposite side for lateral neck and parotid.",
+    "Use a linear 7–15 MHz probe; a curvilinear probe or extended field-of-view helps for very large goitres.",
+    "Measure each thyroid lobe in three planes and the isthmus in AP; volume of each lobe = length × width × depth × 0.52 (ellipsoid formula).",
+    "For every nodule, record location, three dimensions and all five ACR TI-RADS features; report the points total and TR level.",
+    "Scan cervical node levels I–VI on both sides; describe shape, hilum, echogenicity, necrosis, calcification and Doppler vascularity pattern.",
+    "Use colour/power Doppler with low PRF and low wall filter; avoid probe pressure, which compresses small vessels.",
+    "Examine parotid and submandibular glands bilaterally; follow ducts and give a sour stimulus (lemon) if ductal dilatation or stone is suspected.",
+    "Always correlate with TSH, thyroid antibodies, calcium/PTH and clinical findings; US-guided FNA/core biopsy is performed when indicated."
+  ],
+  "sections": [
+    {
+      "title": "Thyroid – diffuse disease, thyroiditis and developmental anomalies",
+      "diseases": [
+        {
+          "id": "thy-diffuse-goitre",
+          "name": "Goitre (diffuse)",
+          "alt_names": "Diffuse thyroid enlargement; simple (non-toxic) goitre; colloid goitre; endemic (iodine-deficiency) goitre; physiological goitre of puberty/pregnancy",
+          "hindi_name": "घेंघा (गॉयटर) – थायरॉइड का एक-समान रूप से बढ़ जाना",
+          "organ": "Thyroid",
+          "tags": [
+            "Diffuse",
+            "Benign",
+            "Chronic",
+            "Metabolic"
+          ],
+          "normal": "Normal thyroid lobes measure about 4–6 cm in length and 1.3–1.8 cm in AP and transverse dimension (commonly quoted), the isthmus is a few millimetres thick, and the parenchyma is homogeneous and hyperechoic relative to the strap muscles.",
+          "abnormal": "Both lobes and the isthmus are symmetrically enlarged with rounded, convex anterior margins; the gland may extend lateral to the carotid artery or inferiorly behind the sternum. In simple/endemic goitre the echotexture is usually preserved (homogeneous) or slightly coarse, without discrete nodules. Large goitres may displace or narrow the trachea and displace the carotid arteries laterally. A heterogeneous, hypoechoic enlarged gland suggests an autoimmune cause (Graves disease or Hashimoto thyroiditis) rather than simple goitre.",
+          "doppler": "Colour Doppler vascularity is normal or mildly increased in simple goitre; marked diffuse hypervascularity ('thyroid inferno') should raise suspicion of Graves disease.",
+          "advanced": "Elastography is not required; stiffness is usually normal in simple goitre.",
+          "grading": "Volume-based: lobe volume = L × W × D × 0.52; total volume above about 18 mL in adult women and 25 mL in adult men is commonly quoted as goitre (age/body-surface-specific references are used in children). The WHO clinical grading (grade 0 not palpable/visible, grade 1 palpable but not visible with neck in normal position, grade 2 visible with neck in normal position) is a clinical, not sonographic, scale.",
+          "signs": [
+            "Symmetric enlargement of both lobes and isthmus",
+            "Convex anterior gland contour",
+            "Homogeneous echotexture without discrete nodules (simple goitre)",
+            "Retrosternal extension – inferior margin not seen even with swallowing"
+          ],
+          "report": "Both lobes of the thyroid are diffusely enlarged (right lobe 6.4 × 2.3 × 2.4 cm, left lobe 6.1 × 2.2 × 2.3 cm; isthmus 6 mm) with total volume of approximately 34 mL. Echotexture is homogeneous with no focal nodule. Vascularity is normal. Trachea is central. Inferior margins are visualised above the sternal notch.",
+          "impression": "Diffuse non-nodular goitre; suggest thyroid function test correlation.",
+          "ddx": [
+            "Graves disease",
+            "Hashimoto thyroiditis (early hypertrophic phase)",
+            "Multinodular goitre",
+            "Thyroid lymphoma (rapid enlargement, elderly)",
+            "Infiltrative disease (amyloid)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG accurately confirms and quantifies diffuse thyroid enlargement and excludes nodules, but the cause and functional status need laboratory correlation.",
+          "limitations": "Retrosternal and retrotracheal extension cannot be fully assessed because of bone and air; USG gives no information on thyroid function.",
+          "next_investigations": "TSH/free T4 and anti-TPO antibodies to determine function and aetiology; CT (non-contrast or with care regarding iodinated contrast) for retrosternal extension or tracheal compression.",
+          "hindi_explanation": "घेंघा में थायरॉइड ग्रंथि दोनों तरफ़ से बराबर बढ़ जाती है। भारत में आयोडीन की कमी इसका आम कारण है। USG में ग्रंथि बड़ी लेकिन अंदर से एक-समान दिखती है और कोई गाँठ नहीं होती।",
+          "pearl": "Always look for the lower poles: if they cannot be seen above the sternal notch even during swallowing, suspect retrosternal extension and recommend CT.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "WHO_MANUAL",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-thyroiditis",
+          "name": "Thyroiditis (sonographic approach)",
+          "alt_names": "Inflammatory thyroid disease – chronic lymphocytic (Hashimoto), subacute granulomatous (de Quervain), painless/silent and postpartum, acute suppurative, Riedel (IgG4-related), drug-induced (amiodarone, immune checkpoint inhibitors)",
+          "hindi_name": "थायरॉइडाइटिस – थायरॉइड ग्रंथि की सूजन (जाँच का तरीका)",
+          "organ": "Thyroid",
+          "tags": [
+            "Inflammatory",
+            "Diffuse",
+            "Acquired"
+          ],
+          "normal": "Normal thyroid is homogeneous and more echogenic than the strap muscles, with low-level scattered vascular signals on colour Doppler.",
+          "abnormal": "Most thyroiditides reduce thyroid echogenicity because of lymphocytic infiltration, oedema or follicular destruction. Pattern guides the diagnosis: diffuse heterogeneous hypoechogenicity with micronodules and echogenic septa suggests Hashimoto thyroiditis; patchy, ill-defined, 'map-like' hypoechoic areas that are tender under the probe suggest subacute (de Quervain) thyroiditis; a hypoechoic area or abscess in the left lobe of a child with fever suggests acute suppurative thyroiditis from a pyriform sinus fistula; a hard, hypoechoic gland infiltrating surrounding tissues suggests Riedel thyroiditis. Painless and postpartum thyroiditis show mild diffuse hypoechogenicity.",
+          "doppler": "Vascularity helps separate hyperthyroid states: markedly increased flow in Graves disease versus normal or reduced flow in destructive (painless, postpartum, subacute, amiodarone type 2) thyroiditis. Hashimoto thyroiditis shows variable flow, sometimes increased.",
+          "advanced": "Shear-wave and strain elastography show increased stiffness in thyroiditis but are not routinely used for diagnosis.",
+          "grading": "",
+          "signs": [
+            "Diffuse hypoechogenicity (gland as dark as or darker than strap muscles)",
+            "Micronodulation with echogenic fibrous septa (Hashimoto)",
+            "Ill-defined, tender, map-like hypoechoic areas (subacute)",
+            "Reactive level VI (pre-/paratracheal) lymph nodes"
+          ],
+          "report": "Both thyroid lobes are normal to mildly enlarged with diffusely reduced and heterogeneous echotexture; multiple ill-defined hypoechoic micronodules separated by echogenic septa are seen. No discrete nodule. Mildly increased vascularity on colour Doppler. Few reactive-appearing level VI nodes.",
+          "impression": "Diffuse thyroid parenchymal disease, likely thyroiditis (Hashimoto pattern); suggest anti-TPO antibody and thyroid function correlation.",
+          "ddx": [
+            "Hashimoto thyroiditis",
+            "Graves disease",
+            "Subacute thyroiditis",
+            "Thyroid lymphoma",
+            "Diffusely infiltrative papillary carcinoma (rare)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "The patterns are characteristic but overlapping; the specific type of thyroiditis is established by clinical features, antibodies, ESR, thyroid function and, if needed, radionuclide uptake.",
+          "limitations": "Appearances overlap between different thyroiditides and with Graves disease; USG cannot measure function and cannot reliably exclude lymphoma or diffuse malignancy within a heterogeneous gland.",
+          "next_investigations": "TSH, free T4/T3, anti-TPO and TSH-receptor antibodies, ESR/CRP; radionuclide (Tc-99m pertechnetate or I-123) uptake scan to separate high-uptake (Graves) from low-uptake (destructive) thyrotoxicosis.",
+          "hindi_explanation": "थायरॉइडाइटिस का अर्थ है थायरॉइड ग्रंथि में सूजन। USG में ग्रंथि आम तौर पर सामान्य से अधिक काली (hypoechoic) और असमान दिखती है। किस प्रकार की थायरॉइडाइटिस है, यह खून की जाँच और लक्षणों से तय होता है।",
+          "pearl": "In thyrotoxicosis, colour Doppler is a quick discriminator: 'inferno' flow favours Graves disease, while poor flow favours destructive thyroiditis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-hashimoto",
+          "name": "Hashimoto thyroiditis",
+          "alt_names": "Chronic lymphocytic (autoimmune) thyroiditis; Hashimoto disease",
+          "hindi_name": "हाशिमोटो थायरॉइडाइटिस – थायरॉइड की पुरानी ऑटो-इम्यून सूजन",
+          "organ": "Thyroid",
+          "tags": [
+            "Inflammatory",
+            "Chronic",
+            "Diffuse",
+            "Benign"
+          ],
+          "normal": "Normal thyroid has fine homogeneous echotexture, more echogenic than strap muscles, with smooth margins.",
+          "abnormal": "Early, the gland is normal-sized or diffusely enlarged with lobulated margins and diffusely decreased, coarse echotexture. A characteristic micronodular pattern shows multiple 1–6 mm hypoechoic micronodules (lymphoid follicles) surrounded by echogenic fibrous septa ('giraffe-skin' pattern). Focal regions of sparing or fibrosis create 'pseudonodules' that disappear when scanned in the orthogonal plane. Uniformly hyperechoic, well-defined regenerative nodules are called 'white knight' nodules and are benign. In the late (atrophic) phase the gland is small, heterogeneous and echogenic from fibrosis. Reactive level VI lymph nodes are common.",
+          "doppler": "Vascularity is variable: normal, mildly increased, or markedly increased (an 'inferno' pattern can occur in the hypertrophic/hashitoxic phase); in atrophic disease flow is reduced.",
+          "advanced": "Elastography shows diffuse increase in stiffness; it can make interpretation of stiffness in coexisting nodules less reliable.",
+          "grading": "",
+          "signs": [
+            "Micronodulation – 1–6 mm hypoechoic nodules with echogenic septa ('giraffe' pattern)",
+            "Pseudonodules that are not reproducible in two planes",
+            "'White knight' – uniformly hyperechoic benign regenerative nodule",
+            "Diffuse hypoechogenicity with lobulated contour",
+            "Small fibrotic gland in late phase"
+          ],
+          "report": "Thyroid gland is mildly enlarged with lobulated margins and diffusely heterogeneous, hypoechoic echotexture containing numerous tiny hypoechoic micronodules separated by echogenic septa. A 7 mm well-defined uniformly hyperechoic nodule in the right lobe likely represents a benign regenerative nodule. Vascularity mildly increased. Reactive-appearing level VI nodes.",
+          "impression": "Sonographic features of chronic lymphocytic (Hashimoto) thyroiditis; correlate with anti-TPO antibodies.",
+          "ddx": [
+            "Graves disease",
+            "Subacute thyroiditis",
+            "Primary thyroid lymphoma",
+            "Multinodular goitre (for pseudonodules)",
+            "Diffuse sclerosing variant of papillary carcinoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The micronodular pattern is highly suggestive, but the diagnosis is confirmed by anti-TPO/anti-thyroglobulin antibodies and thyroid function.",
+          "limitations": "Pseudonodules can be mistaken for true nodules; diffuse heterogeneity makes it harder to detect true nodules, small cancers or lymphoma.",
+          "next_investigations": "Anti-TPO and anti-thyroglobulin antibodies with TSH/free T4; FNA of any true nodule meeting TI-RADS criteria; urgent biopsy if a rapidly enlarging, markedly hypoechoic mass suggests lymphoma.",
+          "hindi_explanation": "हाशिमोटो रोग में शरीर की अपनी रोग-प्रतिरोधक प्रणाली थायरॉइड पर हमला करती है, जिससे धीरे-धीरे hypothyroidism हो सकता है। USG में ग्रंथि काली-सफ़ेद धब्बेदार दिखती है, जिसमें छोटी-छोटी काली गाँठें और सफ़ेद रेखाएँ होती हैं।",
+          "pearl": "Primary thyroid lymphoma almost always arises on a background of Hashimoto thyroiditis – a rapidly enlarging, markedly hypoechoic mass in such a patient needs urgent biopsy.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-graves",
+          "name": "Graves disease",
+          "alt_names": "Diffuse toxic goitre; Basedow disease; autoimmune hyperthyroidism",
+          "hindi_name": "ग्रेव्स रोग – थायरॉइड का अधिक सक्रिय होकर बढ़ना",
+          "organ": "Thyroid",
+          "tags": [
+            "Diffuse",
+            "Inflammatory",
+            "Functional",
+            "Benign"
+          ],
+          "normal": "Normal thyroid is homogeneous, hyperechoic to strap muscles, with sparse scattered colour Doppler signals.",
+          "abnormal": "The gland is diffusely and usually symmetrically enlarged with convex margins. Echogenicity is diffusely reduced and heterogeneous because of hypercellularity, increased blood volume and reduced colloid; coarse septations are less prominent than in Hashimoto thyroiditis. Nodules are usually absent; coexisting nodules should be assessed by TI-RADS.",
+          "doppler": "Colour Doppler shows markedly increased, diffuse, pulsatile flow throughout the parenchyma – the 'thyroid inferno' pattern (a colour Doppler, not B-mode, sign). Spectral Doppler shows high peak systolic velocities in the inferior thyroid arteries; cut-offs of roughly 40 cm/s or more are commonly quoted for separating Graves disease from destructive thyroiditis, but values vary between studies.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "'Thyroid inferno' – diffuse intense colour Doppler flow (colour Doppler sign)",
+            "Diffuse enlargement with hypoechoic heterogeneous echotexture",
+            "High inferior thyroid artery peak systolic velocity on spectral Doppler"
+          ],
+          "report": "Thyroid gland is diffusely enlarged (total volume approximately 42 mL) with diffusely hypoechoic and heterogeneous echotexture. No discrete nodule. Colour Doppler shows markedly increased diffuse parenchymal vascularity ('thyroid inferno' pattern); inferior thyroid artery PSV is elevated.",
+          "impression": "Diffuse hypervascular goitre – features favour Graves disease in the appropriate clinical setting; correlate with TFT and TSH-receptor antibodies.",
+          "ddx": [
+            "Hashimoto thyroiditis (hypertrophic/hashitoxic phase)",
+            "Painless/postpartum thyroiditis (low vascularity)",
+            "Amiodarone-induced thyrotoxicosis",
+            "Toxic multinodular goitre"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG supports the diagnosis and helps separate Graves disease from destructive thyroiditis, but diagnosis rests on biochemistry, TSH-receptor antibodies and uptake studies.",
+          "limitations": "'Inferno' flow is not specific (can occur in Hashimoto thyroiditis); Doppler appearances depend on machine settings and are altered by antithyroid treatment.",
+          "next_investigations": "TSH, free T4/T3 and TSH-receptor antibodies (TRAb); radionuclide uptake scan (Tc-99m pertechnetate or I-123) if the cause of thyrotoxicosis is uncertain.",
+          "hindi_explanation": "ग्रेव्स रोग में शरीर की एंटीबॉडी थायरॉइड को ज़रूरत से ज़्यादा हार्मोन बनाने के लिए उकसाती हैं। USG में ग्रंथि बढ़ी हुई और काली दिखती है, और colour Doppler में पूरी ग्रंथि रंगों से भर जाती है, जिसे 'थायरॉइड इन्फ़र्नो' कहते हैं।",
+          "pearl": "'Thyroid inferno' is a colour Doppler sign; a hyperthyroid patient with a poorly vascular gland is more likely to have destructive thyroiditis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-subacute-thyroiditis",
+          "name": "Subacute (de Quervain) thyroiditis",
+          "alt_names": "Subacute granulomatous thyroiditis; painful thyroiditis; giant-cell thyroiditis",
+          "hindi_name": "सब-एक्यूट (डी-क्वेरवेन) थायरॉइडाइटिस – दर्द वाली थायरॉइड सूजन",
+          "organ": "Thyroid",
+          "tags": [
+            "Inflammatory",
+            "Acute",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Normal thyroid is homogeneous, hyperechoic to muscles and non-tender on probe pressure.",
+          "abnormal": "Typically follows a viral upper respiratory infection with neck pain, fever and transient thyrotoxicosis. USG shows one or more ill-defined, patchy, 'map-like' hypoechoic areas, often subcapsular, in one or both lobes; the gland may be mildly enlarged. The areas are tender under the probe and lack a mass effect or a well-defined margin. Over weeks to months the hypoechoic areas resolve or migrate to the other lobe ('creeping' thyroiditis) and the gland often returns to normal.",
+          "doppler": "Affected hypoechoic regions show reduced or absent vascularity compared with surrounding parenchyma, unlike Graves disease; flow returns during recovery.",
+          "advanced": "Affected areas are stiff on elastography and can mimic malignancy, so elastography should be interpreted with caution.",
+          "grading": "",
+          "signs": [
+            "Ill-defined, patchy, map-like hypoechoic areas",
+            "Focal tenderness under the probe",
+            "Reduced vascularity in affected areas",
+            "Migration and resolution on follow-up"
+          ],
+          "report": "Ill-defined geographic hypoechoic areas are seen in the mid and upper right lobe, predominantly subcapsular, without discrete margins or mass effect. Area is tender on probe pressure. Colour Doppler shows reduced vascularity within the abnormal area. Left lobe is normal.",
+          "impression": "Findings suggestive of subacute (de Quervain) thyroiditis in an appropriate clinical setting; suggest ESR, TFT and follow-up USG to document resolution.",
+          "ddx": [
+            "Thyroid carcinoma (ill-defined hypoechoic nodule)",
+            "Acute suppurative thyroiditis/abscess",
+            "Haemorrhage into a nodule",
+            "Hashimoto thyroiditis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The appearance plus focal tenderness is characteristic, but diagnosis is clinical with raised ESR/CRP, thyrotoxicosis and low radionuclide uptake.",
+          "limitations": "Hypoechoic ill-defined areas can mimic carcinoma; a single examination cannot always separate them, so follow-up imaging is important before any FNA.",
+          "next_investigations": "ESR/CRP, thyroid function, and low uptake on radionuclide scan confirm the diagnosis; repeat USG after symptoms settle (about 1–3 months) to confirm resolution and avoid unnecessary FNA.",
+          "hindi_explanation": "यह थायरॉइड की दर्द वाली सूजन है जो अक्सर वायरल बुखार के बाद होती है। USG में थायरॉइड में धुंधले, काले, नक्शे जैसे धब्बे दिखते हैं जिन पर probe दबाने से दर्द होता है, और ये कुछ हफ़्तों-महीनों में ठीक हो जाते हैं।",
+          "pearl": "A tender, ill-defined hypoechoic thyroid area with low flow in a patient with fever, neck pain and raised ESR is de Quervain thyroiditis until proven otherwise – re-scan rather than rushing to FNA.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-ectopic-thyroid",
+          "name": "Ectopic thyroid (lingual thyroid)",
+          "alt_names": "Lingual thyroid; sublingual/prelaryngeal ectopic thyroid; thyroid dysgenesis (ectopy)",
+          "hindi_name": "एक्टोपिक थायरॉइड – थायरॉइड का अपनी जगह के बजाय जीभ के पास या गले के ऊपरी भाग में होना",
+          "organ": "Thyroid",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Paediatric"
+          ],
+          "normal": "Normally both thyroid lobes are seen in the thyroid bed on either side of the trachea, joined by the isthmus.",
+          "abnormal": "The thyroid bed is empty – no thyroid tissue lateral to the trachea, the space being occupied by fat, muscle or, rarely, a small hypoplastic remnant. A well-defined, homogeneous, echogenic mass with thyroid-like echotexture is found along the path of the thyroglossal duct, most often at the base of the tongue (lingual thyroid, the commonest site of ectopy), or in sublingual, suprahyoid or infrahyoid midline locations. Ectopic tissue can develop nodules, hyperplasia or, rarely, carcinoma. In infants it presents with congenital hypothyroidism.",
+          "doppler": "The ectopic tissue shows thyroid-like vascularity on colour Doppler.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Empty thyroid bed",
+            "Midline thyroid-like echogenic mass at base of tongue or along thyroglossal tract"
+          ],
+          "report": "Thyroid tissue is not seen in the normal thyroid bed on either side. A 1.8 × 1.5 cm well-defined homogeneous echogenic midline soft-tissue mass with thyroid-like echotexture is seen in the region of the tongue base/suprahyoid region, showing internal vascularity.",
+          "impression": "Empty thyroid bed with midline suprahyoid thyroid-like tissue – likely ectopic (lingual) thyroid; suggest thyroid scintigraphy.",
+          "ddx": [
+            "Thyroglossal duct cyst with solid component",
+            "Thyroid agenesis (athyreosis)",
+            "Thyroid hemiagenesis",
+            "Dermoid/epidermoid cyst",
+            "Lymph node or vascular malformation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows the empty thyroid bed and may locate the ectopic tissue, but functional confirmation and detection of all ectopic tissue need scintigraphy.",
+          "limitations": "The tongue base is difficult to assess transcutaneously; a hypoplastic eutopic gland may be missed in neonates.",
+          "next_investigations": "Tc-99m pertechnetate or I-123 scintigraphy confirms functioning ectopic tissue and shows whether it is the only thyroid tissue; MRI/CT for large lingual masses causing airway symptoms; thyroid function tests.",
+          "hindi_explanation": "जन्म के समय थायरॉइड ग्रंथि जीभ के पिछले हिस्से से नीचे गर्दन में उतरती है। अगर यह नीचे न उतरे तो जीभ के पास रह जाती है, जिसे lingual thyroid कहते हैं। USG में गर्दन में थायरॉइड की सामान्य जगह खाली दिखती है।",
+          "pearl": "Before excising any midline neck mass (including a presumed thyroglossal cyst), confirm a normal thyroid in the bed – the 'mass' may be the patient's only functioning thyroid tissue.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thyroid nodules and nodular goitre",
+      "diseases": [
+        {
+          "id": "thy-nodule",
+          "name": "Thyroid nodule (ACR TI-RADS assessment)",
+          "alt_names": "Solitary thyroid nodule; incidental thyroid nodule; incidentaloma",
+          "hindi_name": "थायरॉइड नोड्यूल – थायरॉइड में गाँठ",
+          "organ": "Thyroid",
+          "tags": [
+            "Focal",
+            "Acquired",
+            "Benign",
+            "Neoplastic"
+          ],
+          "normal": "Normal thyroid parenchyma is homogeneous and hyperechoic without focal lesions.",
+          "abnormal": "A thyroid nodule is a discrete lesion radiologically distinct from surrounding parenchyma. Nodules are very common (seen on USG in a large proportion of adults, more in women and the elderly) and the vast majority are benign. Each nodule is described by five B-mode features – composition, echogenicity, shape, margin and echogenic foci – plus size in three dimensions. Benign-leaning features: spongiform or cystic composition, iso/hyperechogenicity, wider-than-tall shape, smooth margin, large comet-tail artefacts. Suspicious features: solid composition, marked hypoechogenicity, taller-than-wide shape, lobulated/irregular margin, extrathyroidal extension and punctate echogenic foci.",
+          "doppler": "Vascularity pattern (peripheral versus central) is not part of ACR TI-RADS and is not reliable for predicting malignancy; Doppler helps confirm solid tissue in a cystic nodule.",
+          "advanced": "Elastography (strain or shear-wave) may be used as an adjunct – malignant nodules tend to be stiffer – but it is not included in ACR TI-RADS and does not replace FNA criteria.",
+          "grading": "ACR TI-RADS (2017) – add points from all five categories. COMPOSITION: cystic or almost completely cystic 0; spongiform 0; mixed cystic and solid 1; solid or almost completely solid 2. ECHOGENICITY: anechoic 0; hyperechoic or isoechoic 1; hypoechoic 2; very hypoechoic (darker than strap muscles) 3. SHAPE (transverse plane): wider-than-tall 0; taller-than-wide 3. MARGIN: smooth 0; ill-defined 0; lobulated or irregular 2; extrathyroidal extension 3. ECHOGENIC FOCI (each type present is added): none or large comet-tail artefacts 0; macrocalcifications 1; peripheral (rim) calcifications 2; punctate echogenic foci 3. LEVELS: TR1 benign (0 points) – no FNA; TR2 not suspicious (2 points) – no FNA; TR3 mildly suspicious (3 points) – FNA if ≥2.5 cm, follow-up if ≥1.5 cm; TR4 moderately suspicious (4–6 points) – FNA if ≥1.5 cm, follow-up if ≥1.0 cm; TR5 highly suspicious (≥7 points) – FNA if ≥1.0 cm, follow-up if ≥0.5 cm. Suggested follow-up: TR5 annually for up to 5 years; TR4 at 1, 2, 3 and 5 years; TR3 at 1, 3 and 5 years. Significant growth = ≥20% and ≥2 mm increase in two dimensions or ≥50% increase in volume. In multinodular glands, the four nodules with the highest points are reported, and no more than two are sampled. (ATA 2015 uses pattern categories – benign, very low, low, intermediate and high suspicion – with different FNA thresholds.)",
+          "signs": [
+            "Taller-than-wide shape (AP > transverse in transverse plane)",
+            "Punctate echogenic foci (microcalcifications)",
+            "Very hypoechoic solid nodule",
+            "Spongiform appearance – benign",
+            "Large comet-tail artefacts – benign colloid"
+          ],
+          "report": "A 1.6 × 1.2 × 1.1 cm solid (2), hypoechoic (2), wider-than-tall (0), smooth-margined (0) nodule without echogenic foci (0) is seen in the lower pole of the right lobe – total 4 points.",
+          "impression": "Right lobe nodule, ACR TI-RADS TR4 (4 points), 1.6 cm – meets size criterion for FNA (≥1.5 cm).",
+          "ddx": [
+            "Benign follicular (colloid/adenomatous) nodule",
+            "Follicular adenoma",
+            "Papillary carcinoma",
+            "Follicular carcinoma",
+            "Intrathyroidal parathyroid adenoma",
+            "Pseudonodule of thyroiditis"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "USG with TI-RADS risk-stratifies nodules and selects which need FNA or follow-up; it cannot give a histological diagnosis.",
+          "limitations": "Interobserver variation exists, especially for margin and echogenicity; follicular and some papillary variants may look benign; feature assessment is difficult in very small or coalescent nodules.",
+          "next_investigations": "US-guided FNA (reported using the Bethesda system) for nodules meeting size/points thresholds; TSH – if suppressed, radionuclide scan to identify a hyperfunctioning ('hot') nodule, which rarely needs FNA.",
+          "hindi_explanation": "थायरॉइड में गाँठ बहुत आम है और ज़्यादातर गाँठें कैंसर नहीं होतीं। USG में गाँठ के पाँच गुण देखकर अंक (points) दिए जाते हैं, जिसे TI-RADS कहते हैं। कुल अंक और गाँठ के आकार के आधार पर तय होता है कि सुई जाँच (FNA) करनी है या केवल निगरानी।",
+          "pearl": "In ACR TI-RADS, echogenic foci are additive: a nodule with both macrocalcification (1) and punctate echogenic foci (3) scores 4 points in that category.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON"
+          ]
+        },
+        {
+          "id": "thy-cyst",
+          "name": "Thyroid cyst / colloid cyst",
+          "alt_names": "Colloid nodule; cystic (degenerated) adenomatous nodule; haemorrhagic thyroid cyst; spongiform nodule",
+          "hindi_name": "थायरॉइड सिस्ट / कोलॉइड सिस्ट – थायरॉइड में पानी या कोलॉइड से भरी थैली",
+          "organ": "Thyroid",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Degenerative"
+          ],
+          "normal": "Normal thyroid follicles are microscopic and not individually visible; the parenchyma is uniformly echogenic.",
+          "abnormal": "True simple epithelial-lined cysts are rare; most 'cysts' are cystic degeneration of benign follicular (adenomatous) nodules. They appear as anechoic or almost entirely cystic nodules with a thin wall and posterior acoustic enhancement. Inspissated colloid produces bright echogenic foci with a comet-tail (reverberation) artefact, typically on the cyst wall or septa. Spongiform nodules contain many small cystic spaces making up most of the nodule. Haemorrhage causes sudden painful enlargement with low-level echoes, fluid–debris levels or retracting clot.",
+          "doppler": "No internal flow in fluid; Doppler is used to look for vascularised solid mural components, which must be assessed separately.",
+          "advanced": "",
+          "grading": "ACR TI-RADS: cystic/almost completely cystic = 0 points and spongiform = 0 points for composition; large comet-tail artefacts = 0 points. A purely cystic or spongiform nodule is TR1 (benign) – no FNA. Mixed cystic–solid nodules score 1 point for composition and the solid part is scored for the remaining features.",
+          "signs": [
+            "Comet-tail artefact (reverberation) from colloid crystals – benign",
+            "Spongiform pattern",
+            "Posterior acoustic enhancement",
+            "Fluid–debris level in haemorrhagic cyst"
+          ],
+          "report": "A 2.2 × 1.8 × 1.6 cm well-defined, almost completely cystic nodule is seen in the left lobe with thin wall, posterior acoustic enhancement and few echogenic foci with comet-tail artefact along the wall. No solid vascular mural component.",
+          "impression": "Left lobe colloid cyst – ACR TI-RADS TR1 (benign); no FNA required.",
+          "ddx": [
+            "Mixed cystic–solid nodule with eccentric solid component",
+            "Cystic papillary carcinoma",
+            "Cystic parathyroid adenoma (rare)",
+            "Cystic metastatic lymph node adjacent to thyroid"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A purely cystic or spongiform nodule with comet-tail artefacts is reliably benign on USG.",
+          "limitations": "Comet-tail artefacts must be large and clearly associated with reverberation; small bright foci without tails in a solid area may be microcalcifications. Eccentric solid components and punctate foci in a cystic nodule raise concern for papillary carcinoma.",
+          "next_investigations": "None for TR1 nodules; FNA of the solid portion if a mixed nodule meets TI-RADS criteria; aspiration may be offered for symptomatic large cysts.",
+          "hindi_explanation": "ज़्यादातर थायरॉइड सिस्ट किसी सामान्य गाँठ के अंदर पानी भर जाने से बनते हैं। USG में ये काले (पानी वाले) दिखते हैं और इनकी दीवार पर चमकीले बिंदु के पीछे पूँछ जैसी लकीर (comet-tail) दिखती है, जो कोलॉइड का संकेत है और यह कैंसर नहीं होता।",
+          "pearl": "Large comet-tail artefacts in a cystic nodule indicate benign colloid; do not confuse them with punctate echogenic foci (microcalcifications), which lack a tail.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON"
+          ]
+        },
+        {
+          "id": "thy-mng",
+          "name": "Multinodular goitre",
+          "alt_names": "MNG; nodular hyperplasia; adenomatous goitre; toxic multinodular goitre (when hyperfunctioning)",
+          "hindi_name": "मल्टी-नोड्यूलर गॉयटर – कई गाँठों वाला घेंघा",
+          "organ": "Thyroid",
+          "tags": [
+            "Chronic",
+            "Benign",
+            "Diffuse",
+            "Focal"
+          ],
+          "normal": "Normal thyroid is of normal size with homogeneous echotexture and no nodules.",
+          "abnormal": "The gland is enlarged, often asymmetrically, with lobulated contours and multiple nodules of varying size and composition replacing much of the parenchyma. Nodules may be solid, mixed or cystic, iso- or hyperechoic, often with a thin hypoechoic halo, cystic degeneration, colloid comet-tail foci and coarse or rim calcifications. Little normal intervening tissue may remain. Large goitres can extend retrosternally and deviate or narrow the trachea. Each discrete nodule is scored individually by TI-RADS – the risk of cancer per patient is similar to that of a solitary nodule.",
+          "doppler": "Variable perinodular and intranodular vascularity; toxic nodules are often hypervascular, but Doppler cannot predict function.",
+          "advanced": "",
+          "grading": "Each nodule is scored separately by ACR TI-RADS; ACR recommends FNA of no more than two nodules (the highest-scoring that meet criteria) and follow-up of no more than four.",
+          "signs": [
+            "Enlarged lobulated gland with multiple coalescent nodules",
+            "Mixed cystic–solid nodules with colloid comet-tail foci",
+            "Coarse calcifications",
+            "Tracheal deviation; non-visualisation of lower poles (retrosternal extension)"
+          ],
+          "report": "Thyroid gland is enlarged and lobulated (right lobe 6.8 × 3.2 × 3.0 cm, left lobe 5.9 × 2.6 × 2.4 cm) with multiple nodules in both lobes, the largest a 3.1 cm mixed cystic–solid, isoechoic, wider-than-tall, smooth nodule with comet-tail foci in the right lobe (TR2). No nodule meets TI-RADS FNA criteria. Lower pole of the right lobe extends behind the sternum.",
+          "impression": "Multinodular goitre with probable retrosternal extension; dominant nodule ACR TI-RADS TR2. Suggest CT neck/upper chest for retrosternal extent.",
+          "ddx": [
+            "Hashimoto thyroiditis with pseudonodules",
+            "Multifocal papillary carcinoma",
+            "Follicular neoplasm within MNG",
+            "Graves disease with nodules"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG readily establishes multinodularity; individual nodules are risk-stratified by TI-RADS.",
+          "limitations": "Coalescent nodules are hard to separate and track on follow-up; retrosternal and retrotracheal extension is poorly seen.",
+          "next_investigations": "TSH (radionuclide scan if suppressed to identify toxic nodules); FNA of the most suspicious nodules meeting criteria; non-contrast/contrast CT for retrosternal goitre or airway compression.",
+          "hindi_explanation": "इसमें थायरॉइड बड़ी हो जाती है और उसमें कई गाँठें बन जाती हैं। USG में हर गाँठ को अलग से TI-RADS के अंक दिए जाते हैं, क्योंकि कैंसर का ख़तरा सबसे बड़ी नहीं, बल्कि सबसे संदिग्ध गाँठ में होता है।",
+          "pearl": "In MNG, biopsy is chosen by the most suspicious features (highest TI-RADS points), not simply the largest nodule.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thyroid malignancy",
+      "diseases": [
+        {
+          "id": "thy-carcinoma",
+          "name": "Thyroid carcinoma (suspicious sonographic features – approach)",
+          "alt_names": "Thyroid cancer; malignant thyroid nodule; differentiated thyroid carcinoma (papillary, follicular), medullary and anaplastic carcinoma",
+          "hindi_name": "थायरॉइड कैंसर – संदिग्ध USG लक्षणों से पहचान",
+          "organ": "Thyroid",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal thyroid is homogeneous; normal central (level VI) and lateral nodes are small, oval with an echogenic hilum.",
+          "abnormal": "No single feature is diagnostic, but the following B-mode features increase the probability of malignancy: solid composition; hypoechogenicity, especially marked hypoechogenicity (darker than strap muscles); taller-than-wide shape on transverse imaging; irregular, spiculated, microlobulated margins; extrathyroidal extension (disruption of the thyroid capsule, invasion of strap muscles, trachea, oesophagus or recurrent laryngeal nerve region); punctate echogenic foci (microcalcifications); interrupted rim calcification with an extruded soft-tissue component. Associated abnormal lymph nodes (round, loss of hilum, cystic change, microcalcification, peripheral vascularity) greatly increase suspicion. Types: papillary (commonest, about 80%), follicular (about 10–15%), medullary (a few percent), anaplastic (about 1–2%), plus lymphoma and metastases (rare).",
+          "doppler": "Vascularity is not a reliable discriminator; many cancers, especially papillary, are not hypervascular. Doppler is used to assess vessel invasion and abnormal nodal vascularity.",
+          "advanced": "Elastography – malignant nodules are often stiffer; useful as an adjunct only. CEUS is not part of standard practice.",
+          "grading": "Risk stratified by ACR TI-RADS (TR1–TR5) or ATA 2015 patterns; FNA is reported using the Bethesda System (categories I–VI). Staging is by AJCC TNM (surgical/pathological) with USG mapping of central and lateral neck nodes.",
+          "signs": [
+            "Taller-than-wide shape",
+            "Punctate echogenic foci (microcalcifications)",
+            "Marked hypoechogenicity",
+            "Irregular/microlobulated margin",
+            "Extrathyroidal extension",
+            "Interrupted rim calcification with soft-tissue extrusion",
+            "Suspicious cervical nodes"
+          ],
+          "report": "A 1.4 × 1.2 × 1.6 cm (AP greater than transverse) solid, markedly hypoechoic nodule with irregular microlobulated margins and multiple punctate echogenic foci is seen in the left lobe abutting the anterior capsule without definite capsular breach. A 9 mm round left level IV node with loss of fatty hilum and punctate echogenic foci is noted.",
+          "impression": "Left thyroid nodule, ACR TI-RADS TR5 (13 points), highly suspicious for malignancy with suspicious left level IV node; recommend US-guided FNA of nodule and node.",
+          "ddx": [
+            "Benign nodule with atypical features",
+            "Subacute thyroiditis focus",
+            "Follicular adenoma",
+            "Intrathyroidal parathyroid adenoma",
+            "Metastasis to thyroid"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG features strongly suggest malignancy and guide FNA and nodal staging, but diagnosis requires cytology or histology.",
+          "limitations": "Follicular carcinoma and follicular-variant papillary carcinoma often lack suspicious features; posterior extension, retropharyngeal and mediastinal nodes are poorly seen.",
+          "next_investigations": "US-guided FNA of the nodule and suspicious nodes (with thyroglobulin washout of node aspirate for differentiated cancer); CT/MRI for locally advanced disease or retrosternal extension; serum calcitonin if medullary carcinoma is suspected; ENT/endocrine surgery referral.",
+          "hindi_explanation": "थायरॉइड कैंसर की पहचान में USG के कुछ लक्षण संदेह बढ़ाते हैं – गाँठ का बहुत काला होना, ऊँचाई में चौड़ाई से ज़्यादा होना, किनारे टेढ़े-मेढ़े होना और अंदर छोटे चमकीले बिंदु होना। पक्का निदान सुई जाँच (FNA) से ही होता है।",
+          "pearl": "Always scan the lateral neck and level VI when a suspicious thyroid nodule is found – nodal metastases change surgical planning.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON"
+          ]
+        },
+        {
+          "id": "thy-papillary-ca",
+          "name": "Papillary thyroid carcinoma",
+          "alt_names": "PTC; papillary carcinoma (classic, follicular variant, tall-cell, diffuse sclerosing variants); papillary microcarcinoma (≤1 cm)",
+          "hindi_name": "पैपिलरी थायरॉइड कैंसर – थायरॉइड का सबसे आम कैंसर",
+          "organ": "Thyroid",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal thyroid is homogeneous without nodules; normal nodes have a fatty hilum and no calcification or cystic change.",
+          "abnormal": "The most common thyroid malignancy (about 80% of cases), typically in women aged 20–50 years and associated with prior neck irradiation. Classic appearance: a solid, hypoechoic (often markedly hypoechoic) nodule with irregular or microlobulated margins, taller-than-wide shape and punctate echogenic foci representing psammoma bodies (microcalcifications). Some tumours are partly cystic with an eccentric solid component containing microcalcifications. Multifocality is common. The diffuse sclerosing variant (young patients) shows diffusely scattered microcalcifications throughout an enlarged heterogeneous gland ('snowstorm' appearance). Follicular-variant PTC may be iso-/hypoechoic and well-defined, resembling a benign nodule.",
+          "doppler": "Vascularity is variable and non-specific (avascular to hypervascular).",
+          "advanced": "Typically stiff on elastography (adjunct only).",
+          "grading": "Usually ACR TI-RADS TR4–TR5; FNA cytology Bethesda V or VI. AJCC TNM staging (age cut-off 55 years).",
+          "signs": [
+            "Punctate echogenic foci (psammoma bodies)",
+            "Taller-than-wide, markedly hypoechoic solid nodule",
+            "Cystic nodule with eccentric solid nodule containing microcalcification",
+            "Nodal metastases that are cystic, hyperechoic or contain microcalcifications"
+          ],
+          "report": "A 1.2 × 0.9 × 1.3 cm solid markedly hypoechoic taller-than-wide nodule with spiculated margins and punctate echogenic foci in the right lobe. Right level III and IV nodes are round with loss of hilum; one node is partly cystic with echogenic foci and peripheral vascularity.",
+          "impression": "Highly suspicious right thyroid nodule (TR5) with suspicious right level III/IV nodes – features suggestive of papillary carcinoma with nodal metastases; US-guided FNA of nodule and node recommended.",
+          "ddx": [
+            "Medullary carcinoma",
+            "Benign nodule with coarse calcification",
+            "Subacute thyroiditis focus",
+            "Hashimoto pseudonodule"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is highly suggestive and guides FNA and nodal mapping; cytology/histology confirms.",
+          "limitations": "Follicular-variant PTC may appear benign; microcarcinomas can be hard to characterise; small central (level VI) nodes behind the trachea are easily missed.",
+          "next_investigations": "US-guided FNA (Bethesda); FNA of suspicious nodes with thyroglobulin measurement in the washout; CT neck (with care about iodinated contrast before radioiodine) for bulky or invasive disease; surgical referral.",
+          "hindi_explanation": "यह थायरॉइड का सबसे आम और आम तौर पर धीरे बढ़ने वाला कैंसर है, जो ज़्यादातर युवा महिलाओं में होता है। USG में यह काली, टेढ़े किनारों वाली गाँठ दिखती है जिसमें बहुत छोटे-छोटे चमकीले बिंदु (microcalcification) होते हैं, और यह गर्दन के lymph node में फैल सकता है।",
+          "pearl": "Metastatic PTC nodes may be cystic, hyperechoic (thyroglobulin) or contain microcalcifications – a cystic lateral neck node in a young adult may be PTC rather than a branchial cyst.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-follicular-neoplasm",
+          "name": "Follicular neoplasm (follicular adenoma / follicular carcinoma)",
+          "alt_names": "Follicular thyroid carcinoma (FTC); follicular adenoma; Hürthle cell (oncocytic) neoplasm; Bethesda IV 'follicular neoplasm'",
+          "hindi_name": "फ़ॉलिक्युलर नियोप्लाज़्म – फ़ॉलिक्युलर एडिनोमा या फ़ॉलिक्युलर कैंसर",
+          "organ": "Thyroid",
+          "tags": [
+            "Neoplastic",
+            "Focal",
+            "Malignant",
+            "Benign"
+          ],
+          "normal": "Normal thyroid has homogeneous echotexture without a capsule-bound mass.",
+          "abnormal": "Follicular carcinoma accounts for about 10–15% of thyroid cancers, more in iodine-deficient regions and older patients. Both follicular adenoma and carcinoma typically appear as a solitary, solid, round to oval, iso- to hypoechoic, homogeneous nodule with a smooth margin and a thin hypoechoic halo; calcification is uncommon. Features favouring carcinoma include larger size, hypoechogenicity, a thick irregular halo, lobulated margin, absence of cystic change and a 'nodule-in-nodule' appearance, but these are unreliable. Unlike papillary cancer, follicular carcinoma spreads mainly by the bloodstream (bone, lung) rather than to lymph nodes.",
+          "doppler": "Often hypervascular with predominantly internal (intranodular) flow; this is non-specific.",
+          "advanced": "Elastography is less useful because many follicular carcinomas are relatively soft.",
+          "grading": "Often scores only TR3–TR4 on ACR TI-RADS because suspicious features are frequently absent; FNA cytology is usually Bethesda III or IV.",
+          "signs": [
+            "Solitary solid iso-/hypoechoic nodule with smooth margins and halo",
+            "Predominantly internal vascularity",
+            "Absence of microcalcifications"
+          ],
+          "report": "A 3.2 × 2.4 × 2.6 cm solitary, solid, homogeneously isoechoic, wider-than-tall nodule with smooth margins and a thin peripheral halo occupying the lower half of the left lobe, with prominent internal vascularity. No echogenic foci. No suspicious cervical nodes.",
+          "impression": "Solid left thyroid nodule, ACR TI-RADS TR3 (3 points), 3.2 cm – meets FNA criteria; follicular neoplasm is a consideration.",
+          "ddx": [
+            "Benign adenomatous (hyperplastic) nodule",
+            "Follicular-variant papillary carcinoma",
+            "Parathyroid adenoma (intrathyroidal)",
+            "Medullary carcinoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects and characterises the nodule, but cannot distinguish follicular adenoma from carcinoma.",
+          "limitations": "Separating adenoma from carcinoma requires histological demonstration of capsular and/or vascular invasion – neither USG nor FNA cytology can do this.",
+          "next_investigations": "US-guided FNA (Bethesda); molecular testing may be used for indeterminate (Bethesda III/IV) cytology; diagnostic lobectomy is often needed for definitive histology; bone scan/CT for symptomatic distant metastases.",
+          "hindi_explanation": "फ़ॉलिक्युलर गाँठ एडिनोमा (कैंसर नहीं) या कैंसर दोनों हो सकती है, और USG में दोनों बिल्कुल एक जैसे दिखते हैं। सुई जाँच से भी अंतर नहीं पता चलता, इसलिए अक्सर ऑपरेशन करके पूरी गाँठ की biopsy से ही पता चलता है।",
+          "pearl": "Neither USG nor FNA cytology can separate follicular adenoma from carcinoma – capsular/vascular invasion is a histological diagnosis.",
+          "refs": [
+            "ACR_TIRADS",
+            "ATA_THYROID",
+            "RUMACK",
+            "MIDDLETON"
+          ]
+        },
+        {
+          "id": "thy-medullary-ca",
+          "name": "Medullary thyroid carcinoma",
+          "alt_names": "MTC; C-cell carcinoma; parafollicular cell carcinoma; sporadic or familial (MEN 2A, MEN 2B, familial MTC)",
+          "hindi_name": "मेड्यूलरी थायरॉइड कैंसर – C-cells से बनने वाला थायरॉइड कैंसर",
+          "organ": "Thyroid",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal thyroid is homogeneous; parafollicular C-cells are concentrated in the upper and middle thirds of the lobes.",
+          "abnormal": "Arises from calcitonin-secreting parafollicular C-cells and accounts for a small percentage (a few percent) of thyroid cancers; about a quarter are hereditary (RET mutation – MEN 2A, MEN 2B). USG typically shows a solid, hypoechoic nodule, often in the upper/middle third of the lobe, with variable margins. Echogenic foci are common and may be coarse or punctate (calcified amyloid deposits). Hereditary cases are often bilateral and multifocal. Early nodal metastases to central and lateral compartments are common and nodes may contain calcification.",
+          "doppler": "Variable, often increased internal vascularity; non-specific.",
+          "advanced": "",
+          "grading": "Usually TR4–TR5 on ACR TI-RADS; FNA with calcitonin immunostaining or calcitonin measurement in the washout supports diagnosis.",
+          "signs": [
+            "Solid hypoechoic nodule in upper/middle third of lobe",
+            "Coarse or punctate echogenic foci (calcified amyloid)",
+            "Bilateral/multifocal tumours in familial cases",
+            "Early nodal metastases"
+          ],
+          "report": "A 1.9 × 1.6 × 1.5 cm solid hypoechoic nodule with lobulated margins and coarse and punctate echogenic foci in the upper pole of the right lobe. Multiple round hypoechoic right level III and level VI nodes with echogenic foci.",
+          "impression": "Suspicious right thyroid nodule (TR5) with suspicious nodes; medullary carcinoma should be considered – suggest serum calcitonin/CEA and US-guided FNA.",
+          "ddx": [
+            "Papillary thyroid carcinoma",
+            "Follicular neoplasm",
+            "Benign nodule with coarse calcification",
+            "Metastasis to thyroid"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG features overlap with papillary carcinoma; diagnosis depends on calcitonin and cytology/histology.",
+          "limitations": "Cannot be reliably distinguished from papillary carcinoma on USG; mediastinal and distant (liver, bone, lung) spread need cross-sectional imaging.",
+          "next_investigations": "Serum calcitonin and CEA; FNA with calcitonin immunostaining; RET germline testing and evaluation for associated MEN 2 lesions (phaeochromocytoma, hyperparathyroidism) before surgery; CT/MRI for staging when calcitonin is high.",
+          "hindi_explanation": "यह थायरॉइड की C-cells से बनने वाला कैंसर है जो calcitonin हार्मोन बनाता है और कभी-कभी परिवार में चलता है (MEN 2)। USG में यह काली ठोस गाँठ दिखती है जिसमें चमकीले कैल्शियम के कण हो सकते हैं और गर्दन के node जल्दी प्रभावित होते हैं।",
+          "pearl": "A suspicious thyroid nodule with coarse calcification plus raised calcitonin suggests medullary carcinoma; always think of MEN 2 and screen family members.",
+          "refs": [
+            "ATA_THYROID",
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-anaplastic-ca",
+          "name": "Anaplastic thyroid carcinoma",
+          "alt_names": "Undifferentiated thyroid carcinoma; ATC",
+          "hindi_name": "एनाप्लास्टिक थायरॉइड कैंसर – बहुत तेज़ी से बढ़ने वाला थायरॉइड कैंसर",
+          "organ": "Thyroid",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Rare",
+            "Acute"
+          ],
+          "normal": "Normal thyroid is smooth, well-encapsulated and separate from the trachea, oesophagus and carotid sheath.",
+          "abnormal": "A rare (about 1–2% of thyroid cancers) but highly aggressive tumour of elderly patients, often arising in a long-standing goitre or differentiated cancer. Presents as a rapidly enlarging, hard neck mass with dyspnoea, dysphagia or hoarseness. USG shows a large, ill-defined, heterogeneous, hypoechoic mass replacing much of one or both lobes, with necrosis, coarse calcifications, and gross extrathyroidal extension into strap muscles, trachea, oesophagus and the carotid sheath (vessel encasement, internal jugular vein tumour thrombus). Nodal metastases are frequent.",
+          "doppler": "Heterogeneous, chaotic vascularity; colour Doppler can show tumour thrombus in the internal jugular vein and encasement of the carotid artery.",
+          "advanced": "",
+          "grading": "All anaplastic carcinomas are classified as T4 (AJCC stage IV) because of their aggressive behaviour.",
+          "signs": [
+            "Large ill-defined hypoechoic necrotic mass",
+            "Gross extrathyroidal extension and vessel encasement",
+            "Internal jugular vein tumour thrombus",
+            "Rapid growth on serial imaging"
+          ],
+          "report": "A large 7.5 × 5.2 × 5.0 cm ill-defined heterogeneous hypoechoic mass with necrotic areas and coarse calcifications replaces the left lobe and isthmus, extending beyond the capsule into the strap muscles, abutting the trachea and encasing the left common carotid artery (>180°). Echogenic thrombus with flow in the left IJV. Multiple necrotic left level III/IV nodes.",
+          "impression": "Large infiltrative left thyroid mass with extrathyroidal extension, vascular invasion and nodal disease – highly suspicious for anaplastic carcinoma (lymphoma a differential); urgent core biopsy and CT neck/chest recommended.",
+          "ddx": [
+            "Primary thyroid lymphoma",
+            "Poorly differentiated/advanced differentiated carcinoma",
+            "Riedel thyroiditis",
+            "Invasive squamous carcinoma of larynx/oesophagus"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows an aggressive infiltrative mass, but histology is required, especially to distinguish it from lymphoma, which is treated very differently.",
+          "limitations": "Retropharyngeal, retrotracheal and mediastinal extension and airway invasion are poorly seen; large size and calcification limit penetration.",
+          "next_investigations": "Urgent US-guided core biopsy; contrast CT or MRI neck and chest for local extent and airway assessment; PET-CT for staging; urgent multidisciplinary referral.",
+          "hindi_explanation": "यह बुज़ुर्गों में होने वाला दुर्लभ लेकिन बहुत तेज़ी से बढ़ने वाला थायरॉइड कैंसर है। USG में बड़ी, धुंधले किनारों वाली गाँठ दिखती है जो साँस की नली, भोजन नली और गर्दन की नसों में घुस जाती है।",
+          "pearl": "A rapidly enlarging thyroid mass in an elderly patient is anaplastic carcinoma or lymphoma – core biopsy, not FNA alone, is usually needed to tell them apart.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "thy-lymphoma",
+          "name": "Primary thyroid lymphoma",
+          "alt_names": "Thyroid non-Hodgkin lymphoma (diffuse large B-cell lymphoma; MALT/extranodal marginal zone lymphoma)",
+          "hindi_name": "थायरॉइड लिम्फोमा – थायरॉइड ग्रंथि का लिम्फ कोशिकाओं वाला कैंसर",
+          "organ": "Thyroid",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Rare"
+          ],
+          "normal": "Normal thyroid is homogeneous and hyperechoic; in Hashimoto thyroiditis it is heterogeneous with micronodules.",
+          "abnormal": "Rare tumour, typically in elderly women with long-standing Hashimoto thyroiditis, presenting with a rapidly enlarging goitre and compressive symptoms. Three patterns: nodular (one or more well-defined, markedly hypoechoic masses), diffuse (enlarged gland that is diffusely, markedly hypoechoic and heterogeneous, difficult to separate from severe thyroiditis) and mixed. Lymphomatous tissue is often so hypoechoic that it appears 'pseudocystic', with posterior acoustic enhancement and echogenic linear strands, yet it is solid. Calcification and necrosis are uncommon. Associated cervical lymphadenopathy may be present.",
+          "doppler": "Shows internal vascularity confirming solid tissue; often increased, non-specific.",
+          "advanced": "",
+          "grading": "Staged by lymphoma systems (Lugano/Ann Arbor) after cross-sectional and PET-CT imaging.",
+          "signs": [
+            "Markedly hypoechoic 'pseudocystic' solid mass with posterior enhancement",
+            "Background of Hashimoto thyroiditis",
+            "Rapid enlargement",
+            "Echogenic strands within hypoechoic mass"
+          ],
+          "report": "Thyroid gland is enlarged. A 4.8 × 3.6 × 3.4 cm markedly hypoechoic, almost pseudocystic, solid mass with posterior acoustic enhancement and internal echogenic strands occupies the right lobe, showing internal vascularity. Remaining parenchyma is heterogeneous with micronodules. Few round hypoechoic right level III nodes.",
+          "impression": "Markedly hypoechoic solid right thyroid mass on a background of thyroiditis – thyroid lymphoma is a strong consideration; recommend US-guided core biopsy.",
+          "ddx": [
+            "Anaplastic carcinoma",
+            "Severe Hashimoto thyroiditis",
+            "Papillary carcinoma",
+            "Complex cyst (if Doppler not used)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can suggest lymphoma in the right clinical context, but histology with immunohistochemistry is mandatory.",
+          "limitations": "The diffuse pattern is very difficult to distinguish from Hashimoto thyroiditis; FNA cytology alone is often insufficient.",
+          "next_investigations": "US-guided core biopsy (or surgical biopsy) with immunohistochemistry and flow cytometry; CT or PET-CT for staging.",
+          "hindi_explanation": "थायरॉइड लिम्फोमा आम तौर पर उन बुज़ुर्ग महिलाओं में होता है जिन्हें लंबे समय से हाशिमोटो रोग हो। USG में गाँठ इतनी काली दिखती है कि पानी जैसी लगती है, लेकिन Doppler में उसमें खून का बहाव दिखता है, यानी वह ठोस है।",
+          "pearl": "A 'cyst' in the thyroid with internal Doppler flow is solid tissue – think of lymphoma in an elderly woman with Hashimoto thyroiditis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parathyroid glands",
+      "diseases": [
+        {
+          "id": "neck-parathyroid-adenoma",
+          "name": "Parathyroid adenoma",
+          "alt_names": "Primary hyperparathyroidism due to single-gland adenoma; enlarged parathyroid gland",
+          "hindi_name": "पैराथायरॉइड एडिनोमा – पैराथायरॉइड ग्रंथि की गैर-कैंसर गाँठ",
+          "organ": "Parathyroid",
+          "tags": [
+            "Neoplastic",
+            "Benign",
+            "Focal",
+            "Metabolic"
+          ],
+          "normal": "Normal parathyroid glands are small (about 5 × 3 × 1 mm), similar in echogenicity to surrounding fat and usually not seen on USG. Superior glands lie posterior to the upper/mid thyroid lobe; inferior glands are more variable, near the lower pole.",
+          "abnormal": "The cause of about 80–85% of primary hyperparathyroidism. USG shows an oval, bean-shaped or elongated, well-defined, homogeneously hypoechoic nodule (relative to thyroid) posterior or inferior to the thyroid lobe, typically 1–2 cm or more. It is separated from the thyroid by an echogenic line (the thyroid capsule and fat plane). Larger adenomas may be lobulated, heterogeneous or contain cystic change. Ectopic locations include intrathyroidal, retro-/para-oesophageal, carotid sheath, undescended (high in the neck) and superior mediastinal/thymic sites.",
+          "doppler": "Colour/power Doppler typically shows an extrathyroidal feeding artery entering one pole of the adenoma (polar vessel sign), often from the inferior thyroid artery branches, with vessels branching around the periphery (arc or rim vascularity) before penetrating the lesion. Adenomas are often more vascular than lymph nodes, which instead show central hilar flow.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Polar vessel sign – feeding artery entering one pole (colour Doppler)",
+            "Arc/rim sign – peripheral arc of vessels around the lesion (colour Doppler)",
+            "Echogenic line (thyroid capsule) separating lesion from thyroid",
+            "Homogeneous hypoechoic oval nodule posterior to thyroid"
+          ],
+          "report": "A 1.6 × 0.8 × 0.7 cm well-defined, oval, homogeneously hypoechoic lesion is seen posterior and inferior to the lower pole of the left thyroid lobe, separated from it by an echogenic plane. Colour Doppler shows a feeding vessel entering its inferior pole with peripheral arc-like vascularity. Thyroid otherwise unremarkable.",
+          "impression": "Left inferior extrathyroidal lesion with polar feeding vessel – suggestive of left inferior parathyroid adenoma in the setting of primary hyperparathyroidism; correlate with Tc-99m sestamibi.",
+          "ddx": [
+            "Lymph node (central hilum and hilar flow)",
+            "Exophytic or posterior thyroid nodule",
+            "Oesophagus (especially on the left – look for peristalsis/gas)",
+            "Longus colli muscle",
+            "Parathyroid hyperplasia or carcinoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is a localisation test for a biochemically proven hyperparathyroidism; it does not make the diagnosis, which is biochemical (calcium and PTH).",
+          "limitations": "Sensitivity is lower for small, ectopic (retro-oesophageal, mediastinal), multiglandular disease, in obese patients and with coexisting nodular goitre; mimics include lymph nodes and thyroid nodules.",
+          "next_investigations": "Serum calcium and PTH establish the diagnosis; Tc-99m sestamibi scintigraphy with SPECT/CT and/or 4D-CT for concordant localisation; US-guided FNA with PTH washout in selected cases (e.g. intrathyroidal or reoperative); referral to endocrine surgeon.",
+          "hindi_explanation": "पैराथायरॉइड ग्रंथियाँ थायरॉइड के पीछे चार छोटी ग्रंथियाँ हैं जो खून में कैल्शियम नियंत्रित करती हैं। इनमें गाँठ (एडिनोमा) होने से कैल्शियम बढ़ जाता है। USG में थायरॉइड के पीछे एक काली अंडाकार गाँठ दिखती है जिसके एक सिरे में खून की नली घुसती है (polar vessel)।",
+          "pearl": "Imaging localises; biochemistry diagnoses – never request a 'parathyroid scan' to diagnose hyperparathyroidism without raised calcium and PTH.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-parathyroid-hyperplasia-carcinoma",
+          "name": "Parathyroid hyperplasia and parathyroid carcinoma",
+          "alt_names": "Multiglandular parathyroid disease; secondary/tertiary hyperparathyroidism (CKD); MEN-associated hyperplasia; parathyroid carcinoma",
+          "hindi_name": "पैराथायरॉइड हाइपरप्लेज़िया और पैराथायरॉइड कैंसर",
+          "organ": "Parathyroid",
+          "tags": [
+            "Metabolic",
+            "Chronic",
+            "Malignant",
+            "Rare"
+          ],
+          "normal": "Normal parathyroid glands are usually invisible on USG.",
+          "abnormal": "Hyperplasia: enlargement of multiple (often all four) glands, seen in secondary hyperparathyroidism of chronic kidney disease, MEN 1 and MEN 2A. Glands appear as hypoechoic oval nodules posterior to the thyroid, similar to adenomas but often smaller and asymmetric; some may not be visible. Carcinoma (rare, a small fraction of primary hyperparathyroidism): usually a large (often >3 cm commonly quoted), lobulated, heterogeneous hypoechoic mass with irregular margins, a depth-to-width ratio of 1 or more, internal calcification, and invasion of adjacent thyroid, muscles or recurrent laryngeal nerve region; often with very high calcium and PTH and a palpable neck mass.",
+          "doppler": "Hyperplastic glands may show polar feeding vessels like adenomas; carcinoma shows chaotic internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Multiple enlarged hypoechoic parathyroid glands (hyperplasia)",
+            "Large lobulated heterogeneous mass with invasion and calcification (carcinoma)"
+          ],
+          "report": "Hypoechoic oval lesions measuring 1.1 cm and 0.9 cm are seen posterior to the right and left lower poles and a 0.7 cm lesion posterior to the left upper pole, each showing peripheral vascularity, in this patient on haemodialysis.",
+          "impression": "Multiple enlarged parathyroid glands – consistent with parathyroid hyperplasia (secondary hyperparathyroidism) in the given clinical context.",
+          "ddx": [
+            "Multiple parathyroid adenomas",
+            "Lymph nodes",
+            "Posterior thyroid nodules",
+            "Thyroid carcinoma (for parathyroid carcinoma)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG supports localisation in multiglandular disease; diagnosis is biochemical, and carcinoma is a histological diagnosis.",
+          "limitations": "USG often misses some hyperplastic glands; benign adenoma and carcinoma overlap on imaging; mediastinal glands are not seen.",
+          "next_investigations": "Calcium, PTH, renal function and vitamin D; sestamibi SPECT/CT or 4D-CT for mapping; CT neck/chest for suspected carcinoma; FNA is generally avoided when carcinoma is suspected because of the risk of tumour seeding.",
+          "hindi_explanation": "हाइपरप्लेज़िया में एक नहीं बल्कि कई पैराथायरॉइड ग्रंथियाँ बढ़ जाती हैं, जो ज़्यादातर गुर्दे की पुरानी बीमारी वाले मरीज़ों में होता है। पैराथायरॉइड कैंसर बहुत दुर्लभ है और बड़ी, अनियमित गाँठ के रूप में दिखता है जिसमें कैल्शियम बहुत ज़्यादा होता है।",
+          "pearl": "In a dialysis patient with high PTH, expect multiple enlarged glands rather than a single adenoma.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cervical lymph nodes",
+      "diseases": [
+        {
+          "id": "neck-lymphadenopathy",
+          "name": "Cervical lymphadenopathy (approach: benign vs malignant nodes and neck levels)",
+          "alt_names": "Enlarged neck nodes; cervical lymph node enlargement",
+          "hindi_name": "गर्दन की लिम्फ नोड (गिल्टियों) का बढ़ना – सामान्य और कैंसर वाली गिल्टियों में अंतर",
+          "organ": "Neck – lymph nodes",
+          "tags": [
+            "Acquired",
+            "Focal",
+            "Inflammatory",
+            "Neoplastic"
+          ],
+          "normal": "Normal cervical nodes are oval (long-axis/short-axis ratio of 2 or more), sharply defined, hypoechoic cortex with an echogenic fatty hilum continuous with surrounding fat, and hilar (central) vascularity on Doppler. Submandibular and upper jugular (level I–II) nodes are normally the largest.",
+          "abnormal": "Features favouring BENIGN/reactive nodes: oval shape (L/S ratio ≥2), preserved echogenic hilum, hilar vascularity, homogeneous cortex, location in levels I–II. Features favouring MALIGNANT nodes: round shape (L/S ratio <2), loss or eccentric narrowing of the hilum, hypoechoic or abnormally hyperechoic cortex (papillary thyroid cancer), focal cortical bulge, intranodal necrosis (cystic or coagulation), punctate calcification, peripheral/capsular or mixed vascularity, irregular margins/extranodal extension and matting (also seen in TB). Size alone is a weak criterion: a short-axis diameter above about 10 mm is commonly quoted as enlarged, with somewhat larger cut-offs in level II and smaller ones elsewhere. NECK LEVELS: I – submental (Ia) and submandibular (Ib); II – upper jugular, skull base to hyoid (IIA anterior and IIB posterior to the spinal accessory nerve); III – middle jugular, hyoid to lower border of cricoid; IV – lower jugular, cricoid to clavicle; V – posterior triangle behind sternocleidomastoid (VA above and VB below cricoid level); VI – central compartment from hyoid to suprasternal notch between the carotid arteries; VII – superior mediastinum below the suprasternal notch.",
+          "doppler": "Hilar flow favours benign/reactive nodes; peripheral (capsular) or mixed flow, and avascular necrotic areas, favour malignancy. Spectral Doppler resistive indices overlap and are not reliable on their own.",
+          "advanced": "Elastography may show stiffer metastatic nodes (adjunct). CEUS can show perfusion defects in necrotic or metastatic nodes (specialised use).",
+          "grading": "Anatomical nodal levels I–VII (AAO-HNS/AJCC classification, as above). No validated sonographic scoring system is in universal use.",
+          "signs": [
+            "Echogenic fatty hilum – benign feature",
+            "Round shape (L/S <2) – suspicious",
+            "Peripheral/capsular vascularity – suspicious",
+            "Intranodal necrosis",
+            "Punctate calcification and hyperechoic cortex – papillary thyroid metastasis",
+            "Matting with surrounding oedema – tuberculosis"
+          ],
+          "report": "Multiple enlarged lymph nodes are seen at right levels II and III, the largest measuring 2.4 × 1.8 cm (short axis 18 mm), round, with loss of fatty hilum, eccentric cystic necrosis and peripheral vascularity. Left-sided nodes are oval with preserved hilum.",
+          "impression": "Right level II/III necrotic lymphadenopathy with suspicious features (differentials: metastatic squamous carcinoma, tuberculosis); recommend US-guided FNAC and ENT evaluation of the upper aerodigestive tract.",
+          "ddx": [
+            "Reactive lymphadenitis",
+            "Tuberculous lymphadenitis",
+            "Lymphoma",
+            "Metastatic nodes (SCC, thyroid, others)",
+            "Branchial cleft cyst / other neck cysts",
+            "Nerve sheath tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG separates nodes into likely benign or suspicious categories and guides FNAC/biopsy; cytology/histology gives the diagnosis.",
+          "limitations": "Overlap between benign and malignant features (e.g. TB and metastasis both show necrosis and matting); retropharyngeal and mediastinal nodes cannot be assessed; micrometastases in normal-looking nodes are missed.",
+          "next_investigations": "US-guided FNAC (with thyroglobulin washout if thyroid cancer suspected; CBNAAT/GeneXpert for TB); core or excision biopsy when lymphoma suspected; CT/MRI/PET-CT for staging of malignancy.",
+          "hindi_explanation": "गर्दन की गिल्टी (lymph node) संक्रमण, टीबी, लिम्फोमा या कैंसर के फैलाव से बढ़ सकती है। USG में सामान्य गिल्टी अंडाकार होती है और उसके बीच में चमकीला hilum होता है, जबकि कैंसर वाली गिल्टी गोल होती है, hilum गायब हो जाता है और किनारों पर खून का बहाव दिखता है।",
+          "pearl": "Shape, hilum and vascular pattern are more useful than size: a small round node without a hilum and with peripheral flow is more worrying than a large oval node with a fatty hilum.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-reactive-nodes",
+          "name": "Reactive lymph nodes (reactive lymphadenitis)",
+          "alt_names": "Reactive lymphoid hyperplasia; non-specific lymphadenitis; acute suppurative lymphadenitis (when abscess forms)",
+          "hindi_name": "रिएक्टिव लिम्फ नोड – संक्रमण के कारण बढ़ी हुई सामान्य गिल्टी",
+          "organ": "Neck – lymph nodes",
+          "tags": [
+            "Inflammatory",
+            "Benign",
+            "Acute",
+            "Paediatric"
+          ],
+          "normal": "Normal nodes are small, oval, with an echogenic hilum and little visible flow.",
+          "abnormal": "Reactive nodes are enlarged but retain normal architecture: oval shape (L/S ratio ≥2), smooth margins, homogeneous hypoechoic cortex that may be uniformly thickened, and a preserved echogenic hilum. They are often multiple and bilateral, most commonly in levels I and II, especially in children with upper respiratory, dental or tonsillar infection. In acute suppurative lymphadenitis, a node may become heterogeneous with a central liquefied (anechoic/hypoechoic, non-vascular) area and surrounding echogenic inflamed fat, progressing to abscess.",
+          "doppler": "Prominent, symmetrical hilar vascularity branching radially from the hilum; no peripheral (capsular) vessels.",
+          "advanced": "Usually soft on elastography.",
+          "grading": "",
+          "signs": [
+            "Oval node with preserved echogenic hilum",
+            "Hilar 'tree-like' radial vascularity",
+            "Multiple bilateral level I–II nodes"
+          ],
+          "report": "Multiple oval lymph nodes are seen at bilateral levels Ib and II, the largest 1.8 × 0.7 cm on the right, with preserved echogenic fatty hilum and hilar vascularity. No necrosis or calcification.",
+          "impression": "Bilateral level I/II reactive-appearing lymph nodes.",
+          "ddx": [
+            "Early lymphoma",
+            "Kikuchi–Fujimoto disease",
+            "Early tuberculous lymphadenitis",
+            "Infectious mononucleosis / viral lymphadenitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical benign features strongly suggest reactive nodes, but persistence or atypical features require follow-up or sampling.",
+          "limitations": "Early lymphoma and early TB can look reactive; a single examination cannot exclude a subtle cortical metastasis.",
+          "next_investigations": "Clinical follow-up and repeat USG in about 4–6 weeks if nodes persist; FNAC or biopsy if nodes enlarge, lose the hilum or are associated with systemic features.",
+          "hindi_explanation": "गले, दाँत या कान के संक्रमण में गर्दन की गिल्टियाँ बढ़ जाती हैं, ख़ासकर बच्चों में। USG में ये अंडाकार होती हैं, बीच में चमकीला hilum बना रहता है और खून का बहाव बीच से होता है – ये आम तौर पर अपने आप ठीक हो जाती हैं।",
+          "pearl": "Prominent level II (jugulodigastric) nodes are normal in children; preserved hilum and hilar flow are reassuring.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-tb-lymphadenitis",
+          "name": "Tuberculous cervical lymphadenitis",
+          "alt_names": "Scrofula; tuberculous lymphadenopathy; cold abscess of neck; collar-stud abscess",
+          "hindi_name": "गर्दन की टीबी गिल्टियाँ (ट्यूबरकुलस लिम्फैडेनाइटिस)",
+          "organ": "Neck – lymph nodes",
+          "tags": [
+            "Infective",
+            "Chronic",
+            "Inflammatory"
+          ],
+          "normal": "Normal nodes are discrete, oval, with an echogenic hilum and hilar flow; surrounding fat is normal.",
+          "abnormal": "The most common form of extrapulmonary TB in India. Nodes are commonly in the posterior triangle (level V) and lower jugular (level IV) chain, often unilateral. USG shows round, hypoechoic nodes with loss of hilum, intranodal cystic necrosis (caseation), and matting – nodes fused together with surrounding echogenic soft-tissue oedema. Liquefied nodes break through the capsule to form a 'cold abscess' (non-tender collection with debris), which may extend through the deep cervical fascia to the subcutaneous plane, forming a collar-stud abscess, and finally a sinus to skin. Healed nodes may show calcification. Stages coexist in the same patient.",
+          "doppler": "Displaced hilar vessels, peripheral or absent vascularity; necrotic areas and abscesses are avascular. Vascular pattern overlaps with metastasis.",
+          "advanced": "",
+          "grading": "Clinical/pathological stages (Jones and Campbell): lymphadenitis, periadenitis with matting, cold abscess, collar-stud abscess, and sinus formation – USG can identify each.",
+          "signs": [
+            "Matting of nodes with adjacent soft-tissue oedema",
+            "Intranodal cystic necrosis",
+            "Cold abscess / collar-stud abscess",
+            "Calcification in healed nodes",
+            "Coexisting nodes at different stages"
+          ],
+          "report": "Multiple matted hypoechoic nodes with loss of hilum are seen at right levels IV and V, the conglomerate measuring 4.2 × 2.6 cm, with areas of cystic necrosis and echogenic surrounding soft-tissue oedema. A 2.1 × 1.3 cm collection with low-level echoes extends from the conglomerate through the deep fascia into the subcutaneous plane. Doppler shows peripheral vascularity only.",
+          "impression": "Right level IV/V necrotic matted lymphadenopathy with collar-stud abscess – suggestive of tuberculous lymphadenitis; US-guided aspiration for CBNAAT/culture and cytology recommended.",
+          "ddx": [
+            "Metastatic squamous cell carcinoma with necrosis",
+            "Lymphoma",
+            "Suppurative bacterial lymphadenitis",
+            "Non-tuberculous mycobacterial lymphadenitis (children)",
+            "Branchial cleft cyst (infected)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Matting, necrosis and cold abscess in a young patient strongly suggest TB, but microbiological or cytological confirmation is required.",
+          "limitations": "Necrotic metastases can look identical; mediastinal and retropharyngeal involvement is not seen; treatment response assessment is imperfect because nodes may enlarge paradoxically during therapy.",
+          "next_investigations": "US-guided FNA for cytology (caseating granulomas), AFB smear, CBNAAT/GeneXpert MTB/RIF and culture; chest radiograph; HIV testing.",
+          "hindi_explanation": "भारत में टीबी गर्दन की गिल्टियों की बहुत आम वजह है। USG में गिल्टियाँ आपस में चिपकी (matted) दिखती हैं, उनके अंदर मवाद जैसा काला हिस्सा होता है और कभी-कभी त्वचा के नीचे तक ठंडा फोड़ा (cold abscess) बन जाता है।",
+          "pearl": "A collar-stud abscess – a deep necrotic node communicating through a fascial defect with a superficial collection – is highly characteristic of tuberculous lymphadenitis.",
+          "refs": [
+            "RUMACK",
+            "SUTTON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-lymphoma-nodes",
+          "name": "Lymphomatous cervical nodes",
+          "alt_names": "Hodgkin lymphoma; non-Hodgkin lymphoma nodal involvement",
+          "hindi_name": "लिम्फोमा में गर्दन की गिल्टियाँ",
+          "organ": "Neck – lymph nodes",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Diffuse"
+          ],
+          "normal": "Normal nodes are oval, small, with fatty hilum and hilar flow.",
+          "abnormal": "Nodes are usually multiple, bilateral and may involve several levels including the posterior triangle. They tend to be round, well-defined and markedly hypoechoic, sometimes almost anechoic ('pseudocystic') with posterior acoustic enhancement. A fine reticular or micronodular internal pattern is characteristic. The echogenic hilum may be absent or preserved but compressed. Necrosis and calcification are uncommon before treatment (calcification may appear after therapy). Nodes may become confluent without the surrounding soft-tissue oedema typical of TB.",
+          "doppler": "Often both hilar and peripheral (mixed) vascularity, frequently prominent; avascular necrosis is unusual.",
+          "advanced": "",
+          "grading": "Staging by Lugano (modified Ann Arbor) classification using PET-CT; USG is not used for staging.",
+          "signs": [
+            "Markedly hypoechoic 'pseudocystic' round nodes with posterior enhancement",
+            "Reticulated/micronodular internal pattern",
+            "Mixed hilar and peripheral vascularity",
+            "Multiple bilateral nodes without necrosis"
+          ],
+          "report": "Multiple bilateral round, markedly hypoechoic lymph nodes with fine reticular internal echoes and posterior acoustic enhancement are seen at levels II–V, the largest 3.2 × 2.6 cm at right level V. Echogenic hilum is absent in most. Colour Doppler shows mixed hilar and peripheral vascularity. No necrosis or calcification.",
+          "impression": "Bilateral multilevel cervical lymphadenopathy with features suggestive of lymphoma; recommend excision or US-guided core biopsy.",
+          "ddx": [
+            "Tuberculous lymphadenitis",
+            "Metastatic nodes",
+            "Reactive hyperplasia",
+            "Kikuchi disease",
+            "Castleman disease"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG pattern raises suspicion and guides biopsy, but histology with immunohistochemistry is essential.",
+          "limitations": "FNAC usually cannot subtype lymphoma; markedly hypoechoic nodes can be mistaken for cysts if Doppler is not used.",
+          "next_investigations": "US-guided core needle biopsy or excision biopsy of a representative node for histology and immunohistochemistry; PET-CT for staging; blood counts and LDH.",
+          "hindi_explanation": "लिम्फोमा लिम्फ प्रणाली का कैंसर है। USG में गर्दन के दोनों तरफ़ कई गोल, बहुत काली गिल्टियाँ दिखती हैं जो पानी जैसी लगती हैं लेकिन Doppler में उनमें खून का बहाव होता है। निदान के लिए पूरी गिल्टी या core biopsy ज़रूरी है।",
+          "pearl": "Request core or excision biopsy, not just FNAC, when lymphoma is suspected – architecture is needed for subtyping.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-metastatic-nodes",
+          "name": "Metastatic cervical lymph nodes",
+          "alt_names": "Nodal metastases; secondary deposits in neck nodes (squamous cell carcinoma, papillary thyroid carcinoma, others)",
+          "hindi_name": "कैंसर के फैलाव से बढ़ी गर्दन की गिल्टियाँ (मेटास्टेटिक नोड)",
+          "organ": "Neck – lymph nodes",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal nodes are oval with an echogenic hilum and hilar flow.",
+          "abnormal": "Metastatic nodes are typically round (L/S <2), hypoechoic, with loss of the echogenic hilum or a focal eccentric cortical bulge. Intranodal necrosis is common in squamous cell carcinoma (cystic or coagulation necrosis – the latter appears echogenic without flow). Papillary thyroid carcinoma metastases may be hyperechoic, partly cystic and contain punctate echogenic foci, even in small nodes. Extranodal extension is suggested by ill-defined irregular margins, infiltration of adjacent fat or muscle and vessel encasement. Location reflects the primary: levels I–III for oral cavity and oropharynx, levels III–IV and VI for thyroid/larynx, level V for nasopharynx, and left level IV (supraclavicular, Virchow node) for infraclavicular/abdominal primaries.",
+          "doppler": "Peripheral (capsular) or mixed vascularity, displaced or absent hilar flow; avascular necrotic areas. Carotid wall involvement may be suggested by loss of the fat plane and fixation on dynamic scanning.",
+          "advanced": "Stiffer than reactive nodes on elastography (adjunct).",
+          "grading": "N-staging follows AJCC TNM (number, size, laterality and extranodal extension) – based on clinical, CT/MRI/PET and pathological findings rather than USG alone.",
+          "signs": [
+            "Round node with loss of hilum",
+            "Peripheral/capsular vascularity",
+            "Cystic or coagulation necrosis (SCC)",
+            "Hyperechoic, cystic or calcified nodes (papillary thyroid carcinoma)",
+            "Extranodal extension"
+          ],
+          "report": "A 2.8 × 2.2 cm round, hypoechoic left level IIA node with loss of fatty hilum, central cystic necrosis and peripheral vascularity is seen, with ill-defined margins and loss of fat plane with the internal jugular vein. Two smaller round nodes at left level III.",
+          "impression": "Left level II/III necrotic lymphadenopathy suspicious for metastases (likely squamous cell carcinoma from head–neck primary); recommend US-guided FNAC and ENT examination of upper aerodigestive tract.",
+          "ddx": [
+            "Tuberculous lymphadenitis",
+            "Lymphoma",
+            "Suppurative lymphadenitis",
+            "Branchial cleft cyst (for cystic nodes)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG features are highly suggestive and USG-guided FNAC is very accurate for confirming metastasis.",
+          "limitations": "Small or micrometastatic nodes may look normal; retropharyngeal and mediastinal nodes are not seen; TB necrosis mimics SCC necrosis.",
+          "next_investigations": "US-guided FNAC (thyroglobulin washout for thyroid primary); panendoscopy and CT/MRI of the head and neck for the primary; PET-CT for unknown primary and distant staging.",
+          "hindi_explanation": "मुँह, गले, थायरॉइड या शरीर के अन्य भागों का कैंसर गर्दन की गिल्टियों में फैल सकता है। USG में ये गिल्टियाँ गोल, काली होती हैं, बीच का चमकीला hilum ग़ायब होता है और अक्सर अंदर मवाद जैसा मरा हुआ (necrotic) हिस्सा दिखता है।",
+          "pearl": "A cystic level II node in an adult should be considered a metastasis (HPV-related oropharyngeal SCC or papillary thyroid carcinoma) until proven otherwise, not a branchial cyst.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Salivary glands",
+      "diseases": [
+        {
+          "id": "neck-sialolithiasis",
+          "name": "Salivary gland stones (sialolithiasis)",
+          "alt_names": "Salivary calculus; sialolith; submandibular (Wharton duct) stone; parotid (Stensen duct) stone",
+          "hindi_name": "लार ग्रंथि की पथरी (सायलोलिथियासिस)",
+          "organ": "Salivary glands",
+          "tags": [
+            "Obstructive",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "Normal submandibular and parotid glands are homogeneous and hyperechoic; their main ducts (Wharton and Stensen) are not normally visible or are seen only as a thin line.",
+          "abnormal": "About 80–90% of salivary stones occur in the submandibular gland/Wharton duct (commonly quoted), usually in adults with meal-related pain and swelling. A stone appears as a bright echogenic focus with posterior acoustic shadowing within the duct or gland parenchyma; small stones (around 2 mm or less) may not shadow. Proximal ductal dilatation (tubular anechoic structure) is often present. The affected gland may be enlarged and hypoechoic (acute obstructive sialadenitis) or, with chronic obstruction, small and heterogeneous. Scanning after a sour (lemon/citric acid) stimulus distends the ducts and makes stones and dilatation more conspicuous.",
+          "doppler": "Not required for the stone; increased glandular vascularity indicates associated sialadenitis.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic focus with posterior acoustic shadow in duct or gland",
+            "Dilated duct proximal to the stone",
+            "Increased conspicuity after sour stimulation"
+          ],
+          "report": "A 6 mm echogenic calculus with posterior acoustic shadowing is seen in the distal left Wharton duct with proximal ductal dilatation up to 3 mm. Left submandibular gland is mildly enlarged and hypoechoic with increased vascularity. Right gland normal.",
+          "impression": "Left submandibular sialolithiasis with ductal dilatation and associated obstructive sialadenitis.",
+          "ddx": [
+            "Calcified lymph node",
+            "Phlebolith in a venous malformation",
+            "Dystrophic calcification in chronic sialadenitis",
+            "Calcified vessel wall"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably detects most stones larger than a few millimetres and ductal dilatation, and is the first-line test.",
+          "limitations": "Very small stones (often under about 2 mm) and stones in the distal Wharton duct near the floor of mouth or at the hilum behind the mandible may be missed.",
+          "next_investigations": "Non-contrast CT if USG is negative but suspicion is high; sialendoscopy (diagnostic and therapeutic) or MR sialography for ductal mapping; plain radiograph detects radiopaque (mostly submandibular) stones.",
+          "hindi_explanation": "लार ग्रंथि की नली में पथरी फँस जाने से खाना खाते समय ग्रंथि में दर्द और सूजन होती है, ख़ासकर जबड़े के नीचे वाली (submandibular) ग्रंथि में। USG में पथरी चमकीले सफ़ेद बिंदु के रूप में दिखती है जिसके पीछे काली छाया होती है और नली फूली हुई दिखती है।",
+          "pearl": "Most submandibular stones are radiopaque, whereas parotid stones are more often radiolucent – USG detects both.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-sialadenitis",
+          "name": "Sialadenitis",
+          "alt_names": "Acute bacterial (suppurative) parotitis/submandibulitis; viral parotitis (mumps); chronic recurrent sialadenitis; juvenile recurrent parotitis; IgG4-related chronic sclerosing sialadenitis (Küttner tumour)",
+          "hindi_name": "सायलाडेनाइटिस – लार ग्रंथि की सूजन",
+          "organ": "Salivary glands",
+          "tags": [
+            "Inflammatory",
+            "Infective",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "Normal salivary glands are homogeneous, hyperechoic relative to adjacent muscle, of normal size and with low vascularity.",
+          "abnormal": "Acute sialadenitis (bacterial – often elderly, dehydrated or postoperative patients; or viral, e.g. mumps, typically bilateral parotid): gland enlarged, hypoechoic and heterogeneous, with dilated ducts and reactive intraglandular/periglandular nodes; bacterial infection may progress to an abscess (hypo/anechoic collection with debris, no internal flow). Juvenile recurrent parotitis: multiple small (about 2–4 mm) hypoechoic foci scattered through the parotid. Chronic sialadenitis: gland may be normal, enlarged or atrophic, heterogeneous and hypoechoic with dilated ducts or stones. IgG4-related sclerosing sialadenitis: bilateral enlarged submandibular glands with diffuse hypoechoic 'cirrhotic' or multinodular pattern.",
+          "doppler": "Markedly increased parenchymal vascularity in acute sialadenitis; abscess shows peripheral hyperaemia with no central flow.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Enlarged hypoechoic hypervascular gland (acute)",
+            "Intraglandular abscess",
+            "Multiple small hypoechoic foci (juvenile recurrent parotitis)",
+            "Associated ductal stone or dilatation"
+          ],
+          "report": "Right parotid gland is diffusely enlarged, hypoechoic and heterogeneous with markedly increased vascularity on colour Doppler. A 1.4 × 1.1 cm ill-defined hypoechoic collection with internal debris and no internal flow is seen in the superficial lobe. Few reactive intraparotid nodes. No calculus. Left parotid normal.",
+          "impression": "Acute right parotitis with early intraparotid abscess formation.",
+          "ddx": [
+            "Sialolithiasis with obstruction",
+            "Sjögren syndrome",
+            "Lymphoma",
+            "Masseteric/space infection",
+            "Salivary neoplasm"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG supports the clinical diagnosis, identifies abscess or stone, and guides aspiration.",
+          "limitations": "Findings are non-specific; deep lobe of parotid and extension into parapharyngeal/masticator spaces are poorly seen.",
+          "next_investigations": "Pus culture from duct or US-guided aspiration; contrast CT if deep-space extension is suspected; serum IgG4 when chronic bilateral submandibular enlargement is present; serology for mumps if relevant.",
+          "hindi_explanation": "लार ग्रंथि में बैक्टीरिया या वायरस (जैसे गलसुआ/मम्प्स) से सूजन हो जाती है। USG में ग्रंथि बड़ी और काली दिखती है, Doppler में खून का बहाव बढ़ा होता है और कभी-कभी अंदर मवाद (फोड़ा) बन जाता है।",
+          "pearl": "In acute sialadenitis always look for an obstructing stone in the duct and for an abscess that may need drainage.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-sjogren",
+          "name": "Sjögren syndrome (salivary gland involvement)",
+          "alt_names": "Sjögren disease; autoimmune sialadenitis; sicca syndrome; myoepithelial sialadenitis",
+          "hindi_name": "सोग्रेन सिंड्रोम – लार ग्रंथियों की ऑटो-इम्यून बीमारी",
+          "organ": "Salivary glands",
+          "tags": [
+            "Inflammatory",
+            "Chronic",
+            "Diffuse"
+          ],
+          "normal": "Normal parotid and submandibular glands are homogeneous, with echogenicity similar to or higher than thyroid, and clearly defined posterior borders.",
+          "abnormal": "Systemic autoimmune disease mainly of middle-aged women, with dry eyes and dry mouth. USG shows bilateral, symmetric involvement of parotid and submandibular glands: inhomogeneous parenchyma with multiple small round hypoechoic or anechoic areas (lymphocytic infiltrates and dilated ducts) separated by echogenic lines/septa, giving a 'honeycomb' or reticular appearance; posterior gland borders become indistinct. Glands may be enlarged early and small and fibrotic late. A dominant solid hypoechoic mass or progressive enlargement raises concern for lymphoma (especially MALT lymphoma), to which these patients are predisposed.",
+          "doppler": "Vascularity may be mildly increased in active disease; not diagnostic.",
+          "advanced": "",
+          "grading": "OMERACT salivary gland ultrasound (SGUS) semi-quantitative score, applied to each gland: grade 0 – normal; grade 1 – mild inhomogeneity without anechoic/hypoechoic areas; grade 2 – moderate inhomogeneity with focal anechoic/hypoechoic areas; grade 3 – severe inhomogeneity with diffuse anechoic/hypoechoic areas occupying the entire gland.",
+          "signs": [
+            "Multiple small hypoechoic/anechoic foci in bilateral glands ('honeycomb')",
+            "Echogenic septa/lines",
+            "Indistinct posterior gland border",
+            "Bilateral symmetric parotid and submandibular involvement"
+          ],
+          "report": "Both parotid and submandibular glands show inhomogeneous parenchyma with multiple small hypoechoic and anechoic foci separated by echogenic septa involving most of each gland; posterior borders are poorly defined. No focal solid mass. Few small oval intraparotid nodes.",
+          "impression": "Bilateral salivary gland changes consistent with Sjögren syndrome (OMERACT grade 2–3); correlate with anti-SSA/Ro antibodies and rheumatology assessment.",
+          "ddx": [
+            "HIV-associated lymphoepithelial cysts",
+            "Chronic recurrent sialadenitis",
+            "Sarcoidosis",
+            "IgG4-related sialadenitis",
+            "Lymphoma"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG findings support the diagnosis and help monitor for lymphoma, but classification relies on serology, ocular dryness tests and labial gland biopsy.",
+          "limitations": "Early disease may show normal glands; similar patterns occur in other chronic sialadenitides; USG is not part of the 2016 ACR/EULAR classification criteria.",
+          "next_investigations": "Anti-SSA/Ro antibodies, Schirmer test, unstimulated salivary flow, labial minor salivary gland biopsy (focus score); US-guided core biopsy of any dominant mass to exclude lymphoma.",
+          "hindi_explanation": "सोग्रेन सिंड्रोम में शरीर की रोग-प्रतिरोधक प्रणाली लार और आँसू बनाने वाली ग्रंथियों को नुकसान पहुँचाती है, जिससे मुँह और आँखें सूखी रहती हैं। USG में दोनों तरफ़ की लार ग्रंथियों में मधुमक्खी के छत्ते जैसे कई छोटे काले धब्बे दिखते हैं।",
+          "pearl": "A new solid mass or persistent unilateral gland enlargement in Sjögren syndrome should prompt biopsy to exclude MALT lymphoma.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-pleomorphic-adenoma",
+          "name": "Pleomorphic adenoma",
+          "alt_names": "Benign mixed tumour of salivary gland",
+          "hindi_name": "प्लियोमॉर्फ़िक एडिनोमा – लार ग्रंथि की सबसे आम गैर-कैंसर गाँठ",
+          "organ": "Salivary glands",
+          "tags": [
+            "Neoplastic",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Normal parotid is homogeneous and hyperechoic without focal lesions; the retromandibular vein marks the plane between superficial and deep lobes.",
+          "abnormal": "The most common salivary gland tumour, most often in the superficial lobe of the parotid, in middle-aged women. Slow-growing, painless mass. USG shows a well-defined, smoothly lobulated ('bosselated'), homogeneously hypoechoic solid mass with posterior acoustic enhancement; small lesions are round and very homogeneous. Larger lesions may contain cystic, haemorrhagic or calcified areas. The marked hypoechogenicity and posterior enhancement may make it look cystic ('pseudocystic').",
+          "doppler": "Poor or sparse vascularity, often peripheral; Doppler confirms the lesion is solid.",
+          "advanced": "Elastography often shows a relatively stiff lesion, overlapping with malignancy – not reliable.",
+          "grading": "",
+          "signs": [
+            "Lobulated well-defined homogeneous hypoechoic mass",
+            "Posterior acoustic enhancement ('pseudocystic')",
+            "Sparse vascularity",
+            "Superficial lobe location"
+          ],
+          "report": "A 2.4 × 1.8 × 1.6 cm well-defined, lobulated, homogeneously hypoechoic solid lesion with posterior acoustic enhancement is seen in the superficial lobe of the left parotid gland, showing sparse peripheral vascularity. No calcification. No cervical lymphadenopathy.",
+          "impression": "Well-defined lobulated solid left parotid lesion – likely pleomorphic adenoma; suggest US-guided FNAC/core biopsy.",
+          "ddx": [
+            "Warthin tumour",
+            "Low-grade mucoepidermoid carcinoma",
+            "Intraparotid lymph node",
+            "Schwannoma (facial nerve)",
+            "Basal cell adenoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Characteristic features suggest the diagnosis, but tissue sampling is needed because low-grade cancers can look identical.",
+          "limitations": "Deep-lobe extension into the parapharyngeal space and relation to the facial nerve cannot be shown; small low-grade malignancies may look benign.",
+          "next_investigations": "US-guided FNAC or core biopsy; MRI for deep-lobe lesions, large tumours or uncertain margins (typically very high T2 signal); surgical referral.",
+          "hindi_explanation": "यह लार ग्रंथि, ख़ासकर कान के पास वाली parotid ग्रंथि, की सबसे आम गाँठ है जो धीरे-धीरे बढ़ती है। USG में यह साफ़ किनारों वाली, थोड़ी लहरदार, काली गाँठ दिखती है जिसके पीछे चमक (posterior enhancement) होती है। लंबे समय तक छोड़ने पर इसमें कैंसर बनने का थोड़ा ख़तरा होता है।",
+          "pearl": "Long-standing pleomorphic adenoma carries a risk of malignant change (carcinoma ex pleomorphic adenoma) – sudden growth or pain needs urgent re-evaluation.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-warthin-tumour",
+          "name": "Warthin tumour",
+          "alt_names": "Papillary cystadenoma lymphomatosum; adenolymphoma",
+          "hindi_name": "वार्थिन ट्यूमर – parotid ग्रंथि की गैर-कैंसर गाँठ",
+          "organ": "Salivary glands",
+          "tags": [
+            "Neoplastic",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Normal parotid tail (lower pole near the angle of mandible) is homogeneous and echogenic.",
+          "abnormal": "The second most common benign salivary tumour, almost exclusively in the parotid, typically in the tail (lower pole), in older men who smoke. It is the salivary tumour most often multifocal and bilateral (commonly quoted about 10–20%). USG shows a well-defined, oval, hypoechoic mass with multiple anechoic cystic spaces and internal septa, giving a heterogeneous 'sponge-like' or lobulated appearance; posterior enhancement is common.",
+          "doppler": "Moderate vascularity, often hilar-type or within septa and solid components.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Oval hypoechoic mass with multiple cystic spaces in the parotid tail",
+            "Bilateral or multifocal parotid lesions",
+            "Older male smoker"
+          ],
+          "report": "A 2.6 × 1.9 cm well-defined oval hypoechoic lesion with multiple internal anechoic cystic spaces and thin septa is seen in the tail of the right parotid, with vascularity in septa. A similar 1.1 cm lesion in the left parotid tail.",
+          "impression": "Bilateral parotid tail lesions with cystic components – features suggestive of Warthin tumours; US-guided FNAC recommended.",
+          "ddx": [
+            "Pleomorphic adenoma",
+            "Intraparotid lymph node",
+            "Lymphoepithelial cysts (HIV)",
+            "Low-grade mucoepidermoid carcinoma",
+            "Branchial (first cleft) cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Location, cystic pattern, bilaterality and demographics are suggestive, but cytology confirms.",
+          "limitations": "Overlaps with other cystic parotid lesions and cystic malignancy; FNAC can be non-diagnostic because of fluid content.",
+          "next_investigations": "US-guided FNAC; Tc-99m pertechnetate scintigraphy shows characteristic tracer accumulation ('hot' nodule) in Warthin tumour if confirmation is needed; MRI for atypical lesions.",
+          "hindi_explanation": "वार्थिन ट्यूमर parotid ग्रंथि के निचले हिस्से में होने वाली गैर-कैंसर गाँठ है, जो अक्सर धूम्रपान करने वाले बुज़ुर्ग पुरुषों में होती है। USG में यह अंडाकार काली गाँठ दिखती है जिसमें कई छोटे पानी भरे हिस्से होते हैं, और यह दोनों तरफ़ भी हो सकती है।",
+          "pearl": "Bilateral parotid masses in an elderly male smoker – think Warthin tumour.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-parotid-malignancy",
+          "name": "Salivary (parotid) gland malignancy",
+          "alt_names": "Mucoepidermoid carcinoma; adenoid cystic carcinoma; acinic cell carcinoma; carcinoma ex pleomorphic adenoma; salivary duct carcinoma; parotid lymphoma or metastasis",
+          "hindi_name": "लार (पैरोटिड) ग्रंथि का कैंसर",
+          "organ": "Salivary glands",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal parotid is homogeneous and hyperechoic, with small oval intraparotid nodes having fatty hila.",
+          "abnormal": "The smaller the salivary gland, the higher the chance that a tumour is malignant (roughly a fifth of parotid, about half of submandibular and most sublingual/minor salivary tumours are malignant – commonly quoted). Mucoepidermoid carcinoma is the commonest parotid malignancy; adenoid cystic carcinoma is notable for perineural spread. Low-grade tumours may be well-defined and mimic benign lesions. High-grade tumours appear as ill-defined, irregular, heterogeneous hypoechoic masses with infiltration of surrounding tissue, necrosis or calcification, and abnormal intraparotid or cervical nodes. Clinical red flags: rapid growth, pain, fixation and facial nerve palsy.",
+          "doppler": "Often increased, irregular internal vascularity; non-specific.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Ill-defined irregular heterogeneous hypoechoic mass",
+            "Infiltration beyond the gland",
+            "Abnormal intraparotid/cervical nodes",
+            "Facial nerve palsy (clinical)"
+          ],
+          "report": "A 2.9 × 2.3 cm ill-defined, irregular, heterogeneous hypoechoic solid lesion is seen in the right parotid extending into the deep lobe region, with internal chaotic vascularity. Two round hypoechoic right level II nodes without hilum.",
+          "impression": "Infiltrative right parotid mass with suspicious level II nodes – suspicious for parotid malignancy; recommend US-guided core biopsy and contrast MRI.",
+          "ddx": [
+            "Pleomorphic adenoma (lobulated, well-defined)",
+            "Warthin tumour",
+            "Parotid lymphoma",
+            "Metastasis to intraparotid nodes (skin SCC, melanoma)",
+            "Inflammatory pseudotumour/abscess"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects suspicious features and guides biopsy, but low-grade cancers look benign and histology is required.",
+          "limitations": "Deep-lobe and parapharyngeal extension, skull-base and perineural spread (especially adenoid cystic carcinoma) are not assessable on USG.",
+          "next_investigations": "US-guided FNAC or core biopsy; contrast MRI for local extent and perineural spread along the facial nerve; CT for bone involvement; staging of the neck.",
+          "hindi_explanation": "लार ग्रंथि के कैंसर कई प्रकार के होते हैं; छोटी ग्रंथि में गाँठ होने पर कैंसर की संभावना ज़्यादा होती है। USG में कैंसर वाली गाँठ के किनारे धुंधले और टेढ़े होते हैं, अंदर असमान दिखती है और गर्दन की गिल्टियाँ बढ़ी हो सकती हैं। चेहरे का लकवा (facial palsy) ख़तरे का संकेत है।",
+          "pearl": "A parotid mass with facial nerve palsy is malignant until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-ranula",
+          "name": "Ranula (simple and plunging)",
+          "alt_names": "Sublingual gland mucocele; simple (oral) ranula; plunging (diving) ranula",
+          "hindi_name": "रैनुला – जीभ के नीचे की लार ग्रंथि से बनी पानी जैसी थैली",
+          "organ": "Salivary glands – floor of mouth",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "The sublingual space lies above (superior/medial to) the mylohyoid muscle and contains the sublingual gland; the submandibular space lies below (inferior/lateral to) the mylohyoid.",
+          "abnormal": "A mucous retention cyst or, more often, a mucous extravasation pseudocyst arising from the sublingual gland. A simple ranula is confined to the sublingual space above the mylohyoid and presents as a bluish swelling in the floor of the mouth. A plunging (diving) ranula extends posteriorly around or through a defect in the mylohyoid into the submandibular space and presents as a painless neck swelling. USG shows a thin-walled, unilocular or lobulated anechoic to hypoechoic collection with fine internal echoes, posterior enhancement, and a 'tail' extending back to the sublingual space (the tail sign, best described on CT/MRI, can be seen on USG).",
+          "doppler": "No internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Thin-walled cystic lesion in sublingual space",
+            "Extension into submandibular space (plunging ranula)",
+            "Tail sign – tapering tail into the sublingual space (mainly a CT/MRI description)"
+          ],
+          "report": "A 4.0 × 2.5 × 2.2 cm thin-walled cystic lesion with fine internal echoes is seen in the left submandibular region, extending posteriorly around the mylohyoid into the left sublingual space. No internal vascularity or solid component. Left submandibular gland is separate and normal.",
+          "impression": "Left plunging ranula.",
+          "ddx": [
+            "Epidermoid/dermoid cyst",
+            "Lymphatic malformation",
+            "Second branchial cleft cyst",
+            "Submandibular sialocele/abscess",
+            "Thyroglossal duct cyst (midline)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows a cystic lesion arising from the sublingual space; exact relationship to the mylohyoid is better shown on MRI/CT.",
+          "limitations": "Relationship to mylohyoid and full extent may be hard to define; infected ranulas can look complex.",
+          "next_investigations": "MRI (or CT) for surgical planning in plunging ranula; aspiration fluid is mucoid with high amylase if needed.",
+          "hindi_explanation": "रैनुला जीभ के नीचे की sublingual लार ग्रंथि से लार रिसकर बनी पानी जैसी थैली है। साधारण रैनुला मुँह के अंदर जीभ के नीचे दिखता है, जबकि plunging रैनुला नीचे गर्दन में सूजन बनाता है। USG में यह पतली दीवार वाली काली थैली दिखती है।",
+          "pearl": "A cystic submandibular mass with a tail extending into the sublingual space is a plunging ranula.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Congenital, vascular and inflammatory neck masses",
+      "diseases": [
+        {
+          "id": "neck-thyroglossal-cyst",
+          "name": "Thyroglossal duct cyst",
+          "alt_names": "TGDC; thyroglossal cyst; thyroglossal duct remnant",
+          "hindi_name": "थायरोग्लॉसल डक्ट सिस्ट – गर्दन के बीच की जन्मजात थैली",
+          "organ": "Neck – midline",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Paediatric",
+            "Focal"
+          ],
+          "normal": "The thyroglossal duct normally involutes completely; no cystic structure is seen along the midline between the tongue base and thyroid isthmus.",
+          "abnormal": "The most common congenital neck mass, usually presenting in children or young adults as a painless midline or slightly paramedian swelling that moves upward with swallowing and tongue protrusion. Most lie at or just below the hyoid bone (infrahyoid lesions are often slightly off-midline, embedded in the strap muscles). USG appearance varies: anechoic with posterior enhancement, or 'pseudosolid' with uniform internal echoes due to proteinaceous content, or heterogeneous with septa. Infection causes wall thickening, debris and surrounding inflammation. A solid nodule with microcalcification or vascularity within the cyst wall suggests carcinoma (usually papillary), which is rare (around 1%).",
+          "doppler": "No internal flow in uncomplicated cysts; mural vascularity is seen in infected cysts; vascular solid nodules require FNA.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Midline cyst related to the hyoid bone",
+            "Moves with swallowing/tongue protrusion",
+            "Pseudosolid appearance due to proteinaceous fluid",
+            "Normal thyroid gland in its bed (must be confirmed)"
+          ],
+          "report": "A 2.2 × 1.6 × 1.5 cm well-defined, thin-walled cystic lesion with uniform fine internal echoes and posterior acoustic enhancement is seen in the midline just inferior to and abutting the hyoid bone, embedded within the strap muscles. No solid component or internal vascularity. Normal thyroid gland is seen in its normal position.",
+          "impression": "Midline infrahyoid cystic lesion – thyroglossal duct cyst; normal thyroid in situ.",
+          "ddx": [
+            "Dermoid/epidermoid cyst (submental, does not move with tongue)",
+            "Ectopic thyroid",
+            "Midline lymph node",
+            "Lymphatic malformation",
+            "Thyroid nodule (isthmus)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A midline cyst related to the hyoid with a normal thyroid in situ is diagnostic in typical cases.",
+          "limitations": "Suprahyoid and tongue-base cysts and the tract to the foramen caecum are poorly seen; infected cysts may look solid.",
+          "next_investigations": "FNA of any solid vascular mural nodule; CT/MRI for atypical, suprahyoid or recurrent lesions; scintigraphy only if normal thyroid tissue cannot be confirmed on USG.",
+          "hindi_explanation": "जन्म के समय थायरॉइड जिस नली से नीचे उतरती है, उसका बचा हुआ हिस्सा गर्दन के बीच में पानी की थैली बना सकता है। यह निगलने और जीभ बाहर निकालने पर ऊपर हिलता है। USG में hyoid हड्डी के पास बीच में सिस्ट दिखता है।",
+          "pearl": "Always document a normal thyroid gland in its bed before surgery for a presumed thyroglossal cyst.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-branchial-cyst",
+          "name": "Branchial cleft cyst",
+          "alt_names": "Branchial cyst; second branchial cleft cyst (commonest); first, third and fourth branchial anomalies; branchial sinus/fistula",
+          "hindi_name": "ब्रैंकियल क्लेफ्ट सिस्ट – गर्दन के किनारे की जन्मजात थैली",
+          "organ": "Neck – lateral",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "The space anterior to the sternocleidomastoid, lateral to the carotid space and posterior to the submandibular gland normally contains only fat and small oval lymph nodes.",
+          "abnormal": "Second branchial cleft cysts account for the great majority (commonly quoted about 90–95%) and typically present in older children and young adults as a painless lateral neck swelling that enlarges after an upper respiratory infection. Classic location: at the angle of the mandible, anterior/anteromedial to the sternocleidomastoid, lateral to the carotid artery and internal jugular vein, and posterior to the submandibular gland. USG shows a well-defined, thin-walled, compressible lesion that may be anechoic, or more often 'pseudosolid' with homogeneous low-level echoes (cholesterol, debris) that move on compression, with posterior enhancement. Infection causes a thick wall, septa and surrounding inflammation. First cleft cysts lie near the parotid/external auditory canal; third/fourth cleft anomalies lie in the lower neck, often on the left, associated with the pyriform sinus and recurrent thyroiditis or abscess.",
+          "doppler": "No internal vascularity; wall hyperaemia when infected.",
+          "advanced": "",
+          "grading": "Bailey classification of second cleft cysts (types I–IV) by depth: type II (the commonest) lies anterior to SCM, lateral to carotid space and posterior to the submandibular gland; type III extends between the internal and external carotid arteries ('beak sign', a CT/MRI sign); type IV lies medial to the carotid sheath adjacent to the pharynx.",
+          "signs": [
+            "Cyst at angle of mandible anterior to SCM, lateral to carotid space, posterior to submandibular gland",
+            "Pseudosolid internal echoes moving on compression",
+            "Posterior acoustic enhancement",
+            "'Beak sign' (CT/MRI) – medial beak between ICA and ECA in type III"
+          ],
+          "report": "A 4.1 × 3.0 × 2.8 cm well-defined, thin-walled, compressible lesion with homogeneous low-level mobile internal echoes and posterior enhancement is seen at the right angle of mandible, anteromedial to the sternocleidomastoid, lateral to the carotid vessels and posterior to the submandibular gland. No solid component or internal vascularity.",
+          "impression": "Right second branchial cleft cyst (Bailey type II).",
+          "ddx": [
+            "Cystic nodal metastasis (HPV-positive oropharyngeal SCC, papillary thyroid carcinoma) – especially in adults over 40",
+            "Tuberculous cold abscess",
+            "Lymphatic malformation",
+            "Plunging ranula",
+            "Nerve sheath tumour (cystic)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Location and cystic nature are highly suggestive, but in adults a cystic nodal metastasis must be excluded by cytology and clinical/endoscopic examination.",
+          "limitations": "Pseudosolid cysts can mimic solid masses; deep extension (types III/IV) and sinus tracts are poorly shown; cannot reliably exclude a cystic metastasis.",
+          "next_investigations": "US-guided aspiration/FNAC (cholesterol crystals in branchial cyst; malignant cells or thyroglobulin in cystic metastasis); contrast CT/MRI for deep extent, recurrent or infected lesions; ENT examination of oropharynx in adults.",
+          "hindi_explanation": "भ्रूण के गले की संरचनाओं (branchial arches) के अवशेष से गर्दन के किनारे पानी की थैली बन जाती है, जो आम तौर पर जबड़े के कोने के नीचे दिखती है। USG में यह पतली दीवार वाली थैली होती है जिसके अंदर हल्की-हल्की गूँज (echoes) हिलती दिखती हैं।",
+          "pearl": "A 'branchial cyst' first appearing in an adult over 40 is a cystic nodal metastasis until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-lymphatic-malformation",
+          "name": "Lymphatic malformation (cystic hygroma)",
+          "alt_names": "Cystic hygroma; cystic lymphangioma (older term); macrocystic/microcystic/mixed lymphatic malformation",
+          "hindi_name": "लिम्फैटिक मैलफ़ॉर्मेशन (सिस्टिक हाइग्रोमा) – लसीका नलिकाओं की जन्मजात गाँठ",
+          "organ": "Neck – soft tissues",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Paediatric",
+            "Vascular"
+          ],
+          "normal": "Normal neck soft tissues show fat, muscles and small oval nodes without multiloculated cystic spaces.",
+          "abnormal": "A low-flow vascular malformation (ISSVA classification) of lymphatic channels; most present at birth or before 2 years of age, most commonly in the posterior triangle of the neck and axilla. Fetal nuchal cystic hygroma is associated with aneuploidy (Turner syndrome, trisomies) and hydrops. USG: a soft, compressible, multiloculated cystic mass with thin septa (macrocystic type), or an ill-defined echogenic mass with tiny cysts (microcystic type), or mixed. It is trans-spatial, insinuating between muscles and around vessels without displacing them much. Sudden enlargement is due to intralesional haemorrhage or infection – giving internal echoes and fluid–fluid levels.",
+          "doppler": "No flow within cystic spaces; flow only in septa. Presence of solid vascularised tissue or phleboliths suggests a combined venous–lymphatic malformation.",
+          "advanced": "",
+          "grading": "ISSVA: macrocystic, microcystic or mixed lymphatic malformation (classification based on cyst size, relevant to treatment choice).",
+          "signs": [
+            "Multiloculated cystic mass with thin septa",
+            "Trans-spatial insinuating growth",
+            "Fluid–fluid levels after haemorrhage",
+            "Flow only in septa"
+          ],
+          "report": "A 6.5 × 4.8 × 4.0 cm soft, compressible, multiloculated cystic lesion with thin septa is seen in the left posterior triangle extending deep to the sternocleidomastoid and around the internal jugular vein without compressing it. One locule shows fluid–fluid level. No solid component; colour Doppler shows flow only in septa.",
+          "impression": "Left neck macrocystic lymphatic malformation with intralesional haemorrhage; MRI recommended for full extent.",
+          "ddx": [
+            "Venous malformation (compressible, phleboliths, slow flow)",
+            "Branchial cleft cyst (unilocular)",
+            "Thyroglossal duct cyst (midline)",
+            "Abscess",
+            "Teratoma (solid and calcified components)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is characteristic for macrocystic lesions and is the first-line test, but full extent requires MRI.",
+          "limitations": "Microcystic lesions can mimic solid masses; mediastinal, retropharyngeal and airway extension cannot be seen.",
+          "next_investigations": "MRI (T2-weighted, with contrast) for extent and relation to airway and mediastinum; referral to a vascular anomalies team; fetal karyotyping/microarray when diagnosed antenatally.",
+          "hindi_explanation": "यह लसीका (lymph) नलिकाओं की जन्मजात गड़बड़ी है जिसमें गर्दन में पानी से भरी कई खानों वाली नरम गाँठ बनती है, ज़्यादातर छोटे बच्चों में। USG में कई पतली दीवारों वाली पानी की थैलियाँ दिखती हैं जिनके अंदर खून का बहाव नहीं होता।",
+          "pearl": "Lymphatic malformations insinuate around vessels and between muscles rather than displacing them – this trans-spatial behaviour helps separate them from cysts and tumours.",
+          "refs": [
+            "RUMACK",
+            "CALLEN",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-abscess",
+          "name": "Neck abscess",
+          "alt_names": "Superficial neck abscess; deep neck space infection (submandibular, parapharyngeal, retropharyngeal); suppurative lymphadenitis with abscess; Ludwig angina (floor-of-mouth cellulitis)",
+          "hindi_name": "गर्दन का फोड़ा (मवाद भरी गाँठ)",
+          "organ": "Neck – soft tissues",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Emergency",
+            "Focal"
+          ],
+          "normal": "Normal neck fat planes are echogenic and well-defined around muscles, vessels and nodes.",
+          "abnormal": "Commonly results from suppurative lymphadenitis (children), dental infection (submandibular and sublingual spaces), tonsillar or salivary infection, or infected congenital cysts. USG shows an ill-defined or thick-walled, hypoechoic to anechoic collection with internal debris, septa or a fluid–debris level, posterior enhancement and swirling of contents on compression. Bright echogenic foci with dirty shadowing indicate gas. Surrounding fat is echogenic and oedematous (cellulitis), and adjacent nodes are reactive. The relation of the collection to the internal jugular vein and carotid artery should be stated.",
+          "doppler": "Hyperaemic wall and surrounding tissues with no flow within the liquefied centre – distinguishes abscess from solid phlegmon or necrotic tumour with internal flow. Check the internal jugular vein for thrombosis (Lemierre syndrome).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Hypo/anechoic collection with debris and absent central flow",
+            "Swirling of contents on compression",
+            "Peripheral hyperaemia",
+            "Gas foci with dirty shadowing",
+            "Internal jugular vein thrombosis (Lemierre)"
+          ],
+          "report": "A 3.5 × 2.4 × 2.0 cm thick-walled, irregular hypoechoic collection with internal debris and swirling on compression is seen in the right submandibular region, with peripheral hyperaemia and no internal vascularity; approximate volume 9 mL. Surrounding fat is oedematous. No gas. Right IJV compressible and patent.",
+          "impression": "Right submandibular abscess (approximately 9 mL) with surrounding cellulitis; suitable for US-guided aspiration/drainage. Suggest dental evaluation.",
+          "ddx": [
+            "Phlegmon (non-liquefied)",
+            "Necrotic metastatic node",
+            "Tuberculous cold abscess",
+            "Infected branchial or thyroglossal cyst",
+            "Haematoma"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "For superficial neck infections, USG reliably confirms a drainable collection and guides aspiration.",
+          "limitations": "Deep neck spaces (retropharyngeal, parapharyngeal, mediastinal extension) and airway compromise cannot be assessed; early phlegmon may not show liquefaction.",
+          "next_investigations": "Contrast-enhanced CT for deep neck space infection, suspected airway compromise or mediastinal spread; US-guided aspiration for culture; urgent ENT referral.",
+          "hindi_explanation": "गर्दन में दाँत, टॉन्सिल या गिल्टी के संक्रमण से मवाद भर जाता है, जिसे फोड़ा (abscess) कहते हैं। USG में मोटी दीवार वाली काली थैली दिखती है जिसमें मवाद के कण होते हैं, दबाने पर हिलते हैं, और बीच में खून का बहाव नहीं होता।",
+          "pearl": "USG is excellent for superficial neck collections, but any suspicion of retropharyngeal or deep-space infection, or airway compromise, mandates CT.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "neck-carotid-body-tumour",
+          "name": "Carotid body tumour (carotid paraganglioma)",
+          "alt_names": "Carotid body paraganglioma; chemodectoma (older term); glomus caroticum tumour",
+          "hindi_name": "कैरोटिड बॉडी ट्यूमर – गले की बड़ी धमनी के बँटवारे पर गाँठ",
+          "organ": "Neck – carotid space",
+          "tags": [
+            "Neoplastic",
+            "Vascular",
+            "Benign",
+            "Rare"
+          ],
+          "normal": "At the carotid bifurcation, the internal (posterolateral, no branches, low-resistance flow) and external (anteromedial, branches, high-resistance flow) carotid arteries diverge with a narrow angle and no intervening mass.",
+          "abnormal": "A neuroendocrine tumour arising from the carotid body at the bifurcation; usually a slowly growing, painless lateral neck mass at the angle of the mandible that is mobile side-to-side but not vertically. Multiple or bilateral tumours occur in familial (SDH-mutation) cases and are more common at high altitude. USG shows a well-defined, solid, hypoechoic or heterogeneous mass centred in the crotch of the carotid bifurcation, splaying the internal and external carotid arteries apart and partially or completely encasing them. The widened, splayed bifurcation is the same feature that produces the 'lyre sign' – but the lyre sign itself is an angiographic/CT angiographic description, not a primary ultrasound sign.",
+          "doppler": "Marked internal hypervascularity on colour/power Doppler with multiple feeding vessels, usually from the external carotid artery (e.g. ascending pharyngeal branch); spectral Doppler shows low-resistance arterial flow within the mass.",
+          "advanced": "",
+          "grading": "Shamblin classification (surgical/imaging) by relationship to carotid arteries: I – small, easily separable; II – partially surrounds the vessels; III – completely encases the carotid arteries.",
+          "signs": [
+            "Mass in carotid bifurcation splaying ICA and ECA",
+            "Intense intratumoral vascularity with ECA feeders (colour Doppler)",
+            "'Lyre sign' – angiographic/CTA sign of splaying; US shows the correlate",
+            "'Salt-and-pepper' appearance – MRI, not US"
+          ],
+          "report": "A 3.6 × 2.8 × 2.5 cm well-defined, solid, hypoechoic mass is seen at the right carotid bifurcation, splaying the internal and external carotid arteries and encasing approximately 180° of the ICA. Colour Doppler shows intense internal vascularity with feeding vessels arising from the ECA; spectral Doppler shows low-resistance arterial flow.",
+          "impression": "Hypervascular mass splaying the right carotid bifurcation – consistent with carotid body tumour (paraganglioma); recommend CT/MR angiography. FNA not advised.",
+          "ddx": [
+            "Vagal schwannoma/paraganglioma (displaces ICA and ECA together, usually anteriorly, without splaying)",
+            "Lymph node metastasis",
+            "Carotid artery aneurysm",
+            "Branchial cleft cyst (type III)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Location and hypervascularity are highly suggestive, but cross-sectional angiographic imaging and functional/genetic assessment are required.",
+          "limitations": "USG cannot reliably assess skull-base extension, multicentric tumours or the full degree of encasement; deep, high lesions near the skull base are poorly seen.",
+          "next_investigations": "CT angiography or MR/MRA for extent and Shamblin grade; functional imaging (Ga-68 DOTATATE PET) and plasma/urine metanephrines for multifocal or secretory tumours; genetic testing for SDH mutations; vascular surgery referral. Percutaneous biopsy is generally avoided.",
+          "hindi_explanation": "कैरोटिड बॉडी गर्दन की मुख्य धमनी के दो भागों में बँटने वाली जगह पर एक छोटी संरचना है। इसमें बनी गाँठ दोनों धमनियों (ICA और ECA) को अलग-अलग फैला देती है और Doppler में इसमें खून का बहुत ज़्यादा बहाव दिखता है। इसकी सुई जाँच से बचा जाता है।",
+          "pearl": "Splaying of ICA and ECA = carotid body tumour; displacement of both vessels together anteriorly = vagal schwannoma/paraganglioma.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

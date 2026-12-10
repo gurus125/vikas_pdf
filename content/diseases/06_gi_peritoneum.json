@@ -1,0 +1,1745 @@
+{
+ "chapter_id": "gi",
+ "chapter_no": 6,
+ "chapter_title": "Gastrointestinal Tract, Peritoneum and Abdominal Wall",
+ "chapter_hindi": "आमाशय-आंत, पेरिटोनियम (पेट की झिल्ली) और पेट की दीवार",
+ "volume": 2,
+ "intro": "Bowel ultrasound is a valuable, radiation-free first test for many acute and chronic abdominal problems, especially in children, pregnant women and thin patients. No strict preparation is needed for emergencies; for elective bowel or gastric studies a fast of 4–6 hours reduces gas, the stomach can be distended with water, and a full bladder helps pelvic views. A curvilinear 2–5 MHz probe gives an overview of free fluid, dilated loops and masses, and a linear 5–12 MHz (or higher) probe is used for detailed bowel, appendix, peritoneal and abdominal wall assessment. The key technique is graded compression: slow, gentle pressure displaces gas and normal compressible loops so that a rigid, inflamed or thick segment can be seen. Normal bowel wall shows the five-layer gut signature (alternating echogenic and hypoechoic layers) and measures 3 mm or less when distended; normal small bowel calibre is usually under about 2.5 cm, with intermittent peristalsis. The peritoneum is a thin echogenic line; dependent recesses (Morison's pouch, paracolic gutters, pelvis) are checked for fluid. Abdominal wall and groin hernias are examined dynamically, at rest, with Valsalva and if needed standing. Bowel gas, obesity and pain are the main limitations, so CT and endoscopy often complement ultrasound.",
+ "intro_hindi": "आंत, पेट की झिल्ली और पेट की दीवार की जांच के लिए USG एक सुरक्षित, बिना रेडिएशन वाली पहली जांच है, खासकर बच्चों और गर्भवती महिलाओं में। धीरे-धीरे दबाव डालकर (graded compression) गैस हटाई जाती है और सूजी हुई या मोटी आंत पहचानी जाती है। सामान्य आंत की दीवार 3 mm तक पतली और परतदार (gut signature) होती है। हर्निया की जांच ज़ोर लगवाकर (Valsalva) और खड़े होकर की जाती है।",
+ "technique_points": [
+  "Use a curvilinear 2–5 MHz probe for survey and a linear 5–12 MHz probe for bowel, appendix, peritoneum and abdominal wall.",
+  "Apply graded compression to displace gas; document compressibility, wall thickness and peristalsis of any abnormal segment.",
+  "Describe bowel wall thickening by site, length, symmetry, layer stratification, vascularity and perienteric fat.",
+  "Measure dilated loops (small bowel commonly abnormal above 2.5–3 cm) and look for a transition point and its cause.",
+  "Check dependent recesses (Morison's pouch, splenorenal space, paracolic gutters, pelvis) for free fluid and describe it as simple or complex.",
+  "In infants with vomiting, assess the pylorus (muscle thickness, channel length, passage of fluid) and the SMA–SMV relationship.",
+  "Scan hernias dynamically with Valsalva and standing; report neck width, contents, reducibility and signs of strangulation.",
+  "State clearly when CT, contrast studies, endoscopy or scintigraphy are needed for confirmation."
+ ],
+ "sections": [
+  {
+   "title": "Bowel",
+   "diseases": [
+    {
+     "id": "gi-appendicitis",
+     "name": "Acute appendicitis",
+     "alt_names": "Inflamed appendix; acute appendicitis with or without appendicolith; perforated appendicitis; appendicular mass / abscess (complicated)",
+     "hindi_name": "एपेंडिसाइटिस – अपेंडिक्स की तीव्र सूजन",
+     "organ": "Appendix (right iliac fossa)",
+     "tags": [
+      "Acute",
+      "Inflammatory",
+      "Emergency",
+      "Obstructive"
+     ],
+     "normal": "The normal appendix is a blind-ending, compressible tubular structure arising from the caecal base, with gut-signature layers, outer-to-outer diameter of 6 mm or less (commonly quoted) and no surrounding inflamed fat.",
+     "abnormal": "On graded compression with a linear probe the appendix is a blind-ending, non-compressible tubular structure with outer-to-outer diameter greater than 6 mm (commonly quoted cut-off) and a target appearance in transverse section. Wall thickness of about 3 mm or more, an echogenic appendicolith with posterior acoustic shadowing, surrounding echogenic non-compressible inflamed periappendiceal fat and a small amount of free or loculated fluid support the diagnosis. Maximal tenderness under the probe (sonographic McBurney sign) is typical. Loss of the echogenic submucosal layer, a periappendiceal collection, extraluminal appendicolith or free gas suggest perforation.",
+     "doppler": "Colour or power Doppler shows increased flow (hyperaemia) in the appendiceal wall and periappendiceal fat in early appendicitis. Absent wall flow in a clearly abnormal appendix may indicate gangrene; Doppler is supportive only and normal flow does not exclude appendicitis.",
+     "advanced": "",
+     "grading": "No formal US grading. Reported descriptively as uncomplicated (non-perforated) or complicated (gangrenous / perforated, with phlegmon or abscess).",
+     "signs": [
+      "Non-compressible, blind-ending tubular structure, diameter greater than 6 mm (commonly quoted)",
+      "Target appearance in transverse section",
+      "Appendicolith: echogenic focus with posterior acoustic shadow",
+      "Echogenic, non-compressible inflamed periappendiceal fat",
+      "Wall hyperaemia on colour Doppler",
+      "Sonographic McBurney sign (focal probe tenderness)",
+      "Disrupted submucosa / periappendiceal collection = suspected perforation"
+     ],
+     "report": "A blind-ending, non-compressible tubular structure is seen arising from the caecal base in the right iliac fossa, measuring 9 mm in outer-to-outer diameter, with an 8 mm shadowing appendicolith at its base. Surrounding fat is echogenic and inflamed with minimal periappendiceal fluid; wall shows increased vascularity on colour Doppler. Probe tenderness is present. No periappendiceal collection.",
+     "impression": "Sonographic features suggestive of acute appendicitis with appendicolith; no evidence of perforation or abscess.",
+     "ddx": [
+      "Mesenteric adenitis",
+      "Terminal ileitis (Crohn's, Yersinia, tuberculosis)",
+      "Right-sided diverticulitis",
+      "Epiploic appendagitis / omental infarction",
+      "Inflamed Meckel diverticulum",
+      "Right ureteric colic",
+      "Ovarian torsion, haemorrhagic cyst, ectopic pregnancy, PID (females)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "A clearly visualised non-compressible enlarged appendix is highly suggestive, but the diagnosis is clinico-radiological and a non-visualised appendix does not exclude appendicitis.",
+     "limitations": "Operator dependent; the appendix may not be seen in obese patients, with overlying bowel gas, retrocaecal position or after perforation. Tip appendicitis can be missed if the whole appendix is not traced.",
+     "next_investigations": "If US is equivocal or the appendix is not seen with persisting suspicion: CT abdomen in adults, MRI in pregnancy, or clinical observation with repeat US in children.",
+     "hindi_explanation": "एपेंडिसाइटिस में अपेंडिक्स सूज जाता है। USG में यह दबाने पर न दबने वाली, 6 mm से मोटी नली जैसा दिखता है, कभी-कभी इसमें पथरी (appendicolith) और आसपास सूजी हुई चर्बी दिखती है।",
+     "pearl": "Always trace the appendix to its tip and document compressibility; in pregnancy the appendix is displaced upward by the gravid uterus, and US is the first-line test in children and pregnant women.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-intestinal-obstruction",
+     "name": "Intestinal obstruction (mechanical)",
+     "alt_names": "Small bowel obstruction (SBO); large bowel obstruction (LBO); mechanical ileus; subacute intestinal obstruction (SAIO)",
+     "hindi_name": "आंतों में रुकावट (इंटेस्टाइनल ऑब्स्ट्रक्शन)",
+     "organ": "Small and large bowel",
+     "tags": [
+      "Acute",
+      "Obstructive",
+      "Emergency",
+      "Acquired"
+     ],
+     "normal": "Normal small bowel loops are mostly collapsed or contain a little fluid and gas, with calibre commonly under 2.5 cm and normal, intermittent peristalsis.",
+     "abnormal": "Multiple dilated, fluid-filled small bowel loops (commonly quoted calibre greater than 2.5–3 cm) proximal to collapsed distal loops, which indicates a transition point. In mechanical obstruction peristalsis is initially increased, with to-and-fro (back-and-forth, whirling) movement of bowel contents. The jejunal valvulae conniventes project into the fluid-filled lumen giving the keyboard (piano-key) sign. Large bowel obstruction shows a dilated colon (commonly quoted greater than 6 cm, caecum greater than 9 cm) with haustra. The cause (hernia, intussusception, mass, bezoar, worm bolus, inflammatory stricture) may be identified at the transition zone.",
+     "doppler": "Colour Doppler of the wall of a dilated segment: absent or reduced wall flow in a thickened, aperistaltic loop raises concern for strangulation / ischaemia (supportive only).",
+     "advanced": "",
+     "grading": "Not formally graded. Report as partial or complete (by clinical / radiological course) and as simple or complicated (signs of strangulation).",
+     "signs": [
+      "Dilated fluid-filled small bowel loops greater than 2.5–3 cm (commonly quoted)",
+      "Collapsed distal loops = transition point",
+      "To-and-fro peristalsis of intraluminal contents",
+      "Keyboard (piano-key) sign: valvulae conniventes in fluid-filled jejunum",
+      "Worrying for strangulation: akinetic loop, wall thickening greater than 3 mm, free fluid between loops, absent wall flow",
+      "Note: step-ladder air-fluid levels and the string-of-beads sign are plain X-ray signs, not US signs"
+     ],
+     "report": "Multiple dilated fluid-filled small bowel loops are seen, maximum calibre 3.4 cm, with prominent valvulae conniventes and exaggerated to-and-fro peristalsis. Distal ileal loops and colon appear collapsed; transition appears to be in the right iliac fossa. Bowel walls are not thickened and show preserved vascularity. Minimal interloop free fluid.",
+     "impression": "Sonographic features suggestive of mechanical small bowel obstruction with probable transition point in the right iliac fossa; no definite sonographic sign of strangulation. Suggest CT correlation.",
+     "ddx": [
+      "Paralytic (adynamic) ileus",
+      "Gastroenteritis with fluid-filled loops",
+      "Pseudo-obstruction (Ogilvie syndrome) for colon",
+      "Localised ileus adjacent to inflammation (sentinel loop)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US reliably shows dilated fluid-filled loops and peristalsis, but the level, cause and complications are better defined on CT.",
+     "limitations": "Gas-filled distended loops obscure the view; transition point and cause are often not found; colonic obstruction and closed-loop obstruction are difficult to assess.",
+     "next_investigations": "Erect / supine abdominal X-ray for gas pattern, and contrast-enhanced CT abdomen to confirm level, cause and signs of strangulation.",
+     "hindi_explanation": "आंतों में रुकावट होने पर रुकावट से ऊपर की आंतें तरल से भरकर फूल जाती हैं और उनमें आगे-पीछे हलचल (to-and-fro peristalsis) दिखती है। जेजुनम की परतें पियानो की चाबियों जैसी दिखती हैं, जिसे keyboard sign कहते हैं।",
+     "pearl": "Increased to-and-fro peristalsis favours mechanical obstruction, whereas dilated aperistaltic loops including the colon favour paralytic ileus; a previously hyperactive loop that becomes akinetic is a warning sign of strangulation.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-paralytic-ileus",
+     "name": "Paralytic (adynamic) ileus",
+     "alt_names": "Adynamic ileus; functional ileus; postoperative ileus",
+     "hindi_name": "पैरालिटिक इलियस – आंतों की गति रुक जाना",
+     "organ": "Small and large bowel",
+     "tags": [
+      "Acute",
+      "Functional",
+      "Acquired"
+     ],
+     "normal": "Normal bowel shows intermittent peristalsis, with small bowel loops mostly collapsed and calibre under about 2.5 cm.",
+     "abnormal": "Diffusely dilated small bowel loops, often with colonic dilatation as well, containing fluid and gas, with markedly reduced or absent peristalsis on prolonged real-time observation. There is no collapsed distal segment or transition point. Bowel walls are usually not thickened unless there is an underlying inflammatory cause; free fluid may be present. Look for the cause: peritonitis, pancreatitis, collections, postoperative state, retroperitoneal haematoma, renal colic, electrolyte imbalance.",
+     "doppler": "Not routinely required; wall flow is usually preserved.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Dilated small and large bowel loops without a transition point",
+      "Absent or markedly reduced peristalsis",
+      "Gas-filled loops often limit the study",
+      "Localised ileus (sentinel loop) next to an inflamed organ, e.g. pancreatitis or appendicitis"
+     ],
+     "report": "Multiple mildly dilated small bowel loops (maximum calibre 3.0 cm) and gas-distended colon are seen with sluggish to absent peristalsis on prolonged observation. No transition point is identified. Mild free fluid in the pelvis.",
+     "impression": "Diffusely dilated aperistaltic bowel loops without transition point – likely paralytic ileus; clinical and radiological correlation advised.",
+     "ddx": [
+      "Mechanical small bowel obstruction",
+      "Large bowel obstruction",
+      "Colonic pseudo-obstruction",
+      "Mesenteric ischaemia"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "US shows non-specific dilated aperistaltic loops and helps look for a cause, but ileus is a clinical and plain-film diagnosis.",
+     "limitations": "Gas distension severely limits US; absence of a transition point on US does not exclude mechanical obstruction.",
+     "next_investigations": "Abdominal X-ray (gas in both small and large bowel down to rectum) and CT if mechanical obstruction or an underlying cause needs exclusion.",
+     "hindi_explanation": "पैरालिटिक इलियस में आंतें फूल जाती हैं लेकिन उनमें हलचल (peristalsis) लगभग बंद हो जाती है। USG में कोई रुकावट की जगह (transition point) नहीं दिखती।",
+     "pearl": "Hypokalaemia, peritonitis, pancreatitis and the postoperative state are common causes; always look for the underlying cause rather than just reporting dilated loops.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-bowel-wall-thickening",
+     "name": "Bowel wall thickening – sonographic approach",
+     "alt_names": "Thickened bowel wall; pathological gut signature; pseudokidney / target lesion of bowel",
+     "hindi_name": "आंत की दीवार का मोटा होना – USG से आकलन",
+     "organ": "Stomach, small bowel and colon",
+     "tags": [
+      "Acquired",
+      "Inflammatory",
+      "Neoplastic"
+     ],
+     "normal": "Normal bowel wall shows a five-layer gut signature (echogenic mucosal interface, hypoechoic muscularis mucosae, echogenic submucosa, hypoechoic muscularis propria, echogenic serosa) and measures 3 mm or less in distended bowel (commonly quoted; collapsed bowel may measure up to about 5 mm).",
+     "abnormal": "Wall thickness above about 3 mm in a distended segment is abnormal. Analyse: (1) length – focal (short segment, a few cm), segmental or diffuse; (2) symmetry – concentric vs eccentric; (3) layer stratification – preserved or lost; (4) degree – marked thickening (commonly greater than 1–2 cm) favours tumour; (5) echogenicity and vascularity; (6) perienteric changes – inflamed echogenic fat, nodes, fluid, collections; (7) location (stomach, terminal ileum, caecum, sigmoid) and (8) bowel motility / proximal dilatation. Thick bowel seen in long axis with an echogenic central lumen gives a pseudokidney appearance; in short axis it forms a target.",
+     "doppler": "Hyperaemia suggests active inflammation (e.g. Crohn's, infective colitis); poor or absent flow suggests ischaemia; tumours show irregular internal vessels.",
+     "advanced": "CEUS is used in some centres to assess wall perfusion in inflammatory bowel disease; not routine.",
+     "grading": "Descriptive pattern-based approach: focal asymmetric with lost layers favours malignancy; segmental concentric with preserved layers favours inflammation, infection or ischaemia; diffuse uniform thickening favours oedema (hypoalbuminaemia, portal hypertension) or vasculitis / haemorrhage.",
+     "signs": [
+      "Gut signature: five alternating layers",
+      "Pseudokidney sign (long axis) and target / doughnut sign (short axis) of thickened bowel",
+      "Loss of stratification with eccentric short-segment thickening – suspicious for malignancy",
+      "Preserved stratification with hyperaemia – inflammatory",
+      "Inflamed echogenic perienteric fat (creeping fat in Crohn's)",
+      "Very hypoechoic marked thickening with aneurysmal dilatation of lumen – consider lymphoma"
+     ],
+     "report": "A segment of terminal ileum about 8 cm long shows concentric wall thickening up to 7 mm with preserved layer stratification and increased mural vascularity. Surrounding mesenteric fat is echogenic with a few small mesenteric nodes. No proximal dilatation or collection.",
+     "impression": "Segmental inflammatory-pattern wall thickening of the terminal ileum; differentials include Crohn's disease, tuberculosis and infective ileitis – suggest correlation with colonoscopy / CT or MR enterography.",
+     "ddx": [
+      "Inflammatory bowel disease",
+      "Infective enterocolitis / tuberculosis",
+      "Ischaemic bowel",
+      "Lymphoma",
+      "Adenocarcinoma / GIST",
+      "Oedema (hypoalbuminaemia, portal hypertension)",
+      "Intramural haemorrhage (anticoagulants, Henoch–Schönlein purpura)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US detects and characterises the pattern of thickening, but a specific cause needs endoscopy, biopsy, CT/MR or clinical data.",
+     "limitations": "Collapsed bowel can mimic thickening; gas, obesity and deep pelvic loops limit assessment; mucosal disease without thickening is not detected.",
+     "next_investigations": "Endoscopy with biopsy for mucosal lesions, CT or MR enterography for extent and complications, and CT staging when malignancy is suspected.",
+     "hindi_explanation": "आंत की दीवार सामान्यतः 3 mm तक पतली होती है। USG में मोटी दीवार की लंबाई, समरूपता, परतें बची हैं या नहीं और रक्त-प्रवाह देखकर सूजन, संक्रमण, इस्कीमिया या कैंसर के बीच अंतर का अनुमान लगाया जाता है।",
+     "pearl": "Short, eccentric, markedly thickened segment with lost layers = think tumour; long, concentric, layered thickening = think inflammation, infection, ischaemia or oedema.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "DAHNERT"
+     ]
+    },
+    {
+     "id": "gi-crohns-disease",
+     "name": "Crohn's disease",
+     "alt_names": "Regional enteritis; terminal ileitis; inflammatory bowel disease (IBD)",
+     "hindi_name": "क्रोहन रोग – आंत की दीर्घकालिक सूजन",
+     "organ": "Small bowel (terminal ileum) and colon",
+     "tags": [
+      "Chronic",
+      "Inflammatory",
+      "Acquired"
+     ],
+     "normal": "The terminal ileum is thin-walled (3 mm or less), compressible and peristaltic, with normal surrounding mesenteric fat.",
+     "abnormal": "Segmental, often skip, transmural wall thickening, most commonly of the terminal ileum (wall thickness above 3 mm is abnormal; some use above 4 mm). In active disease the layers may be preserved or lost and the segment is rigid and poorly compressible. Echogenic proliferation of mesenteric fat around the segment (creeping fat / fibrofatty proliferation), reactive mesenteric nodes and reduced peristalsis are typical. Complications: stricture with prestenotic dilatation, fistula (hypoechoic tract, sometimes containing gas), phlegmon and abscess.",
+     "doppler": "Colour or power Doppler shows mural hyperaemia in active disease; vascularity is semi-quantified by the Limberg score. Poor flow with marked thickening may indicate fibrosis.",
+     "advanced": "CEUS is used in specialised centres for wall perfusion and to separate phlegmon from abscess; elastography for fibrosis is under evaluation.",
+     "grading": "Limberg score (B-mode + power Doppler): 0 normal wall; I wall thickening without flow; II thickening with short stretches / spots of flow; III longer stretches of flow; IV flow extending into the mesentery.",
+     "signs": [
+      "Segmental (skip) transmural thickening of terminal ileum",
+      "Creeping fat: echogenic fibrofatty proliferation around the bowel",
+      "Mural hyperaemia (Limberg II–IV) in active disease",
+      "Stricture with prestenotic dilatation",
+      "Fistula / abscess as hypoechoic tracts or collections",
+      "Note: the string sign is a barium sign and the comb sign is a CT/MR sign; the US correlates are wall thickening and mesenteric hyperaemia"
+     ],
+     "report": "Terminal ileum shows a 12 cm segment of concentric wall thickening measuring up to 8 mm with partial loss of stratification, increased mural flow (Limberg III) and surrounding echogenic fibrofatty proliferation. Mild prestenotic dilatation of proximal ileum (2.8 cm). A 3.2 x 2.1 cm thick-walled collection is seen adjacent to the segment.",
+     "impression": "Active terminal ileal inflammatory bowel disease, likely Crohn's disease, with stricture and adjacent abscess. Suggest MR/CT enterography and clinical correlation.",
+     "ddx": [
+      "Ileocaecal tuberculosis (important in India)",
+      "Infective ileitis (Yersinia)",
+      "Lymphoma",
+      "Backwash ileitis of ulcerative colitis",
+      "Ischaemia"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Intestinal US is valuable for detection and follow-up of disease activity, but diagnosis requires endoscopy with histology and clinical correlation.",
+     "limitations": "Proximal small bowel, deep pelvic and rectal disease and small fistulae may be missed; findings are not specific versus tuberculosis.",
+     "next_investigations": "Ileocolonoscopy with biopsy; MR enterography (or CT enterography) for extent and complications; in India exclude tuberculosis before diagnosis.",
+     "hindi_explanation": "क्रोहन रोग में आंत (अक्सर अंतिम इलियम) की पूरी दीवार में लंबे समय तक सूजन रहती है। USG में दीवार मोटी, रक्त-प्रवाह बढ़ा हुआ और आसपास चमकीली चर्बी (creeping fat) दिखती है; संकरापन, फिस्टुला या पस भी दिख सकता है।",
+     "pearl": "Intestinal US is radiation-free and repeatable, making it ideal for follow-up of known Crohn's disease, especially in young patients.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-ileocaecal-tuberculosis",
+     "name": "Ileocaecal (intestinal) tuberculosis",
+     "alt_names": "Abdominal tuberculosis – intestinal form; tubercular ileocaecal thickening; TB enteritis",
+     "hindi_name": "आंत की टीबी (इलियोसीकल ट्यूबरकुलोसिस)",
+     "organ": "Terminal ileum, ileocaecal valve and caecum",
+     "tags": [
+      "Infective",
+      "Chronic",
+      "Inflammatory"
+     ],
+     "normal": "The ileocaecal junction is thin-walled and compressible, the caecum is normal in position and calibre, and mesenteric nodes are small with an echogenic hilum.",
+     "abnormal": "Asymmetric thickening of the ileocaecal valve and the medial wall of the caecum together with thickening of the terminal ileum, often forming a hypoechoic ileocaecal mass. The caecum may be contracted and pulled up. Associated features: enlarged mesenteric / periportal / peripancreatic nodes, often matted and with central hypoechoic necrosis (caseation) or calcification; thickened echogenic mesentery; ascites, which may be loculated with fine septations; matted bowel loops. Strictures can cause subacute intestinal obstruction.",
+     "doppler": "Variable mural hyperaemia; necrotic nodes show peripheral flow only. Not specific.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Asymmetric thickening of ileocaecal valve and medial caecal wall",
+      "Conglomerate (matted) nodes with central necrosis or calcification",
+      "Contracted, pulled-up caecum",
+      "Ascites with fine septations; matted loops (club-sandwich / sliced-bread appearance described in peritoneal TB)",
+      "Note: Fleischner (inverted umbrella) sign, Stierlin sign and the pulled-up caecum on enema are barium signs; US shows the correlate of ileocaecal thickening"
+     ],
+     "report": "Asymmetric wall thickening (up to 11 mm) is seen involving the terminal ileum, ileocaecal valve and medial wall of caecum with loss of stratification. Multiple matted mesenteric nodes, the largest 2.1 x 1.6 cm, show central hypoechoic necrosis. Mild septated ascites. Proximal ileal loops are mildly dilated.",
+     "impression": "Ileocaecal wall thickening with necrotic mesenteric lymphadenopathy and septated ascites – likely abdominal (ileocaecal) tuberculosis; Crohn's disease and malignancy are differentials. Suggest colonoscopic biopsy / CT correlation.",
+     "ddx": [
+      "Crohn's disease",
+      "Caecal carcinoma",
+      "Lymphoma",
+      "Amoebic typhlitis",
+      "Appendicular mass"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "The combination of ileocaecal thickening, necrotic nodes and septated ascites is suggestive, but confirmation needs histology, microbiology or response to therapy.",
+     "limitations": "Findings overlap with Crohn's disease and malignancy; gas and pain limit assessment; early mucosal disease is not detected.",
+     "next_investigations": "Colonoscopy with biopsy (histology, AFB, GeneXpert / culture), CT abdomen; ascitic fluid ADA and cytology if ascites; US-guided aspiration of necrotic nodes.",
+     "hindi_explanation": "आंत की टीबी में अक्सर इलियम और सीकम का जोड़ (ileocaecal region) प्रभावित होता है। USG में यहाँ की दीवार मोटी, बीच से गली हुई (necrotic) लसीका ग्रंथियाँ और जाले वाला पेट का पानी (ascites) दिख सकता है।",
+     "pearl": "In India, ileocaecal thickening with necrotic nodes and septated ascites should always raise tuberculosis before Crohn's disease; the distinction matters because immunosuppression for Crohn's can worsen TB.",
+     "refs": [
+      "SUTTON",
+      "GRAINGER",
+      "DAHNERT",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-diverticulitis",
+     "name": "Colonic diverticulitis",
+     "alt_names": "Acute diverticulitis; sigmoid diverticulitis; right-sided (caecal / ascending colon) diverticulitis",
+     "hindi_name": "डाइवर्टिकुलाइटिस – बड़ी आंत की थैलियों में सूजन",
+     "organ": "Colon",
+     "tags": [
+      "Acute",
+      "Inflammatory",
+      "Acquired"
+     ],
+     "normal": "Normal colon has a thin (3 mm or less) layered wall with haustral gas; uninflamed diverticula may be seen as small gas- or faecal-filled outpouchings without surrounding inflammation.",
+     "abnormal": "Segmental hypoechoic thickening of the colonic wall (often above 4–5 mm) with an inflamed diverticulum seen as a round hypoechoic or echogenic outpouching projecting from the wall, often containing an echogenic faecolith or gas with shadowing. It is surrounded by echogenic, non-compressible inflamed pericolic fat, with focal maximal probe tenderness. Complications: pericolic or pelvic abscess (complex collection), fistula, free fluid and extraluminal gas (perforation). Sigmoid disease predominates in Western populations; right-sided disease is relatively more common in Asian populations and mimics appendicitis.",
+     "doppler": "Hyperaemia of the inflamed wall and surrounding fat on colour Doppler.",
+     "advanced": "",
+     "grading": "Hinchey classification (I pericolic abscess, II distant / pelvic abscess, III purulent peritonitis, IV faecal peritonitis) is a surgical / CT-based classification; US can suggest abscess or free fluid but CT is preferred for staging.",
+     "signs": [
+      "Inflamed diverticulum: hypoechoic or echogenic outpouching from a thickened colonic wall",
+      "Echogenic faecolith / gas within the diverticulum",
+      "Echogenic non-compressible inflamed pericolic fat",
+      "Focal probe tenderness over the diverticulum",
+      "Pericolic abscess as a complex collection"
+     ],
+     "report": "Segmental wall thickening (6 mm) of the sigmoid colon is seen over 5 cm with an inflamed diverticulum containing an echogenic faecolith; surrounding pericolic fat is echogenic and non-compressible with focal probe tenderness. No pericolic collection or free fluid.",
+     "impression": "Sonographic features suggestive of acute uncomplicated sigmoid diverticulitis. CT if clinical worsening or to exclude complications.",
+     "ddx": [
+      "Colorectal carcinoma (persistent focal thickening with lost layers)",
+      "Epiploic appendagitis",
+      "Acute appendicitis (for right-sided disease)",
+      "Infective / ischaemic colitis",
+      "Crohn's colitis"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Experienced operators can suggest diverticulitis with good accuracy, but CT is the standard for confirmation, staging and complications.",
+     "limitations": "Deep pelvic sigmoid disease, obesity and gas limit visualisation; small abscesses and extraluminal gas are easily missed; carcinoma can coexist.",
+     "next_investigations": "Contrast-enhanced CT abdomen–pelvis for confirmation and complications; colonoscopy after resolution to exclude carcinoma.",
+     "hindi_explanation": "बड़ी आंत की दीवार में बनी छोटी थैलियों (diverticula) में सूजन को डाइवर्टिकुलाइटिस कहते हैं। USG में मोटी आंत की दीवार से बाहर निकली सूजी हुई थैली और उसके आसपास चमकीली सूजी हुई चर्बी दिखती है।",
+     "pearl": "Right-sided diverticulitis is relatively common in Asian patients and is a classic mimic of appendicitis – always identify a normal appendix separately.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-colorectal-carcinoma",
+     "name": "Colorectal carcinoma",
+     "alt_names": "Colon cancer; carcinoma colon / rectum; colonic adenocarcinoma",
+     "hindi_name": "बड़ी आंत का कैंसर (कोलोरेक्टल कार्सिनोमा)",
+     "organ": "Colon and rectum",
+     "tags": [
+      "Malignant",
+      "Neoplastic",
+      "Focal",
+      "Chronic"
+     ],
+     "normal": "Normal colon wall is thin (3 mm or less), layered and compressible, usually containing gas and faeces.",
+     "abnormal": "A short-segment, irregular, eccentric or circumferential hypoechoic wall thickening with loss of the normal layered pattern and a narrowed echogenic central lumen. In long axis this gives a pseudokidney appearance and in short axis a target / doughnut appearance. The segment is rigid, non-compressible and aperistaltic. Look for proximal bowel dilatation (obstruction), pericolic infiltration, regional nodes, liver metastases, ascites and peritoneal deposits. In adults, a colocolic or ileocolic intussusception may have a tumour lead point.",
+     "doppler": "Irregular, disorganised internal vascularity in the thickened wall; not specific.",
+     "advanced": "Endorectal / transrectal US (ERUS) can assess T-stage of rectal cancer; MRI is generally preferred for local staging of rectal cancer.",
+     "grading": "Staging is by TNM using CT, MRI (rectum) and ERUS – not by transabdominal US.",
+     "signs": [
+      "Pseudokidney sign (long axis) of thick-walled bowel",
+      "Target / doughnut sign in short axis",
+      "Short-segment, eccentric, hypoechoic thickening with lost stratification",
+      "Rigid aperistaltic segment with proximal dilatation",
+      "Liver metastases (often hypoechoic or target lesions)",
+      "Note: the apple-core lesion is a barium / CT colonography sign, not a US sign"
+     ],
+     "report": "A 5 cm segment of the ascending colon shows irregular, circumferential hypoechoic wall thickening measuring up to 14 mm with loss of layer stratification, producing a pseudokidney appearance. A few enlarged pericolic nodes (largest 1.2 cm short axis) are seen. Liver shows no focal lesion. No ascites.",
+     "impression": "Focal irregular mural thickening of ascending colon with loss of layers and pericolic nodes – suspicious for neoplasm (carcinoma). Suggest colonoscopy with biopsy and CT staging.",
+     "ddx": [
+      "Ileocaecal tuberculosis",
+      "Crohn's disease",
+      "Lymphoma",
+      "Diverticulitis with wall thickening",
+      "Infective / ischaemic colitis"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US may detect a suspicious bowel mass incidentally or in a symptomatic patient, but diagnosis needs colonoscopy and biopsy and staging needs CT/MRI.",
+     "limitations": "US is not a screening tool for colorectal cancer; small or flat tumours, rectal and gas-filled colonic lesions are usually not seen.",
+     "next_investigations": "Colonoscopy with biopsy; contrast-enhanced CT chest–abdomen–pelvis for staging; pelvic MRI (± ERUS) for rectal cancer; CEA.",
+     "hindi_explanation": "बड़ी आंत के कैंसर में आंत की दीवार का एक छोटा हिस्सा अनियमित रूप से मोटा हो जाता है। USG में यह किडनी जैसा (pseudokidney) या निशाने जैसा (target) दिखता है; लिवर में फैलाव और लसीका ग्रंथियाँ भी देखी जाती हैं।",
+     "pearl": "A pseudokidney in an unexpected location (a 'kidney' where no kidney should be) is thickened bowel until proven otherwise – in an adult, think carcinoma.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "SUTTON"
+     ]
+    },
+    {
+     "id": "gi-gastric-carcinoma",
+     "name": "Gastric carcinoma and gastric wall thickening",
+     "alt_names": "Carcinoma stomach; gastric adenocarcinoma; linitis plastica (diffuse infiltrative type); antral wall thickening",
+     "hindi_name": "पेट (आमाशय) का कैंसर और आमाशय की दीवार का मोटा होना",
+     "organ": "Stomach",
+     "tags": [
+      "Malignant",
+      "Neoplastic",
+      "Chronic"
+     ],
+     "normal": "The distended stomach wall shows the five-layer gut signature and measures about 3–5 mm (commonly quoted; the antrum and collapsed stomach appear thicker). Scanning after the patient drinks water improves assessment.",
+     "abnormal": "Focal or diffuse hypoechoic thickening of the gastric wall (commonly above 10 mm is clearly abnormal), often irregular and asymmetric, with loss of layer stratification. An antral tumour gives a pseudokidney or target appearance and may cause gastric outlet obstruction (distended stomach with retained contents). Diffuse infiltrative carcinoma (linitis plastica) causes circumferential rigid thickening with a non-distensible lumen. Look for perigastric and coeliac nodes, liver metastases, ascites, omental cake and ovarian (Krukenberg) masses.",
+     "doppler": "Increased disorganised vascularity in the mass; not specific.",
+     "advanced": "Endoscopic US (EUS) shows depth of invasion through the wall layers and perigastric nodes for T and N staging.",
+     "grading": "TNM staging by EUS and CT; transabdominal US is not used for staging.",
+     "signs": [
+      "Pseudokidney / target sign of the thickened antrum",
+      "Focal irregular hypoechoic thickening with loss of layers",
+      "Rigid, non-distensible stomach (linitis plastica)",
+      "Gastric outlet obstruction from an antral mass",
+      "Perigastric nodes, liver metastases, omental cake, Krukenberg tumours"
+     ],
+     "report": "The gastric antrum shows circumferential, irregular hypoechoic wall thickening measuring up to 16 mm with loss of layer stratification, producing a pseudokidney appearance. The stomach is distended with food residue despite fasting. Enlarged perigastric nodes are seen, largest 1.4 cm. Liver shows two hypoechoic target lesions, largest 2.2 cm.",
+     "impression": "Antral wall thickening with gastric outlet obstruction, perigastric lymphadenopathy and probable liver metastases – suspicious for carcinoma stomach. Suggest upper GI endoscopy with biopsy and CT staging.",
+     "ddx": [
+      "Gastric lymphoma",
+      "Peptic ulcer disease with oedema",
+      "Gastritis (e.g. Helicobacter, eosinophilic)",
+      "GIST",
+      "Normal muscular antrum / collapsed stomach (pseudothickening)",
+      "Gastric varices / portal hypertensive gastropathy"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US may detect advanced gastric wall thickening and metastases, but the diagnosis is made by endoscopy and biopsy.",
+     "limitations": "Early gastric cancer and fundal / posterior wall lesions are usually not seen; a collapsed or food-filled stomach can mimic or hide thickening.",
+     "next_investigations": "Upper GI endoscopy with biopsy; contrast-enhanced CT for staging; EUS for local staging; diagnostic laparoscopy for peritoneal disease when indicated.",
+     "hindi_explanation": "आमाशय के कैंसर में पेट की दीवार का कोई हिस्सा या पूरी दीवार मोटी और कड़ी हो जाती है। USG में यह किडनी जैसी आकृति (pseudokidney), लिम्फ नोड, लिवर में फैलाव या पेट में पानी के रूप में दिख सकता है।",
+     "pearl": "Always scan the stomach with water distension before calling it thickened – a collapsed antrum normally looks thick; and in a woman with gastric thickening, check both ovaries for Krukenberg tumours.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "SUTTON",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "gi-gist",
+     "name": "Gastrointestinal stromal tumour (GIST)",
+     "alt_names": "GIST; mesenchymal tumour of the gut wall",
+     "hindi_name": "जीआईएसटी – आंत/आमाशय की दीवार की मांसपेशी परत का ट्यूमर",
+     "organ": "Stomach and small bowel (any part of GI tract)",
+     "tags": [
+      "Neoplastic",
+      "Focal",
+      "Rare"
+     ],
+     "normal": "Normal gut wall is thin and layered with no mural mass.",
+     "abnormal": "A well-defined, round or lobulated, hypoechoic solid mass arising from the muscularis propria (fourth layer) of the gut wall, often growing exophytically outside the bowel. Larger tumours are heterogeneous with cystic necrosis, haemorrhage and sometimes an ulcer or gas tract communicating with the lumen. Stomach is the commonest site (about 60%), then small bowel (about 30%). Nodal metastasis is uncommon; liver and peritoneal metastases occur.",
+     "doppler": "Internal vascularity in solid components; avascular necrotic areas.",
+     "advanced": "EUS shows origin from the fourth (muscularis propria) layer and allows EUS-guided FNA / biopsy.",
+     "grading": "Risk stratification is by size, mitotic index and site (histopathological), not US.",
+     "signs": [
+      "Exophytic hypoechoic mass contiguous with the gut wall",
+      "Origin from the muscularis propria (fourth layer) on EUS",
+      "Central necrosis / cystic change in large tumours",
+      "Lymphadenopathy usually absent"
+     ],
+     "report": "A 6.2 x 5.4 cm well-defined, lobulated, heterogeneous hypoechoic solid mass with central cystic necrosis is seen in the left upper abdomen, inseparable from the greater curvature of the stomach and appearing exophytic. Internal vascularity is noted on colour Doppler. No significant lymphadenopathy. Liver is normal.",
+     "impression": "Exophytic solid gastric mural mass with necrosis – likely gastrointestinal stromal tumour; suggest CT and EUS-guided biopsy.",
+     "ddx": [
+      "Gastric adenocarcinoma",
+      "Lymphoma",
+      "Leiomyoma / schwannoma",
+      "Neuroendocrine tumour",
+      "Pancreatic or splenic mass (for exophytic gastric lesions)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US can show a mural mass and suggest GIST, but organ of origin, staging and diagnosis require CT, EUS and histology (CD117 / DOG1 immunohistochemistry).",
+     "limitations": "Organ of origin of large exophytic masses is often uncertain on US; small intramural lesions are not seen.",
+     "next_investigations": "Contrast-enhanced CT abdomen; EUS with biopsy; histopathology with immunohistochemistry.",
+     "hindi_explanation": "GIST आंत या आमाशय की दीवार की मांसपेशी परत से बनने वाला ट्यूमर है, जो अक्सर बाहर की ओर बढ़ता है। USG में यह दीवार से जुड़ी गोल ठोस गांठ दिखती है, बड़ी होने पर बीच में गलाव (necrosis) होता है।",
+     "pearl": "A large exophytic gut-wall mass without lymphadenopathy should suggest GIST rather than adenocarcinoma or lymphoma.",
+     "refs": [
+      "GRAINGER",
+      "DAHNERT",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-gastric-outlet-obstruction",
+     "name": "Gastric outlet obstruction",
+     "alt_names": "Pyloric obstruction; pyloroduodenal obstruction; 'pyloric stenosis' in adults (secondary to peptic ulcer or malignancy)",
+     "hindi_name": "गैस्ट्रिक आउटलेट ऑब्स्ट्रक्शन – आमाशय से निकास में रुकावट",
+     "organ": "Stomach, pylorus and duodenum",
+     "tags": [
+      "Obstructive",
+      "Acquired",
+      "Chronic"
+     ],
+     "normal": "After an adequate fast the stomach is collapsed or contains a small amount of fluid, and gastric contents pass through the pylorus with peristalsis.",
+     "abnormal": "Markedly distended stomach containing fluid, food residue and debris despite adequate fasting, sometimes extending into the pelvis, with vigorous or ineffective peristalsis and little or no passage through the pylorus. The cause may be visible at the outlet: antral / pyloric carcinoma (irregular thickening, pseudokidney), peptic scarring with pyloric thickening, duodenal or pancreatic head mass, or an extrinsic mass. Associated findings: liver metastases, nodes, pancreatic mass.",
+     "doppler": "Not routinely required; assess vascularity of any causative mass.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Grossly distended fluid- and debris-filled stomach after fasting",
+      "Non-passage of contents through the pylorus on real-time scanning",
+      "Causative antral / pyloric thickening or periampullary mass"
+     ],
+     "report": "Stomach is grossly distended with fluid and food residue despite 8 hours of fasting, with active peristalsis but no passage through the pylorus during the examination. The pyloric antrum shows wall thickening of 11 mm. Duodenum is collapsed.",
+     "impression": "Gastric outlet obstruction, likely due to pyloroantral wall thickening (peptic stricture vs neoplasm). Suggest upper GI endoscopy.",
+     "ddx": [
+      "Gastroparesis (diabetic, drug-related) – no mechanical cause",
+      "Recent meal / inadequate fasting",
+      "Proximal duodenal obstruction (e.g. SMA syndrome, annular pancreas)",
+      "Bezoar"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US shows a distended stomach and sometimes the cause, but endoscopy is required to confirm the nature of obstruction.",
+     "limitations": "The pylorus and duodenum may be obscured by gas; a full stomach after a meal can mimic obstruction.",
+     "next_investigations": "Upper GI endoscopy with biopsy; CT abdomen to define the cause; barium meal in selected cases.",
+     "hindi_explanation": "जब आमाशय से भोजन आगे आंत में नहीं जा पाता तो आमाशय भोजन और तरल से फूल जाता है। USG में खाली पेट होने पर भी भरा हुआ बड़ा आमाशय और कभी-कभी रुकावट का कारण (जैसे गांठ या मोटा पाइलोरस) दिखता है।",
+     "pearl": "In adults the common causes are peptic ulcer scarring and antral or pancreatic malignancy; in infants think of hypertrophic pyloric stenosis.",
+     "refs": [
+      "RUMACK",
+      "SUTTON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-bezoar",
+     "name": "Bezoar",
+     "alt_names": "Trichobezoar (hair); phytobezoar (vegetable fibre); pharmacobezoar; Rapunzel syndrome (trichobezoar extending into small bowel)",
+     "hindi_name": "बिजोआर – आमाशय/आंत में बालों या रेशों का गोला",
+     "organ": "Stomach and small bowel",
+     "tags": [
+      "Acquired",
+      "Obstructive",
+      "Rare"
+     ],
+     "normal": "The stomach contains fluid and gas without an intraluminal mass.",
+     "abnormal": "An intraluminal mass in the stomach (or small bowel) with a highly echogenic curvilinear arc-like anterior surface and dense posterior acoustic shadowing that obscures everything behind it. It may move with change in position and is separate from the gastric wall. A small bowel bezoar may cause mechanical obstruction with proximal dilated fluid-filled loops.",
+     "doppler": "Not required; no internal flow.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Echogenic curvilinear band with dense posterior acoustic shadowing within the stomach",
+      "Intraluminal, separate from wall, may be mobile",
+      "Proximal obstruction if impacted in small bowel"
+     ],
+     "report": "A large intraluminal mass is seen in the stomach showing a bright echogenic curvilinear anterior surface with dense posterior acoustic shadowing, separate from the gastric wall. No proximal or distal bowel dilatation.",
+     "impression": "Intragastric mass with echogenic arc and dense posterior shadowing – suggestive of bezoar (trichobezoar in appropriate clinical setting). Suggest endoscopy / CT.",
+     "ddx": [
+      "Retained food / gastric contents",
+      "Gastric gas",
+      "Gastric tumour",
+      "Foreign body"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "The echogenic arc with shadowing is suggestive, but it can mimic food or gas; endoscopy or CT confirms.",
+     "limitations": "Shadowing prevents assessment of size and extent; food-filled stomach can mimic a bezoar.",
+     "next_investigations": "CT abdomen (mottled intraluminal mass with trapped gas) or upper GI endoscopy.",
+     "hindi_explanation": "बिजोआर आमाशय में बालों या पौधों के रेशों से बना गोला होता है, जो अक्सर बाल चबाने वाली लड़कियों में मिलता है। USG में यह चमकीली चाप जैसी सतह के साथ पीछे घनी छाया (shadow) देता है।",
+     "pearl": "Trichobezoar classically occurs in young girls with trichophagia (often with trichotillomania); look at the scalp for patchy hair loss.",
+     "refs": [
+      "DAHNERT",
+      "RADIOPAEDIA",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "gi-ascariasis",
+     "name": "Intestinal ascariasis (worm bolus)",
+     "alt_names": "Ascaris lumbricoides infestation; roundworm; worm bolus obstruction",
+     "hindi_name": "आंतों में केंचुए (एस्केरिस) – कृमि का गुच्छा",
+     "organ": "Small bowel (also biliary tree and pancreatic duct)",
+     "tags": [
+      "Infective",
+      "Obstructive",
+      "Paediatric"
+     ],
+     "normal": "Bowel lumen contains fluid, gas and chyme without linear echogenic structures.",
+     "abnormal": "A single worm appears as a long, non-shadowing echogenic tubular structure about 3–6 mm thick with a central anechoic line (the worm's digestive tract) – the 'inner tube' or 'stripe' appearance; in transverse section it is a small target / bull's-eye. Live worms show characteristic writhing movement on real-time scanning. Multiple worms form a bolus of parallel echogenic lines ('spaghetti' appearance) that can cause small bowel obstruction with proximal dilated loops, or intussusception / volvulus. Worms may migrate into the CBD or pancreatic duct.",
+     "doppler": "Not required.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Tubular echogenic structure with central anechoic line (inner-tube / stripe sign)",
+      "Bull's-eye / target in transverse section",
+      "Spaghetti appearance of a worm bolus",
+      "Movement of live worms on real-time scanning",
+      "Associated obstruction or biliary ascariasis"
+     ],
+     "report": "Multiple long, echogenic tubular structures with central anechoic lines are seen within ileal loops in the right lower abdomen, forming a bolus with a spaghetti-like appearance; worm movements are observed. Proximal small bowel loops are dilated (2.8 cm) and fluid-filled with exaggerated peristalsis. CBD is not dilated and shows no worm.",
+     "impression": "Intestinal ascariasis with worm bolus causing small bowel obstruction.",
+     "ddx": [
+      "Faecal / food residue in bowel",
+      "Other intraluminal foreign bodies",
+      "Intussusception (target lesion)",
+      "Taenia (thin, flat, usually not seen)"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "Visualising characteristic tubular structures with central line and movement is accepted as sufficient for diagnosis in endemic settings.",
+     "limitations": "Small worm loads and gas-filled bowel may hide worms; dead worms do not move.",
+     "next_investigations": "Stool examination for ova; abdominal X-ray if obstruction; examine biliary tree and pancreas for migrated worms.",
+     "hindi_explanation": "एस्केरिस (गोल कृमि) आंत में रहने वाला कीड़ा है जो भारत में बच्चों में आम है। USG में यह बीच में काली लाइन वाली लंबी चमकीली नली जैसा दिखता है और हिलता-डुलता है; बहुत सारे कृमि मिलकर गुच्छा बनाकर आंत में रुकावट कर सकते हैं।",
+     "pearl": "In an Indian child with obstruction, look carefully for a worm bolus and always check the CBD and gallbladder for biliary ascariasis.",
+     "refs": [
+      "RUMACK",
+      "SUTTON",
+      "DAHNERT",
+      "WHO_MANUAL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paediatric bowel",
+   "diseases": [
+    {
+     "id": "gi-intussusception",
+     "name": "Intussusception",
+     "alt_names": "Ileocolic intussusception; small bowel–small bowel (enteroenteric) intussusception; telescoping of bowel",
+     "hindi_name": "इंटससेप्शन – आंत का अपने ही भीतर घुस जाना",
+     "organ": "Small bowel and colon (commonest ileocolic, right abdomen)",
+     "tags": [
+      "Acute",
+      "Obstructive",
+      "Paediatric",
+      "Emergency"
+     ],
+     "normal": "Normal bowel loops in a child are thin-walled, compressible and peristaltic, without a layered mass; small mesenteric nodes are common.",
+     "abnormal": "A layered bowel-within-bowel mass, usually in the right abdomen / subhepatic region (ileocolic type). In transverse section it forms a target / doughnut with concentric alternating hypo- and hyperechoic rings (commonly 3–5 cm in diameter for ileocolic type); a crescent of echogenic mesenteric fat with nodes trapped inside (crescent-in-doughnut) is typical. In longitudinal section the layered mass looks like a kidney (pseudokidney / sandwich appearance). Trapped fluid between the layers and absent flow suggest ischaemia. Transient small bowel–small bowel intussusceptions are smaller (commonly under 2.5 cm in diameter and short) and usually reduce spontaneously. In adults a pathological lead point (tumour, polyp, Meckel diverticulum) is usual.",
+     "doppler": "Colour Doppler showing flow in the intussusceptum suggests viable bowel; absent flow raises concern for ischaemia / necrosis and is associated with lower reduction success. Doppler should be interpreted with the clinical picture.",
+     "advanced": "US-guided hydrostatic (saline) reduction is performed in some centres – an interventional, not diagnostic, use.",
+     "grading": "",
+     "signs": [
+      "Target / doughnut sign (transverse section)",
+      "Pseudokidney / sandwich sign (longitudinal section)",
+      "Crescent-in-doughnut sign (trapped mesenteric fat)",
+      "Lymph nodes within the intussusception",
+      "Trapped fluid and absent Doppler flow = possible ischaemia",
+      "Note: the claw sign and coiled-spring sign are contrast-enema signs; the meniscus sign is an X-ray / enema sign"
+     ],
+     "report": "A 3.6 cm target-shaped mass with concentric alternating layers is seen in the right upper quadrant below the liver, containing echogenic mesenteric fat and a few lymph nodes; it shows a pseudokidney appearance in longitudinal section. Vascularity is preserved within the intussusceptum. No trapped fluid. Minimal free fluid. No dilated small bowel loops.",
+     "impression": "Ileocolic intussusception with preserved vascularity; no free fluid suggestive of perforation. Urgent paediatric surgical referral for reduction is advised.",
+     "ddx": [
+      "Transient small bowel–small bowel intussusception",
+      "Thick-walled bowel (colitis, Henoch–Schönlein purpura haematoma)",
+      "Faecal mass (pseudo-target)",
+      "Psoas muscle mimicking target in transverse view",
+      "Bowel tumour (pseudokidney)"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "In children, US has very high sensitivity and specificity for ileocolic intussusception and is the accepted first-line diagnostic test.",
+     "limitations": "Gas and an uncooperative child may limit scanning; the lead point and viability may not be reliably assessed; small transient intussusceptions may be over-called.",
+     "next_investigations": "Urgent referral for image-guided (US or fluoroscopic) pneumatic or hydrostatic reduction if no contraindication (peritonitis, perforation, shock); CT in adults to identify a lead point.",
+     "hindi_explanation": "इंटससेप्शन में आंत का एक हिस्सा दूरबीन की तरह आगे वाले हिस्से में घुस जाता है; यह 3 महीने से 3 साल के बच्चों में ज़्यादा होता है। USG में यह निशाने (target/doughnut) जैसी गोल परतों वाली गांठ और लम्बाई में किडनी जैसी (pseudokidney) दिखती है।",
+     "pearl": "Classic triad (colicky pain, red-currant-jelly stool, palpable mass) is present in a minority – so US is the test of choice for any irritable infant with intermittent crying or vomiting.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-pyloric-stenosis",
+     "name": "Infantile hypertrophic pyloric stenosis (IHPS)",
+     "alt_names": "Hypertrophic pyloric stenosis; HPS; congenital hypertrophic pyloric stenosis",
+     "hindi_name": "पाइलोरिक स्टेनोसिस – नवजात में आमाशय के निकास की मांसपेशी का मोटा होना",
+     "organ": "Pylorus (stomach)",
+     "tags": [
+      "Paediatric",
+      "Obstructive",
+      "Acquired"
+     ],
+     "normal": "In an infant the normal pyloric muscle is thin (commonly under 3 mm), the channel is short and opens repeatedly, allowing fluid to pass into the duodenum on real-time observation.",
+     "abnormal": "Thickened, elongated pyloric muscle with a persistently closed channel and no (or minimal) passage of fluid into the duodenum during several minutes of observation. Commonly quoted criteria: single muscle wall thickness of 3 mm or more (the most reliable criterion), pyloric channel length of about 15–17 mm or more, and transverse pyloric diameter of about 13 mm or more (less reliable). The stomach is distended with fluid and may show vigorous peristalsis. Redundant mucosa protrudes into the antrum (antral nipple sign).",
+     "doppler": "Not required for diagnosis; the hypertrophied muscle may show mild flow.",
+     "advanced": "",
+     "grading": "Measurement-based criteria (commonly quoted): muscle thickness 3 mm or more; channel length 15–17 mm or more; pyloric diameter 13 mm or more. Borderline values should be re-scanned or correlated clinically.",
+     "signs": [
+      "Target / doughnut sign in transverse section (hypoechoic thick muscle around echogenic mucosa)",
+      "Cervix sign in longitudinal section (thick muscle indenting the fluid-filled antrum)",
+      "Antral nipple sign (redundant mucosa protruding into antrum)",
+      "Failure of gastric contents to pass through the pylorus on real-time imaging",
+      "Note: the string sign, double-track sign, shoulder sign and mushroom sign are classically barium meal signs"
+     ],
+     "report": "The pyloric muscle is thickened, measuring 4.2 mm (single wall), with an elongated pyloric channel of 19 mm and transverse pyloric diameter of 14 mm. The channel remained closed throughout the examination with no passage of gastric fluid into the duodenum. Stomach is distended with fluid and shows vigorous peristalsis.",
+     "impression": "Sonographic features consistent with infantile hypertrophic pyloric stenosis. Paediatric surgical referral advised.",
+     "ddx": [
+      "Pylorospasm (transient thickening that varies during the study)",
+      "Gastro-oesophageal reflux",
+      "Overfeeding",
+      "Malrotation / duodenal obstruction (bilious vomiting)",
+      "Antral web (rare)"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "US with measurement of muscle thickness and channel length and real-time assessment of passage is the accepted diagnostic test.",
+     "limitations": "A gas-filled stomach can obscure the pylorus (place the infant right side down or give a feed); measurements may be borderline in early disease; pylorospasm can mimic.",
+     "next_investigations": "Serum electrolytes and blood gas (hypochloraemic hypokalaemic metabolic alkalosis); repeat US if borderline; upper GI contrast study only if US is inconclusive or malrotation suspected.",
+     "hindi_explanation": "पाइलोरिक स्टेनोसिस में 2–8 सप्ताह के शिशु के आमाशय के निकास (पाइलोरस) की मांसपेशी मोटी हो जाती है, जिससे दूध आगे नहीं जाता और ज़ोर से (projectile) बिना पित्त की उल्टी होती है। USG में मांसपेशी 3 mm से मोटी और नली 15–17 mm से लंबी दिखती है।",
+     "pearl": "Typical patient: first-born male, 2–8 weeks old, projectile non-bilious vomiting, palpable olive; remember '3 mm thick and 15–17 mm long' (commonly quoted).",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-malrotation-volvulus",
+     "name": "Midgut malrotation with volvulus",
+     "alt_names": "Intestinal malrotation; midgut volvulus; malrotation with volvulus",
+     "hindi_name": "आंत का गलत घुमाव (मालरोटेशन) और मरोड़ (वॉल्वुलस)",
+     "organ": "Duodenum, small bowel mesentery, SMA and SMV",
+     "tags": [
+      "Congenital",
+      "Paediatric",
+      "Emergency",
+      "Obstructive",
+      "Vascular"
+     ],
+     "normal": "The superior mesenteric vein (SMV) lies to the right of the superior mesenteric artery (SMA), and the third part of the duodenum crosses from right to left between the SMA and the aorta (retromesenteric position).",
+     "abnormal": "Malrotation: the SMV lies to the left of or directly anterior to the SMA (reversed or abnormal SMA–SMV relationship), and the third part of the duodenum is not seen crossing between the SMA and the aorta. Volvulus: the SMV and mesentery wrap around the SMA in a clockwise direction, producing a whirlpool sign; the proximal duodenum is dilated and fluid-filled and may taper (beak). Associated findings: thickened bowel loops, free fluid, poor bowel wall perfusion when ischaemic.",
+     "doppler": "Colour Doppler demonstrates the whirlpool: SMV and mesenteric vessels spiralling clockwise around the SMA. Reduced or absent flow in the SMA / bowel wall suggests ischaemia.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Reversed SMA–SMV relationship (SMV left of or anterior to SMA)",
+      "Whirlpool sign: clockwise wrapping of SMV and mesentery around SMA (colour Doppler)",
+      "Non-retromesenteric third part of duodenum",
+      "Dilated fluid-filled proximal duodenum with tapering",
+      "Note: the corkscrew sign and abnormal duodenojejunal flexure position are upper GI contrast-study signs"
+     ],
+     "report": "The superior mesenteric vein lies to the left of the superior mesenteric artery. On colour Doppler, the SMV and mesenteric vessels are seen wrapping around the SMA in a clockwise direction (whirlpool sign). The proximal duodenum is dilated and fluid-filled. The third part of the duodenum is not seen between the SMA and aorta. Small amount of free fluid.",
+     "impression": "Findings suggestive of midgut malrotation with volvulus – surgical emergency; urgent paediatric surgical referral advised.",
+     "ddx": [
+      "Duodenal atresia / stenosis or web",
+      "Annular pancreas",
+      "Hypertrophic pyloric stenosis (non-bilious vomiting)",
+      "Normal variant of SMA–SMV position (malrotation without volvulus)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "A whirlpool sign strongly suggests volvulus and reversed vessels suggest malrotation, but a normal SMA–SMV relationship does not exclude malrotation and the upper GI contrast study remains the standard.",
+     "limitations": "Gas-filled distended bowel may hide the vessels; SMA–SMV relationship can be normal in malrotation and abnormal in normal infants; operator dependent.",
+     "next_investigations": "Urgent upper GI contrast study (position of duodenojejunal flexure, corkscrew duodenum) if the child is stable; urgent surgical referral if volvulus is suspected.",
+     "hindi_explanation": "मालरोटेशन में जन्म से आंतों का घुमाव ठीक से नहीं होता और आंत अपनी नसों के चारों ओर मरोड़ (वॉल्वुलस) खा सकती है, जो जानलेवा आपात स्थिति है। USG में SMV नस SMA धमनी के बाएँ दिखती है और डॉप्लर में नसें भंवर (whirlpool) की तरह घूमती दिखती हैं।",
+     "pearl": "Bilious vomiting in a neonate is midgut volvulus until proven otherwise – it is a surgical emergency because the entire midgut can infarct within hours.",
+     "refs": [
+      "RUMACK",
+      "GRAINGER",
+      "RADIOPAEDIA",
+      "DAHNERT"
+     ]
+    },
+    {
+     "id": "gi-necrotising-enterocolitis",
+     "name": "Necrotising enterocolitis (NEC)",
+     "alt_names": "NEC; neonatal necrotising enterocolitis",
+     "hindi_name": "नेक्रोटाइज़िंग एंटरोकोलाइटिस – नवजात (अक्सर समय से पहले जन्मे) में आंत का गलना",
+     "organ": "Small and large bowel (commonly terminal ileum and colon)",
+     "tags": [
+      "Acute",
+      "Paediatric",
+      "Emergency",
+      "Inflammatory"
+     ],
+     "normal": "In a neonate, normal bowel wall measures about 1–2.6 mm (commonly quoted), shows layered pattern, normal peristalsis and mural Doppler flow; portal vein is free of echogenic foci.",
+     "abnormal": "Bowel wall thickening (commonly quoted above about 2.6–3 mm) in early disease, or thinning (below about 1 mm) in advanced ischaemia; reduced or absent peristalsis. Pneumatosis intestinalis appears as echogenic dots or granular / linear echogenic foci within the bowel wall. Portal venous gas appears as mobile echogenic foci flowing within the portal vein and branches, and as patchy echogenic foci in the liver parenchyma. Complex free fluid with echoes or septations and focal collections suggest perforation.",
+     "doppler": "Hyperaemia of thickened bowel in early stages; absent mural flow indicates necrosis. Portal venous gas produces sharp bidirectional spikes superimposed on the portal venous spectral Doppler waveform.",
+     "advanced": "",
+     "grading": "Modified Bell staging (I suspected, II definite, III advanced) is a clinical–radiological system based mainly on clinical signs and abdominal X-ray.",
+     "signs": [
+      "Pneumatosis intestinalis: echogenic foci within the bowel wall",
+      "Portal venous gas: moving echogenic foci in portal vein and liver",
+      "Spikes on portal vein spectral Doppler from gas bubbles",
+      "Absent mural perfusion / thinned aperistaltic wall",
+      "Complex free fluid or collection suggests perforation"
+     ],
+     "report": "Multiple bowel loops in the right abdomen show wall thickening (3.4 mm) with echogenic intramural foci suggestive of pneumatosis. Mobile echogenic foci are seen in the portal vein with spiky artefacts on spectral Doppler, consistent with portal venous gas. Peristalsis is reduced. Mural flow is present. Small amount of echogenic free fluid.",
+     "impression": "Sonographic features of necrotising enterocolitis with pneumatosis intestinalis and portal venous gas; no definite sign of perforation. Correlate with abdominal X-ray; urgent neonatology / paediatric surgical review.",
+     "ddx": [
+      "Sepsis-related ileus",
+      "Spontaneous intestinal perforation",
+      "Hirschsprung enterocolitis",
+      "Umbilical venous catheter-related gas (portal venous gas)",
+      "Cow's milk protein enterocolitis"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "Diagnosis and staging are clinical and radiographic; US adds information about bowel wall viability, perfusion and fluid, and can detect portal venous gas and pneumatosis earlier.",
+     "limitations": "Gas-distended neonatal abdomen limits views; free intraperitoneal gas is better seen on X-ray; operator experience required.",
+     "next_investigations": "Serial abdominal X-rays (supine and left lateral decubitus or cross-table lateral) for pneumatosis, portal venous gas and pneumoperitoneum; serial US for bowel viability.",
+     "hindi_explanation": "NEC समय से पहले जन्मे शिशुओं में आंत की गंभीर सूजन और गलाव की बीमारी है। USG में आंत की दीवार में गैस के चमकीले बिंदु (pneumatosis), पोर्टल नस में बहती गैस और आंत में रक्त-प्रवाह की कमी दिख सकती है।",
+     "pearl": "Abdominal X-ray is the primary imaging test for NEC, but US can show portal venous gas and absent bowel perfusion before they appear on the radiograph.",
+     "refs": [
+      "RUMACK",
+      "GRAINGER",
+      "RADIOPAEDIA",
+      "DAHNERT"
+     ]
+    },
+    {
+     "id": "gi-meckel-diverticulum",
+     "name": "Meckel diverticulum",
+     "alt_names": "Meckel's diverticulum; persistent omphalomesenteric (vitellointestinal) duct remnant; inflamed Meckel diverticulum (Meckel diverticulitis)",
+     "hindi_name": "मेकल डायवर्टिकुलम – इलियम की जन्मजात थैली",
+     "organ": "Distal ileum",
+     "tags": [
+      "Congenital",
+      "Paediatric",
+      "Rare"
+     ],
+     "normal": "An uncomplicated Meckel diverticulum is usually not visible on US; distal ileal loops appear normal.",
+     "abnormal": "When inflamed, a blind-ending, thick-walled tubular or cystic structure with gut-signature layers is seen in the right lower or mid abdomen, connected to an ileal loop and separate from a normal appendix, with surrounding inflamed echogenic fat and fluid. It may act as the lead point of an ileoileal or ileocolic intussusception, or cause obstruction / volvulus. Occasionally a cystic remnant (omphalomesenteric duct cyst) is seen near the umbilicus.",
+     "doppler": "Wall hyperaemia when inflamed.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Blind-ending, thick-walled gut-signature structure arising from ileum",
+      "Separate from a normally visualised appendix",
+      "Lead point of intussusception"
+     ],
+     "report": "A 3.5 cm blind-ending, thick-walled tubular structure with gut signature is seen in the right mid abdomen arising from an ileal loop, with surrounding inflamed echogenic fat and minimal fluid. The appendix is separately visualised and is normal.",
+     "impression": "Inflamed blind-ending ileal structure separate from a normal appendix – possibility of inflamed Meckel diverticulum. Suggest surgical correlation.",
+     "ddx": [
+      "Acute appendicitis",
+      "Enteric duplication cyst",
+      "Inflamed bowel loop",
+      "Mesenteric cyst"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "US rarely identifies a Meckel diverticulum and does so mainly when complicated; diagnosis usually needs scintigraphy, CT or surgery.",
+     "limitations": "Uncomplicated diverticula are not seen; it is easily mistaken for appendicitis or a bowel loop.",
+     "next_investigations": "Tc-99m pertechnetate scan (ectopic gastric mucosa) for painless rectal bleeding; CT for complications; laparoscopy.",
+     "hindi_explanation": "मेकल डायवर्टिकुलम इलियम (छोटी आंत का अंतिम भाग) में जन्मजात छोटी थैली होती है जो खून बहने, सूजन या इंटससेप्शन का कारण बन सकती है। USG में सामान्य रूप से नहीं दिखती, लेकिन सूजन होने पर अपेंडिक्स जैसी मोटी दीवार वाली बंद नली के रूप में दिख सकती है।",
+     "pearl": "Rule of 2s: about 2% of people, about 2 feet (60 cm) from the ileocaecal valve, about 2 inches long, 2 types of ectopic tissue (gastric, pancreatic), and often symptomatic before 2 years.",
+     "refs": [
+      "RUMACK",
+      "DAHNERT",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "gi-mesenteric-adenitis",
+     "name": "Mesenteric adenitis",
+     "alt_names": "Mesenteric lymphadenitis; non-specific mesenteric lymphadenitis; primary mesenteric adenitis",
+     "hindi_name": "मेसेंटेरिक एडेनाइटिस – आंत की झिल्ली की लसीका ग्रंथियों में सूजन",
+     "organ": "Small bowel mesentery (right lower quadrant)",
+     "tags": [
+      "Acute",
+      "Inflammatory",
+      "Infective",
+      "Paediatric"
+     ],
+     "normal": "Small oval mesenteric lymph nodes with an echogenic hilum are commonly seen in healthy children, usually fewer than three in a cluster and under 5 mm in short axis.",
+     "abnormal": "A cluster of three or more enlarged, oval, hypoechoic mesenteric lymph nodes in the right lower quadrant, each 5 mm or more in short axis (commonly quoted definition), in a patient with right iliac fossa pain and a normal appendix. Nodes may be tender under the probe. Mild wall thickening of the terminal ileum (ileitis, e.g. Yersinia or viral) may coexist. Primary adenitis has no other cause; secondary adenitis accompanies an identifiable inflammatory process.",
+     "doppler": "Hilar hyperaemia of the nodes on colour Doppler.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Cluster of 3 or more mesenteric nodes, short axis 5 mm or more (commonly quoted)",
+      "Oval nodes with preserved echogenic hilum and hilar flow",
+      "Normal appendix identified",
+      "Optional mild terminal ileal wall thickening"
+     ],
+     "report": "A cluster of five enlarged oval mesenteric lymph nodes is seen in the right iliac fossa, the largest measuring 11 x 7 mm, with preserved hilum and hilar vascularity; mild probe tenderness. The appendix is visualised and is normal (4 mm, compressible). No free fluid.",
+     "impression": "Mesenteric lymphadenopathy with a normal appendix – suggestive of mesenteric adenitis in the clinical context.",
+     "ddx": [
+      "Acute appendicitis (must identify a normal appendix)",
+      "Terminal ileitis / Crohn's disease",
+      "Tuberculous lymphadenitis (necrotic, matted nodes)",
+      "Lymphoma",
+      "Normal reactive nodes"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "Enlarged nodes are common and non-specific; mesenteric adenitis is a diagnosis of exclusion that depends on identifying a normal appendix and the clinical course.",
+     "limitations": "If the appendix is not visualised, appendicitis cannot be excluded; node size thresholds overlap with normal children.",
+     "next_investigations": "Clinical observation and repeat US if symptoms persist; CT/MRI only if an alternative diagnosis is strongly suspected.",
+     "hindi_explanation": "मेसेंटेरिक एडेनाइटिस में आंत को थामने वाली झिल्ली की लसीका ग्रंथियाँ (lymph nodes) सूज जाती हैं, जो बच्चों में अक्सर वायरल संक्रमण के बाद होता है और अपेंडिसाइटिस जैसा दर्द देता है। USG में दाईं ओर कई बढ़ी हुई गांठें और सामान्य अपेंडिक्स दिखता है।",
+     "pearl": "Never report mesenteric adenitis unless a normal appendix has been confidently seen – enlarged nodes also accompany appendicitis.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Peritoneum & mesentery",
+   "diseases": [
+    {
+     "id": "per-ascites",
+     "name": "Ascites (simple and complex)",
+     "alt_names": "Free intraperitoneal fluid; transudative / exudative ascites; peritoneal effusion",
+     "hindi_name": "जलोदर (एसाइटिस) – पेट में पानी भरना",
+     "organ": "Peritoneal cavity",
+     "tags": [
+      "Acquired",
+      "Diffuse",
+      "Chronic"
+     ],
+     "normal": "A trace of free fluid in the pouch of Douglas can be physiological in women of reproductive age (e.g. after ovulation); otherwise no free fluid is seen in the peritoneal recesses.",
+     "abnormal": "Simple ascites is anechoic free fluid that fills dependent recesses (Morison's pouch, paracolic gutters, pelvis) and outlines organs and bowel loops, which float freely and move centrally in large ascites. Complex ascites contains internal echoes, debris, fine or thick septations, loculation or fluid–fluid levels, and suggests exudate, haemorrhage, infection, tuberculosis or malignancy. Assess associated findings: cirrhotic liver, splenomegaly, gallbladder wall oedema, peritoneal thickening or nodules, omental cake, matted / tethered bowel, ovarian or other masses, pleural effusion.",
+     "doppler": "Not required for the fluid itself; assess portal vein / hepatic veins for portal hypertension or Budd–Chiari syndrome when the cause is unclear.",
+     "advanced": "",
+     "grading": "Semi-quantitative US estimate (commonly used): minimal – fluid only in dependent recesses (Morison's pouch, pelvis); moderate – fluid in flanks / paracolic gutters and around bowel loops; gross / massive – fluid distending the abdomen with floating central bowel loops. Clinical grading (International Ascites Club): grade 1 detectable only by US, grade 2 moderate symmetrical distension, grade 3 marked tense distension. Deepest vertical pocket can be measured to guide tapping.",
+     "signs": [
+      "Anechoic fluid in Morison's pouch, paracolic gutters and pelvis",
+      "Free-floating bowel loops in large simple ascites",
+      "Internal echoes / septations / loculation = complex ascites",
+      "Matted, tethered bowel loops and peritoneal nodules suggest malignant or tuberculous ascites",
+      "Gallbladder wall thickening with transudative (cirrhotic) ascites"
+     ],
+     "report": "Moderate free fluid is seen in the perihepatic and perisplenic spaces, both paracolic gutters and pelvis. The fluid is anechoic without internal echoes or septations; bowel loops float freely. No peritoneal thickening or nodularity. Liver shows coarse echotexture with surface nodularity.",
+     "impression": "Moderate simple ascites, with features of chronic liver disease.",
+     "ddx": [
+      "Simple: cirrhosis / portal hypertension, cardiac failure, nephrotic syndrome, hypoalbuminaemia",
+      "Complex: tuberculous peritonitis, peritoneal carcinomatosis, bacterial peritonitis, haemoperitoneum, chylous ascites, ruptured abscess or cyst",
+      "Mimics: large ovarian cyst, mesenteric cyst / lymphatic malformation, fluid-filled bowel"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "US is highly sensitive for detecting free fluid and is accepted as sufficient to confirm ascites, though the cause usually needs fluid analysis.",
+     "limitations": "US cannot reliably tell transudate from exudate; small loculated collections may be missed; a very large cyst can mimic ascites.",
+     "next_investigations": "Diagnostic paracentesis (US-guided if small or loculated) for SAAG, protein, cell count, ADA, culture and cytology; CT when malignancy or tuberculosis is suspected.",
+     "hindi_explanation": "जलोदर (एसाइटिस) में पेट की झिल्ली (peritoneum) के अंदर पानी भर जाता है। USG में साफ काला (anechoic) पानी सामान्य/सरल जलोदर दर्शाता है, जबकि पानी में कण, जाले या खाने (septations) होना संक्रमण, टीबी, खून या कैंसर की ओर संकेत करता है।",
+     "pearl": "In a supine patient the earliest site of free fluid in the upper abdomen is Morison's pouch, and in the whole abdomen the pelvis; scan both first.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "HAGEN",
+      "SUTTON"
+     ]
+    },
+    {
+     "id": "per-peritonitis",
+     "name": "Peritonitis (sonographic findings)",
+     "alt_names": "Acute generalised / localised peritonitis; secondary peritonitis; spontaneous bacterial peritonitis (SBP)",
+     "hindi_name": "पेरिटोनाइटिस – पेट की झिल्ली में संक्रमण/सूजन",
+     "organ": "Peritoneum",
+     "tags": [
+      "Acute",
+      "Infective",
+      "Inflammatory",
+      "Emergency"
+     ],
+     "normal": "The parietal peritoneum is a thin echogenic line; there is no free fluid, inflamed fat or collection, and bowel shows normal peristalsis.",
+     "abnormal": "US findings are suggestive rather than specific: free fluid that is often complex (internal echoes, debris, fine strands or septations), loculated fluid pockets between loops, thickened echogenic peritoneum, inflamed echogenic omentum and mesenteric fat, reduced or absent peristalsis with dilated loops (reflex ileus), and diffuse bowel wall thickening. Look for the source: perforated appendix, diverticulitis, perforated ulcer (free gas – enhanced peritoneal stripe), cholecystitis, pelvic inflammatory disease, anastomotic leak. Spontaneous bacterial peritonitis in cirrhosis may show simple-appearing ascites.",
+     "doppler": "Hyperaemia of inflamed peritoneum / omentum may be seen; not specific.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Complex free fluid with echoes and septations",
+      "Thickened echogenic peritoneum and inflamed omentum",
+      "Reduced or absent peristalsis (reflex ileus)",
+      "Interloop and pelvic loculated collections",
+      "Free intraperitoneal gas (enhanced peritoneal stripe with reverberation) in perforation"
+     ],
+     "report": "Moderate free fluid with internal echoes and fine septations is seen in the pelvis and right paracolic gutter, with small interloop fluid pockets. Omentum is thickened and echogenic. Small bowel loops show reduced peristalsis and mild diffuse wall thickening. Appendix not visualised. No organised collection.",
+     "impression": "Complex free fluid with inflamed omentum and reflex ileus – findings suggestive of peritonitis; source not identified on US. Suggest CT abdomen and clinical / laboratory correlation.",
+     "ddx": [
+      "Complicated ascites of other cause (tuberculosis, malignancy)",
+      "Haemoperitoneum",
+      "Bile or urinary leak",
+      "Pancreatitis with fluid"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "Peritonitis is a clinical diagnosis; US shows supportive but non-specific findings and may identify the source or a drainable collection.",
+     "limitations": "Guarding, gas from ileus and obesity limit the study; the source of sepsis and small perforations are often not seen; SBP cannot be diagnosed on imaging.",
+     "next_investigations": "Contrast-enhanced CT abdomen to identify source and free gas; diagnostic paracentesis (neutrophil count, culture) for suspected SBP; erect chest X-ray for free gas.",
+     "hindi_explanation": "पेरिटोनाइटिस में पेट की अंदरूनी झिल्ली में संक्रमण या सूजन होती है, जैसे आंत फटने या अपेंडिक्स फटने के बाद। USG में कणों वाला पानी, मोटी झिल्ली, सूजी चर्बी और आंतों की हलचल में कमी दिखती है, पर पक्का निदान क्लिनिकल जांच और CT से होता है।",
+     "pearl": "In a patient with peritonitis, a normal US never excludes a surgical cause – clinical signs take precedence and CT is usually needed.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "per-abdominal-abscess",
+     "name": "Intra-abdominal collection / abscess",
+     "alt_names": "Intraperitoneal abscess; subphrenic / subhepatic / pelvic / interloop abscess; postoperative collection",
+     "hindi_name": "पेट के अंदर पस/मवाद का संग्रह (एब्सेस)",
+     "organ": "Peritoneal cavity and its recesses",
+     "tags": [
+      "Acquired",
+      "Infective",
+      "Focal",
+      "Acute"
+     ],
+     "normal": "Peritoneal recesses contain no fluid other than a physiological trace in the pelvis.",
+     "abnormal": "A localised fluid collection with a definable, often thick and irregular wall, containing low-level internal echoes, debris, fluid–debris level or septations; gas within it appears as bright echogenic foci with dirty posterior shadowing or ring-down artefact. It does not show peristalsis (unlike bowel) and may be tender under the probe. Common sites: right subphrenic and subhepatic spaces, paracolic gutters, pelvis, interloop spaces and around postoperative sites. Surrounding fat is echogenic and inflamed.",
+     "doppler": "No internal flow within the fluid; peripheral wall hyperaemia. Absence of internal vascularity helps separate an abscess from a solid mass or bowel.",
+     "advanced": "CEUS (where available) shows a non-enhancing centre with an enhancing rim, distinguishing liquefied abscess from phlegmon.",
+     "grading": "",
+     "signs": [
+      "Thick-walled complex collection with internal echoes / debris",
+      "Gas foci with dirty shadowing or ring-down artefact",
+      "No internal Doppler flow; peripheral hyperaemia",
+      "No peristalsis (distinguishes from fluid-filled bowel)",
+      "Inflamed surrounding fat; probe tenderness"
+     ],
+     "report": "A 6.4 x 4.8 x 4.2 cm (approx. 67 mL) thick-walled collection with internal echoes, debris and a few echogenic gas foci is seen in the right subhepatic region. No internal vascularity; peripheral hyperaemia noted. Surrounding fat is inflamed. It is amenable to US-guided percutaneous drainage.",
+     "impression": "Right subhepatic abscess (~67 mL) with internal gas foci. Correlate clinically; suitable for image-guided drainage.",
+     "ddx": [
+      "Fluid-filled bowel loop",
+      "Haematoma",
+      "Biloma / urinoma / lymphocele / seroma",
+      "Pseudocyst",
+      "Necrotic tumour",
+      "Loculated ascites"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US detects and localises many collections and guides drainage, but whether a collection is infected needs aspiration and deep / interloop collections need CT.",
+     "limitations": "Interloop, retroperitoneal and deep pelvic collections and those under surgical wounds or dressings are often missed; gas-containing abscess may mimic bowel.",
+     "next_investigations": "Contrast-enhanced CT to find all collections and the source; US- or CT-guided aspiration for culture and drainage.",
+     "hindi_explanation": "एब्सेस पेट के अंदर किसी स्थान पर पस (मवाद) का बंद संग्रह होता है, जो अक्सर ऑपरेशन, अपेंडिक्स फटने या आंत के संक्रमण के बाद बनता है। USG में मोटी दीवार वाली गंदे (कणों वाले) तरल की थैली दिखती है जिसमें गैस भी हो सकती है और अंदर रक्त-प्रवाह नहीं होता।",
+     "pearl": "Watch a suspected collection for 1–2 minutes: fluid-filled bowel will show peristalsis or change shape, an abscess will not.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "per-abdominal-lymphadenopathy",
+     "name": "Abdominal lymphadenopathy",
+     "alt_names": "Mesenteric / retroperitoneal / para-aortic / periportal lymphadenopathy; enlarged abdominal lymph nodes",
+     "hindi_name": "पेट की लसीका ग्रंथियों का बढ़ना (एब्डॉमिनल लिम्फैडेनोपैथी)",
+     "organ": "Mesentery, retroperitoneum, porta hepatis, peripancreatic and para-aortic regions",
+     "tags": [
+      "Acquired",
+      "Neoplastic",
+      "Infective",
+      "Inflammatory"
+     ],
+     "normal": "Normal abdominal nodes are usually not seen or appear as small oval nodes with an echogenic fatty hilum; small mesenteric nodes are commonly seen in children.",
+     "abnormal": "Enlarged nodes – commonly quoted short-axis diameter above 10 mm for most abdominal and retroperitoneal nodes (above about 6 mm for retrocrural nodes) – that are round, hypoechoic, with loss of the fatty hilum, or that cluster and become confluent. Patterns: tuberculosis – matted conglomerate nodes with central necrosis (hypoechoic centre) and sometimes calcification, often periportal, peripancreatic and mesenteric; lymphoma – multiple homogeneous, very hypoechoic (almost pseudo-cystic) nodes, bulky confluent masses, may encase mesenteric vessels or lift the aorta from the spine; metastases – heterogeneous nodes in the drainage area of a known primary; reactive – oval nodes with preserved hilum.",
+     "doppler": "Reactive nodes show hilar flow; malignant nodes may show peripheral or chaotic flow; necrotic nodes show only peripheral flow. Use Doppler to show vessel encasement.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Short axis above 10 mm (commonly quoted), round shape, loss of fatty hilum",
+      "Matted necrotic nodes with calcification – tuberculosis",
+      "Homogeneous markedly hypoechoic bulky nodes – lymphoma",
+      "Sandwich sign: mesenteric nodal masses on either side of mesenteric vessels (described on CT, may also be seen on US)",
+      "Nodes displacing the aorta anteriorly from the spine (floating aorta – mainly a CT sign)"
+     ],
+     "report": "Multiple enlarged, round, hypoechoic lymph nodes with loss of fatty hilum are seen in the para-aortic, aortocaval and mesenteric regions, the largest measuring 3.2 x 2.4 cm; some are confluent and encase the mesenteric vessels. No necrosis or calcification.",
+     "impression": "Multiple enlarged abdominal and retroperitoneal lymph nodes with vessel encasement – lymphoproliferative disorder is the first consideration; tuberculosis and metastases are differentials. Suggest CT and tissue diagnosis.",
+     "ddx": [
+      "Lymphoma",
+      "Tuberculosis",
+      "Metastatic nodes (testis, GI, gynaecological, renal primaries)",
+      "Reactive / infective nodes (e.g. mesenteric adenitis, HIV)",
+      "Sarcoidosis",
+      "Mimics: bowel loops, varices (show flow), crura of diaphragm"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US detects enlarged nodes and suggests a pattern, but the cause needs tissue diagnosis and full staging needs CT/PET-CT.",
+     "limitations": "Retroperitoneal and pelvic nodes are often obscured by bowel gas or obesity; size alone cannot separate benign from malignant.",
+     "next_investigations": "Contrast-enhanced CT (or PET-CT in lymphoma) for staging; US- or CT-guided core biopsy / FNAC; superficial node biopsy if available.",
+     "hindi_explanation": "पेट के अंदर की लसीका ग्रंथियाँ (lymph nodes) टीबी, लिम्फोमा, कैंसर के फैलाव या संक्रमण से बढ़ सकती हैं। USG में 1 cm से बड़ी, गोल, काली (hypoechoic) ग्रंथियाँ दिखती हैं; टीबी में ये आपस में चिपकी और बीच से गली हुई होती हैं।",
+     "pearl": "In India, matted necrotic periportal and peripancreatic nodes with ascites strongly favour tuberculosis, whereas bulky homogeneous hypoechoic nodes encasing vessels favour lymphoma.",
+     "refs": [
+      "RUMACK",
+      "SUTTON",
+      "DAHNERT",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "per-tuberculous-peritonitis",
+     "name": "Tuberculous peritonitis (peritoneal / abdominal tuberculosis)",
+     "alt_names": "Peritoneal tuberculosis; abdominal tuberculosis – peritoneal form (wet ascitic, fibrotic fixed, dry plastic types)",
+     "hindi_name": "पेट की झिल्ली की टीबी (ट्यूबरकुलस पेरिटोनाइटिस)",
+     "organ": "Peritoneum, omentum and mesentery",
+     "tags": [
+      "Infective",
+      "Chronic",
+      "Inflammatory",
+      "Diffuse"
+     ],
+     "normal": "Peritoneum is a thin echogenic line, the mesentery is not thickened and bowel loops move freely without ascites.",
+     "abnormal": "Wet type: free or loculated ascites with fine, mobile, lace-like strands or septations and debris. Smooth thickening of the parietal peritoneum and omentum; thickened, echogenic mesentery (commonly quoted thickness 15 mm or more) with radiating, matted, adherent bowel loops. Localised fluid between radiating loops produces the club-sandwich or sliced-bread appearance. Associated enlarged mesenteric / periportal nodes with central necrosis or calcification, and ileocaecal thickening. Fibrotic type: omental and mesenteric masses with matted loops; dry type: peritoneal thickening and adhesions with little fluid.",
+     "doppler": "Not specific; necrotic nodes show peripheral flow.",
+     "advanced": "",
+     "grading": "Pathological types (wet ascitic, fibrotic fixed, dry plastic) are descriptive and often overlap.",
+     "signs": [
+      "Ascites with fine mobile septations / strands",
+      "Smooth peritoneal thickening",
+      "Thickened echogenic mesentery (commonly quoted 15 mm or more) with matted radiating loops",
+      "Club-sandwich / sliced-bread appearance of loops with interloop fluid",
+      "Necrotic or calcified mesenteric / periportal nodes"
+     ],
+     "report": "Moderate ascites with multiple fine, mobile septations is seen. The mesentery is thickened (18 mm) and echogenic with matted, radially arranged small bowel loops and interloop fluid. The parietal peritoneum is smoothly thickened. Multiple mesenteric and periportal nodes with central necrosis, largest 1.8 cm. Ileocaecal region shows mild wall thickening.",
+     "impression": "Septated ascites with mesenteric thickening, matted loops and necrotic nodes – suggestive of abdominal (peritoneal) tuberculosis. Suggest ascitic fluid analysis (ADA, cytology) and CT correlation.",
+     "ddx": [
+      "Peritoneal carcinomatosis (nodular peritoneal thickening, omental cake)",
+      "Bacterial peritonitis",
+      "Malignant mesothelioma (rare)",
+      "Pseudomyxoma peritonei",
+      "Sclerosing encapsulating peritonitis"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "The constellation of septated ascites, mesenteric thickening and necrotic nodes is suggestive, but confirmation needs fluid analysis, histology or microbiology.",
+     "limitations": "Findings overlap with carcinomatosis; dry and fibrotic types may be subtle; peritoneal thickening is better assessed on CT.",
+     "next_investigations": "US-guided paracentesis for ADA, cell count, cytology, GeneXpert / culture; CT abdomen; laparoscopy with peritoneal biopsy if doubt persists.",
+     "hindi_explanation": "पेट की झिल्ली की टीबी भारत में आम है। USG में जालीदार पतले धागों (septations) वाला पानी, मोटी झिल्ली और मेसेंटरी, आपस में चिपकी आंतें और बीच से गली लसीका ग्रंथियाँ दिखती हैं।",
+     "pearl": "Fine mobile septations in ascites are more typical of tuberculosis than malignancy; smooth peritoneal thickening favours TB whereas nodular thickening favours carcinomatosis.",
+     "refs": [
+      "SUTTON",
+      "DAHNERT",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "per-peritoneal-carcinomatosis",
+     "name": "Peritoneal carcinomatosis and omental cake",
+     "alt_names": "Peritoneal metastases; peritoneal carcinomatosis; omental caking; malignant ascites",
+     "hindi_name": "पेट की झिल्ली में कैंसर का फैलाव (पेरिटोनियल कार्सिनोमैटोसिस)",
+     "organ": "Peritoneum and omentum",
+     "tags": [
+      "Malignant",
+      "Neoplastic",
+      "Diffuse"
+     ],
+     "normal": "The omentum is a thin, mildly echogenic fatty layer beneath the anterior abdominal wall; the peritoneum is a smooth thin line.",
+     "abnormal": "Ascites, often complex or loculated, with bowel loops that are matted or tethered to the posterior abdominal wall instead of floating freely. Omental cake: thickened, hypoechoic or heterogeneous, nodular or plaque-like omentum lying just beneath the anterior abdominal wall and separating bowel loops from the wall. Peritoneal deposits: hypoechoic nodules or plaques on the parietal peritoneum, surface of liver, diaphragm, pouch of Douglas and bowel serosa – best seen with a linear high-frequency probe when outlined by ascites. Look for a primary (ovary, stomach, colon, pancreas) and liver metastases.",
+     "doppler": "Omental cake and larger nodules may show internal vascularity.",
+     "advanced": "",
+     "grading": "Peritoneal cancer index (PCI) is a surgical / CT-based score, not a US grading.",
+     "signs": [
+      "Omental cake beneath the anterior abdominal wall",
+      "Nodular parietal peritoneal thickening / deposits outlined by ascites",
+      "Complex or loculated ascites",
+      "Matted, tethered bowel loops (do not float freely)",
+      "Associated primary tumour or liver metastases"
+     ],
+     "report": "Moderate ascites with fine internal echoes. The omentum is diffusely thickened (up to 2.4 cm), heterogeneous and nodular, lying beneath the anterior abdominal wall (omental caking). Multiple hypoechoic peritoneal nodules, largest 1.3 cm, are seen along the right subdiaphragmatic peritoneum and pouch of Douglas. Bowel loops are matted. A 9 cm complex solid–cystic right adnexal mass is noted.",
+     "impression": "Ascites with omental caking and peritoneal deposits – suggestive of peritoneal carcinomatosis, probably from the right adnexal (ovarian) primary. Suggest CT and tissue diagnosis.",
+     "ddx": [
+      "Tuberculous peritonitis",
+      "Pseudomyxoma peritonei",
+      "Malignant mesothelioma",
+      "Lymphomatosis",
+      "Omental infarction (focal)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Omental cake and peritoneal nodules with ascites strongly suggest carcinomatosis, but tuberculosis mimics it and histology or cytology is required.",
+     "limitations": "Small (sub-centimetre) deposits, mesenteric and serosal disease and disease without ascites are often missed; extent is underestimated compared with CT and laparoscopy.",
+     "next_investigations": "Contrast-enhanced CT chest–abdomen–pelvis; ascitic fluid cytology; US-guided core biopsy of omental cake; tumour markers (e.g. CA-125, CEA) as appropriate.",
+     "hindi_explanation": "पेरिटोनियल कार्सिनोमैटोसिस में कैंसर पेट की झिल्ली और ओमेंटम (चर्बी की चादर) पर फैल जाता है। USG में पेट में पानी, पेट की दीवार के नीचे मोटा गांठदार ओमेंटम (omental cake) और झिल्ली पर छोटी गांठें दिखती हैं।",
+     "pearl": "Omental biopsy under US guidance is a quick, safe way to obtain tissue in a patient with omental cake and an unknown primary.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "per-mesenteric-cyst",
+     "name": "Mesenteric cyst / abdominal lymphatic malformation",
+     "alt_names": "Mesenteric lymphangioma; cystic lymphatic malformation; omental cyst; chylous cyst",
+     "hindi_name": "मेसेंटेरिक सिस्ट – आंत की झिल्ली में पानी की थैली",
+     "organ": "Mesentery / omentum",
+     "tags": [
+      "Congenital",
+      "Benign",
+      "Focal",
+      "Paediatric"
+     ],
+     "normal": "The mesentery is a fatty, mildly echogenic structure carrying vessels and small nodes, without cystic masses.",
+     "abnormal": "A thin-walled, unilocular or more often multilocular cystic mass with thin septations, lying between bowel loops in the mesentery or omentum. Lymphatic malformations tend to insinuate around bowel and vessels rather than displace them. Contents are usually anechoic but may contain echoes, debris or fluid–fluid levels from haemorrhage, infection or chyle. Large lesions may mimic ascites but have septa and do not outline organs; complications include bowel obstruction, volvulus, haemorrhage and infection.",
+     "doppler": "No internal flow in fluid; septa may show minimal flow.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Multiloculated thin-walled cystic mass between bowel loops",
+      "Thin septa, avascular contents",
+      "Insinuating growth around structures (lymphatic malformation)",
+      "Echoes / fluid–fluid levels with haemorrhage or chyle"
+     ],
+     "report": "A 10.2 x 7.5 x 6.0 cm thin-walled multiloculated cystic lesion with thin septations is seen in the mid abdomen between small bowel loops, insinuating around adjacent loops without causing obstruction. Contents are anechoic with a few low-level echoes in one locule. No solid component or internal vascularity.",
+     "impression": "Multiloculated mesenteric cystic lesion – likely lymphatic malformation (mesenteric cyst). Suggest MRI/CT for extent.",
+     "ddx": [
+      "Loculated ascites",
+      "Enteric duplication cyst (gut-signature wall)",
+      "Pseudocyst",
+      "Ovarian cystic neoplasm",
+      "Cystic mesothelioma",
+      "Cystic teratoma"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US shows the cystic nature and septa well, but the organ of origin and full extent usually need CT/MRI, and diagnosis is confirmed at surgery / histology.",
+     "limitations": "The origin of large cysts and their relationship to bowel and vessels may be uncertain; may be confused with ascites or a cystic ovarian mass.",
+     "next_investigations": "MRI or CT to map extent and relationship to bowel and vessels before surgery.",
+     "hindi_explanation": "मेसेंटेरिक सिस्ट आंत को थामने वाली झिल्ली (मेसेंटरी) में बनी पानी की थैली है, जो अक्सर लसीका नलियों की जन्मजात खराबी (lymphatic malformation) से बच्चों में होती है। USG में आंतों के बीच कई खानों वाली पतली दीवार की पानी भरी गांठ दिखती है।",
+     "pearl": "A duplication cyst has a gut-signature wall (echogenic inner mucosa, hypoechoic outer muscle), whereas a mesenteric cyst / lymphatic malformation has a thin, imperceptible wall.",
+     "refs": [
+      "RUMACK",
+      "DAHNERT",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "per-epiploic-appendagitis",
+     "name": "Epiploic appendagitis",
+     "alt_names": "Primary epiploic appendagitis; appendagitis epiploica; torsion / infarction of an epiploic appendage",
+     "hindi_name": "एपिप्लोइक एपेंडेजाइटिस – बड़ी आंत की चर्बी की छोटी लटकन में सूजन",
+     "organ": "Epiploic appendages of the colon",
+     "tags": [
+      "Acute",
+      "Inflammatory",
+      "Vascular",
+      "Focal"
+     ],
+     "normal": "Normal epiploic appendages are small fatty projections from the colonic serosa and are not seen separately on US.",
+     "abnormal": "At the point of maximal tenderness, an oval, non-compressible, hyperechoic (fat) lesion, commonly about 1.5–3.5 cm, lies adjacent to the colon, often surrounded by a thin hypoechoic rim, and is frequently fixed beneath the anterior abdominal wall. The adjacent colonic wall is usually normal or minimally thickened. Most common in the left lower quadrant adjacent to sigmoid / descending colon.",
+     "doppler": "Absence of central flow within the lesion on colour Doppler, with possible mild peripheral hyperaemia.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Oval hyperechoic non-compressible fatty lesion at site of maximal tenderness",
+      "Thin hypoechoic peripheral rim",
+      "No central flow on colour Doppler",
+      "Normal adjacent colon wall",
+      "Note: the hyperattenuating ring sign and central dot sign are CT signs"
+     ],
+     "report": "At the site of maximal tenderness in the left iliac fossa, a 2.6 x 1.8 cm oval, non-compressible hyperechoic lesion with a thin hypoechoic rim is seen adjacent to the descending colon, beneath the anterior abdominal wall. No internal vascularity. Adjacent colonic wall is normal. No collection.",
+     "impression": "Findings suggestive of epiploic appendagitis.",
+     "ddx": [
+      "Diverticulitis",
+      "Omental infarction (larger, usually right-sided)",
+      "Acute appendicitis (right side)",
+      "Mesenteric panniculitis",
+      "Fat-containing hernia"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "A typical hyperechoic non-compressible avascular fat lesion at the point of pain is suggestive, but CT is often used to confirm and exclude diverticulitis.",
+     "limitations": "Small lesions and those deep in the pelvis may be missed; can be confused with normal fat or diverticulitis.",
+     "next_investigations": "CT abdomen if diagnosis is uncertain or symptoms do not settle; usually self-limiting and managed conservatively.",
+     "hindi_explanation": "बड़ी आंत की बाहरी सतह पर चर्बी की छोटी लटकनें (epiploic appendages) होती हैं; इनमें से किसी के मुड़ने या खून रुकने से अचानक दर्द होता है। USG में दर्द वाली जगह पर दबाने से न दबने वाली चमकीली अंडाकार चर्बी की गांठ दिखती है जिसमें रक्त-प्रवाह नहीं होता।",
+     "pearl": "Epiploic appendagitis is a self-limiting mimic of diverticulitis and appendicitis; recognising it avoids unnecessary surgery and antibiotics.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "per-omental-infarction",
+     "name": "Omental infarction",
+     "alt_names": "Segmental omental infarction; omental torsion",
+     "hindi_name": "ओमेंटल इन्फार्क्शन – ओमेंटम (चर्बी की चादर) के हिस्से में खून रुकना",
+     "organ": "Greater omentum",
+     "tags": [
+      "Acute",
+      "Vascular",
+      "Focal"
+     ],
+     "normal": "The greater omentum is a thin, mildly echogenic fatty layer beneath the anterior abdominal wall, compressible and without focal mass.",
+     "abnormal": "A large (commonly over 5 cm), ill-defined or ovoid, hyperechoic, non-compressible fatty mass beneath the anterior abdominal wall, at the site of maximal tenderness, usually in the right lower or right mid abdomen, often between the abdominal wall and the ascending colon / caecum. It may be fixed to the parietal peritoneum. The colon wall is normal; a small amount of fluid may be present.",
+     "doppler": "Little or no flow within the mass on colour Doppler.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Large hyperechoic non-compressible fatty mass under the anterior abdominal wall",
+      "Right-sided location at point of maximal tenderness",
+      "No or minimal internal flow",
+      "Normal adjacent bowel and appendix"
+     ],
+     "report": "A 6.5 x 4.2 cm ill-defined, hyperechoic, non-compressible fatty mass is seen beneath the anterior abdominal wall in the right lumbar region at the site of maximal tenderness, anterior to the ascending colon. No internal vascularity. Appendix is visualised and normal. No collection.",
+     "impression": "Findings suggestive of right-sided segmental omental infarction; CT correlation if clinically required.",
+     "ddx": [
+      "Epiploic appendagitis (smaller, left-sided, adjacent to colon)",
+      "Acute appendicitis with inflamed fat",
+      "Right-sided diverticulitis",
+      "Liposarcoma (rare)",
+      "Mesenteric panniculitis"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US can suggest the diagnosis when a typical fatty mass is seen with a normal appendix, but CT is commonly used for confirmation.",
+     "limitations": "The inflamed fat is non-specific and may be mistaken for secondary inflammation from appendicitis or diverticulitis.",
+     "next_investigations": "CT abdomen to confirm and exclude other causes; usually managed conservatively.",
+     "hindi_explanation": "ओमेंटम पेट की चर्बी की चादर है; इसके किसी हिस्से में खून का बहाव रुकने से दाईं ओर अचानक दर्द होता है। USG में पेट की दीवार के नीचे एक बड़ी, चमकीली, न दबने वाली चर्बी की गांठ दिखती है और अपेंडिक्स सामान्य होता है।",
+     "pearl": "Omental infarction is a recognised mimic of appendicitis in children and obese adults; always try to visualise a normal appendix.",
+     "refs": [
+      "RUMACK",
+      "DAHNERT",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Abdominal wall & hernias",
+   "diseases": [
+    {
+     "id": "aw-abdominal-wall-hernia",
+     "name": "Abdominal wall hernia – general sonographic approach",
+     "alt_names": "Ventral hernia; external abdominal hernia; reducible / irreducible (incarcerated) / obstructed / strangulated hernia",
+     "hindi_name": "हर्निया – पेट की दीवार की कमज़ोरी से अंदर की चीज़ों का बाहर उभरना",
+     "organ": "Anterior abdominal wall and groin",
+     "tags": [
+      "Acquired",
+      "Congenital",
+      "Focal"
+     ],
+     "normal": "The abdominal wall shows skin, subcutaneous fat, the rectus and lateral muscles with their aponeuroses / fascia, and the echogenic peritoneal line, which stays intact and does not bulge outward on Valsalva.",
+     "abnormal": "A defect in the fascia / muscle layer through which a sac protrudes; measure the neck (defect) width. Contents: echogenic omental or preperitoneal fat (compressible, no peristalsis), bowel (gut signature, peristalsis, gas with reverberation, fluid / faeces) or fluid. Assess reducibility with gentle probe pressure and on relaxation. Complications: incarceration (irreducible, no change with pressure), obstruction (dilated fluid-filled loops within the sac and proximal to it), strangulation (thick-walled aperistaltic bowel, fluid in the sac, absent wall flow, echogenic oedematous fat).",
+     "doppler": "Colour Doppler of herniated bowel wall and fat: preserved flow supports viability; absent or markedly reduced flow in thickened incarcerated bowel suggests strangulation. Doppler also identifies the inferior epigastric vessels (landmark for groin hernias).",
+     "advanced": "",
+     "grading": "Described by contents, neck size, reducibility and complications rather than a formal grade. (The European Hernia Society classification of ventral / incisional hernias is used surgically.)",
+     "signs": [
+      "Fascial defect with protruding sac; measure neck width",
+      "Dynamic: sac appears or enlarges on Valsalva / standing / coughing",
+      "Contents: fat (echogenic, non-peristaltic) vs bowel (peristalsis, gas, gut signature)",
+      "Reducible with probe pressure vs irreducible",
+      "Strangulation: thick aperistaltic bowel, fluid in sac, absent Doppler flow"
+     ],
+     "report": "A 1.8 cm defect is seen in the linea alba just above the umbilicus through which omental fat and a small bowel loop herniate on Valsalva. The bowel loop shows peristalsis and normal wall flow; contents reduce with gentle probe pressure. No fluid within the sac.",
+     "impression": "Reducible supraumbilical ventral hernia (defect 1.8 cm) containing omentum and small bowel loop; no sonographic signs of obstruction or strangulation.",
+     "ddx": [
+      "Lipoma",
+      "Seroma / haematoma",
+      "Abscess",
+      "Diastasis recti (no fascial defect)",
+      "Lymph node / soft-tissue tumour",
+      "Endometriosis in scar"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Dynamic US reliably shows most hernias and their contents, but small or occult hernias, deep defects and complex abdominal walls may need CT and clinical correlation.",
+     "limitations": "Operator and patient-cooperation dependent; large hernias and loss of domain are better assessed by CT; obesity limits the study.",
+     "next_investigations": "CT abdomen for large / complex or complicated hernias and surgical planning; urgent surgical referral if strangulation is suspected.",
+     "hindi_explanation": "हर्निया में पेट की दीवार की कमज़ोर जगह या छेद से अंदर की चर्बी या आंत बाहर उभर आती है। USG में खड़े होकर या ज़ोर लगाने (Valsalva) पर छेद, उसके अंदर की चीज़ें और वे वापस जाती हैं या नहीं, यह देखा जाता है।",
+     "pearl": "Always scan hernias dynamically – supine at rest, with Valsalva and, if needed, standing – because many hernias are visible only on straining.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "aw-inguinal-hernia",
+     "name": "Inguinal hernia (direct and indirect)",
+     "alt_names": "Indirect inguinal hernia (oblique, lateral); direct inguinal hernia (medial); inguinoscrotal hernia; congenital hernia (patent processus vaginalis)",
+     "hindi_name": "इंगुइनल हर्निया – जांघ के जोड़ (कमर/ग्रॉइन) का हर्निया",
+     "organ": "Inguinal canal / groin",
+     "tags": [
+      "Acquired",
+      "Congenital",
+      "Focal"
+     ],
+     "normal": "The inguinal canal runs obliquely above the inguinal ligament from the deep ring (lateral to the inferior epigastric vessels) to the superficial ring and contains the spermatic cord (round ligament in females). The posterior wall does not bulge on Valsalva.",
+     "abnormal": "Indirect hernia: the sac enters the deep inguinal ring lateral to the inferior epigastric vessels and on Valsalva slides along the long axis of the canal (lateral to medial, anteroinferiorly) within the cord, and may extend into the scrotum. Direct hernia: the sac protrudes through the posterior wall (Hesselbach triangle) medial to the inferior epigastric vessels and bulges anteriorly towards the probe on Valsalva, usually with a wide neck, and rarely enters the scrotum. Contents may be fat or bowel. Assess reducibility, neck width and complications (incarceration, obstruction, strangulation). In infants, an indirect hernia through a patent processus vaginalis may coexist with hydrocele.",
+     "doppler": "Colour Doppler identifies the inferior epigastric vessels (key landmark) and assesses bowel wall perfusion in irreducible hernias.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Indirect: neck lateral to inferior epigastric vessels; moves along the canal on Valsalva; may reach scrotum",
+      "Direct: neck medial to inferior epigastric vessels; bulges anteriorly through posterior wall on Valsalva",
+      "Fat (echogenic, non-peristaltic) vs bowel (peristalsis, gas) contents",
+      "Bowel in scrotum seen as peristaltic loops beside the testis (inguinoscrotal hernia)"
+     ],
+     "report": "On Valsalva, a hernial sac containing omental fat and a small bowel loop is seen entering the right deep inguinal ring lateral to the inferior epigastric vessels and extending along the inguinal canal into the upper scrotum. Neck measures 1.4 cm. Contents reduce completely on relaxation and gentle pressure; bowel shows peristalsis and normal wall flow. Left side shows no hernia.",
+     "impression": "Right reducible indirect inguinal (inguinoscrotal) hernia containing omentum and bowel; no features of obstruction or strangulation.",
+     "ddx": [
+      "Femoral hernia (below inguinal ligament, medial to femoral vein)",
+      "Hydrocele of the cord / canal of Nuck cyst",
+      "Spermatic cord lipoma",
+      "Inguinal lymphadenopathy",
+      "Undescended testis",
+      "Varicocele",
+      "Groin abscess / pseudoaneurysm"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Dynamic US is very useful to confirm a clinically suspected hernia and separate direct from indirect types, but small occult hernias can be missed and the diagnosis remains largely clinical.",
+     "limitations": "Operator dependent; direct vs indirect separation may be difficult in large hernias with a distorted canal; patients who cannot perform Valsalva limit assessment.",
+     "next_investigations": "Usually none beyond clinical / surgical assessment; MRI or CT for occult groin pain or complicated cases; urgent surgical referral if irreducible and tender.",
+     "hindi_explanation": "इंगुइनल हर्निया में आंत या चर्बी कमर के पास इंगुइनल नली से बाहर आती है। USG में ज़ोर लगाने पर देखा जाता है कि थैली इन्फीरियर एपिगैस्ट्रिक नस के बाहर (indirect) से नली में चलती है या अंदर (direct) से सीधे आगे उभरती है।",
+     "pearl": "The inferior epigastric vessels are the key landmark: indirect = lateral, direct = medial. Indirect inguinal hernia is the commonest hernia in both men and women.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA",
+      "GRAINGER"
+     ]
+    },
+    {
+     "id": "aw-femoral-hernia",
+     "name": "Femoral hernia",
+     "alt_names": "Crural hernia",
+     "hindi_name": "फीमोरल हर्निया – जांघ की नस के पास का हर्निया",
+     "organ": "Femoral canal (groin)",
+     "tags": [
+      "Acquired",
+      "Focal"
+     ],
+     "normal": "The femoral canal lies below the inguinal ligament, medial to the common femoral vein, and contains fat and lymphatics; it does not expand on Valsalva and the femoral vein remains uncompressed.",
+     "abnormal": "A hernial sac passes through the femoral canal below the inguinal ligament, medial to the common femoral vein (and lateral to the lacunar ligament). On Valsalva the sac appears or enlarges and may compress or narrow the femoral vein. The neck is narrow, so contents (often fat, sometimes bowel) are frequently irreducible; incarcerated bowel shows thick wall, fluid in the sac and reduced flow.",
+     "doppler": "Colour Doppler identifies the common femoral vein and artery; the sac lies medial to the vein and may compress it on Valsalva.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Sac below the inguinal ligament, medial to the common femoral vein",
+      "Enlarges on Valsalva and may compress the femoral vein",
+      "Narrow neck; often irreducible"
+     ],
+     "report": "On Valsalva, a hernial sac containing echogenic fat is seen below the right inguinal ligament, medial to the common femoral vein, which is compressed by the sac. The contents are only partially reducible. No bowel loop within the sac.",
+     "impression": "Right femoral hernia containing fat, partially reducible. Surgical referral advised in view of risk of incarceration.",
+     "ddx": [
+      "Inguinal hernia (above the inguinal ligament)",
+      "Enlarged inguinal lymph node (Cloquet node)",
+      "Saphena varix (compressible venous, flow on Doppler)",
+      "Femoral artery pseudoaneurysm",
+      "Psoas abscess",
+      "Lipoma"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US with Doppler can localise the sac relative to the inguinal ligament and femoral vein, but small hernias may be missed and clinical / surgical assessment confirms.",
+     "limitations": "Small, irreducible hernias in obese patients are difficult; can be confused with nodes or a saphena varix.",
+     "next_investigations": "CT in suspected incarceration / obstruction; prompt surgical referral because of high strangulation risk.",
+     "hindi_explanation": "फीमोरल हर्निया जांघ की बड़ी नस (femoral vein) के पास इंगुइनल लिगामेंट के नीचे होता है और महिलाओं में ज़्यादा मिलता है। USG में ज़ोर लगाने पर नस के अंदर की ओर एक थैली उभरती है; इसका मुँह संकरा होने से इसमें आंत फँसने का खतरा ज़्यादा होता है।",
+     "pearl": "Femoral hernias are more common in women than in men, but even in women the indirect inguinal hernia remains commoner; femoral hernias have the highest strangulation risk among groin hernias.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "aw-umbilical-hernia",
+     "name": "Umbilical and paraumbilical hernia",
+     "alt_names": "Congenital umbilical hernia (infants); acquired paraumbilical hernia (adults)",
+     "hindi_name": "नाभि का हर्निया (अम्बिलिकल / पैरा-अम्बिलिकल हर्निया)",
+     "organ": "Umbilical region / linea alba",
+     "tags": [
+      "Congenital",
+      "Acquired",
+      "Focal"
+     ],
+     "normal": "The umbilical ring is closed with intact linea alba; no protrusion of fat or bowel on Valsalva.",
+     "abnormal": "A fascial defect at (umbilical) or adjacent to (paraumbilical – through the linea alba just above or below) the umbilicus, through which preperitoneal fat, omentum or bowel protrudes into a subcutaneous sac, often enlarging on Valsalva. Measure defect width and assess reducibility. Incarcerated contents are irreducible; strangulated bowel shows thick aperistaltic wall, fluid in the sac and poor flow. Ascites may fill the sac in cirrhotic patients.",
+     "doppler": "Assesses perfusion of herniated bowel / omentum; in portal hypertension distinguish from a recanalised paraumbilical vein (caput medusae) which shows venous flow.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Defect at or adjacent to the umbilicus with protruding sac",
+      "Enlarges on Valsalva",
+      "Fat, bowel or ascitic fluid contents",
+      "Thick-walled aperistaltic bowel with fluid in sac = possible strangulation"
+     ],
+     "report": "A 1.2 cm defect is seen in the linea alba just above the umbilicus through which omental fat herniates into the subcutaneous plane on Valsalva. Contents are partially reducible. No bowel within the sac.",
+     "impression": "Paraumbilical hernia (defect 1.2 cm) containing omental fat, partially reducible; no features of strangulation.",
+     "ddx": [
+      "Diastasis recti",
+      "Umbilical granuloma / urachal remnant",
+      "Recanalised paraumbilical vein",
+      "Lipoma",
+      "Sister Mary Joseph nodule (umbilical metastasis)",
+      "Endometriosis"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "Visualising a fascial defect with herniating contents on dynamic US is accepted as sufficient in typical cases.",
+     "limitations": "Obesity limits assessment; very large hernias need CT to assess contents and loss of domain.",
+     "next_investigations": "Usually none; CT for large or complicated hernias; urgent surgical referral if irreducible and painful.",
+     "hindi_explanation": "नाभि के हर्निया में नाभि पर या उसके पास पेट की दीवार के छेद से चर्बी या आंत बाहर उभर आती है। बच्चों में यह जन्मजात होता है और अक्सर अपने आप बंद हो जाता है; बड़ों में मोटापा, कई गर्भ और जलोदर इसके कारण हैं।",
+     "pearl": "Congenital umbilical hernias in infants usually close spontaneously in early childhood, whereas adult paraumbilical hernias do not close and have a narrow neck with risk of incarceration.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "aw-incisional-hernia",
+     "name": "Incisional hernia",
+     "alt_names": "Postoperative ventral hernia; port-site hernia (after laparoscopy)",
+     "hindi_name": "इन्सिज़नल हर्निया – ऑपरेशन के चीरे की जगह का हर्निया",
+     "organ": "Anterior abdominal wall (surgical scar)",
+     "tags": [
+      "Acquired",
+      "Iatrogenic",
+      "Focal"
+     ],
+     "normal": "A healed surgical scar shows an intact, sometimes slightly thickened or irregular fascial layer without a defect, and nothing protrudes through it on Valsalva.",
+     "abnormal": "A defect in the fascia beneath or near a previous incision (most commonly a midline laparotomy, also port sites and stoma sites) through which omentum or bowel herniates, often enlarging on Valsalva. There may be more than one defect along the scar, so the whole scar must be scanned. Assess defect width, contents, reducibility and complications (incarceration, obstruction, strangulation).",
+     "doppler": "Assesses perfusion of incarcerated bowel; helps separate vascular solid lesions in the scar from hernia contents.",
+     "advanced": "",
+     "grading": "European Hernia Society classification (by location and defect width) is used surgically, usually with CT.",
+     "signs": [
+      "Fascial defect under a surgical scar with herniating sac",
+      "Multiple defects along the scar possible",
+      "Enlargement on Valsalva; reducibility assessed with probe pressure"
+     ],
+     "report": "Along the midline laparotomy scar, two fascial defects are seen measuring 2.5 cm (supraumbilical) and 1.1 cm (infraumbilical). Omentum and a non-dilated small bowel loop herniate through the larger defect on Valsalva and reduce with pressure. No fluid in the sac; normal bowel wall flow.",
+     "impression": "Reducible incisional hernias along the midline laparotomy scar (largest defect 2.5 cm) containing omentum and small bowel; no features of obstruction or strangulation.",
+     "ddx": [
+      "Postoperative seroma / haematoma",
+      "Wound abscess",
+      "Suture granuloma",
+      "Scar endometriosis (after caesarean section)",
+      "Desmoid tumour",
+      "Diastasis recti"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "US shows most incisional hernias and their contents on dynamic scanning, but large, multiple or complex defects need CT for surgical planning.",
+     "limitations": "Large hernias, obese patients and abdominal walls distorted by mesh or scarring are difficult; mesh can cause acoustic shadowing.",
+     "next_investigations": "CT abdomen for large / complex hernias, assessment of loss of domain and surgical planning.",
+     "hindi_explanation": "इन्सिज़नल हर्निया पुराने ऑपरेशन के चीरे वाली जगह पर पेट की दीवार कमज़ोर होने से होता है। USG में चीरे के नीचे की परत में छेद और उससे बाहर आती चर्बी या आंत दिखती है; पूरे चीरे को स्कैन करना चाहिए क्योंकि कई छेद हो सकते हैं।",
+     "pearl": "In a woman with a cyclically painful nodule in a caesarean scar, think scar endometriosis rather than hernia.",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "id": "aw-spigelian-hernia",
+     "name": "Spigelian hernia",
+     "alt_names": "Lateral ventral hernia; hernia of the semilunar line; interparietal hernia",
+     "hindi_name": "स्पिगेलियन हर्निया – रेक्टस मांसपेशी के बगल का हर्निया",
+     "organ": "Lateral anterior abdominal wall (Spigelian aponeurosis)",
+     "tags": [
+      "Acquired",
+      "Focal",
+      "Rare"
+     ],
+     "normal": "Lateral to the rectus abdominis, the Spigelian aponeurosis between the linea semilunaris and the rectus is intact, with the external oblique, internal oblique and transversus layers in normal order.",
+     "abnormal": "A defect in the Spigelian aponeurosis at the lateral border of the rectus muscle, most often in the lower abdomen near or below the level of the arcuate line. The sac (fat or bowel) passes through the transversus and internal oblique layers but usually remains deep to the intact external oblique aponeurosis (interparietal), so it is often clinically impalpable. It appears or enlarges on Valsalva with the probe placed transversely at the lateral rectus border.",
+     "doppler": "Used to check perfusion of incarcerated bowel.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Defect at the lateral border of rectus (linea semilunaris), usually lower abdomen",
+      "Interparietal sac deep to intact external oblique aponeurosis",
+      "Visible or enlarging on Valsalva",
+      "Narrow neck – risk of incarceration"
+     ],
+     "report": "On Valsalva, a 1.5 cm defect is seen in the right Spigelian aponeurosis at the lateral border of the rectus abdominis below the umbilicus, with a sac containing omental fat lying deep to the intact external oblique aponeurosis. Contents reduce on relaxation.",
+     "impression": "Right reducible Spigelian hernia containing omental fat.",
+     "ddx": [
+      "Rectus sheath haematoma",
+      "Abdominal wall lipoma",
+      "Abscess",
+      "Desmoid",
+      "Incisional or port-site hernia"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "Dynamic US is a good first test for a suspected Spigelian hernia, but small or reduced hernias may be missed and CT is used when doubt persists.",
+     "limitations": "Small intermittent hernias may not be reproduced during the examination; obesity limits visualisation.",
+     "next_investigations": "CT abdominal wall (ideally with Valsalva) if clinical suspicion persists; surgical referral.",
+     "hindi_explanation": "स्पिगेलियन हर्निया पेट की सीधी मांसपेशी (rectus) के बाहरी किनारे पर होता है और ऊपर की मांसपेशी की परत के नीचे छिपा रहता है, इसलिए हाथ से अक्सर पता नहीं चलता। USG में ज़ोर लगाने पर रेक्टस के बगल में छेद और उसमें चर्बी या आंत दिखती है।",
+     "pearl": "Because the sac lies deep to the intact external oblique aponeurosis, a Spigelian hernia is classically impalpable – US is often the first test to show it.",
+     "refs": [
+      "RADIOPAEDIA",
+      "DAHNERT",
+      "RUMACK"
+     ]
+    },
+    {
+     "id": "aw-epigastric-hernia",
+     "name": "Epigastric hernia",
+     "alt_names": "Linea alba hernia; supraumbilical ventral hernia",
+     "hindi_name": "एपिगैस्ट्रिक हर्निया – नाभि के ऊपर पेट की बीच वाली रेखा का हर्निया",
+     "organ": "Linea alba between xiphoid and umbilicus",
+     "tags": [
+      "Acquired",
+      "Congenital",
+      "Focal"
+     ],
+     "normal": "The linea alba between the xiphoid and the umbilicus is a thin echogenic fibrous band joining the rectus sheaths, without defect.",
+     "abnormal": "A small defect in the linea alba between the xiphoid process and umbilicus through which preperitoneal fat (less often omentum, rarely bowel) protrudes into the subcutaneous tissue, often enlarging on Valsalva. Defects are usually small (a few mm to 1–2 cm), may be multiple, and the contents may be irreducible because of the narrow neck.",
+     "doppler": "Not routinely required; feeding vessels of the herniated fat may be seen.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Small midline linea alba defect above the umbilicus",
+      "Herniated echogenic preperitoneal fat",
+      "May be multiple",
+      "Diastasis recti differs by having no fascial defect"
+     ],
+     "report": "A 6 mm defect is seen in the linea alba about 5 cm above the umbilicus through which echogenic preperitoneal fat protrudes into the subcutaneous plane, increasing on Valsalva and irreducible with probe pressure. No bowel content.",
+     "impression": "Small epigastric (linea alba) hernia containing preperitoneal fat.",
+     "ddx": [
+      "Diastasis recti (widened linea alba, commonly quoted inter-rectus distance above about 2 cm, without defect)",
+      "Subcutaneous lipoma",
+      "Paraumbilical hernia",
+      "Abdominal wall abscess / haematoma"
+     ],
+     "usg_role": "Diagnostic",
+     "usg_role_note": "A clearly demonstrated linea alba defect with herniating fat on dynamic US is accepted as sufficient in typical cases.",
+     "limitations": "Tiny defects may be missed, especially in obese patients; herniated fat can be mistaken for a lipoma.",
+     "next_investigations": "Usually none; surgical referral if symptomatic.",
+     "hindi_explanation": "एपिगैस्ट्रिक हर्निया नाभि और छाती की हड्डी (xiphoid) के बीच पेट की बीच वाली रेखा (linea alba) के छोटे छेद से चर्बी बाहर आने से होता है। USG में बीच की रेखा में छोटा छेद और उसमें से निकलती चमकीली चर्बी दिखती है।",
+     "pearl": "Diastasis recti is a widening of the linea alba without a fascial defect – it is not a true hernia.",
+     "refs": [
+      "RADIOPAEDIA",
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "id": "aw-rectus-sheath-haematoma",
+     "name": "Rectus sheath haematoma",
+     "alt_names": "Rectus abdominis haematoma; abdominal wall haematoma",
+     "hindi_name": "रेक्टस शीथ हीमेटोमा – पेट की सीधी मांसपेशी में खून का थक्का",
+     "organ": "Rectus abdominis muscle and sheath",
+     "tags": [
+      "Acquired",
+      "Traumatic",
+      "Iatrogenic",
+      "Focal"
+     ],
+     "normal": "Each rectus abdominis muscle appears as a hypoechoic striated muscle within its echogenic sheath, symmetric with the opposite side.",
+     "abnormal": "A mass within the rectus muscle or sheath whose appearance changes with time: acute haematoma is often iso- to hyperechoic and heterogeneous; it becomes hypoechoic or complex with fluid–fluid levels and septa, and later anechoic as it liquefies. Above the arcuate line it is usually ovoid / spindle-shaped and confined to one side by the linea alba. Below the arcuate line (no posterior sheath) it can spread across the midline and into the prevesical space, mimicking a pelvic mass. It does not cross the midline above the arcuate line, does not move with respiration and is separate from the peritoneal cavity.",
+     "doppler": "Usually avascular; Doppler may occasionally show active bleeding or an injured inferior epigastric artery / pseudoaneurysm.",
+     "advanced": "",
+     "grading": "CT-based classifications (e.g. Berná types by extent and side) are used for management; not a US grading.",
+     "signs": [
+      "Intramuscular / intrasheath mass with evolving echogenicity",
+      "Spindle-shaped and unilateral above the arcuate line",
+      "May cross midline and extend to prevesical space below the arcuate line",
+      "Avascular on colour Doppler",
+      "Does not move with respiration; extraperitoneal"
+     ],
+     "report": "A 9.6 x 4.2 x 3.8 cm heterogeneous, predominantly hyperechoic, avascular collection is seen within the right rectus abdominis below the umbilicus, spindle-shaped and confined to the rectus sheath without crossing the midline. No intraperitoneal free fluid.",
+     "impression": "Right rectus sheath haematoma (acute / subacute) in a patient on anticoagulation. Correlate with coagulation profile; CT if haemodynamic instability or suspected active bleeding.",
+     "ddx": [
+      "Abdominal wall abscess",
+      "Desmoid tumour / soft-tissue sarcoma",
+      "Spigelian or ventral hernia",
+      "Intraperitoneal haematoma or mass",
+      "Urachal mass (lower midline)"
+     ],
+     "usg_role": "Suggestive",
+     "usg_role_note": "In the right clinical setting (anticoagulation, coughing, trauma) US strongly suggests the diagnosis, but extent and active bleeding are best assessed with CT.",
+     "limitations": "Large haematomas extending into the pelvis or preperitoneal space and active extravasation are underestimated; echogenic acute clot can mimic a solid mass.",
+     "next_investigations": "Contrast-enhanced CT for extent and active bleeding in large or unstable cases; coagulation profile and haemoglobin; follow-up US for resolution.",
+     "hindi_explanation": "रेक्टस शीथ हीमेटोमा पेट की सीधी मांसपेशी के अंदर खून जमने से होता है, अक्सर खून पतला करने की दवा लेने वालों में तेज़ खांसी या चोट के बाद। USG में मांसपेशी के अंदर एक गांठ जैसा संग्रह दिखता है जिसमें रक्त-प्रवाह नहीं होता और समय के साथ उसकी चमक बदलती है।",
+     "pearl": "Elderly women on anticoagulants with sudden painful abdominal wall mass after coughing – rectus sheath haematoma; above the arcuate line it stops at the midline.",
+     "refs": [
+      "RADIOPAEDIA",
+      "DAHNERT",
+      "GRAINGER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Emergency (FAST)",
+   "diseases": [
+    {
+     "id": "per-hemoperitoneum",
+     "name": "Haemoperitoneum and FAST examination",
+     "alt_names": "Intraperitoneal haemorrhage; FAST (Focused Assessment with Sonography in Trauma); eFAST (extended FAST including pleural spaces)",
+     "hindi_name": "हीमोपेरिटोनियम – पेट में खून भरना और FAST जांच",
+     "organ": "Peritoneal cavity (with pericardium and pleura in eFAST)",
+     "tags": [
+      "Acute",
+      "Traumatic",
+      "Emergency"
+     ],
+     "normal": "In the FAST windows no fluid is seen between liver and right kidney, between spleen and left kidney / under the left hemidiaphragm, in the rectovesical / rectouterine pouch, or in the pericardial sac (a trace of pelvic fluid can be physiological in women).",
+     "abnormal": "Free fluid in dependent spaces: hepatorenal space (Morison's pouch, including the inferior tip of the liver and right paracolic gutter), perisplenic / splenorenal space (fluid often collects first in the left subphrenic space above the spleen), and pelvis (behind the bladder or in the pouch of Douglas). Fresh unclotted blood is anechoic; clotted blood is echogenic or heterogeneous and may be mistaken for bowel or solid tissue; a focal echogenic clot near an organ may point to the source. Subxiphoid (or parasternal) view looks for pericardial fluid / tamponade; eFAST adds pleural views for haemothorax and lung views for pneumothorax (absent lung sliding). Non-trauma causes: ruptured ectopic pregnancy, ruptured haemorrhagic ovarian cyst, ruptured HCC / adenoma, splenic rupture, anticoagulant bleed.",
+     "doppler": "Not part of standard FAST; colour Doppler may help separate fluid from vessels and occasionally shows active bleeding.",
+     "advanced": "CEUS (where available, in stable patients) can show solid-organ lacerations and active extravasation; not part of FAST.",
+     "grading": "FAST is reported as positive, negative or indeterminate for each window. Commonly quoted minimum detectable volume in Morison's pouch is about 200–250 mL (varies widely with technique and position).",
+     "signs": [
+      "Anechoic stripe in Morison's pouch (hepatorenal space)",
+      "Fluid in left subphrenic / splenorenal space",
+      "Fluid in rectovesical / rectouterine pouch",
+      "Pericardial fluid on subxiphoid view",
+      "Echogenic clot (sentinel clot) near the injured organ",
+      "eFAST: absent lung sliding / lung point for pneumothorax; anechoic fluid above diaphragm for haemothorax"
+     ],
+     "report": "FAST: RUQ view shows an anechoic fluid stripe in Morison's pouch extending to the inferior liver tip. LUQ view shows fluid in the perisplenic and splenorenal spaces with a heterogeneous echogenic clot adjacent to the splenic lower pole. Pelvic view shows free fluid in the rectovesical pouch. Subxiphoid view: no pericardial effusion. Lung sliding present bilaterally.",
+     "impression": "Positive FAST – free intraperitoneal fluid (likely haemoperitoneum) in RUQ, LUQ and pelvis with perisplenic clot, suggesting splenic injury. Negative for pericardial effusion and pneumothorax.",
+     "ddx": [
+      "Pre-existing ascites (cirrhosis)",
+      "Urine (intraperitoneal bladder rupture)",
+      "Bowel contents (hollow viscus perforation)",
+      "Bile leak",
+      "Physiological pelvic fluid in women",
+      "Perinephric fat / fluid-filled bowel mimicking fluid"
+     ],
+     "usg_role": "Screening",
+     "usg_role_note": "FAST is a rapid bedside triage tool to detect free fluid in trauma; it cannot identify the injured organ reliably or prove the fluid is blood.",
+     "limitations": "May miss small volumes, solid-organ injuries without haemoperitoneum, retroperitoneal, bowel, mesenteric and diaphragmatic injuries; clotted blood and obesity or subcutaneous emphysema reduce accuracy; a negative FAST does not exclude injury.",
+     "next_investigations": "Haemodynamically stable patients: contrast-enhanced CT; unstable patient with positive FAST: urgent surgical referral; repeat FAST if condition changes.",
+     "hindi_explanation": "चोट के बाद पेट में खून भरने को हीमोपेरिटोनियम कहते हैं। FAST एक तेज़ USG जांच है जिसमें लिवर-किडनी के बीच (Morison's pouch), तिल्ली-किडनी के बीच, पेल्विस और दिल की झिल्ली में पानी/खून देखा जाता है; पॉज़िटिव FAST तुरंत आगे की कार्यवाही का संकेत है।",
+     "pearl": "Morison's pouch is the most sensitive single FAST window – include the inferior tip of the liver; in the LUQ look above the spleen, not just between spleen and kidney.",
+     "refs": [
+      "FAST_ACEP",
+      "RUMACK",
+      "MIDDLETON",
+      "AIUM"
+     ]
+    },
+    {
+     "id": "per-pneumoperitoneum",
+     "name": "Pneumoperitoneum (free intraperitoneal gas)",
+     "alt_names": "Free air; hollow viscus perforation; perforated peptic ulcer",
+     "hindi_name": "न्यूमोपेरिटोनियम – पेट की गुहा में खुली हवा (आंत फटने का संकेत)",
+     "organ": "Peritoneal cavity",
+     "tags": [
+      "Acute",
+      "Emergency",
+      "Acquired"
+     ],
+     "normal": "In a supine patient the liver is seen directly beneath the anterior abdominal wall in the epigastrium / right upper quadrant, with a thin peritoneal line and normal lung-like sliding of viscera with respiration; gas lies only within bowel.",
+     "abnormal": "Free gas collects in the non-dependent part of the peritoneal cavity, anterior to the liver in a supine patient. It produces the enhanced peritoneal stripe sign: a brighter, thickened echogenic peritoneal line with posterior reverberation (A-line-like or comet-tail) artefacts that obscure the underlying liver. The artefact shifts with change in patient position (shifting phenomenon). Indirect signs of perforation include free fluid with echoes, focal fluid near the duodenum or appendix, thickened bowel and ileus.",
+     "doppler": "Not useful.",
+     "advanced": "",
+     "grading": "",
+     "signs": [
+      "Enhanced peritoneal stripe sign: bright peritoneal line with posterior reverberation, best over the liver in the supine patient",
+      "Obscuration of the liver by anterior gas artefact",
+      "Shifting of the gas artefact with change of position",
+      "Note: gas under the diaphragm, Rigler (double-wall) sign, football sign and falciform ligament sign are X-ray signs; CT is the most sensitive test"
+     ],
+     "report": "In the supine position, an enhanced peritoneal stripe with posterior reverberation artefacts is seen anterior to the left lobe of the liver in the epigastrium, obscuring the liver, and shifting with change in patient position. Mild echogenic free fluid in the subhepatic region and pelvis.",
+     "impression": "Findings suggestive of pneumoperitoneum (likely hollow viscus perforation). Suggest erect chest X-ray / CT abdomen urgently and surgical review.",
+     "ddx": [
+      "Interposed bowel loop (Chilaiditi sign)",
+      "Gas in bowel anterior to liver",
+      "Lung base artefact",
+      "Abdominal wall emphysema",
+      "Post-operative or post-procedure free gas (expected)"
+     ],
+     "usg_role": "Supportive",
+     "usg_role_note": "US can detect free gas in experienced hands, but its role is limited and confirmation needs an erect chest X-ray or CT.",
+     "limitations": "Very operator dependent; easily confused with bowel gas or lung artefact; small amounts of gas, retroperitoneal gas and the site of perforation are usually not identified; a negative US does not exclude perforation.",
+     "next_investigations": "Erect chest X-ray (or left lateral decubitus abdominal film) and contrast-enhanced CT abdomen to confirm free gas and locate the perforation; urgent surgical referral.",
+     "hindi_explanation": "न्यूमोपेरिटोनियम का अर्थ है पेट की गुहा में आंतों से बाहर हवा होना, जो अक्सर आंत या पेट के अल्सर के फटने से होता है। USG में लिवर के सामने चमकीली मोटी पेरिटोनियल रेखा और उसके पीछे दोहराई जाने वाली लाइनें (reverberation) दिखती हैं, पर पक्की पुष्टि एक्स-रे या CT से की जाती है।",
+     "pearl": "Scan the epigastrium anterior to the liver with the patient supine or slightly left side down, where free gas collects first; a high-frequency linear probe helps show the enhanced peritoneal stripe.",
+     "refs": [
+      "RUMACK",
+      "GRAINGER",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  }
+ ]
+}

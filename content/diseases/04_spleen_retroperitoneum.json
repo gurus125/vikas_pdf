@@ -1,0 +1,1124 @@
+{
+  "chapter_id": "spleen",
+  "chapter_no": 4,
+  "chapter_title": "Spleen, Adrenal Glands and Retroperitoneum",
+  "chapter_hindi": "तिल्ली (स्प्लीन), अधिवृक्क ग्रंथियाँ (एड्रिनल) और रेट्रोपेरिटोनियम",
+  "volume": 2,
+  "intro": "The spleen lies in the left upper quadrant beneath the 9th–11th ribs, posterolateral to the stomach, with its hilum facing anteromedially towards the pancreatic tail and left kidney. It is scanned with a curvilinear 2–5 MHz probe through left intercostal spaces in the coronal/oblique plane, with the patient supine or in right lateral decubitus; varying respiration helps avoid lung and rib shadows. Fasting is not essential for the spleen but is helpful when the adrenals and retroperitoneum are also examined. The normal spleen is crescentic with a smooth convex diaphragmatic surface, homogeneous fine echotexture, and echogenicity equal to or slightly greater than the liver and greater than the renal cortex. Length is measured as the longest craniocaudal dimension through the hilum; an adult length up to about 12 cm (some sources 13 cm) is commonly quoted as normal, and age-related charts are used in children. The right adrenal is seen through the liver, posterior to the IVC and above the upper pole of the right kidney; the left adrenal lies anteromedial to the upper pole of the left kidney, lateral to the aorta, and is often difficult to see in adults. In neonates the adrenals are relatively large, with a hypoechoic cortex and echogenic central medulla. The retroperitoneum (anterior pararenal, perirenal and posterior pararenal spaces, great vessels, nodes and psoas muscles) is assessed along the aorta and IVC in transverse and sagittal planes, using graded compression to displace bowel gas. Normal retroperitoneal lymph nodes are not usually visible on USG. CT and MRI are the reference methods for the adrenals and retroperitoneum.",
+  "intro_hindi": "तिल्ली (spleen) पेट के बाएँ ऊपरी हिस्से में पसलियों के नीचे होती है और इसे पसलियों के बीच से (intercostal) देखा जाता है; वयस्क में इसकी लंबाई लगभग 12–13 cm तक सामान्य मानी जाती है। सामान्य तिल्ली की बनावट समान होती है और यह लिवर जितनी या थोड़ी अधिक चमकीली होती है। अधिवृक्क ग्रंथियाँ (adrenal glands) गुर्दों के ऊपर होती हैं; नवजात शिशुओं में ये आसानी से दिखती हैं पर वयस्कों में, खासकर बाईं ओर, कम दिखती हैं। रेट्रोपेरिटोनियम में aorta, IVC, लिम्फ नोड और psoas मांसपेशी देखी जाती हैं, पर आँतों की गैस के कारण CT/MRI की ज़रूरत अक्सर पड़ती है।",
+  "technique_points": [
+    "Scan the spleen through left intercostal spaces (coronal/oblique) in supine and right lateral decubitus positions; use quiet or varied respiration to avoid lung/rib shadowing.",
+    "Measure splenic length (longest craniocaudal dimension through the hilum); add width and thickness if volume is needed (prolate ellipsoid: L x W x T x 0.52).",
+    "Compare splenic echogenicity with liver and left kidney; scan the whole parenchyma for focal lesions and the hilum for vessels and splenules.",
+    "Use colour/spectral Doppler for splenic vein patency and flow direction, collaterals, splenic artery aneurysm and vascularity of focal lesions.",
+    "Right adrenal: intercostal/subcostal through the liver, posterior to IVC; left adrenal: coronal through spleen/left kidney, lateral to aorta.",
+    "Retroperitoneum: transverse and sagittal sweeps along aorta and IVC from diaphragm to bifurcation with graded compression; compare both psoas muscles.",
+    "State visualisation limits (bowel gas, obesity) and recommend CECT/MRI for incompletely assessed adrenal or retroperitoneal regions."
+  ],
+  "sections": [
+    {
+      "title": "Spleen – size, position and congenital variants",
+      "diseases": [
+        {
+          "id": "spl-splenomegaly",
+          "name": "Splenomegaly",
+          "alt_names": "Enlarged spleen; massive splenomegaly; congestive splenomegaly; hypersplenism (clinical-laboratory term)",
+          "hindi_name": "स्प्लीनोमेगाली – तिल्ली का बढ़ जाना",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Diffuse",
+            "Chronic"
+          ],
+          "normal": "Adult spleen is crescentic with a pointed inferior tip, homogeneous echotexture and length commonly quoted up to about 12 cm (some sources 13 cm); in children normal length varies with age and charts should be used.",
+          "abnormal": "The spleen exceeds the normal length, its inferior tip becomes rounded and it extends below the lower pole of the left kidney, anterior to the kidney or medially towards/over the aorta. Echotexture may be homogeneous (congestion, infection, haematological disease) or show focal lesions (lymphoma, metastases, abscesses, infarcts, granulomas, Gamna–Gandy bodies). Causes: congestive (cirrhosis/portal hypertension, splenic or portal vein thrombosis, cardiac failure); infective (malaria, kala-azar, typhoid, infectious mononucleosis, tuberculosis, HIV, infective endocarditis); haematological (haemolytic anaemias such as thalassaemia and hereditary spherocytosis, leukaemias, lymphoma, myeloproliferative disorders); storage and infiltrative (Gaucher disease, amyloidosis); and autoimmune (SLE, Felty syndrome).",
+          "doppler": "Assess splenic and portal vein patency, diameter and flow direction; look for portosystemic collaterals (splenorenal, short gastric) supporting portal hypertension, and splenic vein thrombosis.",
+          "advanced": "Spleen stiffness measurement (shear-wave/transient elastography) is used as a non-invasive marker of clinically significant portal hypertension in chronic liver disease.",
+          "grading": "No universal USG grading; length-based categories vary between sources. Commonly, length above about 12–13 cm is enlarged and above about 20 cm is described as massive. Clinically, massive splenomegaly extends into the left iliac fossa or across the midline. Volume (L x W x T x 0.52) can be used for follow-up.",
+          "signs": [
+            "Rounded inferior tip extending below the lower pole of left kidney",
+            "Spleen extending anterior to the left kidney or medially across the aorta",
+            "Associated portal hypertension features (collaterals, dilated splenic vein)",
+            "Diffuse vs focal pattern guides the cause"
+          ],
+          "report": "Spleen is enlarged, measuring 16.4 cm in length, with homogeneous echotexture and no focal lesion. Splenic vein at hilum measures 11 mm with hepatopetal flow. Liver shows coarse echotexture with irregular surface. Few splenorenal collaterals noted.",
+          "impression": "Moderate splenomegaly with features of chronic liver disease and portal hypertension.",
+          "ddx": [
+            "Left upper quadrant mass (renal, adrenal, retroperitoneal)",
+            "Enlarged left lobe of liver extending to the left",
+            "Normal variant long thin spleen in a tall individual",
+            "Splenic cyst or tumour enlarging spleen"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably measures splenic size and shows splenomegaly; the cause requires clinical, laboratory and further imaging correlation.",
+          "limitations": "Length alone varies with body habitus and measurement plane; very large spleens may exceed the field of view; the cause is often not evident on USG.",
+          "next_investigations": "Blood counts and peripheral smear, malaria/kala-azar tests and liver function as indicated; CECT/PET-CT for suspected lymphoma; endoscopy for varices in portal hypertension.",
+          "hindi_explanation": "तिल्ली का सामान्य से बड़ा हो जाना स्प्लीनोमेगाली कहलाता है, जो लिवर सिरोसिस, मलेरिया, कालाज़ार, थैलेसीमिया, ल्यूकीमिया जैसी बीमारियों में होता है। USG में तिल्ली की लंबाई 12–13 cm से अधिक मिलती है और उसका निचला सिरा गोल होकर बाएँ गुर्दे से नीचे तक पहुँच जाता है।",
+          "pearl": "Common causes of massive splenomegaly in India: chronic myeloid leukaemia, myelofibrosis, kala-azar, chronic malaria (hyper-reactive malarial splenomegaly), thalassaemia major and non-cirrhotic portal hypertension.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-accessory-spleen",
+          "name": "Accessory spleen (splenule)",
+          "alt_names": "Splenunculus; splenule; supernumerary spleen; intrapancreatic accessory spleen",
+          "hindi_name": "एक्सेसरी स्प्लीन – मुख्य तिल्ली के पास छोटी अतिरिक्त तिल्ली",
+          "organ": "Spleen",
+          "tags": [
+            "Congenital",
+            "Normal-variant",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "The splenic hilum normally contains only the splenic vessels and fat.",
+          "abnormal": "A common congenital variant (seen in a substantial minority of people; commonly quoted 10–30% at autopsy) resulting from failure of fusion of splenic tissue. It appears as a small, round or oval, well-defined nodule, usually around 1–2 cm, most often near the splenic hilum or lower pole, with echotexture and echogenicity identical to the spleen. Less common sites include the gastrosplenic/splenorenal ligaments and the pancreatic tail (intrapancreatic accessory spleen). After splenectomy, an accessory spleen may enlarge and cause recurrence of haematological disease (e.g. ITP).",
+          "doppler": "A vascular pedicle arising from a branch of the splenic artery/vein may be seen on colour Doppler, supporting the diagnosis.",
+          "advanced": "CEUS shows enhancement identical to the spleen in all phases.",
+          "grading": "",
+          "signs": [
+            "Round nodule near splenic hilum, isoechoic to spleen",
+            "Vascular hilum from splenic vessels on colour Doppler",
+            "Behaves like spleen on CEUS"
+          ],
+          "report": "A well-defined round nodule measuring 1.4 cm is seen near the splenic hilum, isoechoic to splenic parenchyma, with a small vascular pedicle on colour Doppler.",
+          "impression": "Small nodule near splenic hilum – likely accessory spleen (splenule).",
+          "ddx": [
+            "Lymph node at splenic hilum",
+            "Pancreatic tail neuroendocrine tumour (for intrapancreatic splenule)",
+            "Left adrenal mass",
+            "Splenosis (after trauma/surgery)",
+            "Exophytic splenic lesion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical location and identical echotexture are strongly suggestive; atypical sites require confirmation with nuclear medicine or MRI.",
+          "limitations": "Small splenules may be missed; intrapancreatic or atypically located splenules mimic tumours or nodes.",
+          "next_investigations": "Tc-99m heat-damaged red blood cell scintigraphy (or SPECT) or MRI to confirm splenic tissue when it mimics a tumour; usually no further test for a typical hilar splenule.",
+          "hindi_explanation": "कई लोगों में मुख्य तिल्ली के पास एक छोटी अतिरिक्त तिल्ली होती है, जो जन्म से होती है और आम तौर पर हानिरहित है। USG में यह तिल्ली जैसी ही बनावट वाली छोटी गोल गाँठ की तरह दिखती है।",
+          "pearl": "In a patient with recurrent ITP after splenectomy, search for an enlarged accessory spleen.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-wandering-spleen",
+          "name": "Wandering spleen",
+          "alt_names": "Ectopic spleen; floating spleen; splenic ptosis; torsion of wandering spleen",
+          "hindi_name": "वांडरिंग स्प्लीन – अपनी जगह से खिसकी हुई (भटकती) तिल्ली",
+          "organ": "Spleen",
+          "tags": [
+            "Congenital",
+            "Acquired",
+            "Rare",
+            "Emergency"
+          ],
+          "normal": "Spleen lies in the left upper quadrant, held by the gastrosplenic and splenorenal ligaments.",
+          "abnormal": "Due to absent or lax suspensory ligaments, the spleen lies in an abnormal position (lower abdomen or pelvis) on a long vascular pedicle, and the left upper quadrant is empty of spleen. It is seen in children and in women of reproductive age. It may present as a mobile abdominal mass or with acute pain due to torsion. In torsion the spleen is enlarged and hypoechoic or heterogeneous due to congestion and infarction, and the twisted pedicle may be seen as a whirl.",
+          "doppler": "Colour Doppler shows reduced or absent parenchymal flow in torsion; twisting of the splenic vessels (whirlpool sign) may be seen in the pedicle.",
+          "advanced": "CEUS can show absent or reduced parenchymal enhancement with torsion/infarction.",
+          "grading": "",
+          "signs": [
+            "Empty left upper quadrant with spleen-shaped mass elsewhere",
+            "Whirlpool sign of twisted vascular pedicle (USG/CT)",
+            "Absent parenchymal flow in torsion",
+            "Enlarged hypoechoic spleen in torsion"
+          ],
+          "report": "Spleen is not seen in its normal position in the left hypochondrium. A spleen-shaped organ measuring 14 cm is seen in the left lower abdomen with heterogeneous hypoechoic echotexture. A whirled vascular pedicle is noted near its hilum; colour Doppler shows absent parenchymal flow.",
+          "impression": "Wandering spleen in the left lower abdomen with features of torsion and infarction – urgent CECT and surgical referral.",
+          "ddx": [
+            "Other abdominal mass (ovarian, mesenteric)",
+            "Splenomegaly with inferior extension",
+            "Ectopic kidney",
+            "Splenosis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG with Doppler can suggest an ectopic spleen and torsion, but CECT confirms position, pedicle twist and infarction.",
+          "limitations": "Bowel gas may obscure a pelvic spleen; intermittent torsion may show normal flow between episodes.",
+          "next_investigations": "CECT to confirm ectopic position, whirled pedicle and infarction; urgent surgical referral if torsion suspected.",
+          "hindi_explanation": "जब तिल्ली को अपनी जगह पकड़े रखने वाले लिगामेंट ढीले या अनुपस्थित होते हैं, तो तिल्ली पेट के निचले हिस्से में खिसक जाती है और अपनी नस-धमनी पर मुड़ (torsion) सकती है। USG में तिल्ली अपनी जगह पर नहीं मिलती और कहीं और दिखती है; मुड़ने पर Doppler में खून का बहाव कम या बंद मिलता है।",
+          "pearl": "An 'absent' spleen in the left upper quadrant with a mass elsewhere in the abdomen should prompt a search for a wandering spleen.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-asplenia-polysplenia",
+          "name": "Asplenia and polysplenia (heterotaxy)",
+          "alt_names": "Heterotaxy syndrome; right isomerism (asplenia, Ivemark syndrome); left isomerism (polysplenia); situs ambiguus",
+          "hindi_name": "एस्प्लीनिया/पॉलीस्प्लीनिया – तिल्ली का न होना या कई छोटी तिल्लियाँ होना",
+          "organ": "Spleen",
+          "tags": [
+            "Congenital",
+            "Paediatric",
+            "Rare"
+          ],
+          "normal": "Situs solitus: single spleen in the left upper quadrant, liver on the right, aorta to the left and IVC to the right of the spine.",
+          "abnormal": "Heterotaxy is abnormal arrangement of thoraco-abdominal organs. Asplenia (right isomerism): spleen absent, midline/symmetrical liver, aorta and IVC on the same side of the spine, bilateral right-sidedness, and frequent severe cyanotic congenital heart disease. Polysplenia (left isomerism): multiple small spleens (often in the right or left upper quadrant), interrupted IVC with azygos or hemiazygos continuation, bilateral left-sidedness, and associations such as biliary atresia, intestinal malrotation, preduodenal portal vein and a short pancreas. On USG, check the number and site of spleens, liver and gallbladder position, the aorta–IVC relationship and stomach side.",
+          "doppler": "Colour Doppler helps identify an absent intrahepatic IVC with a dilated azygos channel posterior to the aorta (polysplenia) and the relative positions of aorta and IVC.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "No splenic tissue anywhere (asplenia)",
+            "Multiple small splenic nodules (polysplenia)",
+            "Aorta and IVC on the same side of the spine (asplenia)",
+            "Interrupted IVC with azygos continuation (polysplenia)"
+          ],
+          "report": "Liver is midline/symmetrical. No splenic tissue is identified in the left or right upper quadrant. Aorta and IVC lie on the same (right) side of the spine. Stomach lies to the left.",
+          "impression": "Absent spleen with abnormal visceral and vascular arrangement – suggestive of heterotaxy with asplenia (right isomerism). Echocardiography and CT recommended.",
+          "ddx": [
+            "Post-splenectomy state",
+            "Autosplenectomy (sickle cell disease)",
+            "Splenosis",
+            "Wandering spleen (empty LUQ)",
+            "Accessory spleens with normal spleen"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG suggests heterotaxy by showing absent/multiple spleens and abnormal vessel arrangement, but full evaluation needs echocardiography and CT/MRI.",
+          "limitations": "Small spleens may be missed and bowel gas limits assessment; cardiac anomalies require echocardiography.",
+          "next_investigations": "Echocardiography for congenital heart disease; CT/MRI for visceral and vascular anatomy; blood smear (Howell–Jolly bodies) and nuclear scintigraphy for functional splenic tissue.",
+          "hindi_explanation": "यह जन्मजात स्थिति है जिसमें शरीर के अंग अपनी सामान्य दाईं-बाईं जगह पर नहीं होते; इसमें तिल्ली बिल्कुल नहीं होती (asplenia) या कई छोटी तिल्लियाँ होती हैं (polysplenia)। इसके साथ अक्सर दिल की जन्मजात बीमारी होती है, इसलिए echo जाँच ज़रूरी है।",
+          "pearl": "Asplenia goes with severe cyanotic heart disease and infection risk; polysplenia goes with interrupted IVC with azygos continuation and biliary atresia.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spleen – focal lesions",
+      "diseases": [
+        {
+          "id": "spl-mass-approach",
+          "name": "Splenic mass (approach)",
+          "alt_names": "Focal splenic lesion; splenic space-occupying lesion; splenic nodule",
+          "hindi_name": "तिल्ली में गाँठ – जाँच का तरीका",
+          "organ": "Spleen",
+          "tags": [
+            "Focal",
+            "Neoplastic",
+            "Acquired"
+          ],
+          "normal": "Normal spleen has uniform fine echotexture without focal lesions.",
+          "abnormal": "Classify the lesion as cystic, solid or mixed; single or multiple; and interpret with clinical context. Cystic: epidermoid (true) cyst, post-traumatic pseudocyst, hydatid cyst, abscess, lymphangioma, liquefied haematoma or infarct. Solid hyperechoic: haemangioma (commonest benign tumour), hamartoma. Solid hypoechoic: lymphoma (commonest splenic malignancy), metastases (e.g. melanoma, breast, lung, ovary), sarcoidosis, microabscesses, extramedullary haematopoiesis. Peripheral wedge-shaped hypoechoic area: infarct. Large heterogeneous aggressive mass with haemorrhage: angiosarcoma (rare, commonest primary non-lymphoid splenic malignancy). Multiple tiny echogenic foci: granulomas or Gamna–Gandy bodies.",
+          "doppler": "Assess internal vascularity (hamartoma and some metastases are vascular; abscesses and cysts are avascular) and the hilar vessels.",
+          "advanced": "CEUS improves detection and characterisation: infarcts and abscesses do not enhance; benign lesions often remain iso-enhancing in the late phase, whereas marked late-phase washout favours malignancy (with overlap).",
+          "grading": "",
+          "signs": [
+            "Wedge-shaped peripheral hypoechoic lesion – infarct",
+            "Well-defined hyperechoic lesion – haemangioma",
+            "Multiple hypoechoic lesions – lymphoma, metastases, microabscesses, sarcoid",
+            "Target / wheel-within-a-wheel lesions – fungal microabscesses"
+          ],
+          "report": "Spleen measures 11.8 cm. A well-defined hypoechoic solid lesion of 2.8 x 2.4 cm is seen in the upper pole with minimal internal vascularity. No other focal lesion.",
+          "impression": "Solitary hypoechoic solid splenic lesion – non-specific; differentials include lymphoma, metastasis and hamartoma. CECT/MRI and clinical correlation advised.",
+          "ddx": [
+            "Lymphoma",
+            "Metastasis",
+            "Haemangioma",
+            "Hamartoma",
+            "Abscess",
+            "Infarct",
+            "Sarcoidosis",
+            "Angiosarcoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects and broadly categorises splenic lesions, but most solid lesions need CECT/MRI, CEUS or biopsy for characterisation.",
+          "limitations": "Isoechoic lesions and lesions under the ribs/diaphragm can be missed; appearances of benign and malignant solid lesions overlap.",
+          "next_investigations": "CECT or MRI; CEUS where available; PET-CT if lymphoma or metastasis suspected; USG-guided biopsy in selected cases after weighing bleeding risk.",
+          "hindi_explanation": "तिल्ली में गाँठ मिलने पर पहले देखा जाता है कि वह सिस्ट है या ठोस, एक है या कई, और मरीज़ को बुखार, कैंसर या चोट का इतिहास है या नहीं। तिल्ली की सबसे आम सौम्य गाँठ hemangioma और सबसे आम कैंसर lymphoma है।",
+          "pearl": "Most incidental solid splenic lesions in healthy patients are benign (often haemangioma), but in a patient with known malignancy or lymphoma, a new splenic lesion must be investigated.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-cyst",
+          "name": "Splenic cyst",
+          "alt_names": "Epidermoid (epithelial, true) splenic cyst; splenic pseudocyst (false cyst, post-traumatic); non-parasitic splenic cyst",
+          "hindi_name": "तिल्ली में सिस्ट – तरल से भरी थैली",
+          "organ": "Spleen",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Congenital",
+            "Acquired"
+          ],
+          "normal": "No cystic lesion in the spleen.",
+          "abnormal": "Non-parasitic cysts are either true (epithelial-lined, e.g. epidermoid; congenital, often in children and young adults) or false (pseudocysts without lining, usually after trauma, infarction or infection); false cysts are commonly quoted as the majority. A simple cyst appears as a well-defined, round, anechoic lesion with an imperceptible wall and posterior acoustic enhancement. Epidermoid cysts may show wall trabeculation or septa and low-level internal echoes (cholesterol crystals or haemorrhage). False cysts often show wall calcification and internal debris. Large cysts may cause left upper quadrant pain or rarely rupture.",
+          "doppler": "No internal vascularity; septa are avascular or minimally vascular.",
+          "advanced": "CEUS confirms absence of enhancement within the cyst.",
+          "grading": "",
+          "signs": [
+            "Anechoic lesion with posterior acoustic enhancement",
+            "Imperceptible wall (simple) or trabeculated wall (epidermoid)",
+            "Wall calcification (more typical of false cyst)",
+            "No internal flow"
+          ],
+          "report": "A well-defined anechoic cystic lesion measuring 4.6 x 4.2 cm is seen in the lower pole of spleen with thin imperceptible wall and posterior acoustic enhancement. No septation, internal echoes or vascularity.",
+          "impression": "Simple splenic cyst. In endemic areas, hydatid serology may be considered.",
+          "ddx": [
+            "Hydatid cyst (CE1)",
+            "Splenic abscess",
+            "Lymphangioma",
+            "Liquefied haematoma or infarct",
+            "Cystic metastasis",
+            "Pancreatic pseudocyst extending into spleen"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably confirms the cystic nature of a simple splenic cyst; distinguishing true, false and early hydatid cysts may need serology or CT.",
+          "limitations": "Cannot reliably separate epidermoid from false cyst; CE1 hydatid cyst may look identical; complicated cysts may mimic solid or infective lesions.",
+          "next_investigations": "Usually USG follow-up for small asymptomatic cysts; hydatid serology in endemic areas; CT/MRI for complex or large cysts; surgical referral for large symptomatic cysts.",
+          "hindi_explanation": "तिल्ली में तरल से भरी थैली को सिस्ट कहते हैं; यह जन्मजात हो सकती है या पुरानी चोट के बाद बनती है। USG में यह साफ़ किनारों वाली काली (anechoic) गोल थैली दिखती है जिसके पीछे ज़्यादा चमक (posterior enhancement) होती है।",
+          "pearl": "In India always consider hydatid disease for a splenic cyst – look for a double-line wall, daughter cysts or floating membranes, and examine the liver.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-abscess",
+          "name": "Splenic abscess (including microabscesses)",
+          "alt_names": "Pyogenic splenic abscess; fungal (Candida) microabscesses; tuberculous splenic abscess; hepatosplenic candidiasis; melioidosis",
+          "hindi_name": "तिल्ली में फोड़ा (एब्सेस) – तिल्ली में मवाद",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Infective",
+            "Focal"
+          ],
+          "normal": "Homogeneous splenic parenchyma without focal hypoechoic lesions.",
+          "abnormal": "Pyogenic abscess (haematogenous spread e.g. infective endocarditis, infected infarct, trauma, contiguous infection; also typhoid and melioidosis in India) appears as a single or few hypoechoic to anechoic lesions with irregular, thick walls, internal debris, septa or fluid levels; gas appears as bright echogenic foci with dirty shadowing. Microabscesses (usually <2 cm, multiple) occur in immunocompromised patients: fungal (Candida) lesions may show a 'wheel-within-a-wheel' pattern (hypoechoic rim, echogenic inner ring, central hypoechoic nidus) or a bull's-eye/target pattern, later uniformly hypoechoic and finally echogenic or calcified on healing. Tuberculosis may produce multiple small hypoechoic nodules (miliary) or larger lesions, which may later calcify.",
+          "doppler": "No internal vascularity; peripheral rim hyperaemia may be present.",
+          "advanced": "CEUS shows non-enhancing contents with rim/septal enhancement and improves detection of small lesions.",
+          "grading": "",
+          "signs": [
+            "Wheel-within-a-wheel pattern (fungal microabscess)",
+            "Bull's-eye/target lesions (Candida; also seen in metastases/lymphoma)",
+            "Complex hypoechoic lesion with debris and gas foci (pyogenic)",
+            "Multiple tiny hypoechoic lesions (miliary TB, fungal)"
+          ],
+          "report": "Spleen is mildly enlarged (13.6 cm) and shows multiple small (5–12 mm) hypoechoic lesions, some with an echogenic centre and hypoechoic rim (target pattern), without internal vascularity. Similar lesions are noted in the liver.",
+          "impression": "Multiple target-type lesions in spleen and liver in a neutropenic patient – suggestive of hepatosplenic candidiasis (fungal microabscesses). Clinical/microbiological correlation advised.",
+          "ddx": [
+            "Lymphoma",
+            "Metastases",
+            "Infarcts",
+            "Sarcoidosis",
+            "Necrotic tumour",
+            "Splenic cyst with haemorrhage"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows lesions consistent with abscess in the right clinical setting, but confirmation needs culture/aspiration or response to treatment.",
+          "limitations": "Microabscesses may be too small to see, and in neutropenic patients may become visible only after neutrophil recovery; appearances overlap with lymphoma and metastases.",
+          "next_investigations": "CECT/MRI for extent; blood cultures, echocardiography (endocarditis) and fungal markers; USG-guided aspiration or drainage for culture.",
+          "hindi_explanation": "तिल्ली में मवाद भरने को splenic abscess कहते हैं; कमज़ोर प्रतिरोधक क्षमता वाले मरीज़ों में फफूँद (Candida) या टीबी से कई छोटे-छोटे फोड़े हो सकते हैं। USG में कम चमकीली या मिश्रित गाँठें दिखती हैं; फफूँद में 'पहिये के अंदर पहिया' जैसा पैटर्न दिख सकता है।",
+          "pearl": "Hepatosplenic candidiasis lesions often appear only when the neutrophil count recovers; a normal scan during neutropenia does not exclude it.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-hydatid-cyst",
+          "name": "Splenic hydatid cyst",
+          "alt_names": "Splenic echinococcosis; cystic echinococcosis (CE) of spleen; Echinococcus granulosus cyst",
+          "hindi_name": "तिल्ली में हाइडैटिड सिस्ट – कुत्ते के फीते-कृमि (tapeworm) से बनी सिस्ट",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Infective",
+            "Focal"
+          ],
+          "normal": "No cystic lesion in the spleen.",
+          "abnormal": "Splenic involvement is uncommon, usually with liver involvement, and may follow systemic dissemination. Appearances follow the WHO-IWGE classification used for the liver: CE1 – unilocular anechoic cyst with a visible double-line wall and possible hydatid sand; CE2 – multivesicular cyst with daughter cysts (honeycomb or rosette appearance); CE3a – detached endocyst (floating membranes); CE3b – daughter cysts within a solid matrix; CE4 – heterogeneous solid-looking content (ball-of-wool appearance); CE5 – solid content with a thick calcified wall. CL is a unilocular cyst without definite parasitic signs.",
+          "doppler": "No internal vascularity; helps separate from vascular lesions.",
+          "advanced": "",
+          "grading": "WHO-IWGE classification: CL, CE1–CE2 (active), CE3a–CE3b (transitional), CE4–CE5 (inactive). Gharbi classification (types I–V) is the older USG system.",
+          "signs": [
+            "Double-line sign of cyst wall (CE1)",
+            "Daughter cysts – honeycomb/rosette appearance (CE2)",
+            "Floating detached membranes – water-lily sign (CE3a)",
+            "Ball-of-wool sign (CE4)",
+            "Hydatid sand moving on change of position (snowstorm appearance)"
+          ],
+          "report": "A well-defined cystic lesion measuring 6.8 x 6.2 cm is seen in the spleen containing multiple peripherally arranged daughter cysts, giving a honeycomb appearance. No internal vascularity. Liver shows a 4 cm similar cyst in segment VII.",
+          "impression": "Multivesicular cystic lesion of spleen with similar hepatic lesion – consistent with hydatid disease (CE2). Hydatid serology and CT recommended.",
+          "ddx": [
+            "Simple or epidermoid cyst (vs CE1)",
+            "Splenic abscess",
+            "Cystic neoplasm or lymphangioma",
+            "Liquefied haematoma",
+            "Pseudocyst with calcified wall (vs CE5)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Daughter cysts or detached membranes are highly suggestive in endemic areas, but CE1 resembles a simple cyst and serology/CT are used for confirmation.",
+          "limitations": "CE1 and CE4 lesions may be indistinguishable from simple cyst or solid mass respectively; extent of extra-splenic disease needs further imaging.",
+          "next_investigations": "Hydatid serology; CT of abdomen and chest X-ray/CT to look for liver and lung involvement; surgical/medical referral. Avoid blind aspiration.",
+          "hindi_explanation": "हाइडैटिड सिस्ट कुत्ते के फीता-कृमि (Echinococcus) के अंडों से होने वाली सिस्ट है, जो ज़्यादातर लिवर में और कभी-कभी तिल्ली में बनती है। USG में दोहरी दीवार, अंदर छोटी-छोटी बेटी-सिस्टें या तैरती झिल्लियाँ दिखती हैं।",
+          "pearl": "Splenic hydatid is usually accompanied by hepatic disease – always scan the liver and request a chest X-ray.",
+          "refs": [
+            "RUMACK",
+            "WHO_MANUAL",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-hemangioma",
+          "name": "Splenic haemangioma",
+          "alt_names": "Splenic hemangioma; cavernous haemangioma of spleen; splenic haemangiomatosis (diffuse)",
+          "hindi_name": "तिल्ली का हीमैंजियोमा – रक्त-वाहिकाओं की सौम्य गाँठ",
+          "organ": "Spleen",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal",
+            "Vascular"
+          ],
+          "normal": "Uniform splenic echotexture without focal echogenic lesions.",
+          "abnormal": "The commonest benign neoplasm of the spleen, usually an incidental solitary lesion. Typically a well-defined, homogeneous, hyperechoic nodule, similar to hepatic haemangioma. Larger lesions may be heterogeneous with cystic spaces (cavernous type) and may contain punctate or curvilinear calcifications. Multiple lesions or diffuse haemangiomatosis may occur, sometimes as part of systemic angiomatosis; large lesions can rarely bleed or cause Kasabach–Merritt phenomenon (consumptive coagulopathy).",
+          "doppler": "Usually little or no detectable internal flow on colour Doppler due to slow flow; some show peripheral or internal vessels.",
+          "advanced": "CEUS enhancement patterns are variable (peripheral nodular enhancement with fill-in, or homogeneous enhancement); typically no late-phase washout.",
+          "grading": "",
+          "signs": [
+            "Well-defined homogeneous hyperechoic nodule",
+            "Cystic spaces in larger (cavernous) lesions",
+            "Minimal colour flow despite vascular nature",
+            "No late-phase washout on CEUS"
+          ],
+          "report": "A well-defined homogeneous hyperechoic lesion measuring 1.8 x 1.6 cm is seen in the mid pole of spleen without posterior shadowing or internal vascularity. Spleen is normal in size.",
+          "impression": "Small well-defined echogenic splenic lesion – most likely splenic haemangioma. No follow-up needed if asymptomatic and stable; MRI if atypical.",
+          "ddx": [
+            "Hamartoma",
+            "Echogenic metastasis",
+            "Lymphangioma (cystic)",
+            "Littoral cell angioma (multiple)",
+            "Angiosarcoma (large heterogeneous)",
+            "Calcified granuloma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The echogenic well-defined appearance is suggestive, but unlike liver haemangioma, splenic lesions are less often characterised on USG alone; MRI/CEUS confirm.",
+          "limitations": "Overlap with hamartoma and metastases; heterogeneous large lesions cannot be distinguished from angiosarcoma on USG.",
+          "next_investigations": "MRI (T2 hyperintense with characteristic enhancement) or CEUS for atypical or growing lesions; follow-up USG for small typical lesions.",
+          "hindi_explanation": "हीमैंजियोमा तिल्ली की सबसे आम सौम्य (non-cancerous) गाँठ है जो छोटी रक्त-वाहिकाओं के गुच्छे से बनती है। USG में यह साफ़ किनारों वाली सफ़ेद (hyperechoic) गोल गाँठ दिखती है।",
+          "pearl": "Haemangioma is the commonest benign splenic tumour; lymphoma is the commonest splenic malignancy.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-lymphoma",
+          "name": "Splenic lymphoma",
+          "alt_names": "Lymphomatous involvement of spleen (Hodgkin / non-Hodgkin lymphoma); primary splenic lymphoma (rare)",
+          "hindi_name": "तिल्ली का लिम्फोमा – तिल्ली में लसीका ग्रंथि (lymph) का कैंसर",
+          "organ": "Spleen",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Diffuse",
+            "Focal"
+          ],
+          "normal": "Spleen of normal size with homogeneous echotexture.",
+          "abnormal": "Lymphoma is the commonest malignancy of the spleen, usually as secondary involvement in Hodgkin or non-Hodgkin lymphoma. Patterns: homogeneous splenomegaly without focal lesions (diffuse infiltration); miliary/micronodular (multiple tiny hypoechoic nodules); multiple focal hypoechoic masses, which may be markedly hypoechoic and almost cyst-like but without true posterior enhancement; and a large solitary mass. Target lesions can occur. A normal-sized spleen may still be involved, and an enlarged spleen is not necessarily involved. Look for retroperitoneal, mesenteric and splenic hilar lymphadenopathy.",
+          "doppler": "Focal lesions may show some internal vascularity; vessels pass through rather than being occluded.",
+          "advanced": "CEUS may increase detection of focal lesions (hypoenhancing in late phase).",
+          "grading": "Staging (Lugano classification) is based on PET-CT/CT, not USG; splenic involvement is considered in staging.",
+          "signs": [
+            "Multiple hypoechoic, almost anechoic nodules (pseudocystic) with internal flow",
+            "Diffuse splenomegaly with uniform echotexture",
+            "Associated retroperitoneal/mesenteric lymphadenopathy",
+            "Large solitary hypoechoic mass"
+          ],
+          "report": "Spleen is enlarged (15.8 cm) with multiple well-defined markedly hypoechoic nodules ranging from 1 to 3.5 cm, some showing internal vascularity. Multiple enlarged para-aortic and splenic hilar lymph nodes are noted.",
+          "impression": "Splenomegaly with multiple hypoechoic splenic lesions and retroperitoneal lymphadenopathy – lymphoma is the leading consideration. PET-CT and node biopsy recommended.",
+          "ddx": [
+            "Metastases",
+            "Fungal or tuberculous microabscesses",
+            "Sarcoidosis",
+            "Leukaemic infiltration",
+            "Extramedullary haematopoiesis",
+            "Infarcts"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG may show splenomegaly or focal lesions supporting lymphomatous involvement, but diagnosis needs histology and staging needs PET-CT.",
+          "limitations": "Diffuse infiltration may be invisible; USG cannot reliably distinguish lymphoma from other hypoechoic lesions or stage the disease.",
+          "next_investigations": "PET-CT (or CECT) for staging; biopsy of the most accessible lymph node (or USG-guided core biopsy); bone marrow evaluation as indicated.",
+          "hindi_explanation": "लिम्फोमा लसीका ग्रंथियों का कैंसर है जो तिल्ली में भी फैल सकता है और यह तिल्ली का सबसे आम कैंसर है। USG में तिल्ली बड़ी दिख सकती है या उसमें बहुत कम चमक वाली (काली-सी) कई गाँठें दिखती हैं; साथ में पेट की लिम्फ नोड भी बढ़ी होती हैं।",
+          "pearl": "Very hypoechoic 'cyst-like' splenic nodules that show internal Doppler flow and lack true posterior enhancement suggest lymphoma, not cysts.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-calcification",
+          "name": "Splenic calcification (granulomas, Gamna–Gandy bodies)",
+          "alt_names": "Calcified splenic granulomas; splenic microcalcifications; siderotic nodules (Gamna–Gandy bodies); calcified splenic artery",
+          "hindi_name": "तिल्ली में कैल्सिफिकेशन – तिल्ली में चूने/लोहे के छोटे जमाव",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Benign"
+          ],
+          "normal": "Spleen has uniform echotexture with no echogenic foci.",
+          "abnormal": "Multiple small, bright echogenic foci, with or without posterior acoustic shadowing, scattered in the parenchyma. Common causes: healed granulomatous infection (tuberculosis – the commonest in India; histoplasmosis in endemic regions), healed fungal (Candida) microabscesses, Pneumocystis infection in AIDS, and brucellosis (larger calcified lesions). Gamna–Gandy bodies are small siderotic nodules (organised micro-haemorrhages containing haemosiderin and calcium) seen in portal hypertension with splenomegaly; on USG they appear as multiple tiny echogenic foci, usually without shadowing. Other calcifications: cyst wall (false cyst, hydatid CE5), old infarct or haematoma, haemangioma, splenic artery wall or aneurysm (curvilinear), and a small diffusely calcified spleen in sickle cell disease (autosplenectomy).",
+          "doppler": "Colour Doppler distinguishes calcified splenic artery branches/aneurysm (with flow) from parenchymal calcification; twinkling artefact may be seen.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Multiple punctate echogenic foci with shadowing – calcified granulomas",
+            "Tiny echogenic foci in an enlarged spleen with portal hypertension – Gamna–Gandy bodies",
+            "Curvilinear rim calcification – cyst wall or splenic artery aneurysm",
+            "Gamna–Gandy bodies: low-signal foci with blooming on MRI gradient-echo (MRI sign)"
+          ],
+          "report": "Spleen is normal in size and shows multiple scattered punctate echogenic foci measuring 2–4 mm, some with faint posterior shadowing. No focal mass.",
+          "impression": "Multiple punctate splenic calcifications – likely healed granulomas.",
+          "ddx": [
+            "Calcified granulomas (TB, histoplasmosis)",
+            "Gamna–Gandy bodies",
+            "Healed microabscesses",
+            "Pneumocystis infection",
+            "Phleboliths in haemangioma",
+            "Splenic artery calcification"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG readily detects echogenic foci, but the specific cause depends on clinical context and may need CT or MRI.",
+          "limitations": "Cannot separate calcium from haemosiderin deposits reliably; very small foci may not shadow; CT is more sensitive for calcification.",
+          "next_investigations": "Usually none for incidental granulomas; CT to confirm calcification; MRI (gradient-echo/SWI) if Gamna–Gandy bodies are suspected; evaluation for portal hypertension where appropriate.",
+          "hindi_explanation": "तिल्ली में पुरानी टीबी या फफूँद संक्रमण के ठीक होने के बाद छोटे-छोटे चूने (calcium) के कण जम जाते हैं; पोर्टल हाइपरटेंशन में लोहे वाले छोटे धब्बे (Gamna–Gandy bodies) बनते हैं। USG में ये चमकीले छोटे बिंदुओं की तरह दिखते हैं।",
+          "pearl": "Gamna–Gandy bodies in an enlarged spleen point to portal hypertension and are best shown on MRI as low-signal foci with blooming on gradient-echo/SWI sequences.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spleen – vascular lesions and trauma",
+      "diseases": [
+        {
+          "id": "spl-infarction",
+          "name": "Splenic infarction",
+          "alt_names": "Splenic infarct; segmental / global splenic infarction; autosplenectomy (sickle cell disease)",
+          "hindi_name": "स्प्लीनिक इन्फार्क्शन – खून की आपूर्ति रुकने से तिल्ली के हिस्से का मरना",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Vascular",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Homogeneous splenic parenchyma with uniform flow on colour/power Doppler.",
+          "abnormal": "Acute infarct appears as a peripheral, wedge-shaped (or rounded) hypoechoic area with its base at the capsule and apex pointing towards the hilum; early infarcts may be subtle or isoechoic. With time it becomes more echogenic and contracts into a scar with capsular retraction; infarcts may also liquefy into a pseudocyst, become infected, or bleed with subcapsular haematoma and rupture. Global infarction makes the whole spleen hypoechoic with only a perfused rim. Causes: emboli (atrial fibrillation, infective endocarditis, left heart thrombus), haematological disorders (sickle cell disease, myeloproliferative disorders and massive splenomegaly), hypercoagulable states, vasculitis, pancreatitis/splenic artery thrombosis and torsion of a wandering spleen.",
+          "doppler": "Colour/power Doppler shows absent flow in the infarcted segment; check splenic artery and vein patency.",
+          "advanced": "CEUS shows a sharply demarcated non-enhancing wedge and is more sensitive than B-mode or Doppler.",
+          "grading": "",
+          "signs": [
+            "Peripheral wedge-shaped hypoechoic lesion with apex towards hilum",
+            "Absent colour/power Doppler flow in the wedge",
+            "Capsular retraction and echogenic scar in old infarct",
+            "Small shrunken calcified spleen – autosplenectomy (sickle cell)"
+          ],
+          "report": "A peripheral wedge-shaped hypoechoic area measuring 4.5 x 2.8 cm is seen in the upper pole of spleen with its base towards the capsule and apex towards the hilum, showing no flow on power Doppler. No perisplenic collection.",
+          "impression": "Peripheral wedge-shaped avascular splenic lesion – suggestive of acute splenic infarct. Evaluate for embolic source (echocardiography).",
+          "ddx": [
+            "Splenic laceration/haematoma",
+            "Abscess",
+            "Lymphoma or metastasis",
+            "Splenic cleft (normal lobulation)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A classic avascular peripheral wedge is suggestive, but small or early infarcts are often missed and CECT/CEUS confirms.",
+          "limitations": "Early infarcts may be isoechoic; upper-pole lesions are hidden by lung/ribs; Doppler is insensitive for slow parenchymal flow.",
+          "next_investigations": "CECT (non-enhancing wedge) or CEUS; echocardiography and haematological/coagulation work-up for the cause.",
+          "hindi_explanation": "जब तिल्ली की किसी धमनी में थक्का फँस जाता है तो उस हिस्से को खून नहीं मिलता और वह मर जाता है, इसे इन्फार्क्ट कहते हैं। USG में तिल्ली के किनारे पर तिकोना (wedge-shaped) कम चमकीला हिस्सा दिखता है जिसमें Doppler पर खून का बहाव नहीं होता।",
+          "pearl": "In sickle cell disease, repeated infarcts lead to a small, echogenic, calcified spleen (autosplenectomy); children with sickle cell disease may instead have splenomegaly and splenic sequestration.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "spl-trauma",
+          "name": "Splenic haematoma, laceration and rupture",
+          "alt_names": "Splenic injury; splenic trauma; subcapsular haematoma; splenic laceration; ruptured spleen; delayed splenic rupture",
+          "hindi_name": "तिल्ली में चोट – खून का जमाव, दरार और तिल्ली का फटना",
+          "organ": "Spleen",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Intact capsule, uniform parenchyma and no perisplenic or free intraperitoneal fluid.",
+          "abnormal": "The spleen is the organ most frequently injured in blunt abdominal trauma. Subcapsular haematoma: crescentic collection beneath the capsule that flattens or indents the lateral splenic contour. Intraparenchymal haematoma: round or irregular area, echogenic/isoechoic when acute and becoming hypoechoic and liquefied over days. Laceration: linear or branching hypoechoic or echogenic cleft extending from the capsule. Rupture: capsular disruption with perisplenic clot (echogenic) and haemoperitoneum. Acute blood can be isoechoic to spleen and easily missed. Delayed rupture may occur days after trauma. Spontaneous (atraumatic) rupture occurs in diseased spleens (infectious mononucleosis, malaria, haematological malignancy).",
+          "doppler": "Colour Doppler may show a post-traumatic pseudoaneurysm or arteriovenous fistula, but active bleeding is better demonstrated by CECT or CEUS.",
+          "advanced": "CEUS markedly improves detection of lacerations and haematomas and can show active extravasation; used particularly for follow-up of stable patients and children.",
+          "grading": "AAST splenic injury scale (2018, CT-based): I – subcapsular haematoma <10% surface area, laceration <1 cm deep or capsular tear; II – subcapsular 10–50%, intraparenchymal haematoma <5 cm, laceration 1–3 cm; III – subcapsular >50% or ruptured, intraparenchymal ≥5 cm, laceration >3 cm; IV – vascular injury or active bleeding confined within the capsule, or laceration of segmental/hilar vessels with >25% devascularisation; V – shattered spleen or vascular injury with active bleeding beyond the spleen into the peritoneum.",
+          "signs": [
+            "Crescentic subcapsular collection indenting splenic contour",
+            "Linear hypo/hyperechoic cleft through parenchyma",
+            "Echogenic perisplenic clot (sentinel clot) with free fluid",
+            "Fluid in splenorenal recess on FAST",
+            "Kehr sign (left shoulder pain) – a clinical sign"
+          ],
+          "report": "A crescentic heterogeneous subcapsular collection measuring 1.6 cm in thickness is seen along the lateral aspect of spleen, indenting the parenchyma. An irregular linear hypoechoic cleft is seen in the lower pole. Echogenic perisplenic clot with moderate free fluid in the splenorenal recess, paracolic gutters and pelvis.",
+          "impression": "Splenic laceration with subcapsular haematoma and haemoperitoneum. Urgent CECT for grading and to look for active bleeding if haemodynamically stable.",
+          "ddx": [
+            "Splenic infarct",
+            "Splenic cleft/lobulation (normal)",
+            "Perisplenic fluid from other causes (ascites, pancreatitis)",
+            "Splenic abscess or cyst"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "FAST rapidly detects haemoperitoneum, but B-mode USG is insensitive for parenchymal injury and does not grade it; CECT is the reference in stable patients.",
+          "limitations": "Acute haematoma may be isoechoic; lacerations are easily missed; FAST can be negative in isolated parenchymal injury without haemoperitoneum.",
+          "next_investigations": "CECT (with arterial and portal venous phases) in haemodynamically stable patients for grading and active extravasation; unstable patients with positive FAST need urgent surgical/interventional referral; CEUS for follow-up.",
+          "hindi_explanation": "पेट पर चोट लगने पर तिल्ली सबसे अधिक घायल होने वाला अंग है; इसमें कैप्सूल के नीचे खून जमा हो सकता है, दरार पड़ सकती है या तिल्ली फट सकती है। USG/FAST में तिल्ली के पास और पेट में खून (free fluid) दिखता है; दरार कई बार USG में नहीं दिखती, इसलिए CT करना पड़ता है।",
+          "pearl": "A positive FAST in an unstable trauma patient means surgery/intervention, not further imaging; a negative FAST does not exclude splenic injury.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA",
+            "FAST_ACEP"
+          ]
+        },
+        {
+          "id": "spl-artery-aneurysm",
+          "name": "Splenic artery aneurysm",
+          "alt_names": "Splenic artery aneurysm (SAA); splenic artery pseudoaneurysm; visceral artery aneurysm",
+          "hindi_name": "स्प्लीनिक आर्टरी एन्यूरिज़्म – तिल्ली की धमनी का गुब्बारे जैसा फूलना",
+          "organ": "Spleen",
+          "tags": [
+            "Acquired",
+            "Vascular",
+            "Focal"
+          ],
+          "normal": "The splenic artery runs a tortuous course along the upper border of the pancreas to the splenic hilum with laminar arterial flow and no focal dilatation.",
+          "abnormal": "The splenic artery is the commonest site of visceral (splanchnic) artery aneurysm. True aneurysms are commoner in women, especially multiparous women, and are associated with pregnancy, portal hypertension, atherosclerosis and fibromuscular dysplasia; they are often in the distal artery or near the hilum. Pseudoaneurysms usually follow pancreatitis or trauma. On B-mode it appears as a round anechoic or hypoechoic 'cystic' structure along the splenic artery course, which may contain layered mural thrombus and show curvilinear wall calcification (with shadowing). Rupture causes haemoperitoneum or retroperitoneal bleeding; the risk is particularly high in pregnancy.",
+          "doppler": "Colour Doppler shows turbulent swirling flow (yin-yang pattern) in the patent lumen in continuity with the splenic artery, with arterial spectral waveform; pseudoaneurysms show a to-and-fro waveform at the neck. Thrombosed portions show no flow.",
+          "advanced": "CEUS confirms arterial-phase filling of the patent lumen.",
+          "grading": "Commonly quoted indications for referral for intervention include size ≥2 cm, growth, symptoms, any pseudoaneurysm, and aneurysms in pregnant women or women of childbearing age.",
+          "signs": [
+            "Anechoic 'cyst' along splenic artery course with internal colour flow",
+            "Yin-yang swirling flow",
+            "Curvilinear rim calcification (also seen on X-ray as a ring in left upper quadrant)",
+            "Mural thrombus"
+          ],
+          "report": "A 2.4 cm round anechoic structure with thin peripheral wall calcification is seen near the splenic hilum in continuity with the splenic artery. Colour Doppler shows swirling flow within it with arterial waveform. No perisplenic collection.",
+          "impression": "Splenic artery aneurysm (2.4 cm) near the hilum. CT angiography and vascular/interventional referral recommended.",
+          "ddx": [
+            "Pancreatic pseudocyst (no flow)",
+            "Splenic cyst",
+            "Varix / splenorenal collateral (venous flow)",
+            "Hypervascular pancreatic tail lesion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler USG can suggest the diagnosis and is useful for follow-up, but CT angiography is needed for size, morphology and treatment planning.",
+          "limitations": "Mid-segment aneurysms are often obscured by gas; thrombosed aneurysms mimic cysts or masses; small aneurysms are easily missed.",
+          "next_investigations": "CT angiography; catheter angiography for embolisation or stenting by interventional radiology; urgent assessment if found in pregnancy.",
+          "hindi_explanation": "तिल्ली की धमनी (splenic artery) की दीवार कमज़ोर होकर गुब्बारे की तरह फूल जाए तो इसे एन्यूरिज़्म कहते हैं; यह पेट की धमनियों का सबसे आम एन्यूरिज़्म है और गर्भावस्था में फटने का ख़तरा अधिक होता है। USG में यह सिस्ट जैसा दिखता है पर Doppler में अंदर घूमता हुआ खून दिखता है।",
+          "pearl": "Every cyst near the splenic hilum or pancreatic body deserves colour Doppler – an aneurysm must never be mistaken for a cyst and aspirated.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adrenal glands",
+      "diseases": [
+        {
+          "id": "adr-adrenal-mass",
+          "name": "Adrenal mass / adrenal incidentaloma",
+          "alt_names": "Adrenal incidentaloma; adrenal adenoma; adrenal metastasis; phaeochromocytoma; adrenocortical carcinoma; suprarenal mass",
+          "hindi_name": "एड्रिनल मास – अधिवृक्क ग्रंथि की गाँठ (अक्सर संयोग से मिली)",
+          "organ": "Adrenal gland",
+          "tags": [
+            "Focal",
+            "Neoplastic",
+            "Acquired"
+          ],
+          "normal": "In adults the adrenals are thin, inverted-V or Y-shaped hypoechoic structures that are often not visible on USG, particularly on the left; no focal mass is seen above the kidneys.",
+          "abnormal": "An adrenal incidentaloma is an adrenal mass (commonly defined as ≥1 cm) found on imaging done for another reason. On USG it is a round or oval solid mass in the suprarenal region, separate from the upper pole of the kidney, liver or spleen; on the right it lies posterior to the IVC and may displace it anteriorly. Adenomas (the commonest) are usually small, well-defined, homogeneous and hypoechoic. Features raising concern: size >4 cm, heterogeneity, necrosis, calcification, irregular margins, growth, local invasion or venous extension (adrenocortical carcinoma), bilateral masses in a patient with known malignancy (metastases, e.g. lung, breast, melanoma, renal) or lymphoma. Phaeochromocytoma is often heterogeneous with cystic/haemorrhagic areas. In India, bilateral enlarged adrenals with Addison disease suggest tuberculosis (later calcified).",
+          "doppler": "Assess vascularity (phaeochromocytoma and carcinomas are often vascular) and IVC/renal vein invasion; separates mass from vascular structures.",
+          "advanced": "CEUS shows enhancement patterns but cannot characterise lipid content; it is not a substitute for adrenal-protocol CT/MRI.",
+          "grading": "Characterisation is by CT/MRI, not USG: unenhanced CT attenuation ≤10 HU indicates a lipid-rich adenoma; adrenal-protocol washout CT (absolute washout ≥60% or relative ≥40% commonly quoted for adenoma); MRI chemical-shift signal loss on opposed-phase images indicates intracellular lipid.",
+          "signs": [
+            "Suprarenal solid mass separate from upper pole of kidney",
+            "Anterior displacement of IVC by right adrenal mass",
+            "Large heterogeneous mass with necrosis/calcification (carcinoma)",
+            "Bilateral masses (metastases, lymphoma, TB, haemorrhage)"
+          ],
+          "report": "A well-defined homogeneous hypoechoic solid lesion measuring 2.4 x 2.1 cm is seen in the right suprarenal region, posterior to the IVC and separate from the upper pole of right kidney and liver, with minimal vascularity. Left adrenal region is obscured by gas.",
+          "impression": "Right adrenal mass (2.4 cm), likely incidentaloma. Adrenal-protocol CT or chemical-shift MRI and biochemical evaluation recommended.",
+          "ddx": [
+            "Adrenal adenoma",
+            "Metastasis",
+            "Phaeochromocytoma",
+            "Adrenocortical carcinoma",
+            "Myelolipoma",
+            "Adrenal haemorrhage",
+            "Upper-pole renal mass, hepatic or splenic lesion, gastric fundus or splenule (left) mimicking adrenal mass"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can detect a suprarenal mass, but it cannot characterise adenoma vs other lesions; CT/MRI and hormonal testing are required.",
+          "limitations": "Left adrenal and small (<2 cm) lesions are often not seen; organ of origin may be unclear for large masses; lipid content cannot be assessed.",
+          "next_investigations": "Adrenal-protocol CT or chemical-shift MRI; biochemical testing for all incidentalomas (1 mg dexamethasone suppression test, plasma/urine metanephrines, and aldosterone/renin if hypertensive or hypokalaemic).",
+          "hindi_explanation": "गुर्दों के ऊपर स्थित अधिवृक्क ग्रंथि (adrenal) में किसी और जाँच के दौरान संयोग से गाँठ मिल जाए तो उसे incidentaloma कहते हैं; अधिकतर ये सौम्य adenoma होती हैं। USG गाँठ दिखा सकता है पर उसकी प्रकृति जानने के लिए CT/MRI और हार्मोन की जाँच ज़रूरी है।",
+          "pearl": "Phaeochromocytoma must be excluded biochemically before any adrenal biopsy – biopsy can precipitate a hypertensive crisis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "adr-neonatal-adrenal-haemorrhage",
+          "name": "Adrenal haemorrhage (neonatal)",
+          "alt_names": "Neonatal adrenal haemorrhage; adrenal haematoma; adrenal pseudocyst (late stage)",
+          "hindi_name": "नवजात में एड्रिनल हैमरेज – अधिवृक्क ग्रंथि में खून बहना",
+          "organ": "Adrenal gland",
+          "tags": [
+            "Acquired",
+            "Paediatric",
+            "Traumatic",
+            "Vascular"
+          ],
+          "normal": "Neonatal adrenals are relatively large, with a thin hypoechoic cortex surrounding an echogenic central medulla (Y, V or triangular shape).",
+          "abnormal": "The large, vascular neonatal adrenal is prone to haemorrhage, with risk factors including birth trauma, large babies/difficult delivery, perinatal asphyxia, sepsis and coagulopathy. It is more common on the right and may be bilateral. Presentation: flank mass, anaemia, prolonged jaundice or scrotal haematoma. USG appearance evolves: acute haemorrhage is echogenic and solid-appearing; it then becomes mixed and progressively hypoechoic/anechoic and cyst-like as clot liquefies, decreasing in size over weeks. Peripheral calcification may develop later. Adult adrenal haemorrhage occurs with anticoagulation, sepsis (Waterhouse–Friderichsen syndrome), stress, trauma and underlying tumours.",
+          "doppler": "No internal vascularity – the key feature distinguishing it from neuroblastoma, which usually shows internal flow. Check the left renal vein (adrenal haemorrhage may coexist with renal vein thrombosis).",
+          "advanced": "CEUS can confirm a non-enhancing lesion where available.",
+          "grading": "",
+          "signs": [
+            "Suprarenal mass evolving from echogenic to anechoic on serial scans",
+            "Progressive decrease in size over weeks",
+            "No internal colour Doppler flow",
+            "Later rim calcification"
+          ],
+          "report": "A 3.2 x 2.6 cm avascular suprarenal lesion is seen on the right with mixed echogenic and hypoechoic contents, separate from the right kidney. No internal flow on colour Doppler. Left adrenal and both kidneys are normal.",
+          "impression": "Avascular right suprarenal lesion in a neonate – most likely adrenal haemorrhage. Follow-up USG in 1–2 weeks to document evolution and regression; urinary catecholamines to exclude neuroblastoma.",
+          "ddx": [
+            "Cystic neuroblastoma",
+            "Upper-pole duplex kidney with obstructed moiety",
+            "Subdiaphragmatic extralobar pulmonary sequestration (usually left)",
+            "Wilms tumour",
+            "Adrenal abscess"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "An avascular suprarenal mass that evolves and shrinks on serial USG is strongly suggestive; serial imaging and markers are needed to exclude neuroblastoma.",
+          "limitations": "A single scan cannot reliably distinguish haemorrhage from cystic neuroblastoma; small bilateral haemorrhages may be missed.",
+          "next_investigations": "Serial USG to confirm regression; urinary VMA/HVA to exclude neuroblastoma; MRI if the lesion does not regress; assess adrenal function if bilateral.",
+          "hindi_explanation": "नवजात शिशु की बड़ी और नाज़ुक अधिवृक्क ग्रंथि में कठिन प्रसव, ऑक्सीजन की कमी या संक्रमण के कारण खून बह सकता है। USG में गुर्दे के ऊपर बिना खून के बहाव वाली गाँठ दिखती है जो कुछ हफ़्तों में तरल जैसी होकर छोटी होती जाती है।",
+          "pearl": "Neonatal adrenal haemorrhage is avascular and shrinks on follow-up; a suprarenal mass with internal flow or that grows suggests neuroblastoma.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "adr-neuroblastoma",
+          "name": "Neuroblastoma",
+          "alt_names": "Adrenal neuroblastoma; neuroblastic tumour (neuroblastoma, ganglioneuroblastoma, ganglioneuroma)",
+          "hindi_name": "न्यूरोब्लास्टोमा – बच्चों में अधिवृक्क/तंत्रिका ऊतक का कैंसर",
+          "organ": "Adrenal gland",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Paediatric"
+          ],
+          "normal": "Normal paediatric adrenal is thin, Y- or V-shaped with no mass; aorta and IVC lie normally on the spine.",
+          "abnormal": "Neuroblastoma is the commonest extracranial solid tumour of childhood, usually presenting in children under 5 years (often under 2), and arises from neural crest tissue anywhere along the sympathetic chain; the adrenal medulla is the commonest site. USG shows a solid, heterogeneous, poorly marginated suprarenal or paravertebral mass, often echogenic with calcifications (shadowing echogenic foci). It tends to cross the midline, encase and elevate the aorta, IVC, coeliac axis, SMA and renal vessels, and displace the kidney inferolaterally without arising from it. Look for liver metastases (diffuse infiltration or nodules), lymphadenopathy and extension into the spinal canal. Antenatally detected and some infant tumours may be cystic.",
+          "doppler": "Internal vascularity; vessels are encased (and may be narrowed) rather than simply displaced; renal vessels may be stretched.",
+          "advanced": "",
+          "grading": "Staging uses the International Neuroblastoma Risk Group Staging System (INRGSS: L1, L2, M, MS) based on image-defined risk factors on CT/MRI and MIBG/bone marrow – not on USG.",
+          "signs": [
+            "Heterogeneous suprarenal mass with calcification",
+            "Encasement and anterior displacement (lifting) of aorta/IVC",
+            "Crossing of the midline",
+            "Kidney displaced but not invaded (no claw sign) – vs Wilms tumour",
+            "Diffuse liver infiltration (stage MS in infants)"
+          ],
+          "report": "A large heterogeneous solid mass measuring 7.8 x 6.4 cm with multiple calcific foci is seen in the left suprarenal region, displacing the left kidney inferolaterally without arising from it. It crosses the midline and encases the aorta, coeliac axis and SMA, lifting the aorta off the spine. Liver shows no focal lesion.",
+          "impression": "Left suprarenal calcified solid mass encasing the aorta and its branches in a 2-year-old – highly suggestive of neuroblastoma. CT/MRI, urinary catecholamines and MIBG scan recommended.",
+          "ddx": [
+            "Wilms tumour (arises from kidney, claw sign, displaces vessels, less calcification)",
+            "Adrenal haemorrhage (neonate)",
+            "Hepatoblastoma (right upper quadrant)",
+            "Ganglioneuroma / ganglioneuroblastoma",
+            "Lymphoma",
+            "Teratoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is often the first test and can strongly suggest neuroblastoma, but staging requires CT/MRI and MIBG, and diagnosis requires markers and histology.",
+          "limitations": "Large masses obscure the organ of origin; spinal canal extension and full vascular involvement cannot be assessed reliably; bowel gas limits nodal assessment.",
+          "next_investigations": "MRI (preferred, including spine) or CECT for image-defined risk factors; urinary VMA/HVA; MIBG scintigraphy; bone marrow and biopsy via paediatric oncology referral.",
+          "hindi_explanation": "न्यूरोब्लास्टोमा छोटे बच्चों का कैंसर है जो अधिकतर अधिवृक्क ग्रंथि से शुरू होता है। USG में गुर्दे के ऊपर बड़ी मिश्रित ठोस गाँठ दिखती है जिसमें चूने (calcium) के कण होते हैं और जो aorta जैसी बड़ी नसों को घेर लेती है।",
+          "pearl": "Neuroblastoma encases vessels and calcifies frequently; Wilms tumour arises from the kidney (claw sign), displaces vessels and invades the renal vein/IVC.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "adr-myelolipoma",
+          "name": "Adrenal myelolipoma",
+          "alt_names": "Myelolipoma; adrenal fat-containing tumour",
+          "hindi_name": "एड्रिनल मायलोलिपोमा – चर्बी और रक्त बनाने वाले ऊतक की सौम्य गाँठ",
+          "organ": "Adrenal gland",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Adrenal region shows no fat-containing mass; fat around the adrenal is in continuity with perirenal fat.",
+          "abnormal": "A benign tumour of mature fat and haematopoietic (bone-marrow-like) tissue, usually unilateral, asymptomatic and found incidentally in middle-aged or older adults. On USG it is a well-defined, markedly hyperechoic suprarenal mass when fat-predominant; lesions with more myeloid tissue or haemorrhage are heterogeneous. Calcification may be present. Large lesions can bleed spontaneously, causing pain. Because sound travels more slowly through fat, a propagation-speed artefact may displace or interrupt the echo of the diaphragm behind the mass.",
+          "doppler": "Usually little internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Well-defined hyperechoic suprarenal mass",
+            "Propagation-speed artefact (apparent discontinuity of diaphragm behind the mass)",
+            "Macroscopic fat on CT/MRI (confirmatory, cross-sectional sign)"
+          ],
+          "report": "A well-defined hyperechoic mass measuring 4.2 x 3.6 cm is seen in the right suprarenal region, separate from the right kidney and liver, with apparent discontinuity of the diaphragmatic echo posterior to it. Minimal internal vascularity.",
+          "impression": "Echogenic right adrenal mass – likely adrenal myelolipoma. Non-contrast CT recommended to confirm macroscopic fat.",
+          "ddx": [
+            "Retroperitoneal liposarcoma",
+            "Exophytic renal angiomyolipoma",
+            "Adrenal adenoma (lipid-rich adenomas are not echogenic on USG)",
+            "Adrenal haemorrhage",
+            "Teratoma",
+            "Hepatic lipoma/echogenic liver lesion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "An echogenic suprarenal mass suggests myelolipoma, but confirmation of macroscopic fat requires CT or MRI.",
+          "limitations": "Difficult to separate from retroperitoneal or perirenal fat and from fat-containing renal or retroperitoneal tumours; small lesions may blend with surrounding fat.",
+          "next_investigations": "Non-contrast CT (macroscopic fat, negative attenuation) or MRI with fat suppression; follow-up for large lesions; surgical referral if large and symptomatic or bleeding.",
+          "hindi_explanation": "मायलोलिपोमा अधिवृक्क ग्रंथि की सौम्य गाँठ है जिसमें चर्बी और खून बनाने वाला ऊतक होता है; यह आम तौर पर बिना लक्षण के संयोग से मिलती है। USG में यह गुर्दे के ऊपर बहुत सफ़ेद (hyperechoic) गाँठ की तरह दिखती है।",
+          "pearl": "Macroscopic fat in an adrenal mass is virtually diagnostic of myelolipoma; the main mimics are exophytic renal angiomyolipoma and retroperitoneal liposarcoma.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "adr-adrenal-cyst",
+          "name": "Adrenal cyst",
+          "alt_names": "Adrenal endothelial (lymphangiomatous) cyst; adrenal pseudocyst; epithelial cyst; parasitic (hydatid) adrenal cyst",
+          "hindi_name": "एड्रिनल सिस्ट – अधिवृक्क ग्रंथि में तरल भरी थैली",
+          "organ": "Adrenal gland",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "No cystic lesion is seen in the suprarenal region.",
+          "abnormal": "Adrenal cysts are uncommon and usually incidental. Types: endothelial (lymphangiomatous, the commonest), pseudocysts (usually after previous haemorrhage, often with thick wall, internal echoes or calcification), epithelial and parasitic (hydatid) cysts. On USG a simple adrenal cyst appears as a well-defined anechoic lesion with thin wall and posterior acoustic enhancement in the suprarenal region, separate from the kidney. Thick walls, septa, internal echoes, mural nodularity or calcification suggest a pseudocyst, but cystic phaeochromocytoma, necrotic adrenocortical carcinoma or metastasis must be considered.",
+          "doppler": "No internal flow; vascular wall or nodules suggest a cystic neoplasm.",
+          "advanced": "CEUS can show enhancing solid components in complex lesions.",
+          "grading": "",
+          "signs": [
+            "Anechoic suprarenal cyst separate from the upper pole of kidney",
+            "Wall calcification (pseudocyst, hydatid)",
+            "Internal echoes / septa in pseudocysts"
+          ],
+          "report": "A well-defined thin-walled anechoic cystic lesion measuring 3.5 x 3.0 cm is seen in the left suprarenal region, separate from the upper pole of left kidney and spleen, with posterior acoustic enhancement. No internal septa or vascularity.",
+          "impression": "Simple-appearing left suprarenal (adrenal) cyst. CT/MRI to confirm origin; biochemical screening if any complex feature.",
+          "ddx": [
+            "Upper-pole renal cyst",
+            "Splenic or hepatic cyst",
+            "Pancreatic tail pseudocyst",
+            "Cystic phaeochromocytoma",
+            "Liquefied adrenal haemorrhage",
+            "Hydatid cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG confirms a cystic lesion but organ of origin and exclusion of cystic neoplasm usually require CT/MRI.",
+          "limitations": "Origin from adrenal versus kidney, liver, spleen or pancreas is often uncertain; subtle solid components may be missed.",
+          "next_investigations": "CT or MRI to confirm adrenal origin and characterise wall; plasma metanephrines if complex; hydatid serology in endemic areas.",
+          "hindi_explanation": "अधिवृक्क ग्रंथि में तरल से भरी थैली को एड्रिनल सिस्ट कहते हैं, जो आम तौर पर हानिरहित होती है और संयोग से मिलती है। USG में गुर्दे के ऊपर काली (anechoic) गोल थैली दिखती है; मोटी दीवार या ठोस हिस्सा हो तो आगे जाँच ज़रूरी है।",
+          "pearl": "A complex adrenal cyst may be a cystic phaeochromocytoma – check metanephrines before any intervention.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Retroperitoneum",
+      "diseases": [
+        {
+          "id": "rp-lymphadenopathy",
+          "name": "Retroperitoneal lymphadenopathy",
+          "alt_names": "Para-aortic / paracaval / aortocaval lymphadenopathy; retroperitoneal lymph node enlargement; abdominal lymphadenopathy",
+          "hindi_name": "रेट्रोपेरिटोनियल लिम्फैडेनोपैथी – पेट के पिछले हिस्से की लसीका ग्रंथियों का बढ़ना",
+          "organ": "Retroperitoneum",
+          "tags": [
+            "Acquired",
+            "Neoplastic",
+            "Infective"
+          ],
+          "normal": "Normal retroperitoneal lymph nodes are usually not visible on USG; the aorta lies directly on the spine with no soft tissue around it.",
+          "abnormal": "Enlarged nodes appear as round or oval hypoechoic masses around the aorta, IVC, coeliac axis, SMA and renal hila; a short-axis diameter above about 10 mm is commonly quoted as abnormal for abdominal nodes. Nodes may coalesce into a lobulated hypoechoic mantle. Lymphoma typically produces bulky, homogeneous, markedly hypoechoic confluent nodes that encase vessels and may lift the aorta off the spine; mesenteric nodes surrounding mesenteric vessels give the sandwich sign. Tuberculosis (common in India) produces nodes with hypoechoic/necrotic centres, matting, and later calcification, often peripancreatic, periportal and mesenteric. Metastatic nodes follow lymphatic drainage: testicular tumours to para-aortic/aortocaval nodes at the renal hilar level; cervical, prostate, bladder and renal cancers along iliac and para-aortic chains.",
+          "doppler": "Colour Doppler shows vessels displaced or encased but usually patent; it separates nodes from aneurysm, varices and bowel. Hilar vs peripheral nodal vascularity is less useful in deep abdominal nodes than in the neck.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Floating aorta sign – nodes lifting the aorta away from the spine (USG/CT)",
+            "Sandwich (hamburger) sign – mesenteric nodes around mesenteric vessels (USG/CT)",
+            "Confluent hypoechoic mantle around aorta/IVC",
+            "Necrotic-centred matted nodes (tuberculosis)"
+          ],
+          "report": "Multiple enlarged hypoechoic lymph nodes are seen in the para-aortic, aortocaval and paracaval regions, the largest measuring 3.2 x 2.4 cm, some coalescing and lifting the aorta anteriorly away from the spine. Aorta and IVC are patent. Spleen measures 14 cm.",
+          "impression": "Bulky retroperitoneal lymphadenopathy with splenomegaly – lymphoma is a strong consideration. CECT/PET-CT and tissue diagnosis recommended.",
+          "ddx": [
+            "Lymphoma",
+            "Metastatic nodes (testis, cervix, prostate, kidney, GI tract)",
+            "Tuberculous lymphadenitis",
+            "Retroperitoneal fibrosis",
+            "Horseshoe kidney isthmus",
+            "Duodenum or bowel loops",
+            "Aortic aneurysm with thrombus"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can detect enlarged retroperitoneal nodes and guide biopsy, but cause requires histology and complete staging needs CT or PET-CT.",
+          "limitations": "Bowel gas and obesity frequently obscure the retroperitoneum; small nodes are missed; bowel loops can mimic nodes.",
+          "next_investigations": "CECT abdomen and pelvis (or PET-CT for lymphoma); scrotal USG in young men with para-aortic nodes; USG/CT-guided core biopsy or biopsy of a more accessible node.",
+          "hindi_explanation": "पेट के पिछले हिस्से में बड़ी नसों (aorta, IVC) के पास की लसीका ग्रंथियाँ लिम्फोमा, कैंसर के फैलाव या टीबी में बढ़ जाती हैं। USG में aorta के आसपास काली-सी (hypoechoic) गोल गाँठें दिखती हैं जो कभी-कभी aorta को रीढ़ से ऊपर उठा देती हैं।",
+          "pearl": "Para-aortic nodes at the renal hilum level in a young man – examine the testes; testicular tumours drain directly to these nodes, bypassing the inguinal nodes.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "rp-retroperitoneal-fibrosis",
+          "name": "Retroperitoneal fibrosis",
+          "alt_names": "Ormond disease; idiopathic retroperitoneal fibrosis; IgG4-related retroperitoneal fibrosis; chronic periaortitis",
+          "hindi_name": "रेट्रोपेरिटोनियल फाइब्रोसिस – aorta के चारों ओर रेशेदार ऊतक का जमाव",
+          "organ": "Retroperitoneum",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Inflammatory",
+            "Obstructive",
+            "Rare"
+          ],
+          "normal": "The aorta and IVC are surrounded only by thin fat; ureters are not visualised and kidneys show no hydronephrosis.",
+          "abnormal": "A plaque-like mantle of fibro-inflammatory tissue surrounds the infrarenal abdominal aorta and common iliac arteries, typically extending from around the renal hila to the iliac vessels. On USG it appears as a smooth, well-marginated, hypoechoic or isoechoic soft-tissue sheath anterior and lateral to the aorta (and IVC), usually sparing the posterior aspect so that the aorta is not lifted off the spine. It entraps the ureters, causing unilateral or bilateral hydronephrosis, and may compress the IVC. Causes: idiopathic (many IgG4-related), drugs (e.g. ergot derivatives such as methysergide), malignancy, radiation, infection and inflammatory aortic aneurysm.",
+          "doppler": "The aorta and IVC remain patent; the mantle shows little internal flow; IVC narrowing may be seen.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Smooth hypoechoic periaortic mantle sparing the posterior aspect",
+            "Aorta not displaced from the spine (unlike lymphoma)",
+            "Bilateral hydronephrosis",
+            "Medial deviation of ureters – an IVU / CT urography sign, not USG"
+          ],
+          "report": "A smooth hypoechoic soft-tissue mantle measuring up to 1.4 cm in thickness is seen surrounding the anterior and lateral aspects of the infrarenal aorta and common iliac arteries, without displacing the aorta from the spine. Bilateral moderate hydroureteronephrosis is present. Aorta is not aneurysmal.",
+          "impression": "Periaortic soft-tissue mantle with bilateral hydronephrosis – suggestive of retroperitoneal fibrosis. CECT/MRI and serological work-up (including IgG4) advised.",
+          "ddx": [
+            "Lymphoma (lifts aorta, bulky nodes)",
+            "Metastatic nodes",
+            "Inflammatory abdominal aortic aneurysm",
+            "Retroperitoneal sarcoma",
+            "Erdheim–Chester disease (rare)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG may show the periaortic mantle and hydronephrosis, but these are not specific; diagnosis requires CT/MRI and often biopsy to exclude malignancy.",
+          "limitations": "Mantle is often obscured by bowel gas; cannot distinguish benign from malignant fibrosis or lymphoma reliably.",
+          "next_investigations": "CECT or MRI for extent; PET-CT for activity; ESR/CRP and serum IgG4; biopsy to exclude malignancy; urological referral for obstructed kidneys.",
+          "hindi_explanation": "इस बीमारी में aorta और आसपास की नसों के चारों ओर रेशेदार (fibrous) ऊतक जमा हो जाता है, जो मूत्रनलियों (ureters) को दबाकर दोनों गुर्दों में पानी भराव (hydronephrosis) कर देता है। USG में aorta के आगे और किनारों पर कम चमक वाली परत और फूले हुए गुर्दे दिखते हैं।",
+          "pearl": "Bilateral hydronephrosis with a periaortic soft-tissue cuff that does not lift the aorta suggests retroperitoneal fibrosis; lymphoma tends to lift the aorta off the spine.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "rp-retroperitoneal-mass",
+          "name": "Retroperitoneal mass / sarcoma (approach)",
+          "alt_names": "Primary retroperitoneal tumour; retroperitoneal liposarcoma; leiomyosarcoma; retroperitoneal neurogenic tumour",
+          "hindi_name": "रेट्रोपेरिटोनियल मास / सारकोमा – पेट के पिछले हिस्से की गाँठ",
+          "organ": "Retroperitoneum",
+          "tags": [
+            "Neoplastic",
+            "Malignant",
+            "Focal"
+          ],
+          "normal": "Retroperitoneal fat, great vessels, psoas muscles and kidneys are in normal position without a separate mass.",
+          "abnormal": "A primary retroperitoneal tumour arises in the retroperitoneum but not from a retroperitoneal organ (kidney, adrenal, pancreas). The majority are malignant; liposarcoma is the commonest sarcoma, followed by leiomyosarcoma (which may arise from the IVC) and undifferentiated pleomorphic sarcoma. Benign lesions include neurogenic tumours (schwannoma, neurofibroma, paraganglioma), lymphangioma and teratoma (children). Retroperitoneal location is suggested by anterior displacement of retroperitoneal organs (kidney, pancreas, ascending/descending colon) and vessels. Well-differentiated liposarcoma may be echogenic and blend with normal fat (easily missed); dedifferentiated and other sarcomas appear as large heterogeneous solid masses with necrosis or cystic change. Organ of origin is assessed with the beak (claw) sign, embedded organ sign, phantom organ sign and prominent feeding artery sign – signs described mainly on CT/MRI.",
+          "doppler": "Shows internal vascularity, feeding vessels, displacement or encasement of aorta/IVC and tumour within the IVC (leiomyosarcoma).",
+          "advanced": "CEUS can identify viable enhancing tissue for targeted biopsy.",
+          "grading": "",
+          "signs": [
+            "Anterior displacement of kidney, pancreas or colon",
+            "Claw/beak sign absent with respect to adjacent organs (suggests not arising from them)",
+            "Echogenic fatty mass (well-differentiated liposarcoma)",
+            "Intraluminal IVC mass (IVC leiomyosarcoma)"
+          ],
+          "report": "A large heterogeneous solid mass measuring 14 x 11 x 9 cm is seen in the left retroperitoneum displacing the left kidney posterolaterally and the descending colon anteriorly, with echogenic fatty areas and hypoechoic solid components showing internal vascularity. No claw sign with the kidney. Aorta is displaced to the right but is patent.",
+          "impression": "Large fat-containing heterogeneous left retroperitoneal mass – retroperitoneal liposarcoma likely. CECT/MRI and referral to a sarcoma centre before biopsy recommended.",
+          "ddx": [
+            "Liposarcoma",
+            "Leiomyosarcoma",
+            "Lymphoma",
+            "Neurogenic tumour / paraganglioma",
+            "Exophytic renal tumour (angiomyolipoma, RCC)",
+            "Adrenal carcinoma",
+            "Retroperitoneal haematoma or abscess"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG detects a large mass and may suggest a retroperitoneal location, but origin, extent and nature require CT/MRI and histology.",
+          "limitations": "Large size exceeds the field of view; fatty tumours may be mistaken for normal fat; organ of origin and vascular invasion are often uncertain.",
+          "next_investigations": "CECT abdomen/pelvis and chest CT (staging); MRI for neurovascular relations; image-guided core biopsy planned with the treating sarcoma team; plasma metanephrines if paraganglioma suspected.",
+          "hindi_explanation": "पेट के पिछले हिस्से (retroperitoneum) में गुर्दे या अग्न्याशय से अलग बनने वाली गाँठ को रेट्रोपेरिटोनियल मास कहते हैं; इनमें से अधिकतर कैंसर (सारकोमा, जैसे liposarcoma) होते हैं। USG में बड़ी गाँठ दिखती है जो गुर्दे और आँतों को आगे धकेलती है, पर पूरी जानकारी के लिए CT/MRI ज़रूरी है।",
+          "pearl": "A well-differentiated liposarcoma can look like normal fat on USG – asymmetric 'excess fat' displacing the kidney or colon must be investigated.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "rp-psoas-abscess",
+          "name": "Psoas abscess",
+          "alt_names": "Iliopsoas abscess; tuberculous (cold) psoas abscess; pyogenic psoas abscess",
+          "hindi_name": "सोआस एब्सेस – कमर की psoas मांसपेशी में मवाद",
+          "organ": "Retroperitoneum",
+          "tags": [
+            "Acquired",
+            "Infective",
+            "Focal"
+          ],
+          "normal": "Both psoas muscles are symmetrical, fusiform and show a striated hypoechoic muscle pattern alongside the lumbar spine.",
+          "abnormal": "The affected psoas is enlarged and contains a hypoechoic or anechoic collection with internal debris, septa or fluid level; gas appears as bright foci with dirty shadowing. The collection may track along the muscle below the inguinal ligament into the groin and upper thigh (iliopsoas). Primary abscess results from haematogenous spread (usually Staphylococcus aureus) in diabetic, immunocompromised or debilitated patients and children. Secondary abscess spreads from adjacent disease: spinal tuberculosis (Pott spine, the commonest cause in India), pyogenic spondylodiscitis, Crohn disease, appendicitis, diverticulitis, renal/perinephric infection and surgery. Tuberculous abscesses are often large, thin-walled, may be bilateral and may contain calcification.",
+          "doppler": "Peripheral hyperaemia in the wall; no internal flow. Distinguishes from femoral vessels and aneurysm in the groin.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Asymmetric enlarged psoas with fluid collection",
+            "Extension into the groin below the inguinal ligament",
+            "Gas foci with dirty shadowing (pyogenic)",
+            "Calcification and adjacent vertebral destruction (tuberculous) – best seen on CT/MRI"
+          ],
+          "report": "Right psoas muscle is bulky with a 9 x 4 cm hypoechoic collection containing internal debris, extending inferiorly to the right inguinal region. No internal vascularity; peripheral wall hyperaemia noted. Left psoas is normal.",
+          "impression": "Right psoas abscess extending to the groin. MRI of the lumbar spine/CT abdomen to look for spinal tuberculosis or other source; USG/CT-guided aspiration for microbiology.",
+          "ddx": [
+            "Psoas haematoma",
+            "Psoas tumour / sarcoma or lymphoma",
+            "Retroperitoneal lymphadenopathy",
+            "Iliopsoas bursitis",
+            "Femoral hernia or aneurysm (groin component)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can show an asymmetric psoas collection and guide aspiration, but CT/MRI is more sensitive and shows the source, especially spinal disease.",
+          "limitations": "Deep location and bowel gas limit evaluation; small or early abscesses and the upper psoas are often missed; spinal source cannot be assessed.",
+          "next_investigations": "CECT abdomen or MRI (preferred for suspected spondylodiscitis/TB spine); USG- or CT-guided aspiration for Gram stain, culture, AFB/GeneXpert; drainage referral.",
+          "hindi_explanation": "कमर की psoas मांसपेशी में मवाद भरने को psoas abscess कहते हैं; भारत में इसका सबसे आम कारण रीढ़ की टीबी (Pott spine) है। USG में मांसपेशी फूली हुई और उसके अंदर तरल/मवाद का जमाव दिखता है, जो जाँघ तक जा सकता है।",
+          "pearl": "A psoas abscess in India should prompt imaging of the spine for tuberculous spondylitis; a 'cold' abscess may present as a painless groin swelling.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "rp-retroperitoneal-haematoma",
+          "name": "Retroperitoneal haematoma",
+          "alt_names": "Retroperitoneal haemorrhage; iliopsoas haematoma; spontaneous retroperitoneal bleed; perirenal haematoma (Wunderlich syndrome when spontaneous renal)",
+          "hindi_name": "रेट्रोपेरिटोनियल हिमेटोमा – पेट के पिछले हिस्से में खून का जमाव",
+          "organ": "Retroperitoneum",
+          "tags": [
+            "Acquired",
+            "Traumatic",
+            "Vascular",
+            "Emergency"
+          ],
+          "normal": "No collection in the retroperitoneal spaces; psoas muscles symmetrical; aorta normal calibre.",
+          "abnormal": "Acute haematoma appears as an echogenic or heterogeneous mass-like collection, which becomes more hypoechoic, septated and liquefied over days to weeks. It may occupy the perirenal or pararenal spaces (displacing the kidney), expand the psoas muscle, or extend into the pelvis. Causes: trauma; anticoagulation or coagulopathy (spontaneous iliopsoas and rectus sheath haematoma); ruptured abdominal aortic aneurysm; bleeding renal tumours such as angiomyolipoma or RCC (Wunderlich syndrome); adrenal haemorrhage; and iatrogenic causes such as femoral arterial puncture above the inguinal ligament, biopsy and surgery.",
+          "doppler": "Colour Doppler checks for an aortic aneurysm, a pseudoaneurysm (e.g. femoral) or a vascular renal tumour; the haematoma itself is avascular. Active bleeding is rarely shown reliably on Doppler.",
+          "advanced": "CEUS can demonstrate active contrast extravasation and is sometimes used at the bedside.",
+          "grading": "Trauma surgical zones (CT/surgical): zone 1 central (aorta, IVC, pancreaticoduodenal), zone 2 lateral (kidneys, perirenal), zone 3 pelvic.",
+          "signs": [
+            "Echogenic heterogeneous retroperitoneal collection (acute)",
+            "Enlarged psoas with mixed echogenicity",
+            "Displacement of kidney or bowel",
+            "Associated AAA or renal mass as the source"
+          ],
+          "report": "A large heterogeneous echogenic collection measuring 12 x 8 cm is seen in the left retroperitoneum involving the left psoas and extending into the iliac fossa, without internal vascularity. Left kidney is displaced anterolaterally. Abdominal aorta is of normal calibre. No intraperitoneal free fluid.",
+          "impression": "Left retroperitoneal/iliopsoas haematoma in an anticoagulated patient. Urgent CECT/CT angiography to look for active bleeding is recommended.",
+          "ddx": [
+            "Psoas abscess",
+            "Retroperitoneal sarcoma",
+            "Ruptured AAA",
+            "Urinoma or lymphocele",
+            "Perirenal abscess"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG can show a retroperitoneal collection and an AAA, but it is insensitive for retroperitoneal blood and cannot reliably show active bleeding; CT is the standard.",
+          "limitations": "Retroperitoneal blood is poorly seen through bowel gas; FAST does not evaluate the retroperitoneum; acute clot may resemble a solid mass.",
+          "next_investigations": "Urgent CECT with arterial phase or CT angiography for source and active extravasation; coagulation profile; interventional radiology referral for embolisation as needed.",
+          "hindi_explanation": "चोट, खून पतला करने वाली दवाओं, फटे aortic aneurysm या गुर्दे की गाँठ से पेट के पिछले हिस्से में खून जमा हो सकता है। USG में मिश्रित चमक वाला जमाव और फूली हुई psoas मांसपेशी दिख सकती है, पर पक्की जाँच के लिए तुरंत CT ज़रूरी है।",
+          "pearl": "A negative FAST does not exclude retroperitoneal haemorrhage; in an anticoagulated patient with flank or groin pain and falling haemoglobin, request urgent CT.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA",
+            "FAST_ACEP"
+          ]
+        }
+      ]
+    }
+  ]
+}

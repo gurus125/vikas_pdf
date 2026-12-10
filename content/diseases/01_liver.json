@@ -1,0 +1,1315 @@
+{
+  "chapter_id": "liver",
+  "chapter_no": 1,
+  "chapter_title": "Liver and Hepatic Vessels",
+  "chapter_hindi": "यकृत (लिवर) और उसकी रक्त-वाहिकाएँ",
+  "volume": 2,
+  "intro": "The liver lies in the right upper quadrant and is divided by the three hepatic veins and the portal vein branches into eight Couinaud segments. The middle hepatic vein marks the plane between the right and left lobes, the fissure for the ligamentum teres separates segments III and IV, and the caudate lobe (segment I) drains directly into the IVC. The patient should fast for 6–8 hours (about 4 hours in children) to reduce bowel gas and keep the gallbladder distended. A curvilinear 2–5 MHz probe is used for the parenchyma and vessels; a linear 7–12 MHz probe is added to look for surface nodularity and superficial lesions. Standard windows are subcostal oblique sweeps in deep inspiration, right intercostal views (useful in obese or cirrhotic patients and for elastography), longitudinal views in the mid-clavicular line for the craniocaudal span, epigastric views for the left lobe, and an oblique view of the porta hepatis for the portal vein, hepatic artery and common bile duct. The normal liver has a smooth capsule, a sharp inferior edge and a fine homogeneous echotexture; its echogenicity is equal to or slightly greater than the right renal cortex and equal to or slightly less than the spleen. Portal vein branches have bright echogenic walls, whereas hepatic veins have imperceptible walls and converge on the IVC. On Doppler the portal vein shows hepatopetal, mildly undulating flow, the hepatic veins show a multiphasic (triphasic) waveform reflecting right atrial pressure changes, and the hepatic artery shows low-resistance flow with continuous diastolic flow.",
+  "intro_hindi": "लिवर पेट के दाएँ ऊपरी भाग में होता है और नसों के आधार पर इसे आठ हिस्सों (Couinaud segments) में बाँटा जाता है। जाँच से पहले 6–8 घंटे खाली पेट रहना चाहिए। सामान्य लिवर की सतह चिकनी, बनावट एक-समान और चमक किडनी के बराबर या थोड़ी ज़्यादा होती है। डॉप्लर से पोर्टल वेन, हेपेटिक वेन और हेपेटिक आर्टरी का बहाव देखा जाता है।",
+  "technique_points": [
+    "Measure the right lobe craniocaudal span in the mid-clavicular line in deep inspiration; the commonly quoted adult upper limit is about 15.5–16 cm (use age-related nomograms in children).",
+    "Compare liver echogenicity with the right renal cortex at the same depth (hepatorenal comparison) and with the spleen, using correct gain and focal zone.",
+    "Use a high-frequency linear probe on the anterior surface of the left lobe to look for capsular nodularity in suspected cirrhosis.",
+    "Measure the main portal vein at the porta hepatis (commonly quoted upper limit 13 mm in quiet breathing), document flow direction and velocity with an insonation angle of 60° or less.",
+    "Record hepatic vein waveforms 2–3 cm from the IVC during quiet breathing or brief breath-hold; note phasicity and any reversal.",
+    "For every focal lesion record size in three planes, Couinaud segment, echogenicity, margins, halo, calcification, vascularity and relation to vessels and ducts.",
+    "Always comment on ascites, spleen size, portosystemic collaterals, gallbladder and common bile duct in a liver study.",
+    "For shear-wave elastography: fasting at least 4 hours, right intercostal approach, neutral breath-hold, measurement box 1.5–2 cm below the capsule, report the median with IQR/median ≤30% (kPa) as a quality criterion."
+  ],
+  "sections": [
+    {
+      "title": "Diffuse liver disease",
+      "diseases": [
+        {
+          "id": "liv-hepatomegaly",
+          "name": "Hepatomegaly",
+          "alt_names": "Enlarged liver; liver enlargement",
+          "hindi_name": "हेपेटोमेगाली – लिवर का बढ़ जाना",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Acquired"
+          ],
+          "normal": "In adults the craniocaudal span of the right lobe in the mid-clavicular line is commonly quoted as up to about 15.5–16 cm; the inferior edge is sharp and the right lobe does not extend much below the lower pole of the right kidney.",
+          "abnormal": "Craniocaudal span above the upper limit for age and body habitus (commonly >15.5–16 cm in adults), with rounding or blunting of the inferior edge and extension of the right lobe well below the lower pole of the right kidney. An enlarged left lobe may cross the midline and drape over the spleen. The parenchyma gives the clue to the cause: bright (fatty), coarse or nodular (chronic liver disease), dilated hepatic veins and IVC (congestion), multiple focal lesions (metastases, abscesses) or diffuse heterogeneity (infiltration such as lymphoma or leukaemia).",
+          "doppler": "Not needed to diagnose enlargement but helpful for the cause: dilated hepatic veins with pulsatile waveforms suggest cardiac congestion; absent or abnormal hepatic venous flow suggests Budd-Chiari syndrome; portal vein patency and flow direction should be documented.",
+          "advanced": "Elastography may show raised stiffness, but stiffness is also increased by congestion, acute hepatitis, cholestasis and infiltration, so it must be read in clinical context.",
+          "grading": "No formal US grading. In children compare liver length with age-related nomograms.",
+          "signs": [
+            "Rounded, blunted inferior edge of the liver",
+            "Right lobe extending well below the lower pole of the right kidney",
+            "Left lobe extending into the left hypochondrium beyond the spleen",
+            "Riedel lobe – tongue-like inferior extension of the right lobe, a normal variant (often in thin women) that mimics hepatomegaly"
+          ],
+          "report": "Liver is enlarged in size (17.2 cm in the mid-clavicular line) with a rounded inferior margin. Parenchymal echotexture is homogeneous with normal echogenicity. No focal lesion is seen. Intrahepatic biliary radicles are not dilated. Portal vein is normal in calibre (11 mm) with hepatopetal flow.",
+          "impression": "Hepatomegaly with normal parenchymal echotexture – suggested clinical and laboratory correlation.",
+          "ddx": [
+            "Riedel lobe (normal variant)",
+            "Elongated left lobe ('beaver-tail' liver, normal variant)",
+            "Downward displacement of a normal liver by hyperinflated lungs, right pleural effusion or subphrenic collection",
+            "Right upper quadrant mass (renal, adrenal, colonic) mistaken for liver"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US reliably documents liver enlargement at the bedside, although it seldom establishes the cause on its own.",
+          "limitations": "A single linear measurement depends on body habitus, liver shape and depth of inspiration and has significant inter-observer variation. Volume is not measured routinely, and the cause often cannot be identified on US.",
+          "next_investigations": "LFTs, viral markers, peripheral smear (malaria, leukaemia) and echocardiography when congestion is suspected; CT or MRI if a focal or infiltrative process is suspected.",
+          "hindi_explanation": "जब लिवर अपने सामान्य आकार से बड़ा हो जाता है तो इसे हेपेटोमेगाली कहते हैं। USG में दाएँ लोब की लंबाई लगभग 15.5–16 सेमी से ज़्यादा होती है और नीचे का किनारा गोल हो जाता है। कारण जानने के लिए लिवर की बनावट, नसें और खून की जाँचें देखी जाती हैं।",
+          "pearl": "In India, hepatomegaly with splenomegaly is commonly due to malaria, enteric fever, viral hepatitis, kala-azar, haematological malignancy or chronic liver disease with portal hypertension – always measure the spleen when the liver is big.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "SUTTON"
+          ]
+        },
+        {
+          "id": "liv-fatty-liver",
+          "name": "Fatty liver",
+          "alt_names": "Hepatic steatosis; MASLD (metabolic dysfunction-associated steatotic liver disease, formerly NAFLD); alcohol-related fatty liver; fatty infiltration",
+          "hindi_name": "फैटी लिवर – लिवर में चर्बी जमा होना",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Chronic",
+            "Metabolic",
+            "Benign"
+          ],
+          "normal": "Normal liver echogenicity is equal to or slightly higher than the right renal cortex; portal vein walls and the diaphragm are seen crisply and the posterior right lobe is well penetrated.",
+          "abnormal": "Diffusely increased parenchymal echogenicity ('bright liver') compared with the renal cortex and spleen, with increasing attenuation of the beam in the deeper liver. As fat increases, portal vein wall echoes fade, the diaphragm becomes blurred and the posterior segments are poorly penetrated. The liver is often enlarged with a rounded edge. Hypoechoic areas of focal fatty sparing are common next to the gallbladder fossa, in segment IV anterior to the portal bifurcation and around the caudate lobe.",
+          "doppler": "Not routinely required. Marked steatosis may reduce hepatic venous phasicity (monophasic or biphasic waveform), a non-specific finding. Vessels run undisplaced through areas of focal sparing.",
+          "advanced": "Quantitative tools estimate fat: controlled attenuation parameter (CAP) with transient elastography, attenuation imaging (attenuation coefficient in dB/cm/MHz) and the hepatorenal index. Shear-wave elastography in the same session assesses fibrosis, which matters more for prognosis than the amount of fat. MRI-PDFF is the non-invasive reference standard for fat quantification.",
+          "grading": "Visual grading (commonly used): Grade I (mild) – slight diffuse increase in echogenicity with normal visualisation of the diaphragm and intrahepatic vessel walls. Grade II (moderate) – moderate increase in echogenicity with slightly impaired visualisation of intrahepatic vessel walls and diaphragm. Grade III (severe) – marked increase in echogenicity with poor or no visualisation of portal vein walls, diaphragm and the posterior right lobe.",
+          "signs": [
+            "Bright liver – liver clearly more echogenic than the right renal cortex",
+            "Vessel blurring – loss of portal vein wall echoes",
+            "Posterior beam attenuation with poor visualisation of the diaphragm",
+            "Geographic focal fatty sparing near the gallbladder fossa or segment IV"
+          ],
+          "report": "Liver is mildly enlarged (16.4 cm) and shows diffusely increased parenchymal echogenicity. Intrahepatic vessel walls and the diaphragm are slightly obscured. No focal lesion is seen. Portal vein is normal in calibre with hepatopetal flow.",
+          "impression": "Mild hepatomegaly with grade II fatty infiltration of the liver (hepatic steatosis).",
+          "ddx": [
+            "Chronic liver disease/fibrosis (coarse echotexture, surface nodularity)",
+            "Glycogen storage disease (children)",
+            "Acute alcoholic hepatitis",
+            "Diffuse infiltrative malignancy",
+            "Artefactual brightness from excessive gain or wrong preset"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is the accepted first-line test and is fairly reliable for moderate to severe steatosis, but it is insensitive for mild fat and cannot separate simple steatosis from steatohepatitis or stage fibrosis.",
+          "limitations": "Sensitivity is low when fat content is below about 20–30%; visual grading is subjective with considerable inter-observer variation. Fibrosis may be present in any grade and is not assessed on B-mode. Hepatorenal comparison is invalid when the kidney itself is abnormal.",
+          "next_investigations": "LFTs, lipid profile, HbA1c and FIB-4 score; shear-wave or transient elastography for fibrosis; MRI-PDFF when precise fat quantification is required.",
+          "hindi_explanation": "फैटी लिवर में लिवर की कोशिकाओं में चर्बी जमा हो जाती है। USG में लिवर सामान्य से ज़्यादा सफ़ेद (चमकीला) दिखता है और ज़्यादा चर्बी होने पर अंदर की नसें और डायाफ्राम धुँधले हो जाते हैं। इसे ग्रेड I से III में बाँटा जाता है।",
+          "pearl": "The grade of fat does not tell you the stage of fibrosis – a patient reported as 'grade I fatty liver' can still have advanced fibrosis, so use FIB-4 and elastography for risk stratification.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_ELASTO",
+            "WFUMB_ELASTO",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-acute-hepatitis",
+          "name": "Acute hepatitis",
+          "alt_names": "Acute viral hepatitis (A, B, C, D, E); drug-induced or toxic hepatitis",
+          "hindi_name": "एक्यूट हेपेटाइटिस – लिवर में अचानक सूजन",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Acute",
+            "Infective",
+            "Inflammatory"
+          ],
+          "normal": "Normal liver has homogeneous mid-grey echotexture, portal vein walls are moderately echogenic, and the gallbladder is distended with a thin wall in the fasting state.",
+          "abnormal": "The liver is frequently normal on US. When abnormal, it is enlarged with diffusely reduced parenchymal echogenicity (oedema), making the portal vein walls look relatively bright – the 'starry-sky' appearance. Periportal hypo- or hyperechoic thickening (periportal cuffing/oedema) may be seen along the portal triads. The gallbladder wall is often markedly thickened and layered, sometimes with a small contracted lumen, even in a fasting patient. Small reactive lymph nodes at the porta hepatis and mild splenomegaly or ascites may be present.",
+          "doppler": "Usually not needed. Hepatic artery flow may be increased; portal and hepatic veins are patent. Doppler helps exclude Budd-Chiari syndrome in acute hepatitis with ascites.",
+          "advanced": "Liver stiffness is falsely elevated during acute inflammation, so elastography should not be used to stage fibrosis until transaminases settle.",
+          "grading": "",
+          "signs": [
+            "Starry-sky liver – hypoechoic parenchyma with accentuated bright portal venule walls (non-specific)",
+            "Periportal cuffing – echogenic or hypoechoic thickening around portal triads",
+            "Markedly thickened, layered gallbladder wall with a contracted lumen",
+            "Hepatomegaly with periportal lymph nodes"
+          ],
+          "report": "Liver is mildly enlarged (16.1 cm) with diffusely reduced parenchymal echogenicity and prominent echogenic portal venule walls. Periportal echogenic cuffing is noted. Gallbladder is contracted with diffuse oedematous wall thickening (7 mm); no calculi. CBD is not dilated.",
+          "impression": "Hepatomegaly with starry-sky pattern, periportal cuffing and gallbladder wall oedema – features may be seen in acute hepatitis; suggested correlation with LFTs and viral markers.",
+          "ddx": [
+            "Normal liver in a young patient (starry-sky can be seen normally)",
+            "Congestive hepatopathy",
+            "Diffuse infiltration (leukaemia, lymphoma)",
+            "Toxic shock / sepsis-related hepatic oedema",
+            "Acute cholecystitis (if only gallbladder wall thickening is considered)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Diagnosis rests on clinical features, liver enzymes and serology; US findings are non-specific and often absent.",
+          "limitations": "Most patients with acute hepatitis have a normal-looking liver; the starry-sky sign has poor specificity and inter-observer reliability. Gallbladder wall thickening may be mistaken for cholecystitis.",
+          "next_investigations": "LFTs, viral serology (HAV IgM, HBsAg/IgM anti-HBc, anti-HCV, HEV IgM), coagulation profile; Doppler or CT if vascular causes or obstruction are suspected.",
+          "hindi_explanation": "हेपेटाइटिस में वायरस या दवा के कारण लिवर में सूजन आ जाती है। USG अक्सर सामान्य होता है, लेकिन कभी-कभी लिवर बड़ा और कम चमकीला दिखता है, नसों की दीवारें तारों जैसी चमकती हैं (स्टारी-स्काई) और पित्ताशय की दीवार मोटी दिखती है।",
+          "pearl": "A thick-walled, contracted gallbladder in a jaundiced patient with very high transaminases is far more likely to be hepatitis than cholecystitis – check sonographic Murphy sign and LFTs before labelling cholecystitis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-chronic-liver-disease",
+          "name": "Diffuse liver parenchymal disease (chronic liver disease, non-specific)",
+          "alt_names": "Chronic liver disease (CLD); altered/coarse echotexture of liver; diffuse hepatocellular disease",
+          "hindi_name": "क्रॉनिक लिवर डिज़ीज़ – लंबे समय से चल रही लिवर की बीमारी",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Chronic"
+          ],
+          "normal": "Normal liver has a fine, homogeneous echotexture, smooth capsule and normal size and shape of lobes.",
+          "abnormal": "Coarse, mildly heterogeneous echotexture with normal or increased echogenicity, without the full set of features of established cirrhosis. The capsule may be subtly irregular on a high-frequency probe and the liver may be normal, enlarged or mildly shrunken. Portal vein walls may be less distinct. These findings are non-specific and can be due to chronic viral hepatitis (B, C), alcohol, MASLD, autoimmune hepatitis, Wilson disease, haemochromatosis or drug injury.",
+          "doppler": "Usually normal in early disease; loss of hepatic venous phasicity or reduced portal velocity suggests more advanced disease and should prompt a search for portal hypertension.",
+          "advanced": "Shear-wave or transient elastography is the key step: it stages fibrosis non-invasively and can identify compensated advanced chronic liver disease (cACLD) even when B-mode is near-normal (see cirrhosis entry for SRU cut-offs).",
+          "grading": "No B-mode grading; fibrosis is staged by elastography (or histology – METAVIR F0–F4).",
+          "signs": [
+            "Coarse, heterogeneous echotexture",
+            "Subtle capsular irregularity on linear probe",
+            "Reduced conspicuity of portal vein walls"
+          ],
+          "report": "Liver is normal in size (14.5 cm) with coarse and mildly heterogeneous echotexture. Surface appears smooth. No focal lesion is seen. Portal vein measures 11 mm with normal hepatopetal flow. Spleen is normal in size. No ascites.",
+          "impression": "Coarse liver echotexture – suggestive of diffuse parenchymal liver disease; suggested LFT, viral markers and elastography correlation.",
+          "ddx": [
+            "Fatty liver (bright but fine echotexture)",
+            "Early cirrhosis",
+            "Diffuse infiltrative tumour or lymphoma",
+            "Congestive hepatopathy",
+            "Technical artefact (incorrect gain or frequency)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Coarse echotexture is subjective and non-specific; it only supports a clinical/laboratory diagnosis of chronic liver disease.",
+          "limitations": "B-mode cannot reliably separate fat from fibrosis or stage fibrosis; early fibrosis is invisible on grey-scale. Findings vary with machine settings and observer.",
+          "next_investigations": "LFTs, viral markers, autoimmune and metabolic work-up as indicated; elastography to stage fibrosis; endoscopy or further imaging if portal hypertension is suspected.",
+          "hindi_explanation": "जब लिवर की बनावट मोटी और असमान (coarse) दिखती है तो इसे क्रॉनिक लिवर डिज़ीज़ का संकेत माना जाता है। यह हेपेटाइटिस B, C, शराब या फैटी लिवर से हो सकता है। फाइब्रोसिस कितना है, यह जानने के लिए इलास्टोग्राफी की जाती है।",
+          "pearl": "'Coarse echotexture' is a soft finding – always add spleen size, portal vein findings, collaterals and ascites to the report, because these indicate whether the disease has reached portal hypertension.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_ELASTO",
+            "WFUMB_ELASTO"
+          ]
+        },
+        {
+          "id": "liv-cirrhosis",
+          "name": "Liver cirrhosis",
+          "alt_names": "Cirrhosis of liver; end-stage chronic liver disease; advanced fibrosis (F4)",
+          "hindi_name": "लिवर सिरोसिस – लिवर का सिकुड़ना और सख़्त होना",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "Normal liver has a smooth capsule, fine homogeneous echotexture, a caudate lobe that is small relative to the right lobe, and normal portal vein flow.",
+          "abnormal": "Nodular liver surface (best seen with a high-frequency linear probe, especially along the anterior left lobe or with ascites outlining the liver), coarse heterogeneous echotexture and altered morphology: atrophy of the right lobe and segment IV with relative hypertrophy of the caudate lobe and left lateral segment. The gallbladder fossa may be widened. Regenerative nodules are usually not separately visible but larger nodules may appear as small hypoechoic foci. Secondary signs of portal hypertension – splenomegaly, ascites, collaterals and dilated portal vein – are often present.",
+          "doppler": "Hepatic veins become narrowed with a biphasic or monophasic (flattened) waveform instead of the normal triphasic pattern. Portal venous velocity falls, and flow may become to-and-fro or hepatofugal in advanced disease. The hepatic artery may be enlarged and tortuous ('corkscrew') with increased flow as portal inflow decreases. Look for portal vein thrombosis.",
+          "advanced": "Shear-wave elastography (SRU 2020 'rule of four' for pSWE/2D-SWE, viral hepatitis and MASLD): ≤5 kPa – high probability of being normal; <9 kPa – cACLD unlikely in the absence of other signs; 9–13 kPa – suggestive of cACLD, further testing needed; >13 kPa – highly suggestive of cACLD; >17 kPa – suggestive of clinically significant portal hypertension. Transient elastography uses different (Baveno VII) cut-offs. CEUS characterises nodules (CEUS LI-RADS).",
+          "grading": "No US grading of cirrhosis itself. Clinical severity is graded by Child-Pugh and MELD scores; fibrosis stage by elastography or histology (F4 = cirrhosis). Caudate-to-right lobe width ratio >0.65 (transverse view) is a commonly quoted supportive sign.",
+          "signs": [
+            "Surface nodularity (best on linear high-frequency probe)",
+            "Caudate lobe hypertrophy – caudate/right lobe ratio >0.65",
+            "Expanded gallbladder fossa sign",
+            "Right lobe and segment IV atrophy",
+            "Monophasic hepatic vein waveform",
+            "Corkscrew enlarged hepatic artery"
+          ],
+          "report": "Liver is shrunken (right lobe 11.2 cm) with nodular surface and coarse heterogeneous echotexture. Caudate lobe is hypertrophied. No discrete focal lesion is seen. Portal vein is dilated (14 mm) with reduced hepatopetal velocity. Hepatic veins show monophasic flow. Spleen is enlarged (14.8 cm). Moderate ascites is present.",
+          "impression": "Cirrhotic liver with features of portal hypertension (splenomegaly, ascites, dilated portal vein).",
+          "ddx": [
+            "Pseudocirrhosis due to treated diffuse liver metastases (e.g. breast cancer)",
+            "Confluent hepatic fibrosis",
+            "Budd-Chiari syndrome (caudate hypertrophy with hepatic vein abnormalities)",
+            "Congenital hepatic fibrosis",
+            "Non-cirrhotic portal fibrosis / periportal fibrosis (portal hypertension with preserved parenchyma)",
+            "Miliary metastases or infiltrative HCC"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Established cirrhosis is strongly suggested by morphology and Doppler, but early cirrhosis may look normal; elastography, clinical/laboratory data or histology confirm it.",
+          "limitations": "B-mode sensitivity for compensated cirrhosis is modest; morphological signs appear late. Small HCCs are difficult to detect in a coarse nodular liver, and obesity or ascites degrade images.",
+          "next_investigations": "Elastography for fibrosis staging, upper GI endoscopy for varices, AFP plus US every 6 months for HCC surveillance; multiphase CT or MRI for any new nodule ≥10 mm.",
+          "hindi_explanation": "सिरोसिस में लंबे समय की चोट से लिवर में फाइब्रोसिस होकर वह सख़्त, छोटा और गाँठदार हो जाता है। USG में सतह ऊबड़-खाबड़, बनावट मोटी और कॉडेट लोब बड़ा दिखता है, साथ में तिल्ली बढ़ी और पेट में पानी हो सकता है। ऐसे मरीज़ों में हर 6 महीने में कैंसर (HCC) की जाँच ज़रूरी है।",
+          "pearl": "Surface nodularity is the most reliable B-mode sign – switch to a linear probe and look at the anterior surface of the left lobe; ascites, when present, outlines the nodular surface beautifully.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_ELASTO",
+            "WFUMB_ELASTO",
+            "LIRADS_US",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "liv-congestive-hepatopathy",
+          "name": "Congestive hepatopathy",
+          "alt_names": "Passive hepatic congestion; cardiac hepatopathy; 'nutmeg liver' (pathological term); cardiac cirrhosis (chronic stage)",
+          "hindi_name": "कंजेस्टिव हेपेटोपैथी – दिल की कमज़ोरी से लिवर में खून का जमाव",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Vascular",
+            "Chronic"
+          ],
+          "normal": "Normal hepatic veins measure less than about 1 cm near the IVC, the IVC collapses by more than about 50% on sniff, and hepatic vein Doppler is triphasic with a dominant antegrade S wave.",
+          "abnormal": "Hepatomegaly with normal or slightly reduced echogenicity, distended hepatic veins and a dilated IVC (commonly >2.1–2.5 cm) that shows little or no respiratory collapse. Associated findings: ascites, pleural and pericardial effusion, gallbladder wall oedema. Long-standing congestion may lead to a coarse, nodular liver (cardiac cirrhosis).",
+          "doppler": "Hepatic vein waveform becomes more pulsatile with prominent a and v waves. In significant tricuspid regurgitation the S wave is reduced, then reversed, so that retrograde flow predominates. The portal vein loses its gentle undulation and becomes pulsatile, sometimes with brief flow reversal (raised pulsatility index). These changes return towards normal when cardiac function improves.",
+          "advanced": "Liver stiffness is raised by congestion itself and cannot be used to stage fibrosis reliably while congestion persists.",
+          "grading": "",
+          "signs": [
+            "Plethoric IVC with absent inspiratory collapse",
+            "Dilated hepatic veins",
+            "Pulsatile portal venous waveform",
+            "Reversed S wave in hepatic veins (tricuspid regurgitation)"
+          ],
+          "report": "Liver is enlarged (17 cm) with normal echotexture. Hepatic veins and IVC are dilated (IVC 2.6 cm) with no respiratory variation. Hepatic venous waveform shows reversal of the systolic wave and the portal vein shows pulsatile flow. Mild ascites and right pleural effusion are seen.",
+          "impression": "Hepatomegaly with dilated hepatic veins and IVC and pulsatile Doppler waveforms – features of congestive hepatopathy; suggested cardiac evaluation.",
+          "ddx": [
+            "Budd-Chiari syndrome (hepatic veins thrombosed/non-visualised rather than dilated)",
+            "Acute hepatitis",
+            "Constrictive pericarditis and restrictive cardiomyopathy (causes of congestion)",
+            "Pulsatile portal vein from arterioportal fistula or in thin healthy individuals"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The combination of dilated veins and characteristic Doppler waveforms strongly suggests congestion; the cardiac cause must be confirmed by echocardiography.",
+          "limitations": "Waveforms vary with respiration, arrhythmia and ventilation. US does not identify the cardiac cause.",
+          "next_investigations": "Echocardiography (right ventricular function, tricuspid regurgitation, pericardium) and NT-proBNP.",
+          "hindi_explanation": "जब दिल का दायाँ भाग ठीक से काम नहीं करता, तो खून लिवर में वापस जमा होने लगता है। USG में लिवर बड़ा, हेपेटिक वेन और IVC फैली हुई और साँस लेने पर न सिकुड़ने वाली दिखती हैं। डॉप्लर में पोर्टल वेन का बहाव धड़कन जैसा हो जाता है।",
+          "pearl": "Dilated hepatic veins point to the heart; absent or thrombosed hepatic veins point to Budd-Chiari – look at the IVC and hepatic veins in every patient with ascites.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-periportal-fibrosis",
+          "name": "Periportal fibrosis (schistosomiasis)",
+          "alt_names": "Symmers pipe-stem fibrosis; hepatosplenic schistosomiasis; schistosomal periportal fibrosis",
+          "hindi_name": "पेरिपोर्टल फाइब्रोसिस – पोर्टल नसों के चारों ओर रेशेदार मोटाई",
+          "organ": "Liver",
+          "tags": [
+            "Diffuse",
+            "Chronic",
+            "Infective",
+            "Rare"
+          ],
+          "normal": "Normal portal vein walls are thin echogenic lines; the periportal space is not thickened and the main portal vein at the porta has no echogenic collar.",
+          "abnormal": "Echogenic, thickened bands of fibrous tissue surrounding the portal vein branches. In longitudinal section these look like 'pipe-stems'; in cross-section they form echogenic rings around the portal venules (bull's-eye pattern). At the porta hepatis an echogenic collar or patches surround the main portal vein and may extend to the liver surface. The intervening parenchyma is usually preserved. Features of presinusoidal portal hypertension – splenomegaly, collaterals, dilated portal vein – are common, often with relative enlargement of the left lobe.",
+          "doppler": "Portal hypertension findings: dilated portal and splenic veins, reduced portal velocity, portosystemic collaterals; hepatic veins usually normal because the block is presinusoidal.",
+          "advanced": "",
+          "grading": "WHO Niamey protocol image patterns: A – normal; B – diffuse echogenic 'starry-sky' foci; C – 'rings and pipe-stems' in peripheral portal branches; D – echogenic 'ruff' around the main portal bifurcation; E – highly echogenic 'patches' extending from the main portal vein into parenchyma; F – 'bird's claw' bands extending from the porta to the liver surface. Patterns C to F indicate increasing periportal fibrosis.",
+          "signs": [
+            "Pipe-stem fibrosis – echogenic thickened portal tracts",
+            "Bull's-eye/target appearance of portal branches in cross-section",
+            "Echogenic ruff around the main portal vein at the porta",
+            "Bird's claw pattern of fibrous bands"
+          ],
+          "report": "Liver is normal in size with preserved parenchymal echotexture. Thick echogenic bands are seen around the main portal vein and its branches with a pipe-stem appearance. Portal vein is dilated (14 mm). Spleen is enlarged (16 cm) with splenorenal collaterals. No ascites.",
+          "impression": "Periportal (pipe-stem) fibrosis with portal hypertension – appearance suggestive of hepatosplenic schistosomiasis; suggested correlation with exposure history and stool/serology.",
+          "ddx": [
+            "Non-cirrhotic portal fibrosis / idiopathic non-cirrhotic portal hypertension (relevant in India)",
+            "Cirrhosis with periportal echogenicity",
+            "Periportal oedema or lymphatic distension (hepatitis, CHF, trauma)",
+            "Congenital hepatic fibrosis",
+            "Primary sclerosing cholangitis (periductal thickening)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The pattern is characteristic in endemic areas and US is used in field studies, but parasitological or serological confirmation is required.",
+          "limitations": "Early disease may be invisible; patterns are subjective, and periportal echogenicity has other causes. Schistosomiasis is rare in India, so exposure history is essential.",
+          "next_investigations": "Stool or urine examination for ova, serology; endoscopy for varices; CT/MRI if the diagnosis is uncertain.",
+          "hindi_explanation": "शिस्टोसोमा नामक परजीवी के अंडे पोर्टल नसों के आस-पास रेशेदार मोटाई (फाइब्रोसिस) बना देते हैं। USG में पोर्टल नसों के चारों ओर मोटी सफ़ेद पट्टियाँ (पाइप-स्टेम) दिखती हैं, जबकि लिवर का बाकी हिस्सा सामान्य रहता है। इससे तिल्ली बढ़ जाती है और पोर्टल हाइपरटेंशन होता है।",
+          "pearl": "Schistosomal fibrosis causes presinusoidal portal hypertension with well-preserved liver function – the patient presents with variceal bleeding and splenomegaly but usually without jaundice or ascites.",
+          "refs": [
+            "WHO_MANUAL",
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Focal liver lesions – approach and benign lesions",
+      "diseases": [
+        {
+          "id": "liv-focal-lesion-approach",
+          "name": "Focal liver lesion (approach)",
+          "alt_names": "Space-occupying lesion (SOL) of liver; incidental liver lesion; hepatic mass",
+          "hindi_name": "लिवर में गाँठ (फोकल लीज़न) – जाँच का तरीका",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "The normal liver parenchyma is uniform; vessels and ducts are the only tubular structures, and no rounded area differs in echogenicity from the surrounding liver.",
+          "abnormal": "Step 1 – clinical context: background cirrhosis or chronic hepatitis B (HCC risk), known primary cancer (metastasis), fever and leucocytosis (abscess), young woman on oral contraceptives (adenoma/FNH), endemic exposure (hydatid). Step 2 – cystic or solid: anechoic with thin wall and posterior enhancement = simple cyst; complex cystic lesions suggest abscess, hydatid, haematoma, mucinous cystic neoplasm or necrotic tumour. Step 3 – solid lesion pattern: homogeneously hyperechoic and well defined (haemangioma, focal fat, some metastases), hypoechoic halo or target pattern (metastasis, HCC), central scar (FNH), mass effect on vessels (true mass) versus vessels passing through undisplaced (focal fat). Step 4 – number and distribution: multiple lesions of varying size favour metastases or abscesses.",
+          "doppler": "Colour/power Doppler shows vascular pattern: peripheral vessels or none (haemangioma), central spoke-wheel artery (FNH), basket pattern or chaotic intratumoral arterial flow (HCC), peripheral rim (abscess, metastases). Absence of flow does not exclude a solid lesion.",
+          "advanced": "CEUS is the best US problem-solving tool: benign lesions usually show sustained enhancement in portal venous and late phases, whereas washout suggests malignancy (early and marked washout – metastasis or non-HCC malignancy; late and mild washout – HCC). Characteristic arterial patterns: peripheral nodular with centripetal fill-in (haemangioma), centrifugal spoke-wheel (FNH), rim enhancement (abscess wall, metastasis).",
+          "grading": "In cirrhotic/high-risk patients use LI-RADS US surveillance categories (US-1 negative, US-2 subthreshold <10 mm, US-3 positive ≥10 mm or new venous thrombus) and CEUS LI-RADS for characterisation.",
+          "signs": [
+            "Mass effect – displacement of vessels indicates a true mass",
+            "Hypoechoic halo – favours malignancy (metastasis, HCC)",
+            "Posterior acoustic enhancement – cyst or very cellular/fluid-rich lesion",
+            "Central scar – FNH (also fibrolamellar carcinoma)",
+            "Washout on CEUS – malignancy"
+          ],
+          "report": "A well-defined hypoechoic solid lesion measuring 2.4 × 2.1 × 2.0 cm is seen in segment VI of the right lobe with a thin hypoechoic halo, showing mild internal vascularity. No other focal lesion is seen. Background liver is normal. Portal vein is patent.",
+          "impression": "Solitary solid focal lesion in segment VI with hypoechoic halo – indeterminate; further characterisation with CEUS or multiphase MRI/CT advised.",
+          "ddx": [
+            "Haemangioma",
+            "Focal nodular hyperplasia / adenoma",
+            "Focal fatty infiltration or sparing",
+            "Hepatocellular carcinoma",
+            "Metastasis",
+            "Abscess (early phase)",
+            "Cholangiocarcinoma (intrahepatic)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US detects and triages focal lesions; apart from simple cysts and classic haemangiomas in low-risk patients, characterisation needs CEUS, CT or MRI and sometimes biopsy.",
+          "limitations": "Isoechoic lesions, subdiaphragmatic lesions and lesions in a fatty or cirrhotic liver are easily missed. B-mode patterns overlap widely between benign and malignant lesions.",
+          "next_investigations": "CEUS (where available) or multiphase MRI (with hepatobiliary contrast if FNH/adenoma is suspected) or CT; image-guided biopsy when imaging is not conclusive; tumour markers (AFP, CEA, CA 19-9) as appropriate.",
+          "hindi_explanation": "लिवर में गाँठ मिलने पर पहले मरीज़ की हालत (सिरोसिस, कैंसर, बुखार) देखी जाती है, फिर यह देखा जाता है कि गाँठ पानी वाली (सिस्ट) है या ठोस। ठोस गाँठ की बनावट, किनारा, खून का बहाव और CEUS में कंट्रास्ट का व्यवहार देखकर अनुमान लगाया जाता है कि वह सामान्य (बिनाइन) है या कैंसर।",
+          "pearl": "Context beats appearance: a 'typical haemangioma' in a cirrhotic or cancer patient is a metastasis or HCC until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "LIRADS_US",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "liv-cyst",
+          "name": "Simple hepatic cyst",
+          "alt_names": "Simple liver cyst; bile duct cyst; solitary non-parasitic cyst",
+          "hindi_name": "लिवर का साधारण सिस्ट – पानी भरी थैली",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Congenital"
+          ],
+          "normal": "Normal liver contains no anechoic rounded structures apart from vessels and ducts, which are tubular and show flow (vessels) on colour Doppler.",
+          "abnormal": "Round or oval, completely anechoic lesion with an imperceptible thin wall, sharp back wall and posterior acoustic enhancement. No septations, mural nodules, debris or calcification. Size ranges from a few millimetres to over 10 cm; lesions may be single or multiple. A cyst that has bled or become infected shows internal echoes, fluid-debris levels or septa and no longer meets simple criteria.",
+          "doppler": "No internal flow. Colour Doppler is useful to prove that a small anechoic structure is not a vessel or aneurysm.",
+          "advanced": "CEUS shows no enhancement of contents or wall; useful when a cyst has internal echoes and a solid nodule must be excluded.",
+          "grading": "",
+          "signs": [
+            "Anechoic content",
+            "Imperceptible wall",
+            "Posterior acoustic enhancement",
+            "Absence of septa, nodules and flow"
+          ],
+          "report": "A well-defined anechoic cyst measuring 2.8 × 2.6 cm is seen in segment VII with imperceptible wall and posterior acoustic enhancement. No septation, solid component or internal vascularity.",
+          "impression": "Simple hepatic cyst in segment VII.",
+          "ddx": [
+            "Hydatid cyst (WHO CE1 – look for double wall and hydatid sand)",
+            "Mucinous cystic neoplasm (biliary cystadenoma) – septa, nodules",
+            "Abscess (amoebic abscess may look nearly anechoic)",
+            "Cystic or necrotic metastasis",
+            "Biloma or seroma (post-surgical/trauma)",
+            "Polycystic liver disease (associated with ADPKD)",
+            "Caroli disease (communication with ducts, central dot sign)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "When all simple-cyst criteria are met, US is sufficient and no further imaging or follow-up is needed in most patients.",
+          "limitations": "Small or deep cysts may show artefactual internal echoes; in endemic areas a CE1 hydatid cyst can be indistinguishable from a simple cyst on a single scan.",
+          "next_investigations": "None for a typical simple cyst. Hydatid serology or MRI if CE1 is suspected; MRI/CEUS if septations, nodules or wall thickening are present.",
+          "hindi_explanation": "साधारण सिस्ट लिवर में पानी से भरी पतली दीवार वाली थैली होती है जो आमतौर पर नुकसान नहीं करती। USG में यह पूरी तरह काली (एनीकोइक), गोल और पीछे की ओर चमक बढ़ाने वाली दिखती है। ऐसे सिस्ट को अक्सर किसी और जाँच की ज़रूरत नहीं होती।",
+          "pearl": "In India, before calling a solitary anechoic liver cyst 'simple', look carefully for a double-line wall and floating 'hydatid sand' – CE1 hydatid cysts are common and easily mislabelled.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-hemangioma",
+          "name": "Hepatic hemangioma",
+          "alt_names": "Cavernous haemangioma of liver; hepatic venous malformation",
+          "hindi_name": "हीमैंजियोमा – लिवर में खून की नलिकाओं का सौम्य गुच्छा",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Vascular"
+          ],
+          "normal": "Normal liver parenchyma is of uniform mid-grey echogenicity without rounded hyperechoic areas.",
+          "abnormal": "Typical (small, usually <3 cm) haemangioma: well-defined, round or lobulated, homogeneously hyperechoic lesion, often subcapsular or near a hepatic vein, with no halo; may show faint posterior acoustic enhancement. Atypical forms: hypoechoic centre with echogenic rim, isoechoic or hypoechoic lesion in a fatty liver, and giant haemangioma (commonly >4–5 cm) that is heterogeneous with central fibrosis, thrombosis or calcification. Size and appearance are usually stable over time; echogenicity may change slightly during the examination.",
+          "doppler": "Little or no detectable internal flow on colour Doppler despite the vascular nature (flow is very slow); occasionally peripheral vessels are seen. Prominent internal arterial flow should raise doubt.",
+          "advanced": "CEUS is characteristic: peripheral nodular (discontinuous, globular) enhancement in the arterial phase with progressive centripetal fill-in, and sustained enhancement without washout in the portal venous and late phases. Small 'flash-filling' haemangiomas enhance completely in the arterial phase but still do not wash out.",
+          "grading": "",
+          "signs": [
+            "Homogeneous bright echogenic nodule without halo",
+            "Echogenic rim with hypoechoic centre (atypical)",
+            "Peripheral nodular enhancement with centripetal fill-in on CEUS",
+            "No washout in late phase"
+          ],
+          "report": "A well-defined homogeneously hyperechoic lesion measuring 1.6 × 1.4 cm is seen in segment VI, subcapsular in location, with no halo and no significant internal vascularity on colour Doppler. Rest of the liver is normal.",
+          "impression": "Hyperechoic lesion in segment VI – likely haemangioma in a low-risk patient.",
+          "ddx": [
+            "Echogenic metastasis (colorectal, neuroendocrine, renal cell carcinoma)",
+            "Hepatocellular carcinoma (especially in cirrhosis)",
+            "Focal fatty infiltration",
+            "Hepatic adenoma containing fat",
+            "Angiomyolipoma of liver (rare)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A small typical haemangioma in a patient without cancer or liver disease is commonly accepted on US alone, but in other patients confirmation with CEUS or MRI is required.",
+          "limitations": "Echogenic metastases and HCC may look identical on B-mode; atypical and giant haemangiomas are not reliably characterised by B-mode or Doppler.",
+          "next_investigations": "CEUS or MRI (T2 bright, peripheral nodular enhancement with fill-in) when the lesion is atypical or the patient has cirrhosis or known malignancy.",
+          "hindi_explanation": "हीमैंजियोमा लिवर की सबसे आम सौम्य (कैंसर नहीं) गाँठ है, जो खून की नलिकाओं से बनी होती है। USG में यह छोटी, गोल और एक-समान सफ़ेद (हाइपरइकोइक) दिखती है और आमतौर पर इसे इलाज की ज़रूरत नहीं होती। CEUS में कंट्रास्ट किनारे से धीरे-धीरे बीच की ओर भरता है।",
+          "pearl": "Haemangioma is the most common benign liver tumour; on CEUS remember 'peripheral nodular, centripetal fill-in, no washout'.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-focal-nodular-hyperplasia",
+          "name": "Focal nodular hyperplasia",
+          "alt_names": "FNH",
+          "hindi_name": "फोकल नोड्यूलर हाइपरप्लेसिया – लिवर कोशिकाओं की सौम्य गाँठ",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign"
+          ],
+          "normal": "Normal liver vessels run in straight, branching courses without focal bulges of the contour or displaced vessels.",
+          "abnormal": "Usually a solitary, well-circumscribed lesion that is nearly isoechoic to liver ('stealth lesion'), slightly hypo- or hyperechoic, often detected only by subtle contour bulge or displacement of vessels. A central scar (hypo- or hyperechoic, linear or stellate) is visible in only a minority on US. No capsule, calcification is rare and haemorrhage is very unusual. Commonest in young to middle-aged women; may be multiple.",
+          "doppler": "Prominent central feeding artery with radiating branches – the 'spoke-wheel' pattern – with arterial waveform and relatively low resistance. A large draining vein may be seen at the periphery.",
+          "advanced": "CEUS: early arterial hyperenhancement filling from the centre outward (centrifugal) with spoke-wheel arteries, followed by sustained iso- or hyperenhancement in portal venous and late phases (no washout); the central scar may remain unenhanced. MRI with a hepatobiliary agent (lesion iso- or hyperintense in the hepatobiliary phase) is the most specific test.",
+          "grading": "",
+          "signs": [
+            "Stealth lesion – nearly isoechoic, detected by mass effect",
+            "Central scar",
+            "Spoke-wheel vascular pattern on colour Doppler/CEUS",
+            "Centrifugal filling and no washout on CEUS"
+          ],
+          "report": "A subtle, well-defined, near-isoechoic lesion measuring 3.2 × 2.9 cm is seen in segment V causing mild contour bulge. Colour Doppler shows a central feeding artery with radiating spoke-wheel vessels. No calcification.",
+          "impression": "Segment V lesion with spoke-wheel vascularity – features suggestive of focal nodular hyperplasia; MRI with hepatobiliary contrast or CEUS recommended for confirmation.",
+          "ddx": [
+            "Hepatic adenoma",
+            "Fibrolamellar hepatocellular carcinoma (young patient, scar often calcified)",
+            "Hypervascular metastasis",
+            "Well-differentiated HCC",
+            "Haemangioma (atypical)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Spoke-wheel flow and typical CEUS behaviour strongly suggest FNH, but B-mode alone is non-specific and confirmation by CEUS/MRI is usual.",
+          "limitations": "Isoechoic lesions are easily missed; the central scar is often not visible; small lesions may lack the spoke-wheel pattern.",
+          "next_investigations": "MRI with hepatobiliary contrast (gadoxetate) or CEUS; biopsy only if imaging is atypical.",
+          "hindi_explanation": "FNH लिवर की एक सौम्य गाँठ है जो ज़्यादातर युवा महिलाओं में मिलती है और कैंसर नहीं बनती। USG में यह लगभग लिवर जैसी ही दिखती है, पर डॉप्लर में बीच से निकलती पहिये की तीलियों जैसी नसें (स्पोक-व्हील) दिखती हैं। पक्की पहचान के लिए CEUS या MRI किया जाता है।",
+          "pearl": "FNH fills from the centre outward (centrifugal, spoke-wheel); haemangioma fills from the periphery inward (centripetal) – a classic CEUS exam contrast.",
+          "refs": [
+            "RUMACK",
+            "EFSUMB_CEUS",
+            "MIDDLETON",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "liv-hepatic-adenoma",
+          "name": "Hepatic adenoma",
+          "alt_names": "Hepatocellular adenoma (HCA); liver cell adenoma",
+          "hindi_name": "हेपेटिक एडेनोमा – लिवर की सौम्य ट्यूमर जिसमें खून बहने का ख़तरा",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Neoplastic",
+            "Premalignant"
+          ],
+          "normal": "Normal liver parenchyma is homogeneous without encapsulated masses.",
+          "abnormal": "Well-defined, round, solid lesion of variable echogenicity: often hyperechoic when it contains fat (HNF1α-inactivated subtype), iso- or hypoechoic otherwise, and heterogeneous when there is haemorrhage or necrosis. Acute haemorrhage appears as echogenic or mixed contents; subcapsular haematoma or haemoperitoneum may be present in rupture. Usually solitary; multiple adenomas (adenomatosis) occur in glycogen storage disease and with long-term steroid use. Typically in young women on oral contraceptives; also with anabolic steroids, obesity and metabolic syndrome.",
+          "doppler": "Peripheral and intralesional arterial and venous vessels may be seen; no central spoke-wheel pattern. Flow is variable and non-specific.",
+          "advanced": "CEUS: arterial hyperenhancement, often filling centripetally or diffusely (not centrifugal spoke-wheel), usually iso-enhancing in the portal phase; some show mild late washout, which overlaps with HCC. MRI with subtype analysis (fat on chemical-shift imaging, hypointensity in hepatobiliary phase in most adenomas) is the key test.",
+          "grading": "Subtypes (histological/MRI): HNF1α-inactivated, inflammatory, β-catenin-activated, sonic hedgehog and unclassified. Size >5 cm and β-catenin activation are associated with higher risk of haemorrhage and malignant transformation; men carry a higher malignancy risk.",
+          "signs": [
+            "Well-defined solid lesion in a young woman on oral contraceptives",
+            "Heterogeneous lesion with internal haemorrhage",
+            "Fat-containing hyperechoic adenoma",
+            "Spontaneous subcapsular haematoma"
+          ],
+          "report": "A well-defined, heterogeneously hyperechoic solid lesion measuring 5.6 × 4.8 cm is seen in segment VI with peripheral vascularity and a small echogenic area of internal haemorrhage. No perihepatic collection or ascites.",
+          "impression": "Solid segment VI lesion with internal haemorrhage in a young woman on oral contraceptives – hepatic adenoma is a strong consideration; MRI with hepatobiliary contrast advised.",
+          "ddx": [
+            "Focal nodular hyperplasia",
+            "Hepatocellular carcinoma (including fibrolamellar)",
+            "Hypervascular metastasis",
+            "Haemangioma (atypical)",
+            "Haematoma from other causes"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US detects the lesion and haemorrhage, but appearances overlap with FNH and HCC; MRI subtyping or histology is needed.",
+          "limitations": "B-mode and Doppler cannot subtype adenomas or reliably separate them from FNH or HCC; CEUS late washout may mimic malignancy.",
+          "next_investigations": "MRI with hepatobiliary agent and chemical-shift sequences; CT in acute haemorrhage; biopsy when imaging is indeterminate; hepatobiliary surgical referral for large lesions, men or β-catenin subtype.",
+          "hindi_explanation": "हेपेटिक एडेनोमा लिवर की एक सौम्य गाँठ है जो अक्सर गर्भनिरोधक गोलियाँ लेने वाली युवा महिलाओं में होती है। USG में यह साफ़ किनारे वाली ठोस गाँठ दिखती है, जिसके अंदर कभी-कभी खून बह जाता है। बड़ी गाँठ में फटने और कैंसर बनने का ख़तरा रहता है।",
+          "pearl": "Unlike FNH, adenoma can bleed and rarely turn malignant – a young woman on the pill with sudden right upper quadrant pain and a liver mass with haemorrhage should suggest a ruptured adenoma.",
+          "refs": [
+            "RUMACK",
+            "EFSUMB_CEUS",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-focal-fat",
+          "name": "Focal fatty infiltration and focal fatty sparing",
+          "alt_names": "Focal steatosis; focal fat deposition; focal fatty sparing; geographic fatty change",
+          "hindi_name": "फोकल फैटी बदलाव – लिवर के एक हिस्से में चर्बी ज़्यादा या कम",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Metabolic"
+          ],
+          "normal": "Normally fat, when present, is distributed uniformly; vessels pass straight through the parenchyma.",
+          "abnormal": "Focal fatty infiltration: hyperechoic area in an otherwise normal liver. Focal fatty sparing: hypoechoic area within a diffusely fatty (bright) liver. Both are typically geographic, wedge-shaped or with straight/interdigitating margins, show no mass effect, no bulge of the capsule, and vessels run through them undisplaced. They occur at characteristic sites supplied by a 'third inflow' of non-portal blood: adjacent to the gallbladder fossa, segment IV anterior to the porta hepatis near the falciform ligament, around the caudate lobe and in subcapsular areas. They may change quickly with time.",
+          "doppler": "Normal vessels traverse the area without displacement or abnormal flow; an aberrant vein (e.g. aberrant gastric or cystic vein) may be seen near segment IV.",
+          "advanced": "CEUS shows enhancement identical to the surrounding liver in all phases (iso-enhancing, no washout). MRI chemical-shift imaging (signal drop on opposed-phase in focal fat) or CT confirms in doubtful cases.",
+          "grading": "",
+          "signs": [
+            "Geographic shape with straight margins",
+            "No mass effect – vessels pass through undisplaced",
+            "Typical location near gallbladder fossa or segment IV",
+            "Iso-enhancement in all phases on CEUS"
+          ],
+          "report": "Diffusely increased hepatic echogenicity is noted. A geographic hypoechoic area measuring 2.2 × 1.5 cm is seen in segment IV adjacent to the porta hepatis without mass effect; portal vein branches traverse it undisplaced.",
+          "impression": "Fatty liver with focal fatty sparing in segment IV.",
+          "ddx": [
+            "Metastasis",
+            "Hepatocellular carcinoma",
+            "Haemangioma (for focal fat)",
+            "Lymphoma or infiltrative tumour",
+            "Abscess in early phase"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical location, shape and lack of mass effect make the diagnosis likely, but atypical sites or a clinical risk of malignancy require CEUS, CT or MRI.",
+          "limitations": "Nodular or multifocal fat and fat in unusual locations can mimic tumours; a tumour in a typical location may be mistaken for sparing.",
+          "next_investigations": "CEUS or MRI with chemical-shift imaging when appearance or location is atypical or the patient has known malignancy.",
+          "hindi_explanation": "कभी-कभी चर्बी पूरे लिवर में बराबर नहीं फैलती – किसी एक हिस्से में ज़्यादा (फोकल फैटी इन्फिल्ट्रेशन) या कम (फैटी स्पेयरिंग) रहती है। USG में यह गाँठ जैसा दिखता है, पर इसका आकार नक्शे जैसा होता है और नसें इसमें से सीधी गुज़रती हैं। यह कोई बीमारी की गाँठ नहीं है।",
+          "pearl": "If a 'lesion' sits next to the gallbladder fossa or in front of the portal bifurcation and vessels run straight through it, think focal fat or sparing first.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-granuloma-calcification",
+          "name": "Hepatic granuloma and calcification",
+          "alt_names": "Calcified granuloma; hepatic calcific foci; healed granulomatous disease of liver",
+          "hindi_name": "लिवर में कैल्सिफिकेशन – पुराने संक्रमण की चूने जैसी परत",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Chronic",
+            "Infective"
+          ],
+          "normal": "Normal liver contains no echogenic foci with acoustic shadowing; portal triad walls are bright but linear and do not shadow.",
+          "abnormal": "One or more small, bright echogenic foci with clean posterior acoustic shadowing, scattered randomly in the parenchyma and not related to ducts. Healed granulomas (tuberculosis, histoplasmosis, brucellosis, sarcoidosis) are usually small (a few millimetres). Larger or curvilinear calcifications may represent a healed abscess, old haematoma, calcified hydatid cyst (CE5), calcified metastasis (mucinous colorectal or ovarian carcinoma) or calcification within a tumour. Active granulomatous disease (e.g. micronodular tuberculosis) may instead show multiple tiny hypoechoic nodules.",
+          "doppler": "No flow. Colour Doppler may show a twinkling artefact behind the calcified focus, which confirms its calcific nature.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic focus with clean posterior acoustic shadowing",
+            "Twinkling artefact on colour Doppler",
+            "Random distribution unrelated to bile ducts"
+          ],
+          "report": "Two tiny echogenic foci with posterior acoustic shadowing measuring 3–4 mm are seen in segments VI and VII, with no surrounding mass. Rest of the liver is normal.",
+          "impression": "Tiny hepatic calcific foci – likely healed granulomas; no significant abnormality otherwise.",
+          "ddx": [
+            "Pneumobilia (linear, along portal triads, moves, dirty shadow/ring-down)",
+            "Intrahepatic duct stones (within dilated ducts)",
+            "Calcified hydatid cyst (curvilinear thick wall)",
+            "Calcified metastasis",
+            "Surgical clips or hepatic artery calcification",
+            "Portal venous gas"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US shows calcification well, but cannot by itself establish whether a calcified focus is a benign healed granuloma or part of another process.",
+          "limitations": "Calcified foci can obscure small lesions behind them; US cannot assess activity of granulomatous disease.",
+          "next_investigations": "Usually none for tiny isolated calcifications. CT if calcifications are large, clustered, associated with a mass, or if the patient has known malignancy.",
+          "hindi_explanation": "पुराने संक्रमण जैसे टीबी के ठीक होने के बाद लिवर में चूने (कैल्शियम) के छोटे धब्बे रह जाते हैं। USG में ये चमकीले सफ़ेद बिंदु दिखते हैं जिनके पीछे काली छाया (शैडो) बनती है। ज़्यादातर इनका कोई महत्व नहीं होता।",
+          "pearl": "Calcium shadows cleanly; gas shows a 'dirty' shadow with reverberation – this single observation separates a granuloma from pneumobilia.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hepatic infections",
+      "diseases": [
+        {
+          "id": "liv-abscess",
+          "name": "Pyogenic liver abscess",
+          "alt_names": "Bacterial liver abscess; hepatic abscess (pyogenic)",
+          "hindi_name": "पायोजेनिक लिवर एब्सेस – बैक्टीरिया से लिवर में मवाद",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Infective",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Normal liver is uniform with no fluid-containing or ill-defined hypoechoic areas.",
+          "abnormal": "Appearance evolves. Early (pre-suppurative) lesions are ill-defined, hypo- or even hyperechoic and may look solid. Mature abscesses are round or irregular, hypoechoic to anechoic with internal debris, septations or fluid-debris levels, an irregular thick wall and posterior acoustic enhancement. Gas within the abscess gives bright echogenic foci with dirty shadowing or reverberation. Multiple small abscesses may cluster and coalesce into a larger cavity (cluster sign). They are often multiple and in the right lobe; a biliary source (stones, strictures, cholangitis) is the most common cause, followed by portal spread from appendicitis or diverticulitis and haematogenous spread. Reactive right pleural effusion is common.",
+          "doppler": "No flow in the liquefied centre; hyperaemia in the wall and surrounding liver. Internal septa may show some vascularity in early lesions.",
+          "advanced": "CEUS shows rim (and septal) enhancement in the arterial phase with non-enhancing liquefied areas in all phases – useful to plan drainage and to distinguish an early abscess from a solid tumour. A honeycomb pattern of enhancing septa is typical of multiloculated abscess.",
+          "grading": "",
+          "signs": [
+            "Cluster sign – grouped small abscesses coalescing",
+            "Thick irregular wall with internal debris",
+            "Gas with dirty shadowing (gas-forming organisms, e.g. Klebsiella)",
+            "Peripheral hyperaemia on colour Doppler",
+            "Non-enhancing centre with rim enhancement on CEUS"
+          ],
+          "report": "An ill-defined, thick-walled hypoechoic collection measuring 6.2 × 5.5 cm (volume approx. 95 mL) is seen in segment VII with internal debris and septations and peripheral vascularity. Mild reactive right pleural effusion. CBD measures 9 mm with echogenic calculi in the gallbladder.",
+          "impression": "Segment VII liver abscess with partial liquefaction (likely pyogenic in view of biliary calculi); suggested aspiration for culture and clinical correlation.",
+          "ddx": [
+            "Amoebic liver abscess",
+            "Necrotic or cystic metastasis",
+            "Infected hydatid cyst",
+            "Haematoma or biloma",
+            "Hepatocellular carcinoma with necrosis",
+            "Mucinous cystic neoplasm"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US with the clinical picture strongly suggests an abscess, but the organism and pyogenic versus amoebic nature require aspiration, culture and serology.",
+          "limitations": "Early abscesses may look solid and be mistaken for tumour; small or subdiaphragmatic lesions and a biliary source may be missed; CT is better for multiple small abscesses and complications.",
+          "next_investigations": "US-guided diagnostic aspiration with Gram stain and culture, blood cultures, amoebic serology; CECT to look for the source (biliary disease, appendicitis, diverticulitis) and complications.",
+          "hindi_explanation": "पायोजेनिक एब्सेस में बैक्टीरिया के संक्रमण से लिवर में मवाद की थैली बन जाती है, अक्सर पित्त की नलियों की बीमारी के कारण। USG में मोटी और असमान दीवार वाली, अंदर से गंदे (डेब्रिस वाले) पानी जैसी गाँठ दिखती है, कभी-कभी उसमें गैस भी होती है। मवाद निकाल कर कल्चर करने से कारण पता चलता है।",
+          "pearl": "Klebsiella pneumoniae abscesses are often solitary, multiseptated and occur in diabetics; always look for endophthalmitis or other metastatic infection clinically.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "GRAINGER",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "liv-amoebic-abscess",
+          "name": "Amoebic liver abscess",
+          "alt_names": "Amoebic hepatic abscess; hepatic amoebiasis; Entamoeba histolytica abscess",
+          "hindi_name": "अमीबिक लिवर एब्सेस – अमीबा से लिवर में मवाद",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Infective",
+            "Acute"
+          ],
+          "normal": "Normal liver has no rounded hypoechoic lesion abutting the capsule or diaphragm.",
+          "abnormal": "Usually solitary, round or oval, peripheral lesion in the posterosuperior right lobe, abutting the liver capsule or diaphragm. It is homogeneously hypoechoic with fine, uniform low-level internal echoes, has no prominent wall echoes and shows distal acoustic enhancement. Larger abscesses may show debris and incomplete septa. Healing is slow: cavities may persist for months and leave residual cystic or calcified scars. Complications include rupture into the pleura or lung, peritoneum and – with left lobe abscesses – the pericardium.",
+          "doppler": "No internal flow; mild peripheral hyperaemia may be present.",
+          "advanced": "CEUS shows a thin enhancing rim with non-enhancing contents; it may help to define liquefaction before aspiration.",
+          "grading": "Classic US criteria (Ralls) favouring amoebic abscess: lack of significant wall echoes; round or oval shape; hypoechoic compared with liver with fine homogeneous low-level echoes; distal acoustic enhancement; location contiguous with the liver capsule.",
+          "signs": [
+            "Round, homogeneous hypoechoic lesion with fine low-level echoes",
+            "Subcapsular/subdiaphragmatic location in the right lobe",
+            "No significant wall echoes",
+            "Distal acoustic enhancement",
+            "'Anchovy-sauce' pus on aspiration (gross finding, not a US sign)"
+          ],
+          "report": "A well-defined round hypoechoic lesion measuring 7.4 × 6.8 cm (volume approx. 190 mL) is seen in segment VII abutting the diaphragm, with fine homogeneous internal echoes, no significant wall and posterior acoustic enhancement. No internal vascularity. Minimal right pleural effusion. Liquefaction approximately 80%.",
+          "impression": "Solitary subdiaphragmatic segment VII abscess – features favour an amoebic liver abscess; correlate with amoebic serology.",
+          "ddx": [
+            "Pyogenic liver abscess",
+            "Necrotic metastasis or HCC",
+            "Infected or complicated hydatid cyst",
+            "Haematoma",
+            "Simple cyst with haemorrhage"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The typical appearance in a febrile young man from an endemic area strongly suggests amoebic abscess, but serology (with or without aspiration) is needed to separate it from a pyogenic abscess.",
+          "limitations": "Appearances overlap considerably with pyogenic abscess; resolution on US lags behind clinical cure, so persistent cavities should not be misread as treatment failure.",
+          "next_investigations": "Anti-amoebic serology (IgG ELISA); aspiration if diagnosis unclear, very large/left-lobe abscess or impending rupture; chest X-ray/CT for pleuropulmonary extension; echocardiography for left lobe abscess near the pericardium.",
+          "hindi_explanation": "अमीबिक एब्सेस एंटअमीबा हिस्टोलिटिका नामक परजीवी से होता है, जो आँत से लिवर में पहुँचता है। USG में यह अक्सर दाएँ लोब में, डायाफ्राम से सटी, गोल और एक-समान कम चमक वाली गाँठ दिखती है जिसकी दीवार साफ़ नहीं दिखती। खून की जाँच (सीरोलॉजी) से पुष्टि होती है।",
+          "pearl": "A left lobe amoebic abscess near the heart is dangerous because rupture into the pericardium can cause tamponade – mention proximity to the pericardium in the report.",
+          "refs": [
+            "RUMACK",
+            "WHO_MANUAL",
+            "SUTTON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-hydatid-cyst",
+          "name": "Hydatid cyst of liver",
+          "alt_names": "Hepatic cystic echinococcosis; echinococcal cyst; Echinococcus granulosus cyst",
+          "hindi_name": "हाइडैटिड सिस्ट – कुत्ते के कीड़े (इकाइनोकॉकस) से बनी गाँठ",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Infective",
+            "Chronic"
+          ],
+          "normal": "Normal liver has no cystic lesions; simple cysts, if present, have imperceptible walls and no internal content.",
+          "abnormal": "Appearance depends on the stage. Active cysts are unilocular anechoic cysts with a visible double-line wall (pericyst and laminated membrane) and mobile echogenic 'hydatid sand' (CE1), or multivesicular cysts with daughter cysts arranged in a rosette or honeycomb pattern (CE2). Transitional cysts show a detached, floating membrane – the 'water-lily sign' (CE3a) – or daughter cysts within a solid echogenic matrix (CE3b). Inactive cysts are solid-looking with a heterogeneous 'ball of wool' pattern of folded membranes (CE4) or a thick calcified arch-like wall with posterior shadowing (CE5). Look for rupture into bile ducts (dilated ducts, echogenic material in CBD) or peritoneum.",
+          "doppler": "No internal vascularity in any stage; absence of flow helps differentiate CE4 from a solid tumour.",
+          "advanced": "CEUS shows no enhancement of cyst contents, helping separate solid-appearing CE4 cysts from tumours.",
+          "grading": "WHO-IWGE classification: CL – unilocular cyst without visible wall (undetermined); CE1 – unilocular cyst with double-line sign and hydatid sand (active); CE2 – multivesicular with daughter cysts/honeycomb (active); CE3a – detached endocyst, water-lily sign (transitional); CE3b – daughter cysts within solid matrix (transitional); CE4 – heterogeneous, ball-of-wool, no daughter cysts (inactive); CE5 – thick calcified wall (inactive). Gharbi (1981) equivalents: type I = CE1, type II = CE3a, type III = CE2 (and CE3b), type IV = CE4, type V = CE5.",
+          "signs": [
+            "Double-line (double-wall) sign",
+            "Hydatid sand / snowstorm sign on changing position",
+            "Rosette, honeycomb or wheel-spoke pattern of daughter cysts",
+            "Water-lily sign – floating detached membrane",
+            "Ball-of-wool sign (CE4)",
+            "Calcified eggshell wall (CE5)"
+          ],
+          "report": "A well-defined multiloculated cystic lesion measuring 8.5 × 7.6 cm is seen in segment VIII containing multiple daughter cysts arranged in a rosette pattern with a thick double-layered wall. No internal vascularity. Intrahepatic ducts are not dilated.",
+          "impression": "Hepatic hydatid cyst in segment VIII, WHO CE2 (Gharbi type III) – active stage.",
+          "ddx": [
+            "Simple hepatic cyst (vs CE1)",
+            "Mucinous cystic neoplasm (biliary cystadenoma)",
+            "Liver abscess (vs CE3/CE4)",
+            "Necrotic metastasis or tumour (vs CE4)",
+            "Alveolar echinococcosis (E. multilocularis – infiltrative, calcified mass)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is the primary tool for diagnosis, staging and follow-up and is often characteristic, but serology and sometimes MRI/CT are used to confirm and assess complications.",
+          "limitations": "CE1 can mimic a simple cyst, and CE4 can mimic a solid tumour; biliary communication and extrahepatic disease (lungs, peritoneum) are better shown by MRCP/CT and chest imaging.",
+          "next_investigations": "Hydatid serology (ELISA, which may be negative), chest X-ray or CT for lung cysts, MRCP if biliary communication is suspected; CT for surgical planning.",
+          "hindi_explanation": "हाइडैटिड सिस्ट कुत्तों से फैलने वाले फीता-कृमि (इकाइनोकॉकस) से होता है। USG में इसकी दो परतों वाली दीवार, अंदर तैरती रेत, छोटे-छोटे बच्चे सिस्ट या तैरती झिल्ली (वॉटर-लिली साइन) दिखती है। WHO के अनुसार इसके CE1 से CE5 तक चरण होते हैं जिनसे इलाज तय होता है।",
+          "pearl": "Never aspirate an unexplained liver cyst in an endemic area without considering hydatid disease – leakage can cause anaphylaxis and peritoneal seeding; report the WHO stage because management depends on it.",
+          "refs": [
+            "WHO_MANUAL",
+            "RUMACK",
+            "SUTTON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Malignant liver tumours",
+      "diseases": [
+        {
+          "id": "liv-hcc",
+          "name": "Hepatocellular carcinoma",
+          "alt_names": "HCC; hepatoma; primary liver cancer",
+          "hindi_name": "हेपेटोसेलुलर कार्सिनोमा – लिवर का प्राथमिक कैंसर",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Malignant",
+            "Neoplastic",
+            "Chronic"
+          ],
+          "normal": "In a cirrhotic liver the background is coarse and nodular, but no discrete nodule ≥10 mm, new mass or venous thrombus should be present on surveillance scans.",
+          "abnormal": "Small HCCs (<3 cm) are usually hypoechoic and well defined; some are hyperechoic due to fat. Larger tumours are heterogeneous with a mosaic pattern, a thin hypoechoic halo (capsule), nodule-in-nodule appearance, necrosis or haemorrhage. Growth patterns are solitary, multifocal or diffusely infiltrative (ill-defined, may be nearly invisible in a cirrhotic liver). Tumour thrombus in the portal or hepatic veins is common and important for staging. Most arise in cirrhosis or chronic hepatitis B.",
+          "doppler": "Increased internal arterial flow, often high-velocity, with a 'basket' pattern of vessels around and into the tumour. Tumour thrombus expands the portal vein and shows internal arterial (pulsatile) flow on spectral Doppler.",
+          "advanced": "CEUS LI-RADS: arterial phase hyperenhancement (not rim) followed by late (>60 s) and mild washout in a nodule ≥10 mm in a high-risk patient = LR-5 (definitely HCC). Early (<60 s) or marked washout or rim enhancement = LR-M (probably malignant, not HCC-specific). Elastography is used for background liver, not for the nodule.",
+          "grading": "LI-RADS US surveillance: US-1 negative (no observation or only definitely benign); US-2 subthreshold (observation <10 mm) – repeat US in 3 months; US-3 positive (observation ≥10 mm, or new thrombus in vein) – multiphase CT/MRI or CEUS. Visualisation score: A (no or minimal limitation), B (moderate), C (severe). Staging uses BCLC (clinical) on cross-sectional imaging.",
+          "signs": [
+            "Hypoechoic nodule with halo in a cirrhotic liver",
+            "Mosaic pattern / nodule-in-nodule",
+            "Basket pattern of intratumoral vessels",
+            "Expanded portal vein with arterial flow in thrombus",
+            "Arterial hyperenhancement with late, mild washout on CEUS"
+          ],
+          "report": "Background liver shows coarse echotexture with nodular surface. A heterogeneous hypoechoic mass with a peripheral halo measuring 4.6 × 4.1 cm is seen in segment VIII with internal arterial vascularity. Right anterior portal vein branch is expanded by echogenic thrombus showing internal arterial flow. Spleen 14 cm. Mild ascites.",
+          "impression": "Cirrhotic liver with a segment VIII mass and right portal vein tumour thrombus – highly suspicious of hepatocellular carcinoma (LI-RADS US-3); multiphase CT/MRI and AFP advised.",
+          "ddx": [
+            "Regenerative or dysplastic nodule",
+            "Intrahepatic cholangiocarcinoma or combined HCC-CCA",
+            "Metastasis (less common in cirrhosis)",
+            "Haemangioma (atypical)",
+            "Confluent fibrosis",
+            "Focal fat or sparing"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US (with AFP) every 6 months is the standard surveillance test in cirrhosis; a detected nodule requires multiphase CT/MRI or CEUS for diagnosis.",
+          "limitations": "Sensitivity for early HCC in a coarse cirrhotic liver is limited, especially with obesity, steatosis and subdiaphragmatic location; infiltrative HCC can be almost invisible.",
+          "next_investigations": "Multiphase contrast CT or MRI (LI-RADS) or CEUS, serum AFP; biopsy if imaging is indeterminate; staging chest CT; hepatology/oncology referral.",
+          "hindi_explanation": "HCC लिवर का अपना कैंसर है जो ज़्यादातर सिरोसिस या हेपेटाइटिस B वाले मरीज़ों में होता है। USG में यह अक्सर किनारे पर पतले काले घेरे वाली गाँठ दिखती है जिसमें डॉप्लर पर ज़्यादा खून का बहाव होता है, और कभी-कभी पोर्टल वेन में ट्यूमर का थक्का भी होता है। सिरोसिस वाले मरीज़ों में हर 6 महीने USG और AFP जाँच की जाती है।",
+          "pearl": "A thrombus that expands the portal vein and shows arterial waveforms inside it is tumour thrombus – this single finding often upstages HCC to advanced disease.",
+          "refs": [
+            "LIRADS_US",
+            "EFSUMB_CEUS",
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "liv-metastasis",
+          "name": "Liver metastasis",
+          "alt_names": "Hepatic metastases; secondary deposits in liver; secondaries liver",
+          "hindi_name": "लिवर मेटास्टेसिस – दूसरे अंग का कैंसर लिवर में फैलना",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Malignant",
+            "Neoplastic"
+          ],
+          "normal": "Normal liver is homogeneous without rounded lesions; vessels are not displaced or encased.",
+          "abnormal": "Usually multiple lesions of varying sizes distributed in both lobes; may be solitary. Patterns: hypoechoic (lymphoma, breast, lung, pancreatic and gastric cancers); hyperechoic (colorectal, neuroendocrine/carcinoid, renal cell carcinoma, choriocarcinoma); target or bull's-eye with a hypoechoic halo (many primaries, especially lung and colon); cystic or necrotic (neuroendocrine, GIST, sarcoma, mucinous tumours, squamous carcinoma); calcified (mucinous colorectal, ovarian, gastric); and diffuse infiltrative (breast, lung, melanoma) causing heterogeneous texture. Subcapsular lesions may cause capsular retraction after treatment.",
+          "doppler": "Usually hypovascular with peripheral displaced vessels; hypervascular metastases (neuroendocrine, renal, thyroid, melanoma, choriocarcinoma) show internal flow.",
+          "advanced": "CEUS is highly sensitive: rim or diffuse arterial enhancement followed by early (<60 s) and marked washout so that metastases appear as 'punched-out' black holes in the portal venous and late phases – a late-phase sweep of the whole liver detects small lesions not seen on B-mode.",
+          "grading": "",
+          "signs": [
+            "Target / bull's-eye lesions",
+            "Hypoechoic halo",
+            "Multiple lesions of varying size",
+            "Punched-out washout lesions on late-phase CEUS"
+          ],
+          "report": "Multiple well-defined hypoechoic lesions with echogenic centres (target pattern) are seen in both lobes, the largest measuring 3.4 × 3.0 cm in segment VI. Mild perilesional vascularity. Portal vein is patent. No ascites.",
+          "impression": "Multiple target lesions in both lobes of liver – likely metastases; correlate with primary malignancy.",
+          "ddx": [
+            "Multifocal HCC",
+            "Multiple abscesses",
+            "Lymphoma",
+            "Multiple haemangiomas (for hyperechoic lesions)",
+            "Candidiasis/microabscesses in immunocompromised patients"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Multiple target lesions in a cancer patient strongly suggest metastases, but staging and lesion counting rely on CT/MRI and histology is needed when the primary is unknown.",
+          "limitations": "B-mode sensitivity is lower than CECT/MRI, especially for small, isoechoic and subdiaphragmatic lesions and in a fatty liver; chemotherapy can make lesions inconspicuous.",
+          "next_investigations": "CECT chest-abdomen-pelvis for staging and primary search; MRI with diffusion and hepatobiliary contrast for pre-surgical lesion mapping; image-guided biopsy if primary is unknown; tumour markers.",
+          "hindi_explanation": "जब शरीर के किसी दूसरे अंग (जैसे आँत, स्तन, फेफड़ा) का कैंसर खून के रास्ते लिवर में पहुँच जाता है तो उसे मेटास्टेसिस कहते हैं। USG में लिवर में कई अलग-अलग आकार की गाँठें दिखती हैं, जो अक्सर निशाने (टार्गेट) जैसी लगती हैं। कैंसर कहाँ से आया है यह जानने के लिए CT और बायोप्सी की जाती है।",
+          "pearl": "Metastases are far more common than primary liver malignancy in a non-cirrhotic liver; hyperechoic metastases classically come from colon and hypervascular primaries (neuroendocrine, renal cell carcinoma).",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "GRAINGER",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "liv-hepatoblastoma",
+          "name": "Hepatoblastoma",
+          "alt_names": "Embryonal liver tumour of childhood",
+          "hindi_name": "हेपेटोब्लास्टोमा – छोटे बच्चों का लिवर कैंसर",
+          "organ": "Liver",
+          "tags": [
+            "Focal",
+            "Malignant",
+            "Paediatric",
+            "Neoplastic"
+          ],
+          "normal": "In infants the liver is relatively large but has uniform echotexture with no focal mass; normal hepatic and portal veins are patent.",
+          "abnormal": "Large, usually solitary, well-defined solid mass, most often in the right lobe, in a child under about 3 years. It is typically heterogeneous and predominantly hyperechoic, may show a lobulated 'spoke-wheel' fibrous septation, cystic areas of necrosis or haemorrhage, and coarse calcifications with shadowing. Multifocal tumours occur. Assess the hepatic veins, portal veins and IVC for invasion or thrombus, and look for nodes and ascites.",
+          "doppler": "Hypervascular with high-velocity internal arterial signals; tumour thrombus may be seen in portal or hepatic veins.",
+          "advanced": "",
+          "grading": "PRETEXT staging (on CT/MRI, applicable with US input) is based on the number of liver sections free of tumour: PRETEXT I – three adjoining sections free; II – two adjoining sections free; III – one section free (or two non-adjoining); IV – no section free; plus annotation factors for vascular, extrahepatic and metastatic disease.",
+          "signs": [
+            "Large solid heterogeneous hyperechoic mass in a toddler",
+            "Coarse calcifications",
+            "Markedly elevated serum AFP (laboratory, not US)",
+            "Spoke-wheel septation (some tumours)"
+          ],
+          "report": "A large well-defined heterogeneous predominantly hyperechoic solid mass measuring 9.2 × 8.0 × 7.5 cm is seen in the right lobe of the liver with coarse calcific foci and internal vascularity. Middle and right hepatic veins are displaced but patent. Portal vein is patent. No ascites.",
+          "impression": "Large solid right lobe liver mass in a 2-year-old child – hepatoblastoma is the leading consideration; serum AFP and CT/MRI staging advised.",
+          "ddx": [
+            "Infantile hepatic haemangioma (usually <6 months, very vascular, may cause heart failure)",
+            "Mesenchymal hamartoma (predominantly cystic, <2 years)",
+            "Hepatocellular carcinoma (older children, often with liver disease)",
+            "Metastatic neuroblastoma",
+            "Undifferentiated embryonal sarcoma (older children, cystic-looking)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US identifies a hepatic origin and suggests the diagnosis in the right age group, but AFP, cross-sectional staging and histology are required.",
+          "limitations": "US cannot complete PRETEXT staging or assess lung metastases; very large masses make vascular assessment difficult.",
+          "next_investigations": "Serum AFP (interpret with age-specific norms in infants), MRI or CT abdomen for PRETEXT staging, CT chest for lung metastases, biopsy; paediatric oncology/surgical referral.",
+          "hindi_explanation": "हेपेटोब्लास्टोमा छोटे बच्चों (ज़्यादातर 3 साल से कम) में लिवर का सबसे आम कैंसर है। USG में लिवर में बड़ी ठोस और असमान गाँठ दिखती है, जिसमें अक्सर कैल्शियम के धब्बे होते हैं, और खून में AFP बहुत बढ़ा होता है। इलाज से पहले CT/MRI से फैलाव देखा जाता है।",
+          "pearl": "Hepatoblastoma is the most common primary liver malignancy in children; associations include Beckwith-Wiedemann syndrome, familial adenomatous polyposis and very low birth weight/prematurity.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hepatic vessels and portal hypertension",
+      "diseases": [
+        {
+          "id": "liv-portal-hypertension",
+          "name": "Portal hypertension",
+          "alt_names": "Raised portal venous pressure; clinically significant portal hypertension (CSPH)",
+          "hindi_name": "पोर्टल हाइपरटेंशन – लिवर की मुख्य शिरा में दबाव बढ़ना",
+          "organ": "Liver",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Acquired"
+          ],
+          "normal": "Main portal vein diameter is commonly quoted as up to about 13 mm in quiet respiration, splenic and superior mesenteric veins increase in calibre with deep inspiration, flow is hepatopetal and gently undulating, and the spleen is normal in size (commonly up to about 12–13 cm).",
+          "abnormal": "Dilated portal vein (>13 mm) and splenic/superior mesenteric veins with loss of their normal respiratory variation, splenomegaly, ascites and portosystemic collaterals. Key collaterals: recanalised paraumbilical vein in the ligamentum teres (specific for intrahepatic/sinusoidal portal hypertension), dilated left gastric (coronary) vein (commonly >5–6 mm) with hepatofugal flow, short gastric and perisplenic varices, splenorenal and gastrorenal shunts, and gallbladder wall varices. The liver may be cirrhotic. Causes are classified as prehepatic (portal or splenic vein thrombosis, EHPVO), intrahepatic (presinusoidal – schistosomiasis, non-cirrhotic portal fibrosis; sinusoidal – cirrhosis; postsinusoidal – sinusoidal obstruction syndrome) and posthepatic (Budd-Chiari, cardiac).",
+          "doppler": "Reduced portal velocity (a mean velocity below about 16 cm/s is commonly quoted as supportive), loss of phasicity, to-and-fro or reversed (hepatofugal) flow in advanced disease, flow in collaterals, increased hepatic artery resistance or compensatory arterial enlargement. Hepatofugal flow in the left gastric vein and flow in a recanalised paraumbilical vein are reliable signs.",
+          "advanced": "Liver stiffness on SWE above about 17 kPa (SRU) or ≥25 kPa on transient elastography (Baveno VII) suggests clinically significant portal hypertension. Spleen stiffness measurement is an emerging adjunct.",
+          "grading": "Haemodynamic definition (not US): hepatic venous pressure gradient (HVPG) >5 mmHg = portal hypertension; ≥10 mmHg = clinically significant portal hypertension. US cannot measure pressure.",
+          "signs": [
+            "Recanalised paraumbilical vein (Cruveilhier-Baumgarten) – specific",
+            "Hepatofugal portal flow",
+            "Loss of respiratory variation in splenic/SMV",
+            "Dilated left gastric vein with hepatofugal flow",
+            "Spontaneous splenorenal shunt",
+            "Splenomegaly with ascites"
+          ],
+          "report": "Liver is shrunken with nodular surface and coarse echotexture. Portal vein is dilated (15 mm) with low-velocity hepatopetal flow (mean 11 cm/s). Recanalised paraumbilical vein and dilated left gastric vein (7 mm) with hepatofugal flow are seen. Perisplenic collaterals are present. Spleen is enlarged (16.5 cm). Moderate ascites.",
+          "impression": "Cirrhosis with sonographic features of portal hypertension (dilated portal vein, slow flow, portosystemic collaterals, splenomegaly and ascites).",
+          "ddx": [
+            "Splenomegaly from haematological or infective causes without portal hypertension",
+            "Increased portal flow states (arteriovenous fistula, hyperdynamic circulation)",
+            "Ascites from non-portal causes (malignancy, TB, cardiac, renal)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US shows indirect signs and collaterals that support portal hypertension but cannot measure portal pressure; HVPG and endoscopy define it.",
+          "limitations": "Portal vein diameter and velocity overlap with normal and vary with respiration, meals and technique; absence of signs does not exclude CSPH. Many collaterals (especially oesophageal varices) are not visible on transabdominal US.",
+          "next_investigations": "Upper GI endoscopy for varices; elastography; CT/MR portography for collateral mapping before shunt procedures; HVPG measurement in selected patients.",
+          "hindi_explanation": "पोर्टल हाइपरटेंशन में आँतों से लिवर तक खून ले जाने वाली पोर्टल वेन में दबाव बढ़ जाता है, ज़्यादातर सिरोसिस के कारण। USG में पोर्टल वेन मोटी, बहाव धीमा या उल्टा, तिल्ली बड़ी, पेट में पानी और नई बाईपास नसें (कोलैटरल) दिखती हैं। खाने की नली में वैरिसेस देखने के लिए एंडोस्कोपी करनी पड़ती है।",
+          "pearl": "In Indian children with massive splenomegaly, variceal bleeding and a normal-looking liver, think of extrahepatic portal venous obstruction (EHPVO) with portal cavernoma.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_ELASTO",
+            "GRAINGER",
+            "SUTTON"
+          ]
+        },
+        {
+          "id": "liv-portal-vein-thrombosis",
+          "name": "Portal vein thrombosis",
+          "alt_names": "PVT; portal vein occlusion; bland thrombus vs tumour thrombus; portal cavernoma (cavernous transformation)",
+          "hindi_name": "पोर्टल वेन थ्रॉम्बोसिस – पोर्टल शिरा में खून का थक्का",
+          "organ": "Liver",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "The portal vein is anechoic with echogenic walls and shows hepatopetal flow that fills the whole lumen on colour Doppler.",
+          "abnormal": "Bland thrombus: echogenic or hypoechoic intraluminal material, partial or complete; acute thrombus may be nearly anechoic and missed without Doppler. The vein is normal or mildly enlarged and the thrombus does not enhance. Tumour thrombus (usually HCC): expands the vein (often >2 cm), is contiguous with or near a liver mass, appears heterogeneous and may be indistinct from the tumour. Chronic occlusion leads to cavernous transformation (portal cavernoma) – a network of serpiginous collateral channels replacing the portal vein at the porta hepatis, developing over weeks to months – and may cause portal biliopathy. Look for causes: cirrhosis, HCC, pancreatitis, intra-abdominal sepsis, hypercoagulable states, umbilical vein catheterisation or neonatal sepsis.",
+          "doppler": "Absent flow (complete) or flow around the thrombus (partial). Bland thrombus shows no internal flow. Tumour thrombus shows internal vessels with arterial (pulsatile) waveforms on spectral Doppler – a key discriminating sign. Portal cavernoma shows hepatopetal, low-velocity, continuous venous flow in multiple channels.",
+          "advanced": "CEUS: tumour thrombus shows arterial phase enhancement followed by washout (similar to the parent tumour); bland thrombus does not enhance at any phase.",
+          "grading": "Extent is described as partial or complete and by involvement of main portal vein, branches, splenic vein and SMV (e.g. Yerdel grading used in transplant).",
+          "signs": [
+            "Echogenic intraluminal filling defect with absent colour flow",
+            "Expanded vein with arterial flow inside thrombus (tumour thrombus)",
+            "Portal cavernoma – serpiginous collateral network at the porta",
+            "Threads-and-streaks of contrast in tumour thrombus (CT sign, not US)"
+          ],
+          "report": "Main portal vein is distended (17 mm) and filled with heterogeneous echogenic material extending into the right portal vein. Spectral Doppler shows arterial waveforms within the thrombus. A heterogeneous mass is seen in segment VII. Spleen 13.8 cm.",
+          "impression": "Main and right portal vein thrombosis with internal arterial flow – consistent with tumour thrombus in the setting of a segment VII mass (likely HCC).",
+          "ddx": [
+            "Slow flow mimicking thrombus (adjust colour scale/PRF and gain)",
+            "Bland versus tumour thrombus",
+            "Portal vein aneurysm with thrombus",
+            "Portal cavernoma mistaken for a mass at the porta",
+            "Hypoechoic periportal lymph nodes"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler US reliably detects occlusive main portal vein thrombosis and often separates bland from tumour thrombus, but extent, mesenteric involvement and cause are confirmed by CT/MRI or CEUS.",
+          "limitations": "Slow flow, poor Doppler settings, obesity and bowel gas can cause false positives and negatives; partial and intrahepatic branch thrombi and SMV extension are less reliably assessed.",
+          "next_investigations": "Contrast CT or MRI (portal venous phase) to assess extent and cause; CEUS to characterise thrombus; thrombophilia work-up in non-cirrhotic patients; endoscopy for varices.",
+          "hindi_explanation": "पोर्टल वेन में खून का थक्का बनने को पोर्टल वेन थ्रॉम्बोसिस कहते हैं, जो सिरोसिस, कैंसर, संक्रमण या खून गाढ़ा होने से होता है। USG में नस के अंदर सफ़ेद-भूरा पदार्थ दिखता है और डॉप्लर में खून का बहाव नहीं होता। अगर थक्के के अंदर धमनी जैसा बहाव मिले तो वह ट्यूमर का थक्का होता है।",
+          "pearl": "Bland vs tumour thrombus: bland – no flow, no enhancement, vein not much expanded; tumour – expanded vein, arterial waveform inside, enhancement with washout on CEUS.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-budd-chiari",
+          "name": "Budd-Chiari syndrome",
+          "alt_names": "Hepatic venous outflow obstruction; hepatic vein thrombosis; membranous obstruction of IVC (obliterative hepatocavopathy)",
+          "hindi_name": "बड-कियारी सिंड्रोम – लिवर से खून बाहर निकलने का रास्ता बंद होना",
+          "organ": "Liver",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Chronic",
+            "Rare"
+          ],
+          "normal": "Three hepatic veins are seen draining into the IVC with a multiphasic (triphasic) waveform; the IVC is patent with phasic flow; the caudate vein is not visible or is tiny.",
+          "abnormal": "Non-visualisation of one or more hepatic veins, or veins that are narrowed, irregular, thrombosed (echogenic content) or replaced by echogenic cords. Intrahepatic 'comma-shaped' or 'spider-web' collaterals connecting hepatic veins to each other or to the capsule. Hepatomegaly, ascites and caudate lobe hypertrophy (the caudate drains directly into the IVC). An enlarged caudate vein (commonly >3 mm) is a useful sign. In Asian and Indian patients, membranous or segmental obstruction of the suprahepatic IVC is common and may be seen as an echogenic membrane or narrowing. Chronic cases show large regenerative nodules (benign hyperechoic nodules) and features of portal hypertension.",
+          "doppler": "Absent flow, reversed flow or flat, monophasic continuous flow in hepatic veins; intrahepatic veno-venous collaterals; enlarged caudate vein with flow into the IVC; IVC with high-velocity jet at a stenosis or reversed flow below an obstruction. Portal flow may be slow or reversed and portal vein thrombosis may coexist.",
+          "advanced": "CEUS may show patchy parenchymal enhancement and confirm absence of hepatic venous flow; elastography shows very high stiffness (congestion).",
+          "grading": "Classified by site: small hepatic venules, large hepatic veins, IVC, or combined; acute, subacute or chronic.",
+          "signs": [
+            "Absent or thrombosed hepatic veins",
+            "Spider-web intrahepatic collaterals",
+            "Caudate lobe hypertrophy with enlarged caudate vein",
+            "Monophasic or reversed hepatic venous flow",
+            "IVC membrane/stenosis with high-velocity jet"
+          ],
+          "report": "Liver is enlarged with caudate lobe hypertrophy. Right and middle hepatic veins are not visualised; left hepatic vein is narrowed with monophasic flow. Multiple comma-shaped intrahepatic collaterals are noted. Caudate vein is dilated (5 mm). Suprahepatic IVC shows a short-segment narrowing with turbulent high-velocity flow. Moderate ascites.",
+          "impression": "Features consistent with Budd-Chiari syndrome with suprahepatic IVC stenosis/membrane; CT or MR venography suggested for mapping before intervention.",
+          "ddx": [
+            "Congestive hepatopathy (dilated rather than absent hepatic veins)",
+            "Cirrhosis (narrowed hepatic veins with monophasic flow but no collaterals)",
+            "Sinusoidal obstruction syndrome (patent hepatic veins)",
+            "Extrinsic compression of hepatic veins or IVC by tumour",
+            "Constrictive pericarditis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler US is the first-line test and, in experienced hands, often establishes the diagnosis; CT/MR venography maps the extent and level before treatment.",
+          "limitations": "Narrow hepatic veins in cirrhosis, ascites and obesity can cause false positives; the suprahepatic IVC may be difficult to see; operator dependence is high.",
+          "next_investigations": "Contrast CT or MR venography; thrombophilia and myeloproliferative work-up; hepatology/interventional radiology referral (angioplasty, stenting, TIPS).",
+          "hindi_explanation": "बड-कियारी सिंड्रोम में लिवर से दिल तक खून ले जाने वाली हेपेटिक वेन या IVC बंद हो जाती है। USG में हेपेटिक वेन नहीं दिखतीं या उनमें थक्का होता है, लिवर बड़ा, कॉडेट लोब मोटा और पेट में पानी दिखता है। डॉप्लर में मकड़ी के जाले जैसी छोटी नसें दिखती हैं।",
+          "pearl": "Caudate hypertrophy occurs because its veins drain directly into the IVC and escape the hepatic vein obstruction – a classic exam explanation.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "SUTTON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-tips-assessment",
+          "name": "TIPS assessment",
+          "alt_names": "Transjugular intrahepatic portosystemic shunt surveillance; TIPS dysfunction (stenosis/occlusion)",
+          "hindi_name": "TIPS जाँच – लिवर में लगाए गए शंट की डॉप्लर जाँच",
+          "organ": "Liver",
+          "tags": [
+            "Vascular",
+            "Iatrogenic",
+            "Chronic"
+          ],
+          "normal": "A functioning TIPS appears as an echogenic tubular stent from a portal vein branch (usually right) to a hepatic vein (usually right or middle). Colour Doppler fills the entire stent with high-velocity turbulent flow toward the IVC; peak shunt velocity is commonly quoted between about 90 and 190 cm/s, main portal vein velocity rises (commonly >30 cm/s), and intrahepatic portal branches typically reverse to flow toward the shunt.",
+          "abnormal": "Shunt dysfunction (stenosis or thrombosis) usually occurs at the hepatic venous end or within the stent. Occlusion shows no flow in the stent. Ascites, varices or a recanalised paraumbilical vein may reappear.",
+          "doppler": "Commonly quoted signs of dysfunction: peak shunt velocity <90 cm/s or >190 cm/s (focal stenosis); change in shunt velocity of more than about 50 cm/s from baseline; main portal vein velocity <30 cm/s; return of hepatopetal flow in intrahepatic portal branches that were previously hepatofugal; reversed flow in the draining hepatic vein (it should flow toward the heart). Absent flow = occlusion.",
+          "advanced": "CEUS can confirm occlusion when Doppler is equivocal.",
+          "grading": "Surveillance schedule (commonly used): baseline study within the first week or two (covered stents may contain air in the graft initially, limiting early imaging), then around 3 and 6 months and every 6–12 months, or whenever symptoms recur.",
+          "signs": [
+            "Absent flow in stent – occlusion",
+            "Focal velocity jump >190 cm/s – stenosis",
+            "Low shunt velocity <90 cm/s",
+            "Re-reversal of intrahepatic portal flow to hepatopetal"
+          ],
+          "report": "TIPS stent is seen from the right portal vein to the right hepatic vein. Flow velocities: portal end 95 cm/s, mid-stent 110 cm/s, hepatic end 220 cm/s. Main portal vein velocity 24 cm/s. Intrahepatic left portal vein shows hepatopetal flow. Mild ascites has reappeared.",
+          "impression": "Elevated velocity at the hepatic venous end of the TIPS with low main portal vein velocity and hepatopetal intrahepatic flow – suggestive of TIPS dysfunction (outflow stenosis); venographic evaluation advised.",
+          "ddx": [
+            "Normal post-TIPS variation in velocity",
+            "Technical error (wrong angle correction)",
+            "Hepatic vein stenosis beyond the stent",
+            "Stent thrombosis"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Doppler US is the routine non-invasive surveillance test for TIPS function; dysfunction is confirmed by portography with pressure measurement.",
+          "limitations": "Velocity criteria vary between institutions and are less reliable with covered stents; angle correction in a curved stent is difficult; early post-insertion imaging may be limited.",
+          "next_investigations": "TIPS venography with portosystemic gradient measurement (and revision if needed) when Doppler suggests dysfunction or symptoms recur.",
+          "hindi_explanation": "TIPS एक धातु की नली (स्टेंट) है जो लिवर के अंदर पोर्टल वेन को हेपेटिक वेन से जोड़कर दबाव कम करती है। डॉप्लर से इसमें खून की गति और दिशा देखी जाती है – बहुत कम या बहुत ज़्यादा गति होने पर संकरापन या रुकावट का शक होता है। रुकावट की पुष्टि वेनोग्राफी से होती है।",
+          "pearl": "After TIPS, hepatofugal flow in intrahepatic portal branches is expected; if it switches back to hepatopetal, suspect shunt dysfunction.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "AIUM",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-hepatic-artery-thrombosis",
+          "name": "Hepatic artery thrombosis and hepatic infarction (liver transplant)",
+          "alt_names": "HAT; post-transplant hepatic artery occlusion; hepatic artery stenosis; hepatic infarct",
+          "hindi_name": "हेपेटिक आर्टरी थ्रॉम्बोसिस – लिवर ट्रांसप्लांट के बाद धमनी में थक्का",
+          "organ": "Liver",
+          "tags": [
+            "Vascular",
+            "Iatrogenic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "After transplantation the hepatic artery should be traceable at the porta and in both lobes with a brisk systolic upstroke; resistive index commonly 0.5–0.8 (a transiently higher RI in the first days is common) and systolic acceleration time <0.08 s.",
+          "abnormal": "Hepatic artery thrombosis (the most serious vascular complication after liver transplant) causes biliary ischaemia because the donor bile ducts depend on arterial supply: bile duct necrosis, strictures, bilomas and abscesses. Infarcts appear as peripheral wedge-shaped or round hypoechoic areas that may liquefy. Outside transplantation, hepatic infarction is rare because of the dual blood supply.",
+          "doppler": "Thrombosis: absent hepatic arterial signal in the main and intrahepatic arteries. Stenosis: focal velocity elevation at the anastomosis (commonly >200 cm/s) with turbulence, and downstream tardus-parvus waveforms – RI <0.5 and systolic acceleration time >0.08 s. Tardus-parvus intrahepatic signals may also be due to collaterals after thrombosis.",
+          "advanced": "CEUS can confirm absence of arterial enhancement and reduce false positives due to low-flow states; it also shows non-enhancing infarcts.",
+          "grading": "",
+          "signs": [
+            "Absent hepatic arterial flow",
+            "Tardus-parvus waveform (RI <0.5, acceleration time >0.08 s)",
+            "Peripheral wedge-shaped hypoechoic infarct",
+            "Bilomas or biliary strictures in graft"
+          ],
+          "report": "Post-liver-transplant status. Main hepatic artery is not visualised at the porta and no arterial signal is obtained in either lobe despite optimised low-velocity settings. Portal and hepatic veins are patent. A peripheral wedge-shaped hypoechoic area is noted in segment VI.",
+          "impression": "No detectable hepatic arterial flow in the graft with a peripheral segment VI hypoechoic area – suspicious for hepatic artery thrombosis with infarction; urgent CT angiography/CEUS advised.",
+          "ddx": [
+            "Severe graft oedema or rejection with very low flow",
+            "Hypotension/low cardiac output",
+            "Hepatic artery stenosis or kinking",
+            "Technical failure (deep graft, poor window)",
+            "Focal biloma or abscess (for the hypoechoic area)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Doppler US is the routine first-line screening test after liver transplant; absence of flow must be confirmed with CEUS, CT angiography or catheter angiography.",
+          "limitations": "Low-flow states, oedema and technical factors cause false positives; collaterals may produce weak intrahepatic signals despite main-artery thrombosis.",
+          "next_investigations": "Urgent CEUS or CT angiography, catheter angiography when intervention is planned; transplant surgical referral.",
+          "hindi_explanation": "लिवर ट्रांसप्लांट के बाद अगर हेपेटिक आर्टरी में थक्का बन जाए तो नए लिवर की पित्त नलियाँ और ऊतक खून की कमी से ख़राब हो सकते हैं। डॉप्लर में धमनी में बहाव नहीं मिलता या कमज़ोर (टार्डस-पार्वस) बहाव मिलता है। यह आपात स्थिति है, इसलिए तुरंत CT एंजियो या CEUS किया जाता है।",
+          "pearl": "In a transplant liver the bile ducts have only arterial supply – so a new biloma or biliary stricture after transplant should prompt a search for hepatic artery thrombosis or stenosis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "GRAINGER"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bile ducts, intrahepatic gas and trauma",
+      "diseases": [
+        {
+          "id": "liv-ihbr-dilatation",
+          "name": "Intrahepatic biliary radicle dilatation",
+          "alt_names": "IHBRD; dilated intrahepatic bile ducts; intrahepatic cholestasis (obstructive)",
+          "hindi_name": "IHBR डाइलेटेशन – लिवर के अंदर पित्त नलियों का फैलना",
+          "organ": "Liver",
+          "tags": [
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "Normal intrahepatic ducts are barely visible: up to about 2 mm, or less than about 40% of the diameter of the adjacent portal vein branch; peripheral ducts are usually not seen.",
+          "abnormal": "Tubular, branching anechoic channels running alongside portal vein branches and converging towards the porta hepatis. Dilated ducts are tortuous with irregular walls, branch in a stellate pattern, show posterior acoustic enhancement and are seen in the peripheral liver ('too many tubes'). Assess whether dilatation is central/hilar only, diffuse, lobar or segmental, and look for the level and cause: hilar mass, stones, worms, strictures, extrinsic compression. Echogenic material in ducts suggests stones, sludge, pus, haemobilia or parasites.",
+          "doppler": "Colour Doppler confirms that the parallel tubular structures have no flow, separating dilated ducts from portal veins and hepatic arteries (a prominent hepatic artery can mimic a duct).",
+          "advanced": "",
+          "grading": "Commonly described qualitatively as mild, moderate or marked, and by distribution (central, peripheral, lobar, segmental).",
+          "signs": [
+            "Double-barrel shotgun / parallel channel sign",
+            "Too many tubes sign",
+            "Stellate branching anechoic channels converging at porta",
+            "Absence of colour flow in the channels",
+            "Posterior acoustic enhancement behind ducts"
+          ],
+          "report": "Intrahepatic biliary radicles are moderately dilated in both lobes; the right and left hepatic ducts measure 6 mm and 5 mm and do not join at the hilum. CBD is not dilated (4 mm). Gallbladder is collapsed. A poorly defined isoechoic soft-tissue thickening is suspected at the hilum.",
+          "impression": "Bilateral IHBR dilatation with non-union of the hepatic ducts and normal CBD – hilar level obstruction, suspicious of hilar cholangiocarcinoma; MRCP and contrast CT/MRI advised.",
+          "ddx": [
+            "Prominent hepatic arteries (show flow)",
+            "Portal veins (show flow)",
+            "Periportal oedema or lymphatic dilatation",
+            "Caroli disease (saccular, communicating, central dot sign)",
+            "Primary sclerosing cholangitis (segmental, irregular, beaded)",
+            "Multiple small cysts / peribiliary cysts"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US reliably detects intrahepatic duct dilatation and distinguishes obstructive from non-obstructive jaundice; the exact cause often needs MRCP/CT.",
+          "limitations": "Early or intermittent obstruction and obstruction in a fibrotic/cirrhotic liver may not cause dilatation; the cause, especially at the hilum and distal CBD, may not be seen.",
+          "next_investigations": "LFTs; MRCP for ductal anatomy and level; CECT/MRI for staging of malignant causes; EUS for distal lesions; ERCP/PTBD when drainage or tissue is needed.",
+          "hindi_explanation": "जब पित्त (बाइल) के बहाव में कहीं रुकावट होती है तो लिवर के अंदर की पित्त नलियाँ फैल जाती हैं। USG में पोर्टल वेन के साथ-साथ एक और काली नली दिखती है (डबल-बैरल), जिसमें डॉप्लर पर खून का बहाव नहीं होता। इससे पता चलता है कि पीलिया रुकावट वाला (ऑब्सट्रक्टिव) है।",
+          "pearl": "Ducts vs vessels: dilated ducts are tortuous, branch irregularly, show acoustic enhancement and have no colour flow – always switch on colour before calling dilatation.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "SUTTON"
+          ]
+        },
+        {
+          "id": "liv-pneumobilia-portal-venous-gas",
+          "name": "Pneumobilia vs portal venous gas",
+          "alt_names": "Air in biliary tree (aerobilia); hepatic portal venous gas (HPVG)",
+          "hindi_name": "न्यूमोबिलिया बनाम पोर्टल वेन में गैस – लिवर के अंदर हवा",
+          "organ": "Liver",
+          "tags": [
+            "Acquired",
+            "Emergency"
+          ],
+          "normal": "Normally there is no gas within the bile ducts or portal venous system; portal triad walls are echogenic but do not produce reverberation.",
+          "abnormal": "Pneumobilia: bright linear or branching echogenic foci along the portal triads, predominantly central (near the porta) because bile flows centrally, located in the non-dependent ducts (left lobe in supine patients) and showing dirty shadowing, reverberation or ring-down artefacts; the foci shift with position. Common causes: sphincterotomy, biliary stent, biliary-enteric anastomosis, choledochoduodenal fistula, gallstone ileus, emphysematous cholecystitis. Portal venous gas: tiny, very bright echogenic dots moving within the portal vein lumen with the flow, and patchy echogenic foci in the peripheral parenchyma extending close to the capsule (peripheral because blood flows towards the periphery). Causes include mesenteric ischaemia/bowel necrosis (ominous), necrotising enterocolitis in neonates, severe bowel distension, inflammatory bowel disease, diverticulitis and post-procedural states.",
+          "doppler": "Portal venous gas produces sharp, bidirectional high-amplitude spikes superimposed on the normal portal venous spectral waveform. Pneumobilia gives no such spikes (bile ducts have no flow).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Pneumobilia – central linear echogenic foci with ring-down along ducts",
+            "Portal venous gas – moving microbubbles in portal vein lumen",
+            "Spiky bidirectional artefacts on portal vein spectral Doppler",
+            "Peripheral subcapsular echogenic foci (portal venous gas)",
+            "Rigler triad of gallstone ileus is a plain X-ray sign (pneumobilia, small-bowel obstruction, ectopic gallstone)"
+          ],
+          "report": "Bright echogenic linear foci with reverberation artefacts are seen along the central portal triads of the left lobe, shifting with change of position. No echogenic foci are seen in the portal vein lumen and the portal venous spectral waveform is normal. Biliary stent is noted in the CBD.",
+          "impression": "Pneumobilia, consistent with indwelling biliary stent; no evidence of portal venous gas.",
+          "ddx": [
+            "Calcified granulomas or intrahepatic stones (clean shadowing)",
+            "Hepatic artery calcification",
+            "Surgical clips",
+            "Gas in a liver abscess",
+            "Emphysematous cholecystitis with gas tracking"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is sensitive for intrahepatic gas and the distribution and Doppler spikes usually separate the two, but the underlying cause (especially bowel ischaemia) needs CT and clinical correlation.",
+          "limitations": "Gas obscures deeper structures; small amounts of gas and its exact compartment may be uncertain; US cannot assess bowel viability reliably.",
+          "next_investigations": "Contrast CT abdomen (CT angiography if mesenteric ischaemia is suspected); abdominal X-ray for gallstone ileus or NEC in neonates; urgent surgical review for portal venous gas with acute abdomen.",
+          "hindi_explanation": "लिवर में हवा दो जगह हो सकती है – पित्त नलियों में (न्यूमोबिलिया) या पोर्टल वेन में। न्यूमोबिलिया बीच की नलियों में चमकीली रेखाओं के रूप में दिखता है और अक्सर ERCP या स्टेंट के बाद होता है, जबकि पोर्टल वेन में गैस लिवर के किनारों तक बिखरी और नस में चलती बुलबुलों जैसी दिखती है, जो आँत के मरने (इस्कीमिया) का गंभीर संकेत हो सकता है।",
+          "pearl": "Pneumobilia is central (bile flows toward the hilum); portal venous gas is peripheral (blood flows toward the periphery) – and portal venous gas gives spikes on the Doppler trace.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "liv-trauma-laceration",
+          "name": "Hepatic trauma (laceration and haematoma)",
+          "alt_names": "Liver injury; liver laceration; subcapsular haematoma; intraparenchymal haematoma",
+          "hindi_name": "लिवर चोट – लिवर का फटना या अंदर खून जमना",
+          "organ": "Liver",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency",
+            "Focal"
+          ],
+          "normal": "Normal liver has a smooth, continuous capsule and uniform parenchyma; no free fluid is seen in Morison's pouch, the perihepatic space or the pelvis.",
+          "abnormal": "Free fluid in Morison's pouch and the perihepatic space (on FAST) is the main finding. Direct signs: laceration – linear or branching irregular area, initially iso- or hyperechoic (fresh blood/clot) and later hypoechoic; intraparenchymal haematoma – ill-defined echogenic area becoming hypoechoic and cystic over days; subcapsular haematoma – lenticular or crescentic collection flattening the underlying liver contour. Look for associated injuries (spleen, kidney, right haemothorax) and later complications (biloma, abscess, pseudoaneurysm, haemobilia).",
+          "doppler": "Active bleeding is rarely visible; colour Doppler may show a pseudoaneurysm (yin-yang flow) or arteriovenous fistula during follow-up.",
+          "advanced": "CEUS improves detection of parenchymal injury (non-enhancing lacerations and haematomas) and may show active extravasation; it is useful in stable patients, children and follow-up, but does not replace CT.",
+          "grading": "The AAST liver injury scale (grades I–V) is based on CT/operative findings, not on US.",
+          "signs": [
+            "Free fluid in Morison's pouch (positive FAST)",
+            "Irregular hypo-/hyperechoic parenchymal laceration",
+            "Lenticular subcapsular haematoma",
+            "Echogenic clot near the liver ('sentinel clot' is primarily a CT concept)"
+          ],
+          "report": "FAST: moderate free fluid with internal echoes in Morison's pouch and the right paracolic gutter. An irregular hyperechoic area measuring 4.2 × 2.0 cm is seen in segment VI extending to the capsule. Spleen and kidneys appear intact.",
+          "impression": "Positive FAST with haemoperitoneum and a probable segment VI liver laceration – urgent CECT (if haemodynamically stable) and surgical review advised.",
+          "ddx": [
+            "Ascites from pre-existing liver disease",
+            "Focal fatty change or haemangioma (for echogenic area)",
+            "Splenic or renal injury as the source of free fluid",
+            "Ruptured hepatic tumour (adenoma, HCC)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "FAST rapidly triages haemoperitoneum in trauma, but US is insensitive for solid-organ injury and does not grade it; CECT is the standard in stable patients.",
+          "limitations": "Fresh laceration may be isoechoic; injuries without haemoperitoneum, in obese patients or with subcutaneous emphysema are missed; a negative FAST does not exclude injury.",
+          "next_investigations": "CECT abdomen with arterial and portal venous phases in stable patients; repeat FAST in unstable patients; angiography/embolisation or surgery as per surgical team.",
+          "hindi_explanation": "पेट पर चोट लगने से लिवर फट सकता है या उसके अंदर/ऊपर खून जमा हो सकता है। FAST स्कैन में मॉरिसन पाउच (लिवर और किडनी के बीच) में खून (फ्री फ्लूइड) दिखता है, जो सबसे ज़रूरी संकेत है। चोट की गंभीरता जानने के लिए CT स्कैन किया जाता है।",
+          "pearl": "In blunt trauma the liver is one of the most commonly injured solid organs; a positive FAST in an unstable patient goes to surgery, a stable patient goes to CT.",
+          "refs": [
+            "FAST_ACEP",
+            "RUMACK",
+            "EFSUMB_CEUS",
+            "GRAINGER"
+          ]
+        }
+      ]
+    }
+  ]
+}

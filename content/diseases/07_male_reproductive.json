@@ -1,0 +1,1567 @@
+{
+  "chapter_id": "male",
+  "chapter_no": 7,
+  "chapter_title": "Male Reproductive System (Prostate, Scrotum, Penis)",
+  "chapter_hindi": "पुरुष प्रजनन तंत्र (प्रोस्टेट, अंडकोष की थैली और लिंग)",
+  "volume": 3,
+  "intro": "The prostate is scanned transabdominally through a moderately full bladder with a curvilinear 2–5 MHz probe in transverse and sagittal planes, or transrectally (TRUS) with a 6–10 MHz endocavitary probe for zonal anatomy, seminal vesicles and biopsy guidance. McNeal's zonal anatomy is the basis of interpretation: peripheral zone (about 70% of glandular tissue; site of most carcinomas), central zone (about 25%), transition zone (about 5% in youth; site of BPH) and the anterior fibromuscular stroma. Normal adult prostatic volume is about 20–25 mL, calculated as L × W × H × 0.52. The scrotum is examined with a high-frequency linear 7–15 MHz probe with the patient supine, the penis on the abdomen and the scrotum supported on a towel; both sides are compared with identical B-mode and Doppler settings, including a transverse 'side-by-side' view. The normal adult testis is an oval, homogeneous, medium-echogenic organ (about 4–5 × 2–3 × 2–3 cm) with an echogenic linear mediastinum testis; the epididymal head lies at the upper pole. Standing and Valsalva views are needed for varicocele and hernia. The penis is scanned with a linear probe along its ventral (or dorsal) surface; penile duplex Doppler after intracavernosal injection evaluates erectile dysfunction.",
+  "intro_hindi": "प्रोस्टेट को भरे हुए मूत्राशय के माध्यम से पेट के ऊपर से या मलद्वार के रास्ते (TRUS) देखा जाता है और उसका आयतन L × W × H × 0.52 से नापा जाता है। अंडकोष की जाँच ऊँची फ़्रीक्वेंसी वाले linear probe से की जाती है और दोनों तरफ़ की तुलना एक जैसी Doppler settings से की जाती है। वैरिकोसील और हर्निया के लिए खड़े होकर और ज़ोर लगाकर (Valsalva) भी जाँच की जाती है।",
+  "technique_points": [
+    "Prostate: transabdominal with moderately full bladder; measure three dimensions and report volume (L × W × H × 0.52) in mL, median lobe/intravesical protrusion and post-void residue.",
+    "TRUS is used for zonal anatomy, seminal vesicles, ejaculatory ducts and biopsy guidance; avoid TRUS in acute bacterial prostatitis.",
+    "Scrotum: linear 7–15 MHz probe, scrotum supported on a towel; always compare both sides, including a transverse side-by-side view with identical gain and Doppler settings.",
+    "Use low PRF, low wall filter and power Doppler for low-flow testes (children, suspected torsion); document intratesticular arterial and venous waveforms.",
+    "In acute scrotum, examine the spermatic cord from the inguinal canal downwards for the whirlpool sign; never let imaging delay surgery when torsion is clinically likely.",
+    "Varicocele: measure the largest vein at rest and on Valsalva, supine and standing; document reflux and its duration; scan the kidneys if right-sided or non-decompressing.",
+    "Report testicular volumes (state the formula used), focal lesions as intra- or extratesticular, and associated hydrocele, hernia and scrotal wall changes.",
+    "Penile duplex Doppler: cavernosal artery PSV, EDV and RI at the penile base at serial intervals after intracavernosal injection; observe the patient until detumescence."
+  ],
+  "sections": [
+    {
+      "title": "Prostate and seminal vesicles",
+      "diseases": [
+        {
+          "id": "mal-prostatomegaly",
+          "name": "Prostatomegaly",
+          "alt_names": "Enlarged prostate; prostatic enlargement",
+          "hindi_name": "प्रोस्टेट ग्रंथि का बढ़ जाना",
+          "organ": "Prostate",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Diffuse"
+          ],
+          "normal": "The normal adult prostate measures roughly 4 cm transverse × 3 cm anteroposterior × 3 cm craniocaudal, with a volume of about 20–25 mL (commonly quoted upper limit 25–30 mL). It is a descriptive finding, not a diagnosis.",
+          "abnormal": "The gland is enlarged with volume above about 25–30 mL, calculated as length × width × height × 0.52 (ellipsoid formula). Prostatomegaly is a descriptive term; the commonest cause in men over 50 is benign prostatic hyperplasia, but carcinoma, prostatitis and abscess can also enlarge the gland. Echotexture (homogeneous vs heterogeneous), symmetry, focal lesions, calcification and intravesical protrusion should be described.",
+          "doppler": "Not routinely required. Diffuse hyperaemia favours prostatitis; a focal hypervascular area in the peripheral zone is non-specific but may raise concern for carcinoma.",
+          "advanced": "Transrectal ultrasound (TRUS) gives a more accurate volume and zonal anatomy than the transabdominal route. Elastography is investigational for focal lesions.",
+          "grading": "Report the volume in mL (weight in grams is approximately equal to volume because prostatic tissue density is close to 1). Weight-based grade I–IV schemes used in some Indian reports are not standardised; quoting the actual volume is preferred.",
+          "signs": [
+            "Volume > ~25–30 mL on L × W × H × 0.52",
+            "Rounded, bulky gland indenting the bladder base",
+            "Look for secondary bladder changes and post-void residue"
+          ],
+          "report": "Prostate is enlarged in size, measuring 5.1 × 4.3 × 4.0 cm (volume approx. 46 mL), with homogeneous echotexture. No focal lesion. Median lobe is not enlarged. Post-void residual urine is 30 mL.",
+          "impression": "Prostatomegaly (approx. 46 mL) — likely benign prostatic hyperplasia; clinical and PSA correlation advised.",
+          "ddx": [
+            "Benign prostatic hyperplasia",
+            "Prostate carcinoma",
+            "Acute prostatitis",
+            "Prostatic abscess",
+            "Bladder-base tumour indenting the prostate"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably measures prostatic size and volume, although it cannot by itself determine the cause of the enlargement.",
+          "limitations": "Transabdominal volume is less accurate than TRUS, especially with an under-filled bladder or obese patient. Gland size correlates poorly with symptom severity; a normal-size gland can still cause obstruction.",
+          "next_investigations": "Serum PSA and digital rectal examination for cancer risk; uroflowmetry and post-void residue for functional assessment; TRUS or MRI when carcinoma is suspected.",
+          "hindi_explanation": "प्रोस्टेट ग्रंथि का आकार सामान्य (लगभग 20–25 mL) से बड़ा होना प्रोस्टेटोमेगाली कहलाता है। USG से आयतन (L × W × H × 0.52) नापा जाता है, लेकिन कारण जानने के लिए PSA और अन्य जाँचें ज़रूरी हैं।",
+          "pearl": "Prostatomegaly is a size description, not a diagnosis — always mention volume in mL, median lobe, bladder wall and post-void residue.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "mal-bph",
+          "name": "Benign prostatic hyperplasia",
+          "alt_names": "BPH; benign prostatic enlargement (BPE); adenomatous hyperplasia of prostate",
+          "hindi_name": "प्रोस्टेट की सौम्य (कैंसर-रहित) वृद्धि",
+          "organ": "Prostate",
+          "tags": [
+            "Benign",
+            "Chronic",
+            "Obstructive",
+            "Degenerative"
+          ],
+          "normal": "In young men the transition zone is small; the gland is about 20–25 mL with homogeneous echotexture and no intravesical projection.",
+          "abnormal": "BPH arises in the transition zone and periurethral glands. The gland is symmetrically enlarged with a rounded contour, heterogeneous echotexture, hypo-, iso- or hyperechoic adenomatous nodules, small cystic changes and calcification along the surgical capsule (between transition and peripheral zones). Enlargement of the periurethral tissue forms a 'median lobe' that protrudes into the bladder base (intravesical prostatic protrusion, IPP). Secondary signs include bladder wall thickening and trabeculation, sacculations/diverticula, bladder calculi, raised post-void residue and, in long-standing cases, bilateral hydroureteronephrosis.",
+          "doppler": "Usually not required. Nodules show variable vascularity; Doppler does not distinguish BPH nodules from cancer.",
+          "advanced": "TRUS measures transition-zone volume accurately. No routine role for CEUS or elastography in BPH.",
+          "grading": "Volume = L × W × H × 0.52. IPP, measured on a mid-sagittal image from the tip of the protruding lobe to the base of the bladder circumference: grade I ≤ 5 mm, grade II > 5–10 mm, grade III > 10 mm. IPP > 10 mm is associated with bladder outlet obstruction. Post-void residue < 50 mL is generally regarded as normal; > 100 mL is commonly taken as significant (cut-offs vary).",
+          "signs": [
+            "Enlarged, rounded gland with transition-zone nodules",
+            "Median lobe / intravesical prostatic protrusion",
+            "Coarse calcification along the surgical capsule",
+            "Trabeculated, thick-walled bladder with raised post-void residue"
+          ],
+          "report": "Prostate is enlarged, measuring 5.6 × 4.8 × 4.5 cm (volume approx. 63 mL), with heterogeneous echotexture and median lobe protruding 12 mm into the bladder base. Urinary bladder shows mild wall thickening (5 mm) with trabeculations. Pre-void volume 320 mL; post-void residue 110 mL. Both kidneys show no hydronephrosis.",
+          "impression": "Prostatomegaly (approx. 63 mL) with grade III intravesical prostatic protrusion and significant post-void residue — suggestive of BPH with bladder outlet obstruction.",
+          "ddx": [
+            "Prostate carcinoma",
+            "Chronic prostatitis",
+            "Bladder-base tumour mimicking median lobe",
+            "Bladder neck hypertrophy / dysfunction"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows enlargement, median lobe and obstructive effects, but cannot exclude coexisting carcinoma; BPH is a histological/clinical diagnosis.",
+          "limitations": "Gland size does not correlate well with symptoms. A median lobe can be mistaken for a bladder tumour (look for continuity with the prostate and similar echotexture). USG cannot exclude carcinoma.",
+          "next_investigations": "PSA and DRE; uroflowmetry and urodynamics for obstruction; MRI or TRUS-guided biopsy if PSA or DRE is suspicious.",
+          "hindi_explanation": "बढ़ती उम्र के साथ प्रोस्टेट का बीच वाला (transition zone) भाग बढ़ जाता है, जिसे BPH कहते हैं। USG में ग्रंथि बड़ी दिखती है, मीडियन लोब मूत्राशय में उभरता है और पेशाब के बाद मूत्राशय में पेशाब बचा रह जाता है।",
+          "pearl": "BPH arises in the transition zone, whereas about 70% of carcinomas arise in the peripheral zone — so a large BPH gland does not exclude cancer.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-prostate-carcinoma",
+          "name": "Prostate carcinoma",
+          "alt_names": "Carcinoma prostate; prostatic adenocarcinoma",
+          "hindi_name": "प्रोस्टेट का कैंसर",
+          "organ": "Prostate",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Chronic"
+          ],
+          "normal": "On TRUS the normal peripheral zone is homogeneous and slightly hyperechoic relative to the central gland; the capsule is smooth and the seminal vesicles are symmetrical.",
+          "abnormal": "About 70% of tumours arise in the peripheral zone. The classic TRUS appearance is a hypoechoic peripheral-zone nodule, but a significant proportion of cancers are isoechoic and invisible, and most hypoechoic lesions are benign. Suspicious findings: hypoechoic peripheral-zone lesion, asymmetry of the gland, capsular bulge or irregularity, loss of the periprostatic fat plane (extracapsular extension), asymmetric or hypoechoic seminal vesicle (invasion), and bladder-base irregularity. Advanced disease may show pelvic lymph nodes, hydronephrosis from ureteric obstruction and liver metastases; bone metastases are typically sclerotic and are assessed by other modalities.",
+          "doppler": "Focal increased colour/power Doppler flow in a peripheral-zone lesion raises suspicion but is neither sensitive nor specific (prostatitis also shows hyperaemia).",
+          "advanced": "Elastography (stiff lesion) and CEUS are used in some centres to target biopsies but are not standard. Micro-ultrasound (high-frequency ~29 MHz) is an emerging technique. TRUS is mainly used to guide systematic (commonly 12-core) and targeted/fusion biopsies.",
+          "grading": "Grading is histological (Gleason score / ISUP grade group). PI-RADS v2.1 is an MRI-based (multiparametric/biparametric MRI) system — not an ultrasound score. TNM staging uses DRE, MRI and other imaging.",
+          "signs": [
+            "Hypoechoic peripheral-zone nodule (classic but non-specific)",
+            "Capsular bulge or irregularity",
+            "Asymmetric, hypoechoic seminal vesicle",
+            "Focal hypervascularity"
+          ],
+          "report": "Prostate measures 3.9 × 3.2 × 3.0 cm (volume approx. 20 mL). An ill-defined hypoechoic area measuring 11 × 9 mm is seen in the left peripheral zone at the mid-gland, with focal increased vascularity and subtle capsular bulge. Seminal vesicles appear symmetrical.",
+          "impression": "Hypoechoic vascular left peripheral-zone lesion — suspicious for neoplasm; correlate with PSA/DRE; MRI prostate (PI-RADS) and targeted biopsy advised.",
+          "ddx": [
+            "Focal prostatitis",
+            "BPH nodule extending into peripheral zone",
+            "Prostatic infarct",
+            "Granulomatous prostatitis (including tuberculous / post-BCG)",
+            "Haemorrhage after biopsy"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "TRUS findings are neither sensitive nor specific; diagnosis needs histology, and MRI (PI-RADS) is the preferred imaging for detection and local staging.",
+          "limitations": "Many cancers are isoechoic; transition-zone and anterior tumours are poorly seen on TRUS; transabdominal USG is unreliable for cancer detection. USG cannot stage extracapsular extension accurately.",
+          "next_investigations": "PSA, DRE and multiparametric MRI with PI-RADS scoring before biopsy; TRUS- or transperineal-guided (targeted + systematic) biopsy; PSMA PET-CT or bone scan for staging in higher-risk disease.",
+          "hindi_explanation": "प्रोस्टेट कैंसर ज़्यादातर बाहरी (peripheral zone) भाग में होता है। TRUS में यह कम चमकीली (hypoechoic) गाँठ जैसा दिख सकता है, पर कई कैंसर USG में दिखते ही नहीं, इसलिए PSA, MRI और बायोप्सी ज़रूरी हैं।",
+          "pearl": "PI-RADS is an MRI system; TRUS's main role in prostate cancer is to guide biopsy, not to diagnose or stage the tumour.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-prostatic-cyst",
+          "name": "Prostatic cyst",
+          "alt_names": "Utricle cyst; Müllerian duct cyst; ejaculatory duct cyst; retention cyst; cystic degeneration of BPH",
+          "hindi_name": "प्रोस्टेट में पानी की थैली (सिस्ट)",
+          "organ": "Prostate",
+          "tags": [
+            "Congenital",
+            "Acquired",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Normal prostate has no cystic lesion; the verumontanum and ejaculatory ducts are seen on TRUS as echogenic midline structures.",
+          "abnormal": "Cysts are classified by location. Midline: (1) prostatic utricle cyst — small, midline, teardrop-shaped, usually does not extend above the prostate base, may communicate with the posterior urethra, and is associated with hypospadias, cryptorchidism and disorders of sex development; (2) Müllerian duct cyst — midline, does not communicate with the urethra, can be large and extend above the prostate base, typically without genital anomalies. Paramedian: ejaculatory duct cyst along the course of the duct, may contain sperm and cause ejaculatory duct obstruction. Lateral/parenchymal: retention cysts (acquired obstruction of glandular acini, small and smooth-walled) and cystic degeneration within BPH nodules. Most are anechoic; haemorrhage, infection or calculi cause internal echoes.",
+          "doppler": "No internal vascularity. A vascular solid component should raise concern for a cystic neoplasm (rare).",
+          "advanced": "TRUS defines location and relation to the ejaculatory duct best; TRUS-guided aspiration can show sperm (ejaculatory duct/seminal vesicle origin) vs no sperm (Müllerian/utricle).",
+          "grading": "",
+          "signs": [
+            "Midline teardrop cyst at verumontanum (utricle)",
+            "Large midline cyst extending above base (Müllerian)",
+            "Paramedian cyst along ejaculatory duct",
+            "Small lateral parenchymal cysts (retention)"
+          ],
+          "report": "A well-defined anechoic midline cyst measuring 14 × 10 mm is seen posterior to the urethra at the level of the verumontanum, not extending above the base of the prostate. No internal vascularity or solid component.",
+          "impression": "Midline prostatic cyst — likely utricle cyst.",
+          "ddx": [
+            "Seminal vesicle cyst",
+            "Ejaculatory duct cyst",
+            "Prostatic abscess",
+            "Dilated vas deferens ampulla",
+            "Cystic BPH nodule"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG/TRUS confirms a simple cyst and its location; exact embryological type may need TRUS aspiration or MRI.",
+          "limitations": "Transabdominal scanning may miss small cysts; distinction between utricle and Müllerian cysts is not always possible on imaging alone.",
+          "next_investigations": "TRUS or MRI pelvis for precise localisation in infertile men; semen analysis when ejaculatory duct obstruction is suspected.",
+          "hindi_explanation": "प्रोस्टेट में पानी भरी छोटी थैलियाँ बीच में (utricle या Müllerian cyst) या किनारे (retention cyst) हो सकती हैं। ये USG में काली (anechoic) गोल थैली की तरह दिखती हैं और अधिकतर हानिरहित होती हैं।",
+          "pearl": "Utricle cyst: small, communicates with urethra, associated with hypospadias/cryptorchidism. Müllerian duct cyst: larger, extends above the prostate base, no urethral communication.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-prostatitis",
+          "name": "Prostatitis",
+          "alt_names": "Acute bacterial prostatitis; chronic bacterial prostatitis; chronic prostatitis / chronic pelvic pain syndrome (CP/CPPS); granulomatous prostatitis",
+          "hindi_name": "प्रोस्टेट में सूजन (संक्रमण)",
+          "organ": "Prostate",
+          "tags": [
+            "Inflammatory",
+            "Infective",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "The normal gland is homogeneous with normal size and no hyperaemia or periprostatic fluid.",
+          "abnormal": "Acute prostatitis: imaging is often normal; when abnormal the gland may be enlarged and diffusely or focally hypoechoic with a hypoechoic halo, periprostatic venous congestion and focal hypoechoic areas that may progress to abscess. Chronic prostatitis: findings are non-specific — heterogeneous echotexture, focal hypoechoic areas, coarse or periurethral calcification, ejaculatory duct calcification and dilated periprostatic veins. Granulomatous prostatitis (including tuberculous and post-intravesical BCG) produces hypoechoic nodules that can mimic carcinoma.",
+          "doppler": "Diffuse or focal increased vascularity on colour/power Doppler in the acute phase; non-specific.",
+          "advanced": "No routine role. TRUS is usually avoided in suspected acute bacterial prostatitis because it is painful and may promote bacteraemia; transabdominal or transperineal scanning is preferred.",
+          "grading": "NIH classification (clinical): I acute bacterial, II chronic bacterial, III chronic prostatitis/chronic pelvic pain syndrome (IIIA inflammatory, IIIB non-inflammatory), IV asymptomatic inflammatory prostatitis.",
+          "signs": [
+            "Enlarged hypoechoic gland with hyperaemia (acute)",
+            "Heterogeneous gland with calcification (chronic)",
+            "Periprostatic venous congestion",
+            "Focal hypoechoic areas — watch for abscess"
+          ],
+          "report": "Prostate is mildly enlarged (volume approx. 32 mL) with diffusely reduced echogenicity and increased vascularity on colour Doppler. No focal collection. Seminal vesicles normal.",
+          "impression": "Mildly enlarged hypoechoic hypervascular prostate — findings may represent prostatitis in the appropriate clinical setting; no abscess.",
+          "ddx": [
+            "Prostatic abscess",
+            "Prostate carcinoma",
+            "BPH",
+            "Granulomatous / tuberculous prostatitis"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Prostatitis is a clinical and laboratory diagnosis; USG findings are at most suggestive and frequently normal, and its main use is to exclude abscess or retention.",
+          "limitations": "Findings overlap with BPH and carcinoma. A normal scan does not exclude prostatitis.",
+          "next_investigations": "Urine and blood culture (and expressed prostatic secretion tests in chronic cases, as clinically appropriate); CT/MRI or TRUS if abscess is suspected and transabdominal views are inconclusive.",
+          "hindi_explanation": "प्रोस्टेटाइटिस में प्रोस्टेट में संक्रमण या सूजन होती है। USG में ग्रंथि थोड़ी बड़ी, कम चमकीली और Doppler में ज़्यादा खून के बहाव वाली दिख सकती है, पर अक्सर USG सामान्य भी रहता है; निदान पेशाब की जाँच और लक्षणों से होता है।",
+          "pearl": "In acute prostatitis the key question for USG is 'is there an abscess?' — avoid prostatic massage and vigorous TRUS.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-prostatic-abscess",
+          "name": "Prostatic abscess",
+          "alt_names": "Prostatic pus collection",
+          "hindi_name": "प्रोस्टेट में मवाद (पस) भरना",
+          "organ": "Prostate",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Focal",
+            "Emergency"
+          ],
+          "normal": "Normal prostate shows uniform echotexture without fluid collections.",
+          "abnormal": "Usually a complication of acute bacterial prostatitis, more common in diabetics, immunocompromised patients and after catheterisation or instrumentation. USG shows one or more hypoechoic to anechoic collections with thick irregular walls, internal echoes/debris, septations and sometimes gas (echogenic foci with dirty shadowing). The gland is enlarged and the collection may extend to the seminal vesicles or periprostatic tissues.",
+          "doppler": "No flow within the collection; increased peripheral (rim) vascularity.",
+          "advanced": "TRUS gives the best visualisation and can guide transrectal or transperineal aspiration/drainage. CEUS, where available, shows non-enhancing cavities.",
+          "grading": "",
+          "signs": [
+            "Thick-walled hypoechoic/anechoic collection within prostate",
+            "Internal debris and septations",
+            "Avascular centre with peripheral hyperaemia",
+            "Gas foci (occasionally)"
+          ],
+          "report": "Prostate is enlarged (volume approx. 45 mL). A thick-walled hypoechoic collection with internal echoes measuring 2.4 × 2.0 cm is seen in the right lobe, with no internal vascularity and peripheral hyperaemia on colour Doppler.",
+          "impression": "Right prostatic lobe collection — likely prostatic abscess; urological referral advised.",
+          "ddx": [
+            "Cystic prostate carcinoma (rare)",
+            "Infected utricle or Müllerian cyst",
+            "Necrotic tumour",
+            "Tuberculous prostatitis with caseation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "In a febrile patient, a thick-walled avascular collection strongly suggests abscess; confirmation is by aspiration and culture.",
+          "limitations": "Transabdominal USG may miss small abscesses; TRUS is painful in acute infection; extent beyond the gland is better shown by CT/MRI.",
+          "next_investigations": "Contrast-enhanced CT or MRI pelvis for extent; TRUS-guided aspiration for culture and decompression as decided by the urologist.",
+          "hindi_explanation": "प्रोस्टेट के संक्रमण में मवाद जमा होकर फोड़ा (abscess) बन सकता है, ख़ासकर मधुमेह रोगियों में। USG में मोटी दीवार वाली, अंदर से गंदे तरल जैसी जगह दिखती है जिसमें खून का बहाव नहीं होता।",
+          "pearl": "Suspect prostatic abscess when 'prostatitis' in a diabetic does not respond to antibiotics.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-prostatic-calcification",
+          "name": "Prostatic calcification",
+          "alt_names": "Prostatic calculi; corpora amylacea calcification; surgical capsule calcification",
+          "hindi_name": "प्रोस्टेट में कैल्शियम/पथरी जमा होना",
+          "organ": "Prostate",
+          "tags": [
+            "Acquired",
+            "Degenerative",
+            "Benign",
+            "Chronic"
+          ],
+          "normal": "Normal young prostate is free of calcification; small calcifications become common with advancing age.",
+          "abnormal": "Echogenic foci, single or clustered, with or without posterior acoustic shadowing. Common sites: along the surgical capsule (boundary between transition and peripheral zones) in BPH, periurethral region and ejaculatory ducts. Most arise from calcified corpora amylacea and are incidental; they may be associated with chronic prostatitis. Large calculi in the prostatic urethra may be migrated urinary stones.",
+          "doppler": "Twinkling artefact may be seen behind calcification on colour Doppler.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic foci with or without shadowing",
+            "Curvilinear arc along the surgical capsule",
+            "Twinkling artefact on colour Doppler"
+          ],
+          "report": "Few coarse echogenic foci with posterior acoustic shadowing are seen in the periurethral region and along the surgical capsule, largest measuring 5 mm. Prostate is otherwise normal in size and echotexture.",
+          "impression": "Prostatic calcifications — usually of no clinical significance.",
+          "ddx": [
+            "Urethral calculus",
+            "Calcified BPH nodules",
+            "Calcification in chronic or tuberculous prostatitis",
+            "Seminal vesicle / ejaculatory duct calcification"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Calcification is clearly seen as echogenic foci with shadowing on USG.",
+          "limitations": "Dense calcification may shadow and hide adjacent pathology; USG cannot determine the cause (e.g. chronic inflammation vs ageing).",
+          "next_investigations": "Usually none; urine studies if chronic prostatitis is suspected; plain KUB or CT if a urethral stone is suspected.",
+          "hindi_explanation": "उम्र बढ़ने के साथ प्रोस्टेट में छोटे-छोटे कैल्शियम के कण जम जाते हैं जो USG में चमकीले बिंदु और पीछे छाया (shadow) के रूप में दिखते हैं। ये आमतौर पर हानिरहित होते हैं।",
+          "pearl": "A curvilinear line of calcification inside the prostate marks the surgical capsule — the plane between the hyperplastic transition zone and compressed peripheral zone.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-seminal-vesicle-cyst",
+          "name": "Seminal vesicle cyst and obstruction",
+          "alt_names": "Seminal vesicle cyst; dilated seminal vesicles; ejaculatory duct obstruction (EDO); Zinner syndrome (with ipsilateral renal agenesis)",
+          "hindi_name": "वीर्य-थैली (सेमिनल वेसिकल) में सिस्ट या रुकावट",
+          "organ": "Seminal vesicles",
+          "tags": [
+            "Congenital",
+            "Acquired",
+            "Obstructive",
+            "Benign"
+          ],
+          "normal": "Seminal vesicles are paired, symmetrical, hypoechoic, convoluted structures above the prostate behind the bladder; commonly quoted normal length about 3–5 cm and width up to about 1.5 cm.",
+          "abnormal": "A seminal vesicle cyst is a lateral (paramedian) retrovesical cyst above the prostate, usually unilateral; congenital cysts are associated with ipsilateral renal agenesis/dysplasia and ectopic ureteric insertion into the seminal vesicle or ejaculatory duct (Zinner syndrome). Acquired cysts and dilatation result from ejaculatory duct obstruction (post-inflammatory stricture, calculi, ejaculatory duct or Müllerian cyst). Signs of obstruction: dilated seminal vesicles (width commonly > 1.5 cm on TRUS), dilated ejaculatory ducts (commonly > 2 mm), midline/paramedian cysts or calcification along the ejaculatory ducts. Contents may be anechoic or echogenic (haemorrhage, proteinaceous fluid).",
+          "doppler": "Avascular contents. Not routinely required.",
+          "advanced": "TRUS is the first-line imaging for suspected ejaculatory duct obstruction; TRUS-guided seminal vesicle aspiration showing sperm supports obstruction.",
+          "grading": "",
+          "signs": [
+            "Unilateral retrovesical cyst lateral to midline",
+            "Ipsilateral renal agenesis (Zinner syndrome)",
+            "Dilated seminal vesicles > ~1.5 cm wide",
+            "Ejaculatory duct cyst or calcification"
+          ],
+          "report": "A well-defined anechoic cystic lesion measuring 3.2 × 2.5 cm is seen in the region of the left seminal vesicle, separate from the prostate. Left kidney is not visualised in the renal fossa or pelvis.",
+          "impression": "Left seminal vesicle cyst with non-visualised left kidney — features suggestive of Zinner syndrome; MRI pelvis advised.",
+          "ddx": [
+            "Müllerian duct / utricle cyst (midline)",
+            "Ejaculatory duct cyst",
+            "Ureterocele / ectopic ureter",
+            "Bladder diverticulum",
+            "Hydroureter"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG/TRUS shows the cyst and associated renal agenesis, but MRI best defines the anatomy and ductal relations.",
+          "limitations": "Transabdominal USG often cannot assess the seminal vesicles and ejaculatory ducts well; measurements are operator-dependent and dilatation can occur without obstruction (e.g. long abstinence).",
+          "next_investigations": "Semen analysis (low-volume, acidic, azoospermic ejaculate suggests EDO); TRUS and MRI pelvis; renal USG to confirm agenesis.",
+          "hindi_explanation": "वीर्य-थैली (seminal vesicle) में सिस्ट जन्मजात हो सकती है (अक्सर उसी तरफ़ की किडनी नहीं होती — Zinner syndrome) या नली में रुकावट से बन सकती है। ऐसे पुरुषों में बाँझपन (infertility) और वीर्य की कम मात्रा की शिकायत हो सकती है।",
+          "pearl": "Seminal vesicle cyst + ipsilateral renal agenesis = Zinner syndrome; always scan the kidneys when you find a seminal vesicle cyst.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Scrotal fluid collections and extratesticular lesions",
+      "diseases": [
+        {
+          "id": "mal-hydrocele",
+          "name": "Hydrocele",
+          "alt_names": "Vaginal hydrocele; communicating (congenital) hydrocele; encysted hydrocele of the cord; funicular hydrocele; abdominoscrotal hydrocele; secondary (reactive) hydrocele",
+          "hindi_name": "अंडकोष में पानी भरना (हाइड्रोसील)",
+          "organ": "Scrotum",
+          "tags": [
+            "Acquired",
+            "Congenital",
+            "Benign",
+            "Chronic"
+          ],
+          "normal": "A few millilitres of fluid between the layers of the tunica vaginalis is normal and is seen as a thin anechoic crescent.",
+          "abnormal": "Hydrocele is an abnormal collection of serous fluid between the visceral and parietal layers of the tunica vaginalis. USG shows anechoic fluid surrounding the anterior and lateral aspects of the testis; the testis remains attached posteriorly (bare area). Chronic hydroceles may show fine low-level echoes (cholesterol crystals, protein), thin septations and a thickened tunica. Types: primary/idiopathic (adults), congenital/communicating (patent processus vaginalis; fluid changes with position), encysted hydrocele of the cord (separate fluid collection along the cord, testis normal), funicular and abdominoscrotal (extends through inguinal canal into the abdomen). Secondary hydrocele accompanies epididymo-orchitis, torsion, tumour or trauma.",
+          "doppler": "Fluid is avascular. Colour Doppler of the testis is essential to exclude underlying torsion, orchitis or a vascular tumour.",
+          "advanced": "",
+          "grading": "No standard grading; volume or maximum depth of fluid may be reported.",
+          "signs": [
+            "Anechoic fluid around anterolateral testis",
+            "Testis fixed posteriorly (bare area)",
+            "Separate cord cyst in encysted hydrocele of the cord",
+            "Hourglass extension through the inguinal canal in abdominoscrotal type"
+          ],
+          "report": "Right hemiscrotum shows a moderate anechoic fluid collection surrounding the testis (approx. 60 mL) with few thin septations. Right testis is normal in size, echotexture and vascularity. Right epididymis is normal.",
+          "impression": "Moderate right-sided hydrocele; underlying testis normal.",
+          "ddx": [
+            "Haematocele",
+            "Pyocele",
+            "Large epididymal cyst / spermatocele",
+            "Inguinoscrotal hernia containing fluid-filled bowel",
+            "Lymphocele (post-surgical)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably confirms fluid in the tunica vaginalis and, importantly, assesses the testis hidden by the hydrocele.",
+          "limitations": "USG cannot always distinguish infected or haemorrhagic fluid from simple fluid; a very large tense hydrocele can compress and obscure the testis.",
+          "next_investigations": "Usually none; evaluate the underlying cause (testicular tumour markers, infection work-up) if the hydrocele is secondary or the testis is abnormal.",
+          "hindi_explanation": "हाइड्रोसील में अंडकोष (testis) के चारों ओर की झिल्ली (tunica vaginalis) में पानी भर जाता है। USG में testis के चारों ओर काला (anechoic) पानी दिखता है; USG से यह भी देखा जाता है कि अंदर का testis सामान्य है या नहीं।",
+          "pearl": "In a young man with a new hydrocele, always scrutinise the testis — a reactive hydrocele can hide a testicular tumour.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "DAHNERT",
+            "AIUM"
+          ]
+        },
+        {
+          "id": "mal-pyocele",
+          "name": "Pyocele",
+          "alt_names": "Pus in tunica vaginalis; scrotal empyema",
+          "hindi_name": "अंडकोष की झिल्ली में मवाद भरना",
+          "organ": "Scrotum",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Normal tunica vaginalis contains only a trace of clear fluid.",
+          "abnormal": "Pus within the tunica vaginalis, usually complicating epididymo-orchitis, rupture of a testicular/epididymal abscess, or infected hydrocele/haematocele. USG shows complex fluid with internal echoes, septations, loculations and sometimes fluid–debris level or gas foci; the tunica and scrotal wall are thickened. Associated epididymo-orchitis is often present.",
+          "doppler": "Avascular contents with hyperaemic, thickened walls; associated hyperaemia of the epididymis/testis.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Complex septated fluid in the tunica vaginalis",
+            "Thick hyperaemic tunica and scrotal wall",
+            "Coexisting epididymo-orchitis",
+            "Gas foci (occasionally)"
+          ],
+          "report": "Left hemiscrotum shows a loculated complex fluid collection with internal echoes and septations around the testis, with thickened hyperaemic walls. Left epididymis is enlarged and hyperaemic.",
+          "impression": "Left epididymitis with complex scrotal collection — likely pyocele.",
+          "ddx": [
+            "Haematocele",
+            "Complicated hydrocele",
+            "Testicular abscess",
+            "Fournier gangrene (if gas in scrotal wall)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows a complex collection, but pus and blood look similar; the clinical setting and aspiration confirm.",
+          "limitations": "Cannot reliably distinguish pus from blood; extension into the inguinal canal or perineum is better assessed by CT/MRI.",
+          "next_investigations": "Urgent urology referral; blood counts and cultures; CT if spread beyond the scrotum or gas is suspected.",
+          "hindi_explanation": "अंडकोष की झिल्ली में मवाद भर जाने को पायोसील कहते हैं, जो अक्सर एपिडिडिमाइटिस/ऑर्काइटिस के बाद होता है। USG में परतों वाला गंदा तरल और मोटी, सूजी हुई दीवार दिखती है।",
+          "pearl": "Pyocele usually follows epididymo-orchitis — look for an underlying testicular abscess that may have ruptured.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-varicocele",
+          "name": "Varicocele",
+          "alt_names": "Dilated pampiniform plexus; scrotal varices; intratesticular varicocele (rare)",
+          "hindi_name": "अंडकोष की नसों का फूलना (वैरिकोसील)",
+          "organ": "Scrotum",
+          "tags": [
+            "Vascular",
+            "Acquired",
+            "Chronic"
+          ],
+          "normal": "Veins of the pampiniform plexus normally measure up to about 2 mm in diameter, with no significant reflux on Valsalva.",
+          "abnormal": "Dilated, tortuous, serpiginous anechoic tubular channels posterior and superior to the testis, extending along the spermatic cord, which enlarge on standing and on Valsalva. A diameter > 3 mm (commonly quoted cut-off, some use 2–3 mm) of the largest vein, measured standing or during Valsalva, supports the diagnosis. About 85–90% are left-sided because the left testicular vein enters the left renal vein at a right angle and is longer. A new isolated right-sided varicocele, or one that does not decompress when supine, should prompt evaluation for a retroperitoneal or renal mass, IVC/renal vein thrombosis or situs anomaly. Long-standing varicocele may cause testicular hypotrophy (volume difference commonly taken as > 20% or > 2 mL in adolescents).",
+          "doppler": "Colour Doppler with Valsalva and in the standing position shows retrograde (reflux) venous flow; spectral Doppler documents reflux duration, commonly considered significant when > 1–2 s (cut-offs vary). Use low PRF and low wall filter.",
+          "advanced": "",
+          "grading": "Clinical (Dubin–Amelar): subclinical (only on imaging), grade 1 palpable only with Valsalva, grade 2 palpable at rest, grade 3 visible. Colour Doppler (Sarteschi) grades 1–5: 1 = reflux in inguinal-canal vessels only on Valsalva, no scrotal varicosity; 2 = small varicosities reaching the upper pole, reflux on Valsalva; 3 = vessels enlarged at the lower pole on standing, not supine, reflux on Valsalva; 4 = vessels enlarged also supine, reflux increases on Valsalva, often testicular hypotrophy; 5 = venous ectasia also supine/prone, continuous reflux at rest not increasing with Valsalva.",
+          "signs": [
+            "Serpiginous anechoic channels > 3 mm above/behind testis",
+            "Enlargement and reflux on Valsalva / standing",
+            "Colour 'filling' on Valsalva",
+            "Possible ipsilateral smaller testis"
+          ],
+          "report": "Left pampiniform plexus shows multiple dilated, tortuous veins, the largest measuring 3.8 mm at rest and 4.5 mm on Valsalva, with venous reflux lasting > 2 s on Valsalva. Left testis measures 4.0 × 2.4 × 2.2 cm (volume 15 mL); right testis 17 mL. Both testes normal in echotexture.",
+          "impression": "Left varicocele with reflux on Valsalva (Sarteschi grade 3); no significant testicular volume discrepancy.",
+          "ddx": [
+            "Epididymal cysts (multiple)",
+            "Tubular ectasia of the rete testis",
+            "Spermatocele",
+            "Inguinal hernia with omental vessels",
+            "Intratesticular varicocele vs tubular ectasia (use Doppler)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Colour Doppler with Valsalva/standing reliably demonstrates dilated veins and reflux, including subclinical varicocele.",
+          "limitations": "Technique-dependent: scanning only in supine position without Valsalva underestimates or misses varicocele; cut-offs for vein diameter and reflux vary between sources.",
+          "next_investigations": "Semen analysis in infertility work-up; renal and retroperitoneal USG (or CT) for right-sided, new-onset or non-decompressing varicocele.",
+          "hindi_explanation": "वैरिकोसील में अंडकोष के ऊपर की नसें (pampiniform plexus) फूलकर टेढ़ी-मेढ़ी हो जाती हैं, ज़्यादातर बाईं तरफ़। USG में 3 mm से मोटी नसें और Valsalva (ज़ोर लगाने) पर उल्टा खून का बहाव (reflux) दिखता है।",
+          "pearl": "Right-sided or non-decompressing varicocele: always scan the kidneys and retroperitoneum for a mass.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-spermatocele",
+          "name": "Epididymal cyst and spermatocele",
+          "alt_names": "Epididymal cyst; spermatocele (spermatic cyst); epididymal retention cyst",
+          "hindi_name": "एपिडिडिमिस की सिस्ट / स्पर्मेटोसील",
+          "organ": "Epididymis",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "The epididymal head lies at the upper pole of the testis, is iso- to slightly hyperechoic to the testis and commonly measures up to about 10–12 mm.",
+          "abnormal": "Both appear as well-defined, thin-walled, anechoic cysts with posterior acoustic enhancement in or adjacent to the epididymis. Epididymal cysts contain clear serous fluid, may arise anywhere along the epididymis and are often multiple. Spermatoceles are cystic dilatations of efferent ductules, usually in the epididymal head, contain spermatozoa and debris, and may show low-level internal echoes that move with position; they are more common after vasectomy and can be large and septated. Both displace rather than surround the testis.",
+          "doppler": "No internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Anechoic cyst in epididymal head with posterior enhancement",
+            "Low-level mobile internal echoes (spermatocele)",
+            "Separate from and displaces the testis",
+            "Avascular"
+          ],
+          "report": "A well-defined anechoic cyst measuring 12 × 10 mm with posterior acoustic enhancement is noted in the head of the right epididymis. No internal vascularity. Right testis is normal.",
+          "impression": "Right epididymal head cyst / spermatocele.",
+          "ddx": [
+            "Hydrocele (surrounds testis)",
+            "Encysted hydrocele of the cord",
+            "Varicocele (flow on Doppler)",
+            "Tunica albuginea cyst",
+            "Cystic adenomatoid tumour (rare)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG confirms an extratesticular simple cyst; differentiation between epididymal cyst and spermatocele is usually not clinically important.",
+          "limitations": "USG cannot reliably distinguish an epididymal cyst from a spermatocele; that requires aspiration (sperm in fluid).",
+          "next_investigations": "None for typical simple cysts.",
+          "hindi_explanation": "एपिडिडिमिस (अंडकोष के ऊपर की नली) में पानी भरी छोटी थैली को एपिडिडिमल सिस्ट कहते हैं; यदि उसमें शुक्राणु हों तो उसे स्पर्मेटोसील कहते हैं। USG में यह testis से अलग, काली गोल थैली दिखती है और हानिरहित होती है।",
+          "pearl": "Hydrocele surrounds the testis; an epididymal cyst/spermatocele sits above it and displaces it.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-scrotal-pearl",
+          "name": "Scrotal pearl",
+          "alt_names": "Scrotolith; scrotal calculus; fibrinoid loose body",
+          "hindi_name": "अंडकोष की झिल्ली में घूमता हुआ कैल्शियम का दाना",
+          "organ": "Scrotum",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "No loose bodies are seen within the tunica vaginalis.",
+          "abnormal": "A round, echogenic, freely mobile body (usually a few millimetres up to about 1 cm) within the tunica vaginalis, typically with posterior acoustic shadowing if calcified; some have a hypoechoic or laminated centre. Commonly seen within a hydrocele, which makes mobility easy to demonstrate. They are thought to arise from detached, torsed appendages of the testis/epididymis or from inflammation of the tunica.",
+          "doppler": "Avascular; twinkling artefact may be seen.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Mobile echogenic focus in tunica vaginalis",
+            "Posterior acoustic shadowing",
+            "Often within a hydrocele",
+            "Moves with change in patient position"
+          ],
+          "report": "A 5 mm echogenic focus with posterior acoustic shadowing is seen lying freely within a small right hydrocele, changing position on patient movement. Testis and epididymis are normal.",
+          "impression": "Right scrotal pearl (scrotolith) with small hydrocele — benign finding.",
+          "ddx": [
+            "Calcified appendage still attached",
+            "Testicular or epididymal calcification",
+            "Calcified spermatic cord lesion",
+            "Scrotal wall (dermal) calcification"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A mobile, shadowing echogenic body within the tunica vaginalis is characteristic.",
+          "limitations": "Without surrounding fluid, mobility can be hard to demonstrate, and a pearl may be mistaken for an epididymal or testicular lesion.",
+          "next_investigations": "None required.",
+          "hindi_explanation": "स्क्रोटल पर्ल अंडकोष की झिल्ली में तैरता हुआ छोटा कैल्शियम का दाना होता है। USG में यह चमकीला, पीछे छाया देने वाला और हिलने-डुलने वाला बिंदु दिखता है; यह हानिरहित है।",
+          "pearl": "Ask the patient to change position — a scrotal pearl rolls to the dependent part of the hydrocele.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-scrotal-hernia",
+          "name": "Inguinoscrotal hernia",
+          "alt_names": "Scrotal hernia; complete indirect inguinal hernia",
+          "hindi_name": "आँत या चर्बी का अंडकोष तक उतर आना (हर्निया)",
+          "organ": "Scrotum",
+          "tags": [
+            "Acquired",
+            "Congenital",
+            "Obstructive"
+          ],
+          "normal": "Spermatic cord contains vessels, vas deferens and fat; no bowel or omentum extends below the inguinal canal into the scrotum.",
+          "abnormal": "Hernial contents descend along the spermatic cord (usually an indirect inguinal hernia, lateral to the inferior epigastric vessels) into the scrotum. Bowel is recognised by its layered wall (gut signature), valvulae or haustra, fluid/gas contents with echogenic foci and dirty shadowing, and peristalsis. Omentum appears as an echogenic, compressible fatty mass. Contents increase with Valsalva or standing, and reducibility can be tested with gentle probe pressure. Signs of incarceration/strangulation: non-reducible, fluid-filled dilated loop with thickened wall, absent peristalsis, fluid within the sac and reduced or absent wall flow.",
+          "doppler": "Mesenteric/omental vessels show flow within the sac; absent bowel-wall flow suggests strangulation.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Bowel loops with peristalsis in the scrotum",
+            "Echogenic omental fat continuous with inguinal canal",
+            "Increase on Valsalva; reducibility on compression",
+            "Thick, aperistaltic loop with sac fluid in strangulation"
+          ],
+          "report": "Right inguinal canal shows a defect lateral to the inferior epigastric vessels, through which bowel loops with peristalsis and omental fat extend into the right hemiscrotum on Valsalva. Contents are reducible. Right testis is normal.",
+          "impression": "Right indirect inguinoscrotal hernia containing bowel and omentum; reducible.",
+          "ddx": [
+            "Hydrocele / encysted hydrocele of cord",
+            "Varicocele",
+            "Spermatic cord lipoma",
+            "Abdominoscrotal hydrocele"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Dynamic USG demonstrating bowel peristalsis or omentum extending from the inguinal canal into the scrotum is diagnostic in typical cases.",
+          "limitations": "Small or intermittent hernias may be missed without Valsalva/standing views; obese patients are difficult to scan; extent of complicated hernias is better shown by CT.",
+          "next_investigations": "CT abdomen–pelvis if obstruction/strangulation is suspected or the hernia is complex.",
+          "hindi_explanation": "इनगुइनो-स्क्रोटल हर्निया में आँत या चर्बी (omentum) जांघ के ऊपर की नली (inguinal canal) से होकर अंडकोष की थैली तक उतर आती है। USG में आँत हिलती-डुलती (peristalsis) दिखती है और ज़ोर लगाने पर बढ़ जाती है।",
+          "pearl": "Peristalsis or gas with dirty shadowing in a 'scrotal mass' means bowel — think hernia, and check for strangulation.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Acute scrotum and scrotal infections",
+      "diseases": [
+        {
+          "id": "mal-testicular-torsion",
+          "name": "Testicular torsion",
+          "alt_names": "Torsion of the spermatic cord; intravaginal torsion (bell-clapper deformity); extravaginal (neonatal) torsion; intermittent torsion / torsion–detorsion",
+          "hindi_name": "अंडकोष की नस का मुड़ जाना (टेस्टिकुलर टॉर्शन)",
+          "organ": "Testis",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Vascular",
+            "Paediatric"
+          ],
+          "normal": "Both testes are symmetrical, homogeneous, lie vertically, and show comparable intratesticular arterial and venous flow on colour/power Doppler; the spermatic cord runs straight.",
+          "abnormal": "Intravaginal torsion (commonest; peak in adolescence) occurs with a bell-clapper deformity, where the tunica vaginalis completely invests the testis. Early (first few hours) the testis may look normal on B-mode; later it becomes enlarged and hypoechoic, then heterogeneous (haemorrhage/infarction). Other signs: abnormal horizontal lie, twisted spermatic cord above the testis ('whirlpool sign', a spiral/torsion knot of cord), enlarged epididymis, reactive hydrocele and scrotal wall thickening. Extravaginal torsion occurs in the perinatal period when the whole cord and tunica twist above the tunica vaginalis; the testis is often already infarcted at birth — enlarged, heterogeneous, with a hypoechoic/echogenic peripheral rim and thickened tunica. Torsion–detorsion may show normal or increased flow.",
+          "doppler": "Absent or markedly reduced intratesticular flow compared with the normal side (use the same settings, low PRF, power Doppler). In incomplete/partial torsion flow may persist with high-resistance spectral waveform, reduced or reversed diastolic flow, or venous flow loss. Peritesticular/scrotal wall hyperaemia may appear in late torsion. Presence of flow does NOT exclude torsion.",
+          "advanced": "CEUS (where available) can confirm absent testicular perfusion but must not delay surgery.",
+          "grading": "No imaging grading. Clinically, salvage rates are commonly quoted as ~90% or more when detorsion occurs within about 6 hours, falling sharply after 12–24 hours.",
+          "signs": [
+            "Whirlpool sign of twisted spermatic cord (most specific)",
+            "Absent/reduced intratesticular flow vs contralateral side",
+            "Enlarged hypoechoic or heterogeneous testis",
+            "Horizontal lie / bell-clapper configuration"
+          ],
+          "report": "Left testis is enlarged and mildly hypoechoic with no detectable intratesticular flow on colour and power Doppler, while the right testis shows normal flow. The left spermatic cord shows a twisted, spiral configuration (whirlpool sign) above the testis. Small reactive left hydrocele.",
+          "impression": "Left testicular torsion — urgent urological/surgical intervention advised (findings communicated to treating clinician).",
+          "ddx": [
+            "Epididymo-orchitis",
+            "Torsion of testicular appendage",
+            "Testicular trauma / rupture",
+            "Segmental testicular infarction",
+            "Incarcerated inguinoscrotal hernia",
+            "Henoch–Schönlein purpura scrotal involvement"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Whirlpool sign with absent flow is highly specific, but normal or reduced flow can occur in partial or intermittent torsion, so a 'normal' Doppler cannot exclude it.",
+          "limitations": "Prepubertal and neonatal testes have low flow that is hard to detect; partial torsion and spontaneous detorsion produce false-negative studies; operator experience is critical. Imaging must NEVER delay surgical exploration when clinical suspicion is high.",
+          "next_investigations": "Immediate surgical exploration if clinically suspected (clinical scores such as TWIST help triage); no further imaging should delay surgery.",
+          "hindi_explanation": "टॉर्शन में अंडकोष की नस (spermatic cord) मुड़ जाती है और खून का बहाव रुक जाता है — यह आपातकाल है। USG में मुड़ी हुई नस (whirlpool sign) और Doppler पर खून का बहाव न होना दिखता है, लेकिन शक होने पर ऑपरेशन में देरी नहीं करनी चाहिए।",
+          "pearl": "'Time is testis' — the twisted cord (whirlpool sign) is the most reliable sign; never let a scan delay exploration in a classic clinical picture.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-appendage-torsion",
+          "name": "Torsion of testicular appendage",
+          "alt_names": "Torsion of appendix testis (hydatid of Morgagni); torsion of appendix epididymis",
+          "hindi_name": "अंडकोष के छोटे उपांग (appendix) का मुड़ना",
+          "organ": "Testis / epididymis",
+          "tags": [
+            "Acute",
+            "Paediatric",
+            "Vascular",
+            "Benign"
+          ],
+          "normal": "The appendix testis (a Müllerian remnant at the upper pole) and appendix epididymis (Wolffian remnant at the epididymal head) are small, oval, isoechoic structures, best seen when a hydrocele is present.",
+          "abnormal": "Commonest cause of acute scrotum in prepubertal boys (typically 7–14 years). USG shows a round or oval avascular nodule adjacent to the upper pole of the testis or the epididymal head, of variable echogenicity (hypo-, iso- or hyperechoic, sometimes with a hypoechoic centre), commonly enlarged (size > ~5 mm is often quoted as suggestive). Associated reactive hydrocele, scrotal wall thickening and enlargement of the epididymal head are common. The testis itself is normal in size and echotexture.",
+          "doppler": "No flow in the torsed appendage, with surrounding hyperaemia (epididymis/peri-appendiceal tissues). Intratesticular flow is normal — the key point separating it from testicular torsion.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Avascular nodule at upper pole/epididymal head",
+            "Surrounding hyperaemia",
+            "Normal testicular perfusion",
+            "Reactive hydrocele and skin thickening"
+          ],
+          "report": "A 7 mm oval heterogeneous avascular nodule is seen adjacent to the upper pole of the right testis, with surrounding hyperaemia and a small reactive hydrocele. Right testis shows normal size, echotexture and intratesticular flow.",
+          "impression": "Features suggestive of torsion of right testicular appendage; testicular perfusion preserved.",
+          "ddx": [
+            "Testicular torsion",
+            "Epididymitis",
+            "Epididymal cyst / spermatocele",
+            "Scrotal pearl",
+            "Haematoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Avascular nodule with normal testicular flow strongly suggests appendage torsion, but its main value is to exclude testicular torsion.",
+          "limitations": "The torsed appendage can be small and difficult to separate from the epididymis; surrounding hyperaemia can be mistaken for epididymitis.",
+          "next_investigations": "Clinical follow-up; urgent surgical review if testicular torsion cannot be confidently excluded.",
+          "hindi_explanation": "अंडकोष के ऊपर एक छोटा-सा उपांग (appendix testis) होता है जो मुड़ जाए तो बच्चों में अचानक दर्द होता है। USG में बिना खून के बहाव वाली छोटी गाँठ दिखती है, जबकि testis में खून का बहाव सामान्य रहता है।",
+          "pearl": "The 'blue-dot sign' is a CLINICAL sign (bluish spot seen through the scrotal skin), not an ultrasound sign; on USG look for an avascular nodule with normal testicular flow.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-epididymitis",
+          "name": "Epididymitis",
+          "alt_names": "Acute epididymitis; epididymo-orchitis (when testis involved); chronic epididymitis",
+          "hindi_name": "एपिडिडिमिस में सूजन/संक्रमण",
+          "organ": "Epididymis",
+          "tags": [
+            "Infective",
+            "Inflammatory",
+            "Acute"
+          ],
+          "normal": "The epididymis is iso- to slightly hyperechoic to the testis; the head commonly measures up to about 10–12 mm, body and tail a few millimetres, with little detectable flow on colour Doppler.",
+          "abnormal": "Commonest cause of acute scrotal pain in adults. The epididymis (often tail first, or entire) is enlarged and hypoechoic or heterogeneous. Associated findings: reactive hydrocele or pyocele, scrotal wall thickening, and testicular involvement (epididymo-orchitis) in a proportion of cases. Complications include abscess (avascular collection), pyocele, testicular venous infarction and chronic changes. Chronic epididymitis shows a thickened, heterogeneous, sometimes calcified epididymis. In men under ~35 years sexually transmitted organisms (Chlamydia, gonococcus) predominate; in older men and children, coliforms and urinary tract abnormalities.",
+          "doppler": "Increased colour/power Doppler flow in the enlarged epididymis compared with the opposite side is the key sign; spectral Doppler shows lower-resistance flow than normal. Always confirm normal intratesticular flow to exclude torsion.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Enlarged hypoechoic epididymis",
+            "Marked hyperaemia on colour Doppler",
+            "Reactive hydrocele and scrotal wall thickening",
+            "Normal or increased testicular flow"
+          ],
+          "report": "Left epididymis is enlarged (head 15 mm, tail 12 mm) and hypoechoic with markedly increased vascularity on colour Doppler. Left testis is normal in size and echotexture with normal flow. Mild scrotal wall thickening and small reactive hydrocele.",
+          "impression": "Left acute epididymitis; no testicular involvement or abscess.",
+          "ddx": [
+            "Testicular torsion (late, with peritesticular hyperaemia)",
+            "Torsion of testicular appendage",
+            "Tuberculous epididymitis",
+            "Epididymal tumour (adenomatoid tumour)",
+            "Sperm granuloma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Hyperaemic enlarged epididymis strongly suggests epididymitis in the right clinical setting; aetiology needs urine tests and cultures.",
+          "limitations": "Hyperaemia can also occur after spontaneous detorsion or with appendage torsion; the epididymis can be difficult to assess in children.",
+          "next_investigations": "Urine routine/culture and STI testing (NAAT) in young men; follow-up USG if not improving to look for abscess, TB or tumour.",
+          "hindi_explanation": "एपिडिडिमाइटिस में अंडकोष के पीछे की नली (epididymis) में संक्रमण से सूजन आ जाती है। USG में यह बड़ी और गहरी (hypoechoic) दिखती है तथा Doppler पर खून का बहाव बहुत बढ़ा हुआ होता है।",
+          "pearl": "Hyperaemia = inflammation; absent intratesticular flow = torsion. Always compare both sides with identical Doppler settings.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-orchitis",
+          "name": "Orchitis",
+          "alt_names": "Epididymo-orchitis; mumps orchitis; focal orchitis; testicular abscess (complication)",
+          "hindi_name": "अंडकोष (टेस्टिस) में सूजन/संक्रमण",
+          "organ": "Testis",
+          "tags": [
+            "Infective",
+            "Inflammatory",
+            "Acute"
+          ],
+          "normal": "Normal testis is homogeneous, medium-level echogenic, with symmetrical low-level intratesticular flow.",
+          "abnormal": "Usually secondary to spread from epididymitis (epididymo-orchitis); isolated orchitis is commonly viral (mumps, affecting a substantial minority — commonly quoted 20–30% — of post-pubertal males with mumps, often unilateral). The testis is enlarged and diffusely hypoechoic or heterogeneous; focal orchitis appears as an ill-defined hypoechoic area that can mimic tumour. Striated pattern (hypoechoic septal bands) may be seen. Complications: intratesticular abscess (avascular complex collection), venous infarction from oedema compressing the cord vessels (heterogeneous testis with reduced flow), pyocele, and later atrophy.",
+          "doppler": "Diffuse or focal increased intratesticular flow compared with the contralateral side; low-resistance arterial waveform. Reversal of arterial diastolic flow or reduced/absent flow in a swollen testis indicates venous infarction — an ominous sign.",
+          "advanced": "CEUS can distinguish abscess or infarct (non-enhancing) from viable inflamed parenchyma.",
+          "grading": "",
+          "signs": [
+            "Enlarged hypoechoic/heterogeneous testis",
+            "Intratesticular hyperaemia",
+            "Associated epididymal enlargement",
+            "Reversed diastolic flow = impending infarction"
+          ],
+          "report": "Right testis is enlarged (volume 24 mL vs 16 mL on left) and heterogeneously hypoechoic with diffusely increased intratesticular vascularity. Right epididymis is enlarged and hyperaemic. No intratesticular collection. Small reactive hydrocele.",
+          "impression": "Right acute epididymo-orchitis; no abscess. Follow-up scan advised after treatment.",
+          "ddx": [
+            "Testicular torsion (spontaneous detorsion shows hyperaemia)",
+            "Testicular lymphoma / leukaemia (hypervascular)",
+            "Seminoma",
+            "Segmental infarction",
+            "Tuberculous orchitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Hyperaemic, enlarged testis supports orchitis in a symptomatic patient, but lymphoma and tumours can look similar.",
+          "limitations": "Focal orchitis can mimic neoplasm; hyperaemia is non-specific. Abscess may resemble necrotic tumour.",
+          "next_investigations": "Urine culture, mumps serology when relevant; follow-up USG to resolution (especially for focal lesions); tumour markers if a focal lesion persists.",
+          "hindi_explanation": "ऑर्काइटिस में अंडकोष (testis) में संक्रमण से सूजन आती है, अक्सर एपिडिडिमाइटिस के साथ या गलसुआ (mumps) के बाद। USG में testis बड़ा और गहरा (hypoechoic) दिखता है और Doppler में खून का बहाव बढ़ा होता है।",
+          "pearl": "Focal 'orchitis' must be followed to complete resolution — a persistent lesion is a tumour until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-tb-epididymo-orchitis",
+          "name": "Tuberculous epididymo-orchitis",
+          "alt_names": "Genital tuberculosis of scrotum; TB epididymitis; granulomatous epididymo-orchitis",
+          "hindi_name": "अंडकोष और एपिडिडिमिस की टीबी",
+          "organ": "Epididymis / testis",
+          "tags": [
+            "Infective",
+            "Chronic",
+            "Inflammatory"
+          ],
+          "normal": "Epididymis and testis are of normal size and homogeneous echotexture without calcification or collections.",
+          "abnormal": "The epididymis is the commonest site of male genital TB (often the tail first), with the testis involved by contiguous spread. Epididymis is enlarged and heterogeneously hypoechoic, sometimes with caseous abscess, calcification and nodularity. Testicular involvement may be diffuse (enlarged heterogeneous hypoechoic testis) or nodular (multiple hypoechoic nodules) or miliary. Thickened scrotal wall, complex hydrocele, calcification of tunica and scrotal sinus tract/fistula to the skin are characteristic. Clinically chronic, relatively painless, and not responding to conventional antibiotics.",
+          "doppler": "Vascularity is variable, often less marked and more patchy/peripheral than in bacterial epididymitis.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Heterogeneous enlarged epididymis (tail) with calcification",
+            "Hypoechoic testicular nodules",
+            "Scrotal sinus tract",
+            "Thickened scrotal wall and complex hydrocele"
+          ],
+          "report": "Right epididymis is enlarged (tail 18 mm) and heterogeneously hypoechoic with few calcific foci and a small hypoechoic collection; mild patchy vascularity. Right testis shows two ill-defined hypoechoic areas in the lower pole. A hypoechoic tract extends from the epididymal tail to the scrotal skin.",
+          "impression": "Chronic right epididymo-orchitis with collection and sinus tract — tuberculous aetiology to be considered; correlation with urine/tissue testing for TB advised.",
+          "ddx": [
+            "Chronic bacterial epididymo-orchitis",
+            "Testicular tumour",
+            "Lymphoma",
+            "Sarcoidosis",
+            "Brucellar epididymo-orchitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Imaging features in an endemic setting suggest TB, but confirmation requires microbiology or histology.",
+          "limitations": "Appearances overlap with bacterial infection and neoplasm; a testicular mass from TB cannot be confidently separated from tumour on USG.",
+          "next_investigations": "Early-morning urine for AFB/NAAT (e.g. CBNAAT), aspiration or biopsy of epididymal lesion/sinus; chest X-ray and urinary tract imaging (TB of kidneys, prostate, seminal vesicles); tumour markers if a testicular mass is present.",
+          "hindi_explanation": "टीबी अंडकोष की नली (epididymis) और अंडकोष में धीरे-धीरे फैल सकती है। USG में epididymis बड़ी और असमान, कैल्शियम के कण, मवाद और त्वचा तक जाती नाली (sinus) दिख सकती है; पुष्टि पेशाब/ऊतक की टीबी जाँच से होती है।",
+          "pearl": "Chronic scrotal swelling with a discharging sinus in an Indian patient: think tuberculosis first.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-segmental-infarction",
+          "name": "Segmental testicular infarction",
+          "alt_names": "Focal testicular infarction; partial testicular infarct",
+          "hindi_name": "अंडकोष के किसी भाग में खून न पहुँचने से ऊतक का मरना",
+          "organ": "Testis",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "Testicular parenchyma is homogeneous with uniform flow throughout.",
+          "abnormal": "A focal hypoechoic area, classically wedge-shaped (apex towards the mediastinum) or band-like, sometimes round, usually in the upper pole. Over time it becomes smaller and may become heterogeneous or fibrotic. Causes include idiopathic, vasculitis, sickle cell disease, hypercoagulable states, severe epididymo-orchitis, trauma, prior torsion and surgery (e.g. hernia repair, varicocelectomy). Presents with acute pain and may mimic tumour.",
+          "doppler": "Absent flow within the lesion; there may be a rim of peripheral hyperaemia in the subacute stage. Lack of internal vascularity favours infarction over tumour (most tumours > 1–1.5 cm show internal flow).",
+          "advanced": "CEUS shows a non-enhancing wedge with rim enhancement, strongly supporting infarction; MRI with contrast is an alternative.",
+          "grading": "",
+          "signs": [
+            "Wedge-shaped or band-like hypoechoic area",
+            "Avascular on colour/power Doppler",
+            "Rim enhancement on CEUS",
+            "Shrinkage on follow-up"
+          ],
+          "report": "A wedge-shaped hypoechoic area measuring 14 × 9 mm is seen in the upper pole of the left testis with its apex towards the mediastinum, showing no internal vascularity on colour and power Doppler. Rest of the testis normal.",
+          "impression": "Avascular wedge-shaped lesion of left testis — likely segmental infarction; CEUS/MRI and follow-up USG to confirm involution advised.",
+          "ddx": [
+            "Testicular tumour (hypovascular)",
+            "Focal orchitis",
+            "Intratesticular haematoma",
+            "Testicular abscess",
+            "Epidermoid cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Wedge shape with absent flow is suggestive, but a hypovascular tumour must be excluded by CEUS/MRI or serial imaging.",
+          "limitations": "Round infarcts look like tumours; small tumours can be hypovascular on colour Doppler.",
+          "next_investigations": "Tumour markers; CEUS or contrast MRI; short-interval follow-up USG to document regression.",
+          "hindi_explanation": "जब अंडकोष के किसी हिस्से में खून की आपूर्ति रुक जाती है, तो उस भाग का ऊतक मर जाता है। USG में यह त्रिकोण (wedge) आकार का गहरा भाग दिखता है जिसमें Doppler पर खून का बहाव नहीं होता।",
+          "pearl": "Avascular wedge with apex at the mediastinum = think infarction; follow-up showing shrinkage confirms it and can avoid orchidectomy.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-fournier-gangrene",
+          "name": "Fournier gangrene",
+          "alt_names": "Necrotising fasciitis of the perineum, scrotum and genitalia",
+          "hindi_name": "अंडकोष/पेरिनियम की त्वचा और ऊतकों का तेज़ी से सड़ने वाला संक्रमण",
+          "organ": "Scrotum / perineum",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Scrotal wall is thin (commonly a few mm) and homogeneous without gas.",
+          "abnormal": "Polymicrobial necrotising fasciitis of the perineum and genitalia, typically in diabetics, alcoholics and immunocompromised men. USG shows marked scrotal wall thickening and oedema with hyperechoic foci showing reverberation artefacts and 'dirty' posterior shadowing caused by subcutaneous gas — gas may be detected before clinical crepitus. Peritesticular fluid may be present. The testes and epididymides are usually normal because they have a separate (testicular artery) blood supply.",
+          "doppler": "Scrotal wall may show hyperaemia; testicular flow is usually preserved.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Thickened oedematous scrotal wall",
+            "Echogenic gas foci with dirty shadowing and reverberation",
+            "Testes usually spared",
+            "Peritesticular fluid"
+          ],
+          "report": "Scrotal wall is grossly thickened (14 mm) and oedematous with multiple echogenic foci showing dirty posterior shadowing and reverberation, consistent with soft-tissue gas, extending towards the perineum. Both testes are normal in size, echotexture and vascularity.",
+          "impression": "Scrotal wall thickening with subcutaneous gas — features consistent with Fournier gangrene in the clinical setting; urgent surgical referral and CT for extent advised.",
+          "ddx": [
+            "Scrotal cellulitis (no gas)",
+            "Inguinoscrotal hernia with bowel gas",
+            "Scrotal wall oedema (cardiac/hepatic/renal failure)",
+            "Post-procedural air"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Fournier gangrene is a clinical surgical emergency; USG supports it by showing soft-tissue gas but does not define the full extent.",
+          "limitations": "USG cannot map deep spread into the perineum, abdominal wall or retroperitoneum; gas may obscure deeper structures; bowel gas in a hernia can mimic soft-tissue gas.",
+          "next_investigations": "Urgent CT abdomen–pelvis–perineum for extent and source (e.g. perianal abscess, urethral injury); immediate surgical referral — imaging should not delay debridement.",
+          "hindi_explanation": "फोर्नियर गैंग्रीन अंडकोष और गुदा के आसपास की त्वचा व ऊतकों का बहुत तेज़ी से फैलने वाला जानलेवा संक्रमण है, ख़ासकर मधुमेह रोगियों में। USG में मोटी सूजी हुई त्वचा में गैस के चमकीले बिंदु दिखते हैं, जबकि testis सामान्यतः ठीक रहते हैं।",
+          "pearl": "Gas in the scrotal wall (dirty shadowing) with normal testes = Fournier gangrene until proven otherwise; it is a surgical emergency.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Scrotal trauma",
+      "diseases": [
+        {
+          "id": "mal-testicular-rupture",
+          "name": "Testicular rupture and trauma",
+          "alt_names": "Testicular fracture; intratesticular haematoma; scrotal trauma; tunica albuginea tear",
+          "hindi_name": "चोट से अंडकोष का फटना",
+          "organ": "Testis",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "The tunica albuginea is a thin continuous echogenic line around a homogeneous testis with a smooth oval contour.",
+          "abnormal": "Blunt (sports, assault, road traffic) or penetrating trauma. Testicular rupture: discontinuity of the echogenic tunica albuginea, irregular or lost testicular contour, heterogeneous parenchyma (haemorrhage/infarction), and extrusion of seminiferous tubules into the tunica vaginalis; usually with haematocele. Heterogeneous echotexture with contour abnormality is the most useful sign since the tear itself may not be seen. Testicular fracture appears as a linear hypoechoic band across the parenchyma. Intratesticular haematoma: avascular hypo/hyperechoic area that evolves over time. Also assess epididymal injury, scrotal wall haematoma and post-traumatic torsion.",
+          "doppler": "Loss of vascularity in part or all of the testis indicates devascularised parenchyma; haematoma is avascular. Normal flow pattern elsewhere helps plan salvage.",
+          "advanced": "CEUS distinguishes non-perfused segments and haematoma from viable tissue; MRI is useful when USG is equivocal.",
+          "grading": "AAST organ injury scale for testis (grades I–V) is used clinically/surgically.",
+          "signs": [
+            "Discontinuity of tunica albuginea",
+            "Irregular testicular contour",
+            "Heterogeneous parenchyma with avascular areas",
+            "Associated haematocele"
+          ],
+          "report": "Right testis shows irregular contour with heterogeneous echotexture in the lower pole and a focal discontinuity of the tunica albuginea, with herniation of parenchyma into a moderate complex haematocele. The affected lower pole shows absent vascularity; upper pole shows preserved flow.",
+          "impression": "Right testicular rupture with haematocele — urgent surgical exploration advised.",
+          "ddx": [
+            "Haematocele without rupture",
+            "Intratesticular haematoma",
+            "Post-traumatic torsion",
+            "Pre-existing tumour presenting after trivial trauma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is the first-line imaging in scrotal trauma and contour/echotexture change strongly suggests rupture, but tunica tears can be missed.",
+          "limitations": "Pain and swelling limit the examination; small tunica tears may not be visible; large haematocele obscures the testis.",
+          "next_investigations": "Urgent urological referral; MRI if findings are equivocal and the patient is stable; follow-up USG of conservatively managed haematomas until resolution (to exclude underlying tumour).",
+          "hindi_explanation": "तेज़ चोट से अंडकोष की बाहरी सख़्त परत (tunica albuginea) फट सकती है। USG में testis का आकार बिगड़ा हुआ, अंदर से असमान, बाहरी परत टूटी हुई और आसपास खून जमा दिखता है; यह आपातकालीन ऑपरेशन की स्थिति है।",
+          "pearl": "An intratesticular 'haematoma' after minor trauma should be followed to resolution — trauma can be the event that draws attention to a tumour.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-haematocele",
+          "name": "Haematocele",
+          "alt_names": "Hematocele; haemorrhage in the tunica vaginalis",
+          "hindi_name": "अंडकोष की झिल्ली में खून जमा होना",
+          "organ": "Scrotum",
+          "tags": [
+            "Traumatic",
+            "Acquired",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Only a trace of anechoic fluid is present in the tunica vaginalis.",
+          "abnormal": "Blood within the tunica vaginalis, usually after trauma or surgery, and less commonly with torsion, tumour, bleeding diathesis or anticoagulation. Acute haematocele is echogenic or heterogeneous and may mimic a solid mass; with time it becomes complex with septations, loculations, clot and fluid–fluid levels, and later more anechoic. Chronic haematocele may show a thickened, calcified tunica. The underlying testis must be assessed for rupture and intratesticular haematoma.",
+          "doppler": "No flow within the collection or clot. Doppler is used to assess testicular perfusion and exclude rupture with devascularised segments.",
+          "advanced": "CEUS (where available) helps separate avascular clot/haematoma from viable testis.",
+          "grading": "",
+          "signs": [
+            "Echogenic or complex fluid in tunica vaginalis",
+            "Septations, clot and fluid–fluid level",
+            "Avascular contents",
+            "May coexist with testicular rupture"
+          ],
+          "report": "Left hemiscrotum shows a complex fluid collection with internal echoes and septations surrounding the testis, without internal vascularity. Left testis shows smooth contour, intact tunica albuginea and normal vascularity.",
+          "impression": "Left haematocele following trauma; no sonographic evidence of testicular rupture.",
+          "ddx": [
+            "Pyocele",
+            "Chronic hydrocele with debris",
+            "Testicular rupture with extruded tubules",
+            "Scrotal wall haematoma",
+            "Inguinoscrotal hernia"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Complex avascular fluid in the context of trauma is highly suggestive, but blood cannot be distinguished from pus on USG alone.",
+          "limitations": "Large haematocele may compress and obscure the testis; subtle tunica albuginea tears may be missed.",
+          "next_investigations": "Urgent urological review; MRI scrotum if testicular integrity is uncertain.",
+          "hindi_explanation": "चोट या ऑपरेशन के बाद अंडकोष की झिल्ली में खून जमा होने को हेमाटोसील कहते हैं। USG में यह गाढ़ा, गांठदार या परतों वाला तरल दिखता है; साथ में testis फटा तो नहीं है, यह ज़रूर देखा जाता है।",
+          "pearl": "A large haematocele after trauma should prompt a careful search for testicular rupture — they often coexist.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Testicular masses, cysts and calcification",
+      "diseases": [
+        {
+          "id": "mal-testicular-tumour",
+          "name": "Testicular tumour",
+          "alt_names": "Testicular neoplasm; germ cell tumour (seminoma, non-seminomatous germ cell tumour — embryonal carcinoma, yolk sac tumour, teratoma, choriocarcinoma, mixed GCT); sex cord–stromal tumours (Leydig, Sertoli)",
+          "hindi_name": "अंडकोष (टेस्टिस) की गाँठ/कैंसर",
+          "organ": "Testis",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "The adult testis is oval, homogeneous and of medium echogenicity, with an echogenic mediastinum testis and no focal lesion.",
+          "abnormal": "Any solid intratesticular mass in an adult is considered malignant until proven otherwise; about 90–95% are germ cell tumours, peak age 15–35 years. Seminoma (commonest pure GCT, slightly older, ~30–45 y): homogeneous, well-defined, hypoechoic, round or lobulated, sometimes multinodular, usually without calcification or cystic areas; may replace the whole testis. NSGCT (younger, ~20–30 y): heterogeneous, ill-defined, with cystic areas (especially teratoma), coarse calcification and echogenic foci; choriocarcinoma shows haemorrhage/necrosis. Mixed GCTs are common. 'Burned-out' tumour: small echogenic scar or calcification in the testis with retroperitoneal nodal metastasis. Leydig/Sertoli cell tumours are usually small, well-defined hypoechoic nodules, sometimes with endocrine effects (gynaecomastia). Look for reactive hydrocele, tunica/epididymal invasion, and para-aortic nodes (left tumour → left para-aortic near renal hilum; right → interaortocaval).",
+          "doppler": "Most tumours larger than about 1–1.5 cm show internal (often disorganised) vascularity; small tumours may appear hypovascular. Doppler does not differentiate histology.",
+          "advanced": "CEUS (rapid enhancement) and elastography (stiff) help differentiate small solid tumours from non-neoplastic lesions such as infarct or haematoma; MRI for problem-solving.",
+          "grading": "Staging is by TNM with serum tumour markers (S stage): AFP, β-hCG and LDH. AFP is not raised in pure seminoma (raised AFP implies non-seminomatous elements); β-hCG may be mildly raised in seminoma.",
+          "signs": [
+            "Solid intratesticular hypoechoic mass with internal flow",
+            "Homogeneous lobulated lesion — seminoma",
+            "Heterogeneous mass with cysts and calcification — NSGCT",
+            "Echogenic scar with retroperitoneal nodes — burned-out tumour"
+          ],
+          "report": "A well-defined, lobulated, homogeneously hypoechoic solid lesion measuring 2.8 × 2.2 × 2.0 cm is seen in the mid-pole of the right testis with internal vascularity on colour Doppler. Tunica albuginea appears intact. Right epididymis is normal. Left testis normal; background microlithiasis absent.",
+          "impression": "Solid vascular right intratesticular mass — neoplasm (likely seminoma) to be excluded; serum tumour markers (AFP, β-hCG, LDH) and urological referral advised.",
+          "ddx": [
+            "Focal orchitis / abscess",
+            "Segmental infarction",
+            "Haematoma",
+            "Lymphoma / leukaemia (older men, children)",
+            "Epidermoid cyst (onion-ring appearance)",
+            "Adrenal rest tumours (bilateral, CAH)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG is nearly 100% sensitive for detecting an intratesticular mass and reliably separates intra- from extratesticular lesions, but histology is required for diagnosis.",
+          "limitations": "Histological type cannot be reliably predicted; small tumours may be hypovascular and mimic benign lesions; USG cannot stage nodal or distant disease.",
+          "next_investigations": "Serum AFP, β-hCG, LDH; contrast-enhanced CT chest–abdomen–pelvis for staging; histology via radical inguinal orchidectomy (trans-scrotal biopsy/FNAC is avoided).",
+          "hindi_explanation": "युवा पुरुषों में अंडकोष के अंदर की ठोस गाँठ को जब तक साबित न हो, कैंसर माना जाता है। USG में सेमिनोमा एकसमान गहरी (hypoechoic) गाँठ और NSGCT असमान, पानी व कैल्शियम वाली गाँठ जैसी दिखती है; पुष्टि ट्यूमर मार्कर और ऑपरेशन के बाद जाँच से होती है।",
+          "pearl": "Intratesticular solid mass = malignant until proven otherwise; extratesticular masses are mostly benign.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-testicular-lymphoma",
+          "name": "Testicular lymphoma",
+          "alt_names": "Primary/secondary testicular lymphoma (usually diffuse large B-cell NHL); testicular leukaemic infiltration",
+          "hindi_name": "अंडकोष का लिम्फोमा (रक्त-कोशिकाओं का कैंसर)",
+          "organ": "Testis",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Diffuse"
+          ],
+          "normal": "Both testes are of normal size and homogeneous echotexture with symmetrical flow.",
+          "abnormal": "Commonest testicular malignancy in men over about 60 years; frequently bilateral (synchronous or metachronous). Appears as diffuse enlargement with homogeneous hypoechogenicity or as multiple hypoechoic nodules; testicular contour and architecture are often preserved, with normal-appearing vessels running straight through the lesion (striated pattern). Extension to the epididymis and spermatic cord is common. Leukaemic infiltration has a similar appearance; the testis is a sanctuary site for relapse of childhood acute lymphoblastic leukaemia.",
+          "doppler": "Marked hypervascularity, often with preserved linear (non-displaced) vessels traversing the lesion — can mimic orchitis.",
+          "advanced": "",
+          "grading": "Staging by lymphoma systems (Lugano/Ann Arbor) with PET-CT.",
+          "signs": [
+            "Diffuse or multifocal hypoechoic infiltration",
+            "Bilateral involvement",
+            "Hypervascular with vessels traversing the lesion",
+            "Epididymal and cord extension"
+          ],
+          "report": "Both testes are enlarged and diffusely hypoechoic; the left shows multiple confluent hypoechoic areas with marked internal vascularity and straight vessels traversing them. Left epididymis is also enlarged and hypoechoic. No hydrocele.",
+          "impression": "Bilateral hypervascular infiltrative testicular lesions in an elderly patient — lymphoma likely; histological confirmation advised.",
+          "ddx": [
+            "Seminoma",
+            "Orchitis (painful, febrile)",
+            "Leukaemic infiltration",
+            "Metastases (prostate, lung, melanoma)",
+            "Granulomatous orchitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Age, bilaterality and infiltrative hypervascular pattern suggest lymphoma, but histology is required.",
+          "limitations": "Cannot be distinguished from seminoma or orchitis reliably on USG.",
+          "next_investigations": "Histology (orchidectomy or biopsy as decided by specialists); PET-CT for staging; CNS evaluation is often considered because of CNS relapse risk.",
+          "hindi_explanation": "60 वर्ष से अधिक उम्र के पुरुषों में अंडकोष का सबसे आम कैंसर लिम्फोमा है, जो अक्सर दोनों तरफ़ होता है। USG में testis बड़ा, गहरा (hypoechoic) और Doppler में बहुत अधिक खून के बहाव वाला दिखता है।",
+          "pearl": "Bilateral testicular masses in a man over 60 = lymphoma until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-tunica-albuginea-cyst",
+          "name": "Tunica albuginea cyst",
+          "alt_names": "Cyst of tunica albuginea",
+          "hindi_name": "अंडकोष की बाहरी परत में छोटी सिस्ट",
+          "organ": "Testis",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "The tunica albuginea is a thin echogenic capsule around the testis without focal lesion.",
+          "abnormal": "Small (usually 2–5 mm, occasionally larger), well-defined anechoic cyst located within the tunica albuginea at the periphery of the testis, commonly at the upper anterior or lateral aspect; may be uni- or multilocular and may show peripheral calcification. Clinically a small, firm, pea-like palpable nodule, typically in men in their 40s–60s.",
+          "doppler": "Avascular.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Small anechoic cyst at testicular periphery",
+            "Located within the tunica, deforming the contour",
+            "Palpable firm nodule",
+            "Avascular"
+          ],
+          "report": "A 3 mm anechoic cyst is seen within the tunica albuginea along the anterior upper aspect of the left testis, corresponding to the palpable nodule. No solid component or vascularity.",
+          "impression": "Left tunica albuginea cyst — benign.",
+          "ddx": [
+            "Intratesticular simple cyst",
+            "Epididymal cyst",
+            "Cystic testicular tumour (teratoma)",
+            "Tunica vaginalis cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "High-frequency USG shows a simple avascular cyst in the tunica, which is diagnostic.",
+          "limitations": "Very small cysts may be difficult to separate from intratesticular or epididymal cysts; any solid component needs further evaluation.",
+          "next_investigations": "None for typical cysts.",
+          "hindi_explanation": "अंडकोष की बाहरी परत (tunica albuginea) में बनी छोटी पानी की थैली को ट्यूनिका एल्बुजिनिया सिस्ट कहते हैं। यह दाने जैसी छूने में लगती है और USG में छोटी काली गोल सिस्ट दिखती है; यह हानिरहित है।",
+          "pearl": "A palpable 'pea-sized' firm testicular nodule in a middle-aged man is often a tunica albuginea cyst — USG reassures.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-intratesticular-cyst",
+          "name": "Intratesticular simple cyst",
+          "alt_names": "Simple testicular cyst",
+          "hindi_name": "अंडकोष के अंदर साधारण पानी की थैली",
+          "organ": "Testis",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "Normal testicular parenchyma is homogeneous without cystic spaces.",
+          "abnormal": "Well-defined, round, anechoic cyst with imperceptible wall and posterior acoustic enhancement, without septa or solid component, usually near the mediastinum testis; typically non-palpable and found incidentally, more common in older men. Size from a few mm to about 2 cm.",
+          "doppler": "Avascular; no vascular wall nodules.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Anechoic round cyst with posterior enhancement",
+            "Thin imperceptible wall",
+            "No solid component or flow",
+            "Often near the mediastinum"
+          ],
+          "report": "A well-defined anechoic cyst measuring 6 mm with posterior acoustic enhancement is seen in the right testis near the mediastinum, without septation, solid component or vascularity.",
+          "impression": "Right intratesticular simple cyst — benign.",
+          "ddx": [
+            "Cystic germ cell tumour (teratoma — has solid components)",
+            "Tubular ectasia of rete testis",
+            "Intratesticular abscess",
+            "Epidermoid cyst (onion-ring, solid-appearing)",
+            "Intratesticular varicocele (flow on Doppler)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A strictly simple, avascular cyst is diagnostic on USG.",
+          "limitations": "Any wall thickening, septation or solid component makes it non-simple and requires further evaluation.",
+          "next_investigations": "None for a strictly simple cyst; follow-up USG or MRI if not purely simple.",
+          "hindi_explanation": "अंडकोष के अंदर बनी साफ़ पानी वाली छोटी थैली को साधारण सिस्ट कहते हैं। USG में यह पतली दीवार वाली, पूरी काली गोल सिस्ट दिखती है जिसमें कोई ठोस भाग या खून का बहाव नहीं होता; यह हानिरहित है।",
+          "pearl": "Intratesticular cyst is benign only if strictly simple — a solid nodule in the wall suggests a cystic teratoma.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-tubular-ectasia",
+          "name": "Tubular ectasia of the rete testis",
+          "alt_names": "Cystic transformation / dilatation of rete testis; rete testis ectasia",
+          "hindi_name": "अंडकोष की बीच वाली नलिकाओं (rete testis) का फैल जाना",
+          "organ": "Testis",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Obstructive"
+          ],
+          "normal": "The mediastinum testis is a linear echogenic band; the rete testis is usually not visible as discrete tubules.",
+          "abnormal": "Multiple small, elongated or round anechoic tubular/cystic structures replacing the mediastinum testis, giving a branching or 'cluster' pattern, without mass effect. Commonly bilateral (often asymmetric), seen in older men, and associated with epididymal cysts/spermatoceles, prior vasectomy or epididymal obstruction/inflammation.",
+          "doppler": "No flow in the dilated tubules (separates it from intratesticular varicocele).",
+          "advanced": "MRI can confirm benign cystic nature if needed.",
+          "grading": "",
+          "signs": [
+            "Cluster of tiny tubular cysts at mediastinum testis",
+            "Often bilateral",
+            "No flow, no solid component",
+            "Associated spermatocele/epididymal cyst"
+          ],
+          "report": "Multiple small, elongated anechoic tubular structures are seen in the region of the mediastinum testis bilaterally, without vascularity or solid component. Bilateral epididymal head cysts are noted.",
+          "impression": "Bilateral tubular ectasia of the rete testis with epididymal cysts — benign.",
+          "ddx": [
+            "Cystic teratoma / cystic tumour",
+            "Intratesticular varicocele",
+            "Intratesticular simple cysts",
+            "Cystic dysplasia of testis (paediatric, with renal anomalies)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Characteristic location and appearance, with no flow or solid component, allows a confident USG diagnosis.",
+          "limitations": "Unfamiliarity can lead to misdiagnosis as a cystic tumour and unnecessary surgery.",
+          "next_investigations": "None in typical cases; MRI if atypical.",
+          "hindi_explanation": "अंडकोष के बीच वाले भाग (mediastinum) की नलिकाएँ (rete testis) रुकावट के कारण फैल जाती हैं, जो USG में छोटी-छोटी पानी भरी नलियों के गुच्छे की तरह दिखती हैं। यह हानिरहित स्थिति है और बुज़ुर्गों में आम है।",
+          "pearl": "Cystic lesion exactly at the mediastinum, often bilateral and with spermatoceles = tubular ectasia — do not call it a tumour.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-microlithiasis",
+          "name": "Testicular microlithiasis",
+          "alt_names": "TM; classic microlithiasis; limited microlithiasis",
+          "hindi_name": "अंडकोष में बहुत छोटे-छोटे कैल्शियम के कण",
+          "organ": "Testis",
+          "tags": [
+            "Acquired",
+            "Diffuse",
+            "Benign"
+          ],
+          "normal": "Normal testis has homogeneous echotexture without echogenic foci.",
+          "abnormal": "Multiple tiny (1–3 mm), non-shadowing, uniformly echogenic foci scattered diffusely (or clustered) through the testicular parenchyma, usually bilateral; 'starry sky' pattern. Caused by intratubular calcifications. Classic TM is commonly defined as ≥ 5 microliths per transducer field (image); fewer than 5 is called limited TM. Associations: cryptorchidism, infertility, Klinefelter syndrome, and germ cell neoplasia (an association whose strength in asymptomatic men remains debated).",
+          "doppler": "Not required.",
+          "advanced": "",
+          "grading": "Classic (≥ 5 per field) vs limited (< 5 per field). ESUR-SPIWG guidance: in men without risk factors, regular self-examination only; annual USG (commonly quoted up to age 55) for those with risk factors — personal/family history of GCT, maldescent/orchidopexy, testicular atrophy (< 12 mL).",
+          "signs": [
+            "Multiple tiny non-shadowing echogenic foci",
+            "Diffuse 'starry sky' testis",
+            "Usually bilateral",
+            "Look carefully for a coexisting mass"
+          ],
+          "report": "Both testes show multiple tiny non-shadowing echogenic foci (more than 5 per field) scattered throughout the parenchyma. No focal mass lesion. Testicular volumes 16 mL (right) and 15 mL (left).",
+          "impression": "Bilateral classic testicular microlithiasis; no focal testicular lesion. Clinical correlation for risk factors and self-examination advised.",
+          "ddx": [
+            "Macrocalcification (scar, burned-out tumour)",
+            "Tuberculous calcification",
+            "Large-cell calcifying Sertoli cell tumour",
+            "Calcified vessel walls"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Microliths are readily and reliably identified on high-frequency USG.",
+          "limitations": "Counting is subjective and depends on equipment; USG cannot predict which patients will develop cancer.",
+          "next_investigations": "Clinical assessment for risk factors; follow-up USG per risk status; tumour markers only if a mass is found.",
+          "hindi_explanation": "माइक्रोलिथियासिस में अंडकोष के अंदर बहुत छोटे-छोटे कैल्शियम के चमकीले कण बिखरे दिखते हैं, जैसे तारों भरा आकाश। यह अक्सर संयोग से मिलता है; जोखिम वाले पुरुषों में नियमित जाँच की सलाह दी जाती है।",
+          "pearl": "Microliths do not shadow; ≥ 5 per field = classic TM. Always look for a coexisting mass.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Developmental and atrophic conditions of the testis",
+      "diseases": [
+        {
+          "id": "mal-undescended-testis",
+          "name": "Undescended testis",
+          "alt_names": "Cryptorchidism; maldescended testis; ectopic testis; retractile testis (differential)",
+          "hindi_name": "अंडकोष का थैली में न उतरना",
+          "organ": "Testis",
+          "tags": [
+            "Congenital",
+            "Paediatric"
+          ],
+          "normal": "By term both testes normally lie in the scrotum; in infants the testis is small, homogeneous and hypoechoic with an echogenic mediastinum.",
+          "abnormal": "The testis is arrested along the normal path of descent (abdominal, inguinal canal, high scrotal) or ectopic (superficial inguinal pouch, perineal, femoral). Incidence about 3% in term and up to ~30% in preterm boys; many descend spontaneously in the first months of life. The undescended testis is usually smaller and may be slightly hypoechoic compared with the normal side; the echogenic mediastinum testis helps distinguish it from a lymph node. Look for associated hernia and hydrocele. A retractile testis can be manipulated into the scrotum.",
+          "doppler": "Flow is often lower than the normal side; not needed for diagnosis. Doppler is useful in suspected torsion of an undescended testis (painful groin mass).",
+          "advanced": "MRI can locate some non-palpable testes but has limited sensitivity for small intra-abdominal testes.",
+          "grading": "",
+          "signs": [
+            "Empty hemiscrotum",
+            "Small oval testis with mediastinum in inguinal canal",
+            "Testis at/near internal inguinal ring",
+            "Associated patent processus vaginalis / hernia"
+          ],
+          "report": "Right hemiscrotum is empty. A small oval structure measuring 12 × 7 × 6 mm with a central echogenic line (mediastinum testis) is seen in the right inguinal canal, consistent with an undescended testis. Left testis is in the scrotum and normal.",
+          "impression": "Right undescended testis in the inguinal canal.",
+          "ddx": [
+            "Retractile testis",
+            "Inguinal lymph node",
+            "Testicular agenesis / vanishing testis",
+            "Ectopic testis",
+            "Spermatic cord lipoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can localise most inguinal testes, but non-visualisation cannot exclude an intra-abdominal testis.",
+          "limitations": "Intra-abdominal testes are often not seen; bowel gas and small size reduce sensitivity. Guidelines (e.g. AUA) do not recommend routine USG before referral because it rarely changes management; laparoscopy is the reference standard for non-palpable testes.",
+          "next_investigations": "Paediatric surgical/urological referral; diagnostic laparoscopy for non-palpable testis; hormonal/karyotype studies for bilateral non-palpable testes or ambiguous genitalia.",
+          "hindi_explanation": "जन्म के समय कुछ बच्चों में अंडकोष थैली (scrotum) में नहीं उतरता और पेट या जांघ की नली (inguinal canal) में रुक जाता है। USG नली में रुका testis ढूँढ सकता है, पर पेट के अंदर वाले testis अक्सर नहीं दिखते — इसके लिए laparoscopy की जाती है।",
+          "pearl": "'Not seen on USG' does not mean absent — non-palpable testes need surgical (laparoscopic) evaluation; undescended testis carries higher risk of torsion, infertility and malignancy.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-testicular-atrophy",
+          "name": "Testicular atrophy",
+          "alt_names": "Small testis; testicular hypotrophy",
+          "hindi_name": "अंडकोष का छोटा/सिकुड़ जाना",
+          "organ": "Testis",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "Adult testis measures roughly 4–5 × 2–3 × 2–3 cm with volume commonly quoted around 15–20 mL (wide normal range). Lambert's formula (L × W × H × 0.71) correlates better with true volume than the ellipsoid factor 0.52; state which is used.",
+          "abnormal": "Reduced testicular size — an adult volume below about 12 mL is commonly regarded as small, and a difference > 20% between sides is significant. Echotexture may be normal, diffusely hypoechoic or heterogeneous, sometimes with striated fibrosis or calcification; flow is reduced. Causes: post-inflammatory (mumps orchitis), previous torsion, trauma, varicocele, cryptorchidism/orchidopexy, iatrogenic (hernia repair, radiotherapy, chemotherapy), hormonal (hypogonadism, anabolic steroids, oestrogen therapy, cirrhosis), and chromosomal (Klinefelter — small, firm testes, often with microlithiasis or nodules).",
+          "doppler": "Reduced intratesticular flow compared with the normal side.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Volume < ~12 mL in adult or > 20% smaller than the other side",
+            "Hypoechoic or heterogeneous echotexture",
+            "Reduced vascularity",
+            "Possible striated fibrosis/calcification"
+          ],
+          "report": "Right testis is small, measuring 2.9 × 1.8 × 1.6 cm (volume approx. 6 mL by Lambert formula) with mildly heterogeneous, hypoechoic echotexture and reduced vascularity. Left testis measures 17 mL and appears normal.",
+          "impression": "Right testicular atrophy.",
+          "ddx": [
+            "Undescended or retractile testis (small but not atrophic)",
+            "Burned-out tumour",
+            "Diffuse infiltrative process",
+            "Normal prepubertal testis"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG accurately measures testicular volume and documents asymmetry; the cause needs clinical, hormonal or genetic evaluation.",
+          "limitations": "Volume formulae vary, so comparisons should use the same method; USG cannot predict spermatogenic function.",
+          "next_investigations": "Semen analysis; hormonal profile (FSH, LH, testosterone); karyotype if Klinefelter syndrome is suspected.",
+          "hindi_explanation": "टेस्टिकुलर एट्रॉफी में अंडकोष का आकार सामान्य से छोटा हो जाता है, जैसे गलसुआ, टॉर्शन, चोट या हार्मोन की कमी के बाद। USG में testis का आयतन नापकर दोनों तरफ़ की तुलना की जाती है; कारण जानने के लिए हार्मोन जाँच ज़रूरी है।",
+          "pearl": "Always state the volume formula used (0.52 vs 0.71); a > 20% volume difference between testes is significant, especially in adolescent varicocele.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Penis",
+      "diseases": [
+        {
+          "id": "mal-peyronie-disease",
+          "name": "Peyronie disease",
+          "alt_names": "Induratio penis plastica; penile fibromatosis",
+          "hindi_name": "लिंग में सख़्त गाँठ (प्लाक) बनकर टेढ़ापन आना",
+          "organ": "Penis",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Benign",
+            "Inflammatory"
+          ],
+          "normal": "On linear high-frequency USG the paired corpora cavernosa are homogeneous and hypoechoic, surrounded by a thin, uniform echogenic tunica albuginea; the corpus spongiosum lies ventrally around the urethra.",
+          "abnormal": "Localised fibrous plaques of the tunica albuginea, most often on the dorsal aspect, causing curvature, pain on erection and erectile dysfunction, usually in middle-aged men. USG shows focal echogenic thickening of the tunica albuginea, sometimes extending into the septum; mature plaques may calcify with posterior acoustic shadowing. Non-calcified (early, active-phase) plaques may be iso- or hypoechoic and easily missed. Scanning after intracavernosal injection improves plaque detection and allows assessment of curvature and associated vasculogenic ED.",
+          "doppler": "Mild hyperaemia around a plaque may be seen in the active phase. Penile duplex Doppler after pharmacological erection evaluates coexisting arterial insufficiency or veno-occlusive dysfunction.",
+          "advanced": "Shear-wave/strain elastography has been studied for detecting non-calcified plaques but is not standard.",
+          "grading": "",
+          "signs": [
+            "Focal echogenic thickening of tunica albuginea",
+            "Calcified plaque with posterior shadowing",
+            "Usually dorsal location",
+            "Curvature on pharmacological erection"
+          ],
+          "report": "A 14 × 4 mm echogenic plaque with dense calcification and posterior acoustic shadowing is seen along the dorsal tunica albuginea at the mid-shaft, corresponding to the palpable nodule. Corpora cavernosa otherwise homogeneous.",
+          "impression": "Calcified dorsal tunical plaque — consistent with Peyronie disease.",
+          "ddx": [
+            "Penile fibrosis after priapism or trauma",
+            "Penile metastasis / primary penile neoplasm (rare)",
+            "Congenital penile curvature (no plaque)",
+            "Thrombosis of dorsal vein (Mondor disease of penis)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "The diagnosis is clinical (palpable plaque and curvature); USG documents plaque size, calcification and associated vascular dysfunction.",
+          "limitations": "Non-calcified plaques may be invisible; USG does not reliably measure curvature (assessed clinically or by photography on erection).",
+          "next_investigations": "Penile duplex Doppler with intracavernosal injection before surgical planning; MRI rarely, for complex cases.",
+          "hindi_explanation": "पेरोनी रोग में लिंग की बाहरी झिल्ली (tunica albuginea) में सख़्त गाँठ (plaque) बन जाती है, जिससे उत्तेजना के समय लिंग टेढ़ा हो जाता है। USG में यह मोटी चमकीली परत या कैल्शियम वाली गाँठ दिखती है।",
+          "pearl": "Calcified plaques shadow and are easy to see; early non-calcified plaques are often missed on USG.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-penile-fracture",
+          "name": "Penile fracture",
+          "alt_names": "Rupture of tunica albuginea of corpus cavernosum; corporal rupture",
+          "hindi_name": "लिंग का फ्रैक्चर (उत्तेजना के समय झिल्ली का फटना)",
+          "organ": "Penis",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "The tunica albuginea is a continuous thin echogenic line around each corpus cavernosum.",
+          "abnormal": "Rupture of the tunica albuginea of one or both corpora cavernosa from blunt bending trauma to the erect penis (commonly during intercourse or manipulation), with an audible 'snap', pain, rapid detumescence and swelling/discoloration ('eggplant deformity' is a clinical sign). USG shows a focal discontinuity (hypoechoic defect) of the echogenic tunica albuginea, an adjacent haematoma (extratunical, often under Buck fascia; may track to perineum), and sometimes intracavernosal haematoma. Associated urethral injury occurs in a minority, more often with bilateral corporal rupture — check the corpus spongiosum.",
+          "doppler": "Colour Doppler may show the site of bleeding/extravasation and helps exclude dorsal vein rupture (a mimic).",
+          "advanced": "MRI is the most accurate imaging for localising the tunical tear when USG is equivocal.",
+          "grading": "",
+          "signs": [
+            "Discontinuity of tunica albuginea",
+            "Adjacent extratunical haematoma",
+            "Intracavernosal haematoma",
+            "Possible corpus spongiosum / urethral involvement"
+          ],
+          "report": "A 6 mm discontinuity of the tunica albuginea is seen along the ventrolateral aspect of the right corpus cavernosum at the proximal shaft, with an adjacent 3.0 × 1.8 cm extratunical haematoma. Left corpus cavernosum and corpus spongiosum appear intact.",
+          "impression": "Right corpus cavernosum tunical tear with haematoma — penile fracture; urgent urological referral advised.",
+          "ddx": [
+            "Dorsal penile vein rupture (tunica intact)",
+            "Suspensory ligament injury",
+            "Non-specific penile haematoma",
+            "Urethral injury"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Diagnosis is usually clinical; USG localises the tear and haematoma but small tears may not be visible.",
+          "limitations": "Haematoma and pain may obscure the tear; urethral injury is not reliably excluded by USG.",
+          "next_investigations": "Retrograde urethrography or urethroscopy if blood at the meatus, haematuria or voiding difficulty; MRI if diagnosis is uncertain; imaging should not delay surgical repair in a clear clinical case.",
+          "hindi_explanation": "उत्तेजित अवस्था में लिंग पर ज़ोर से मुड़ने वाली चोट लगने पर उसकी बाहरी परत (tunica albuginea) फट जाती है, जिसे पेनाइल फ्रैक्चर कहते हैं। USG में परत में दरार और आसपास जमा खून दिखता है; यह आपातकालीन स्थिति है।",
+          "pearl": "Blood at the urethral meatus after penile fracture = suspect urethral injury and evaluate before or during repair.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-priapism",
+          "name": "Priapism",
+          "alt_names": "Ischaemic (low-flow, veno-occlusive) priapism; non-ischaemic (high-flow, arterial) priapism; stuttering priapism",
+          "hindi_name": "लंबे समय तक बिना उत्तेजना के लिंग का खड़ा रहना",
+          "organ": "Penis",
+          "tags": [
+            "Emergency",
+            "Vascular",
+            "Acute"
+          ],
+          "normal": "In the flaccid state the cavernosal arteries show low-velocity, high-resistance flow; during normal erection there is high systolic flow that falls with full rigidity.",
+          "abnormal": "Persistent erection lasting more than about 4 hours unrelated to sexual stimulation. Ischaemic (low-flow) priapism — the common type and a urological emergency — is painful with rigid corpora, caused by sickle cell disease, intracavernosal vasoactive injections, drugs (e.g. antipsychotics, trazodone, PDE5 inhibitors), haematological malignancy or idiopathic. B-mode corpora may become heterogeneous with time (oedema, thrombosis; later fibrosis). Non-ischaemic (high-flow) priapism is usually painless and partially rigid, typically days after perineal or penile trauma (e.g. straddle injury) that creates a cavernosal artery–corpus cavernosum fistula; B-mode may show a hypoechoic irregular area (cavernosal lake/pseudoaneurysm) at the site.",
+          "doppler": "Ischaemic: absent or minimal cavernosal arterial flow, or high-resistance waveform with absent/reversed diastolic flow. Non-ischaemic: normal to high-velocity flow in cavernosal arteries with a focal turbulent colour 'blush' / high-velocity jet at the arteriocavernous fistula; flow is often best seen with the probe in the perineum (crura).",
+          "advanced": "",
+          "grading": "Low-flow (ischaemic) vs high-flow (non-ischaemic) vs stuttering (recurrent ischaemic).",
+          "signs": [
+            "Absent cavernosal flow (low-flow)",
+            "Turbulent arteriocavernous blush (high-flow)",
+            "Perineal/crural fistula after trauma",
+            "Heterogeneous corpora in late ischaemia"
+          ],
+          "report": "Penis is in a rigid state. Both cavernosal arteries show no detectable diastolic flow and minimal systolic signal. Corpora cavernosa appear mildly heterogeneous. No focal arteriocavernous fistula identified.",
+          "impression": "Doppler features consistent with ischaemic (low-flow) priapism — urgent urological management advised.",
+          "ddx": [
+            "Ischaemic vs non-ischaemic priapism (main distinction)",
+            "Penile prosthesis-related swelling",
+            "Penile haematoma",
+            "Malignant infiltration of corpora (malignant priapism)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler reliably helps separate low- from high-flow priapism, but corporal blood gas analysis is the primary test and treatment must not wait for imaging.",
+          "limitations": "Doppler of a rigid painful penis can be difficult; ischaemic priapism after partial treatment may show restored flow.",
+          "next_investigations": "Corporal (cavernosal) blood gas: ischaemic shows hypoxia, hypercapnia, acidosis (commonly quoted pO2 < 30 mmHg, pCO2 > 60 mmHg, pH < 7.25); haematological work-up; angiography with embolisation for persistent high-flow fistula (specialist decision).",
+          "hindi_explanation": "प्रियापिज़्म में लिंग 4 घंटे से अधिक समय तक बिना उत्तेजना के कड़ा रहता है। दर्द वाला (low-flow) प्रकार आपातकाल है और Doppler में खून का बहाव नहीं दिखता; चोट के बाद होने वाले high-flow प्रकार में नस-धमनी के बीच असामान्य जुड़ाव (fistula) दिखता है।",
+          "pearl": "Painful + rigid + no cavernosal flow = ischaemic (emergency); painless + partial + post-traumatic + turbulent blush = high-flow.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "mal-penile-doppler-ed",
+          "name": "Penile Doppler for erectile dysfunction",
+          "alt_names": "Penile duplex Doppler ultrasound (PDDU); pharmacological penile Doppler; arteriogenic ED; veno-occlusive dysfunction (venous leak)",
+          "hindi_name": "नपुंसकता (इरेक्टाइल डिसफंक्शन) में लिंग की डॉप्लर जाँच",
+          "organ": "Penis",
+          "tags": [
+            "Vascular",
+            "Functional",
+            "Chronic"
+          ],
+          "normal": "After intracavernosal injection, normal cavernosal arteries dilate, peak systolic velocity (PSV) rises — commonly > 35 cm/s — and, as rigidity develops, end-diastolic velocity (EDV) falls to zero or reverses with resistive index (RI) approaching 1.",
+          "abnormal": "Performed with a linear probe after intracavernosal injection of a vasoactive agent (e.g. prostaglandin E1 or papaverine/trimix), with measurements of each cavernosal artery at the penile base at serial intervals (e.g. 5, 10, 15, 20 min) and assessment of the dorsal vein. Arteriogenic ED: low PSV, delayed acceleration and poor arterial dilatation; side-to-side PSV difference (commonly > 10 cm/s) suggests unilateral disease. Veno-occlusive dysfunction: adequate PSV but persistently raised EDV with low RI and failure to achieve rigidity; persistent dorsal vein flow. Also identifies Peyronie plaques, fibrosis and cavernosal artery anatomical variants.",
+          "doppler": "Commonly quoted thresholds: PSV > 35 cm/s normal; 25–35 cm/s borderline/indeterminate; < 25 cm/s arterial insufficiency. EDV > 5 cm/s (with adequate PSV) suggests veno-occlusive dysfunction. RI > 0.9 normal; RI < 0.75 suggests venous leak. Acceleration time > ~100 ms has been used as an additional sign of arterial disease. Cut-offs vary between centres.",
+          "advanced": "",
+          "grading": "Categories: normal; arteriogenic; veno-occlusive; mixed.",
+          "signs": [
+            "PSV < 25 cm/s — arterial insufficiency",
+            "EDV > 5 cm/s and RI < 0.75 — veno-occlusive dysfunction",
+            "Side-to-side PSV asymmetry",
+            "Poor rigidity despite good inflow"
+          ],
+          "report": "Following intracavernosal injection of 10 µg PGE1, right and left cavernosal arteries show PSV of 42 and 39 cm/s respectively, with persistent EDV of 9 and 8 cm/s and RI of 0.79 at 20 minutes. Partial rigidity achieved. No tunical plaque.",
+          "impression": "Adequate arterial inflow with persistent end-diastolic flow — features suggestive of veno-occlusive dysfunction (venous leak); clinical correlation advised.",
+          "ddx": [
+            "Psychogenic ED (normal study)",
+            "Arteriogenic ED",
+            "Veno-occlusive dysfunction",
+            "Mixed vasculogenic ED",
+            "False 'venous leak' due to anxiety (high sympathetic tone) or inadequate drug dose"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "PDDU is the main imaging test for vasculogenic ED, but results depend on drug response, timing and patient anxiety, and need clinical correlation.",
+          "limitations": "Anxiety and inadequate smooth-muscle relaxation mimic venous leak; measurements are angle- and time-dependent; risk of prolonged erection/priapism after injection, so patients must be observed until detumescence.",
+          "next_investigations": "Redosing or repeat study if response is poor; cavernosometry/cavernosography or CT/MR angiography only in selected surgical candidates; cardiovascular risk assessment, as ED can be an early marker of vascular disease.",
+          "hindi_explanation": "इरेक्टाइल डिसफंक्शन की जाँच के लिए लिंग में दवा का इंजेक्शन देकर Doppler से धमनियों में खून की गति नापी जाती है। PSV 25 cm/s से कम हो तो धमनी की कमी, और PSV ठीक होने पर भी EDV 5 cm/s से अधिक हो तो नसों से खून का रिसाव (venous leak) माना जाता है।",
+          "pearl": "'35 / 25 / 5' — PSV > 35 normal, < 25 arterial insufficiency, EDV > 5 cm/s suggests venous leak (only interpretable when PSV is adequate).",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

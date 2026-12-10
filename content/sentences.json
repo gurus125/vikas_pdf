@@ -1,0 +1,1269 @@
+{
+ "groups": [
+  {
+   "title": "Liver",
+   "items": [
+    {
+     "en": "Mild hepatomegaly with Grade I fatty infiltration.",
+     "hindi": "लिवर थोड़ा बढ़ा हुआ है और उसमें पहले दर्जे (Grade I) की चर्बी जमा है।",
+     "meaning": "The liver is slightly enlarged and diffusely brighter than the kidney while vessel walls and diaphragm are still clearly seen; usually linked to obesity, diabetes, dyslipidaemia or alcohol and needs correlation with LFT and lipid profile."
+    },
+    {
+     "en": "Liver is enlarged in size (17.2 cm) with diffusely increased echogenicity and impaired visualisation of the portal vein walls, suggestive of Grade II fatty infiltration.",
+     "hindi": "लिवर बढ़ा हुआ (17.2 सेमी) है और पूरा ज़्यादा चमकीला दिख रहा है; पोर्टल वेन की दीवारें धुंधली हैं – यह दूसरे दर्जे (Grade II) के फैटी लिवर का संकेत है।",
+     "meaning": "Moderate steatosis: brightness is enough to partly hide the echogenic walls of portal vein branches, though the diaphragm is still seen."
+    },
+    {
+     "en": "Markedly increased hepatic echogenicity with poor visualisation of the diaphragm and posterior right lobe, suggestive of Grade III fatty infiltration.",
+     "hindi": "लिवर बहुत ज़्यादा चमकीला है और डायफ्राम व पीछे का हिस्सा ठीक से नहीं दिख रहा – यह तीसरे दर्जे (Grade III) के फैटी लिवर का संकेत है।",
+     "meaning": "Severe steatosis with marked sound attenuation; visual grading is subjective, so elastography/CAP or MRI-PDFF is used when accurate fat quantification is needed."
+    },
+    {
+     "en": "Liver is reduced in size with coarse heterogeneous echotexture and a nodular surface, suggestive of chronic liver disease (cirrhosis).",
+     "hindi": "लिवर छोटा हो गया है, उसकी बनावट खुरदरी है और सतह गाँठदार है – यह पुरानी लिवर बीमारी (सिरोसिस) का संकेत है।",
+     "meaning": "Classic B-mode signs of cirrhosis; a normal-looking liver does not exclude early cirrhosis, so elastography and clinical/lab correlation are advised."
+    },
+    {
+     "en": "Caudate lobe is hypertrophied (caudate-to-right lobe ratio 0.78).",
+     "hindi": "कॉडेट लोब बढ़ा हुआ है (कॉडेट और दाएँ लोब का अनुपात 0.78)।",
+     "meaning": "A C/RL ratio above 0.65 is a recognised sign of cirrhosis; caudate enlargement is also seen in Budd-Chiari syndrome."
+    },
+    {
+     "en": "Portal vein is dilated (15 mm) with splenomegaly and porto-systemic collaterals, suggestive of portal hypertension.",
+     "hindi": "पोर्टल वेन फैली हुई (15 मिमी) है, तिल्ली बढ़ी है और बाईपास नसें (collaterals) बनी हैं – पोर्टल हाइपरटेंशन का संकेत।",
+     "meaning": "Portal vein >13 mm, splenomegaly and collaterals (e.g. recanalised paraumbilical vein, splenorenal shunt) together support raised portal pressure; endoscopy looks for varices."
+    },
+    {
+     "en": "Well-defined hypoechoic lesion noted in the right lobe of liver.",
+     "hindi": "लिवर के दाएँ लोब में एक साफ़ किनारों वाली, आसपास से गहरी (hypoechoic) गाँठ दिख रही है।",
+     "meaning": "A non-specific description: the lesion could be an abscess, metastasis, HCC, atypical haemangioma, focal fat sparing or other; clinical context, Doppler and usually CECT/MRI are needed to characterise it."
+    },
+    {
+     "en": "A well-defined homogeneous hyperechoic lesion measuring 1.6 × 1.4 cm is seen in segment VI with no internal vascularity, likely haemangioma.",
+     "hindi": "लिवर के सेगमेंट VI में 1.6 × 1.4 सेमी की एक साफ़ किनारों वाली, एक-सी चमकीली गाँठ है जिसमें खून का बहाव नहीं दिखता – संभवतः हीमैंजियोमा (रक्त-नलिकाओं की हानिरहित गाँठ)।",
+     "meaning": "Typical appearance of the commonest benign liver tumour; in a patient with known cancer or cirrhosis, CECT/MRI is needed because metastasis or HCC can look similar."
+    },
+    {
+     "en": "An ill-defined hypoechoic area with internal echoes and debris measuring 6.2 × 5.4 cm (volume ~95 mL) in the right lobe, likely liver abscess.",
+     "hindi": "दाएँ लोब में 6.2 × 5.4 सेमी (लगभग 95 मि.ली.) की धुंधले किनारों वाली जगह है जिसमें मवाद जैसे कण हैं – संभवतः लिवर में फोड़ा (abscess)।",
+     "meaning": "In a febrile patient this suggests liver abscess; amoebic and pyogenic abscesses cannot be reliably separated on USG, and early abscess may look solid, so serology/aspiration and follow-up scans help."
+    },
+    {
+     "en": "Multiple hypoechoic lesions with echogenic centres and hypoechoic halo ('target lesions') are seen in both lobes, suggestive of metastases.",
+     "hindi": "दोनों लोब में कई 'निशाने' (target) जैसी गाँठें हैं – यह दूसरी जगह के कैंसर के लिवर में फैलने (metastases) का संकेत है।",
+     "meaning": "Multiple target lesions strongly suggest metastases; the primary tumour must be searched for and the findings confirmed with CECT and, if needed, biopsy."
+    },
+    {
+     "en": "A well-defined cystic lesion with a detached floating membrane and daughter cysts is seen in the right lobe, suggestive of hydatid cyst.",
+     "hindi": "दाएँ लोब में एक सिस्ट है जिसमें तैरती हुई झिल्ली और छोटे-छोटे बेटी-सिस्ट (daughter cysts) हैं – यह हाइडैटिड सिस्ट (कुत्ते के कीड़े Echinococcus से) का संकेत है।",
+     "meaning": "Floating membrane (water-lily sign on imaging) and daughter cysts are characteristic of Echinococcus infection; WHO cyst staging, serology and surgical opinion follow."
+    },
+    {
+     "en": "A 2.4 cm heterogeneous solid nodule with internal vascularity is seen in segment VIII of a cirrhotic liver; hepatocellular carcinoma needs to be ruled out.",
+     "hindi": "सिरोसिस वाले लिवर के सेगमेंट VIII में 2.4 सेमी की ठोस गाँठ है जिसमें खून का बहाव है – लिवर कैंसर (HCC) की संभावना को जाँचना ज़रूरी है।",
+     "meaning": "Any new nodule of 10 mm or more in a cirrhotic liver (LI-RADS US-3) needs multiphase CT or MRI; USG cannot confirm HCC."
+    },
+    {
+     "en": "Focal fatty sparing is seen adjacent to the gallbladder fossa.",
+     "hindi": "पित्ताशय (gallbladder) के पास लिवर का एक हिस्सा चर्बी से बचा हुआ है, इसलिए वह गहरा दिख रहा है।",
+     "meaning": "A normal variant in fatty liver where a geographic area near the GB fossa or porta stays fat-free and looks hypoechoic; it has no mass effect and should not be mistaken for a tumour."
+    },
+    {
+     "en": "Periportal cuffing with gallbladder wall oedema is noted, likely related to acute hepatitis; correlate with liver function tests and viral markers.",
+     "hindi": "पोर्टल नसों के चारों ओर सूजन जैसी परत और पित्ताशय की दीवार में सूजन दिख रही है – संभवतः एक्यूट हेपेटाइटिस; LFT और वायरल मार्कर से मिलान करें।",
+     "meaning": "These are non-specific supportive signs; the liver is often normal on USG in acute hepatitis, which is diagnosed by blood tests."
+    }
+   ]
+  },
+  {
+   "title": "Gallbladder & biliary",
+   "items": [
+    {
+     "en": "Multiple calculi noted within the gallbladder lumen.",
+     "hindi": "पित्ताशय (gallbladder) के अंदर कई पथरियाँ दिख रही हैं।",
+     "meaning": "Cholelithiasis: mobile echogenic foci with posterior acoustic shadowing; USG is the investigation of choice and is diagnostic in typical cases."
+    },
+    {
+     "en": "A single mobile calculus measuring 14 mm with posterior acoustic shadowing is seen in the gallbladder neck.",
+     "hindi": "पित्ताशय की गर्दन (neck) में 14 मिमी की एक पथरी है जो हिलती है और पीछे छाया (shadow) बनाती है।",
+     "meaning": "A stone in the neck can impact and obstruct the cystic duct, which may lead to acute cholecystitis or mucocele."
+    },
+    {
+     "en": "Gallbladder is distended with diffuse wall thickening (6 mm), pericholecystic fluid, an impacted neck calculus and a positive sonographic Murphy's sign, suggestive of acute calculous cholecystitis.",
+     "hindi": "पित्ताशय फूला हुआ है, दीवार मोटी (6 मिमी) है, आसपास पानी है, गर्दन में पथरी फँसी है और प्रोब दबाने पर सबसे ज़्यादा दर्द पित्ताशय पर है – एक्यूट कोलेसिस्टाइटिस का संकेत।",
+     "meaning": "The combination of stones with sonographic Murphy's sign has high positive predictive value for acute cholecystitis; Murphy's sign may be absent if the patient has received analgesics."
+    },
+    {
+     "en": "Gallbladder is contracted (post-prandial state) and is not adequately evaluated; repeat scan after 6–8 hours of fasting is advised.",
+     "hindi": "खाना खाने के बाद पित्ताशय सिकुड़ा हुआ है, इसलिए ठीक से नहीं देखा जा सका; 6–8 घंटे खाली पेट रहकर दोबारा जाँच कराएँ।",
+     "meaning": "A contracted gallbladder shows a falsely thick wall and can hide small stones or polyps, so a fasting study is required."
+    },
+    {
+     "en": "Echogenic non-shadowing sludge is seen layering in the dependent part of the gallbladder.",
+     "hindi": "पित्ताशय के निचले हिस्से में गाढ़ा पित्त (sludge) जमा है, जो छाया नहीं बनाता।",
+     "meaning": "Sludge occurs with fasting, TPN, pregnancy and critical illness; it may resolve or progress to stones and can mimic a mass (tumefactive sludge), so Doppler/follow-up helps."
+    },
+    {
+     "en": "A 4 mm non-mobile, non-shadowing echogenic polyp is seen arising from the gallbladder wall.",
+     "hindi": "पित्ताशय की दीवार से जुड़ा 4 मिमी का एक छोटा पॉलिप है जो हिलता नहीं और छाया नहीं बनाता।",
+     "meaning": "Small polyps are usually cholesterol polyps; per the SRU 2022 consensus, polyps of 6 mm or less need no follow-up, while larger polyps are followed or referred depending on size and shape (pedunculated vs sessile)."
+    },
+    {
+     "en": "Gallbladder fossa shows a curved echogenic line with dense posterior acoustic shadowing (wall–echo–shadow sign), suggestive of a contracted gallbladder packed with calculi.",
+     "hindi": "पित्ताशय की जगह पर दीवार-चमक-छाया (WES sign) दिख रही है – पित्ताशय पथरियों से भरा और सिकुड़ा हुआ है।",
+     "meaning": "The WES (double-arc) sign indicates a stone-filled gallbladder; differentials include porcelain gallbladder and gas in the gallbladder wall (emphysematous cholecystitis)."
+    },
+    {
+     "en": "Focal thickening of the gallbladder fundus with echogenic foci showing comet-tail (twinkling) artefacts, suggestive of adenomyomatosis.",
+     "hindi": "पित्ताशय के ऊपरी सिरे (fundus) की दीवार मोटी है और उसमें धूमकेतु-पूँछ (comet-tail) जैसी चमक है – एडिनोमायोमैटोसिस का संकेत, जो आमतौर पर हानिरहित है।",
+     "meaning": "Comet-tail artefacts come from cholesterol in Rokitansky-Aschoff sinuses; this benign condition must be distinguished from gallbladder carcinoma, with MRI if uncertain."
+    },
+    {
+     "en": "CBD is dilated (10 mm) with an 8 mm calculus in its distal part; intrahepatic biliary radicles are mildly dilated, suggestive of choledocholithiasis.",
+     "hindi": "मुख्य पित्त नली (CBD) फैली हुई (10 मिमी) है और उसके निचले हिस्से में 8 मिमी की पथरी है; लिवर के अंदर की पित्त नलियाँ भी थोड़ी फैली हैं – CBD में पथरी।",
+     "meaning": "USG has limited sensitivity for distal CBD stones because of bowel gas; MRCP or EUS is used for confirmation and ERCP for treatment."
+    },
+    {
+     "en": "Intrahepatic biliary radicles and CBD are dilated; the distal CBD could not be visualised due to overlying bowel gas.",
+     "hindi": "लिवर के अंदर की पित्त नलियाँ और CBD फैली हुई हैं; आँतों की गैस के कारण CBD का निचला हिस्सा नहीं दिखा।",
+     "meaning": "Biliary obstruction is present but its level and cause are not seen; MRCP or CECT is needed to look for stone, stricture or periampullary tumour."
+    },
+    {
+     "en": "Gallbladder is not visualised (post-cholecystectomy status); CBD measures 8 mm.",
+     "hindi": "पित्ताशय ऑपरेशन से निकाला जा चुका है; CBD 8 मिमी की है।",
+     "meaning": "Mild CBD dilatation (commonly up to about 10 mm) can be normal after cholecystectomy if LFTs are normal and there are no symptoms."
+    },
+    {
+     "en": "An irregular heterogeneous soft-tissue mass replaces the gallbladder lumen and infiltrates the adjacent liver; carcinoma gallbladder needs to be ruled out.",
+     "hindi": "पित्ताशय की जगह एक अनियमित ठोस गाँठ है जो पास के लिवर में घुस रही है – पित्ताशय के कैंसर की संभावना को जाँचना ज़रूरी है।",
+     "meaning": "Gallbladder cancer is relatively common in North and North-East India and is often associated with stones; CECT is needed for staging and tissue diagnosis."
+    },
+    {
+     "en": "Gallbladder wall is diffusely thickened (7 mm) and layered, in a patient with ascites and hypoalbuminaemia; likely non-inflammatory wall oedema.",
+     "hindi": "पित्ताशय की दीवार मोटी (7 मिमी) और परतदार है; मरीज़ को जलोदर (ascites) और कम एल्बुमिन है – यह सूजन नहीं बल्कि पानी भरने से मोटाई लगती है।",
+     "meaning": "Diffuse wall thickening is non-specific and occurs in hepatitis, CCF, renal failure, hypoalbuminaemia, ascites and dengue, not only in cholecystitis."
+    }
+   ]
+  },
+  {
+   "title": "Pancreas",
+   "items": [
+    {
+     "en": "Bulky pancreas with altered echotexture.",
+     "hindi": "पैंक्रियास फूला हुआ है और उसकी अंदरूनी बनावट बदली हुई है।",
+     "meaning": "Suggests acute pancreatitis in the right clinical setting (epigastric pain with raised amylase/lipase); USG may be normal in mild pancreatitis, and CECT after 72 hours assesses severity."
+    },
+    {
+     "en": "Pancreas is diffusely enlarged and hypoechoic with peripancreatic fluid, suggestive of acute pancreatitis; gallbladder calculi are also noted.",
+     "hindi": "पैंक्रियास सूजा हुआ और गहरा (hypoechoic) है, आसपास पानी है – एक्यूट पैंक्रियाटाइटिस का संकेत; पित्ताशय में पथरी भी है।",
+     "meaning": "Gallstones are the commonest cause of acute pancreatitis along with alcohol; looking for them is the main role of USG in pancreatitis."
+    },
+    {
+     "en": "Pancreas is atrophic with multiple parenchymal calcifications and a dilated, beaded main pancreatic duct (6 mm) containing intraductal calculi, suggestive of chronic calcific pancreatitis.",
+     "hindi": "पैंक्रियास सिकुड़ गया है, उसमें कई कैल्शियम के कण और नली में पथरियाँ हैं, मुख्य नली (6 मिमी) माला-जैसी फैली है – पुरानी (chronic) कैल्सिफ़िक पैंक्रियाटाइटिस।",
+     "meaning": "Typical of alcohol-related or tropical (idiopathic) chronic pancreatitis, the latter seen in South India with large ductal stones; CT/MRCP assess the duct and complications."
+    },
+    {
+     "en": "A well-defined, thick-walled anechoic collection measuring 7 × 6 cm is seen in the lesser sac, likely a pseudocyst.",
+     "hindi": "लेसर सैक (पेट के पीछे की जगह) में 7 × 6 सेमी की मोटी दीवार वाली पानी की थैली है – संभवतः स्यूडोसिस्ट।",
+     "meaning": "By the revised Atlanta classification a pseudocyst is a walled-off fluid collection more than 4 weeks after interstitial pancreatitis; debris suggests walled-off necrosis, which USG may underestimate."
+    },
+    {
+     "en": "Acute peripancreatic fluid collection is noted anterior to the pancreas without a defined wall.",
+     "hindi": "पैंक्रियास के आगे बिना दीवार के पानी जमा है (एक्यूट फ्लूइड कलेक्शन)।",
+     "meaning": "An early collection (within 4 weeks) of acute pancreatitis; most resolve on their own."
+    },
+    {
+     "en": "An ill-defined hypoechoic mass (3.1 × 2.8 cm) is seen in the head of pancreas with dilatation of both the CBD and the main pancreatic duct (double-duct appearance).",
+     "hindi": "पैंक्रियास के सिर (head) में 3.1 × 2.8 सेमी की धुंधली गाँठ है और CBD व पैंक्रियाटिक नली दोनों फैली हैं – 'डबल-डक्ट' दिखावट।",
+     "meaning": "Highly suspicious for pancreatic head or periampullary carcinoma; pancreatic-protocol CECT, CA 19-9 and EUS-guided biopsy are the next steps."
+    },
+    {
+     "en": "Pancreas is echogenic compared with the liver and normal in size, likely fatty infiltration.",
+     "hindi": "पैंक्रियास सामान्य आकार का है परंतु लिवर से ज़्यादा चमकीला है – संभवतः चर्बी जमना (fatty pancreas)।",
+     "meaning": "Increased pancreatic echogenicity is common with age, obesity and diabetes and usually has no clinical significance by itself."
+    },
+    {
+     "en": "Pancreatic head and body appear normal; the tail is obscured by bowel gas.",
+     "hindi": "पैंक्रियास का सिर और बीच का हिस्सा सामान्य है; पूँछ (tail) आँतों की गैस के कारण नहीं दिखी।",
+     "meaning": "Honest statement of a limited study; the tail can sometimes be seen through the spleen or after drinking water, otherwise CT is needed if clinically important."
+    },
+    {
+     "en": "Main pancreatic duct is dilated (5 mm) without a visible obstructing lesion.",
+     "hindi": "पैंक्रियास की मुख्य नली 5 मिमी तक फैली है, पर रुकावट का कारण नहीं दिखा।",
+     "meaning": "MPD dilatation without a visible cause needs CECT/MRCP or EUS to exclude a small tumour, IPMN or stricture."
+    },
+    {
+     "en": "A multiloculated cystic lesion is seen in the pancreatic body; further characterisation with MRI/MRCP is advised.",
+     "hindi": "पैंक्रियास के बीच के हिस्से में कई खानों वाला सिस्ट है; MRI/MRCP से आगे जाँच की सलाह।",
+     "meaning": "Pancreatic cystic neoplasms (serous, mucinous, IPMN) cannot be reliably separated from pseudocyst on USG alone."
+    }
+   ]
+  },
+  {
+   "title": "Spleen",
+   "items": [
+    {
+     "en": "Spleen is mildly enlarged (14.2 cm) with normal echotexture.",
+     "hindi": "तिल्ली (spleen) थोड़ी बढ़ी हुई (14.2 सेमी) है, बनावट सामान्य है।",
+     "meaning": "Mild splenomegaly is non-specific; common causes in India include malaria, typhoid, viral infections, haemolytic anaemia and portal hypertension."
+    },
+    {
+     "en": "Moderate splenomegaly (17 cm) with a dilated splenic vein (12 mm) and splenorenal collaterals, consistent with portal hypertension.",
+     "hindi": "तिल्ली काफ़ी बढ़ी (17 सेमी) है, स्प्लीनिक वेन 12 मिमी तक फैली है और तिल्ली-गुर्दे के बीच बाईपास नसें हैं – पोर्टल हाइपरटेंशन से मेल खाता है।",
+     "meaning": "Splenic vein over 10 mm and collateral channels support portal hypertension."
+    },
+    {
+     "en": "Massive splenomegaly (23 cm) with homogeneous echotexture.",
+     "hindi": "तिल्ली बहुत ज़्यादा बढ़ी (23 सेमी) है; बनावट एक-सी है।",
+     "meaning": "Massive splenomegaly (commonly defined as more than 20 cm) suggests CML, myelofibrosis, chronic malaria, kala-azar, thalassaemia or lymphoma; correlate with blood counts and smear."
+    },
+    {
+     "en": "Multiple small hypoechoic lesions are seen scattered throughout the spleen.",
+     "hindi": "तिल्ली में कई छोटी गहरी (hypoechoic) गाँठें फैली हुई हैं।",
+     "meaning": "Differentials include microabscesses (including tubercular and fungal), lymphoma, sarcoidosis and metastases; clinical context and CECT/aspiration are needed."
+    },
+    {
+     "en": "A wedge-shaped peripheral hypoechoic area without colour flow is seen in the spleen, suggestive of splenic infarct.",
+     "hindi": "तिल्ली के किनारे पर तिकोने आकार का गहरा हिस्सा है जिसमें खून का बहाव नहीं है – तिल्ली में इन्फ़ार्क्ट (रक्त-आपूर्ति रुकना)।",
+     "meaning": "Seen in sickle cell disease, endocarditis/emboli, massive splenomegaly and hypercoagulable states; CECT is more sensitive."
+    },
+    {
+     "en": "A well-defined anechoic cyst (2.5 cm) with posterior acoustic enhancement is seen in the spleen.",
+     "hindi": "तिल्ली में 2.5 सेमी का साफ़ पानी जैसा सिस्ट है जिसके पीछे चमक (enhancement) है।",
+     "meaning": "A simple splenic cyst is usually incidental; internal septa, wall calcification or daughter cysts suggest post-traumatic or hydatid cyst."
+    },
+    {
+     "en": "A 1.2 cm round, well-defined lesion isoechoic to spleen is seen near the splenic hilum, likely a splenunculus (accessory spleen).",
+     "hindi": "तिल्ली के पास 1.2 सेमी की गोल गाँठ है जो तिल्ली जैसी ही दिखती है – संभवतः अतिरिक्त छोटी तिल्ली (splenunculus), जो एक सामान्य भिन्नता है।",
+     "meaning": "A common normal variant that should not be mistaken for a lymph node or tumour."
+    },
+    {
+     "en": "Multiple tiny echogenic foci are seen in the spleen, likely calcified granulomas.",
+     "hindi": "तिल्ली में कई छोटे चमकीले कण हैं – संभवतः पुराने ठीक हुए संक्रमण (जैसे TB) के कैल्शियम-युक्त निशान।",
+     "meaning": "Usually sequelae of healed granulomatous infection such as tuberculosis or histoplasmosis and of no current significance."
+    },
+    {
+     "en": "A heterogeneous perisplenic collection with an irregular hypoechoic cleft in the spleen is seen, suggestive of splenic injury with perisplenic haematoma.",
+     "hindi": "तिल्ली में दरार जैसा गहरा हिस्सा और उसके चारों ओर खून जमा है – तिल्ली में चोट (injury) और खून का थक्का।",
+     "meaning": "In trauma, USG/FAST detects free fluid, but CECT is needed to grade splenic injury and detect active bleeding."
+    },
+    {
+     "en": "Spleen is small and echogenic with calcifications, suggestive of autosplenectomy.",
+     "hindi": "तिल्ली बहुत छोटी, चमकीली और कैल्शियम-युक्त है – बार-बार रक्त-आपूर्ति रुकने से तिल्ली का सिकुड़ जाना (autosplenectomy)।",
+     "meaning": "Typically seen in sickle cell disease due to repeated infarcts."
+    }
+   ]
+  },
+  {
+   "title": "Kidneys & ureters",
+   "items": [
+    {
+     "en": "Mild bilateral hydronephrosis.",
+     "hindi": "दोनों गुर्दों (kidneys) में हल्की सूजन (पानी भरना – hydronephrosis) है।",
+     "meaning": "Mild dilatation of both pelvicalyceal systems; causes include an over-distended bladder, bladder outlet obstruction and pregnancy, so rescanning after voiding is useful."
+    },
+    {
+     "en": "Increased renal cortical echogenicity bilaterally.",
+     "hindi": "दोनों गुर्दों के बाहरी हिस्से (cortex) की चमक बढ़ी हुई है।",
+     "meaning": "A non-specific sign of medical renal (parenchymal) disease; it must be correlated with serum creatinine and urine examination and cannot identify the specific cause."
+    },
+    {
+     "en": "Both kidneys are small (right 8.3 cm, left 8.6 cm) with increased cortical echogenicity, thinned parenchyma and poor corticomedullary differentiation, suggestive of bilateral chronic medical renal disease.",
+     "hindi": "दोनों गुर्दे छोटे (दायाँ 8.3, बायाँ 8.6 सेमी) हैं, ज़्यादा चमकीले हैं, उनकी परत पतली है और अंदर-बाहर का फ़र्क मिट गया है – पुरानी गुर्दे की बीमारी (CKD) का संकेत।",
+     "meaning": "Small echogenic kidneys usually mean irreversible chronic kidney disease; diabetic and amyloid kidneys may remain normal or large in size."
+    },
+    {
+     "en": "A 7 mm calculus is seen in the lower pole calyx of the left kidney without hydronephrosis.",
+     "hindi": "बाएँ गुर्दे के निचले हिस्से में 7 मिमी की पथरी है; गुर्दे में सूजन नहीं है।",
+     "meaning": "A non-obstructing renal stone; very small stones may be missed and NCCT KUB is the most sensitive test for urolithiasis."
+    },
+    {
+     "en": "Moderate right hydroureteronephrosis due to a 6 mm calculus at the right vesicoureteric junction.",
+     "hindi": "दाएँ गुर्दे और मूत्र-नली में मध्यम सूजन है जिसका कारण मूत्राशय के पास (VUJ पर) फँसी 6 मिमी की पथरी है।",
+     "meaning": "An obstructing distal ureteric stone; the VUJ is one of the narrow points where stones commonly impact, and mid-ureteric stones are often hidden by bowel gas."
+    },
+    {
+     "en": "Twinkling artefact is seen on colour Doppler deep to the echogenic focus, supporting a calculus.",
+     "hindi": "कलर डॉप्लर पर चमकीले कण के पीछे झिलमिलाहट (twinkling artefact) दिख रही है, जो पथरी होने की पुष्टि में मदद करती है।",
+     "meaning": "Twinkling artefact helps identify small stones that do not shadow, but it is machine-dependent and can also occur with other rough calcified surfaces."
+    },
+    {
+     "en": "A well-defined anechoic cystic lesion is seen.",
+     "hindi": "एक साफ़ किनारों वाला, पूरी तरह काला (पानी जैसा – anechoic) सिस्ट दिख रहा है।",
+     "meaning": "Anechoic means fluid without internal echoes; in the kidney, a round anechoic lesion with imperceptible wall and posterior enhancement is a simple (Bosniak I) cyst, which is benign and needs no follow-up."
+    },
+    {
+     "en": "Both kidneys are enlarged with multiple cysts of varying sizes replacing the parenchyma; a few cysts are seen in the liver, suggestive of autosomal dominant polycystic kidney disease.",
+     "hindi": "दोनों गुर्दे बढ़े हुए हैं और उनमें अलग-अलग आकार के कई सिस्ट हैं; लिवर में भी कुछ सिस्ट हैं – ऑटोसोमल डॉमिनेंट पॉलीसिस्टिक किडनी रोग (ADPKD)।",
+     "meaning": "ADPKD is hereditary, so family screening (age-based cyst-number criteria) and BP and renal function monitoring are advised."
+    },
+    {
+     "en": "A well-defined homogeneous hyperechoic lesion (1.4 cm) is seen in the left kidney, likely angiomyolipoma.",
+     "hindi": "बाएँ गुर्दे में 1.4 सेमी की चमकीली गाँठ है – संभवतः एंजियोमायोलाइपोमा (चर्बी-युक्त हानिरहित गाँठ)।",
+     "meaning": "Small renal cell carcinomas can also be hyperechoic, so CT or MRI showing macroscopic fat is needed for confirmation."
+    },
+    {
+     "en": "A heterogeneous solid exophytic mass (4.5 × 4 cm) with internal vascularity is seen arising from the upper pole of the right kidney; renal neoplasm needs to be ruled out.",
+     "hindi": "दाएँ गुर्दे के ऊपरी हिस्से से बाहर की ओर निकलती 4.5 × 4 सेमी की ठोस गाँठ है जिसमें खून का बहाव है – गुर्दे के ट्यूमर की संभावना जाँचें।",
+     "meaning": "A solid enhancing renal mass is renal cell carcinoma until proven otherwise; CECT/MRI is required for characterisation and staging, including renal vein/IVC assessment."
+    },
+    {
+     "en": "A prominent column of Bertin is seen in the left kidney, a normal variant.",
+     "hindi": "बाएँ गुर्दे में बर्टिन का कॉलम (cortex का अंदर तक आया हिस्सा) प्रमुख है – यह सामान्य भिन्नता है, बीमारी नहीं।",
+     "meaning": "This pseudotumour is continuous with and has the same echogenicity as the cortex, with normal vascular pattern on Doppler."
+    },
+    {
+     "en": "Echogenic medullary pyramids are seen bilaterally, suggestive of medullary nephrocalcinosis.",
+     "hindi": "दोनों गुर्दों के अंदरूनी पिरामिड चमकीले हैं – मेडुलरी नेफ्रोकैल्सिनोसिस (गुर्दे में कैल्शियम जमना)।",
+     "meaning": "Causes include hyperparathyroidism, renal tubular acidosis, medullary sponge kidney and furosemide in neonates; serum calcium and urine studies are advised."
+    },
+    {
+     "en": "Right kidney is small (7.5 cm) with smooth outline and thinned cortex; the left kidney shows compensatory hypertrophy (12.8 cm).",
+     "hindi": "दायाँ गुर्दा छोटा (7.5 सेमी) है और उसकी परत पतली है; बायाँ गुर्दा भरपाई के लिए बड़ा (12.8 सेमी) हो गया है।",
+     "meaning": "A unilateral small kidney may be due to hypoplasia, renal artery stenosis or old infection; a renal length difference of more than about 2 cm is significant."
+    },
+    {
+     "en": "Kidneys are fused at their lower poles by an isthmus anterior to the aorta, suggestive of horseshoe kidney.",
+     "hindi": "दोनों गुर्दे नीचे के सिरों पर महाधमनी (aorta) के आगे एक पुल (isthmus) से जुड़े हुए हैं – हॉर्सशू (घोड़े की नाल) किडनी।",
+     "meaning": "A congenital fusion anomaly with increased risk of PUJ obstruction, stones, infection and injury."
+    }
+   ]
+  },
+  {
+   "title": "Urinary bladder & prostate",
+   "items": [
+    {
+     "en": "Prostatomegaly with increased post-void residual urine.",
+     "hindi": "प्रोस्टेट बढ़ा हुआ है और पेशाब करने के बाद भी मूत्राशय में काफ़ी पेशाब बचा रहता है।",
+     "meaning": "Suggests bladder outlet obstruction, usually from benign prostatic hyperplasia; size correlates poorly with symptoms, so uroflowmetry and PSA are considered."
+    },
+    {
+     "en": "Prostate is enlarged (volume 48 mL) with a median lobe projecting into the bladder base (intravesical prostatic protrusion 12 mm).",
+     "hindi": "प्रोस्टेट बढ़ा (48 मि.ली.) है और उसका बीच वाला हिस्सा (median lobe) 12 मिमी मूत्राशय के अंदर उभरा हुआ है।",
+     "meaning": "Intravesical prostatic protrusion of more than 10 mm is associated with significant bladder outlet obstruction."
+    },
+    {
+     "en": "Post-void residual urine volume is 180 mL, which is significant.",
+     "hindi": "पेशाब के बाद मूत्राशय में 180 मि.ली. पेशाब बचा है, जो ज़्यादा है।",
+     "meaning": "PVR under 50 mL is normal; above about 100–200 mL suggests incomplete emptying (cut-offs vary), and the test should be repeated because single values fluctuate."
+    },
+    {
+     "en": "Pre-void bladder volume is 420 mL; post-void residual urine is 20 mL (insignificant).",
+     "hindi": "पेशाब से पहले मूत्राशय में 420 मि.ली. था; बाद में केवल 20 मि.ली. बचा है, जो सामान्य है।",
+     "meaning": "The bladder empties adequately."
+    },
+    {
+     "en": "Urinary bladder wall is diffusely thickened (7 mm in a well-distended bladder) and trabeculated, suggestive of chronic bladder outlet obstruction.",
+     "hindi": "भरे हुए मूत्राशय की दीवार मोटी (7 मिमी) और खुरदरी (trabeculated) है – लंबे समय से पेशाब के रास्ते में रुकावट का संकेत।",
+     "meaning": "Trabeculation and diverticula are signs of a working-against-obstruction (detrusor hypertrophy) bladder; neurogenic bladder and chronic cystitis can look similar."
+    },
+    {
+     "en": "A mobile echogenic calculus measuring 14 mm with posterior acoustic shadowing is seen in the bladder lumen.",
+     "hindi": "मूत्राशय में 14 मिमी की एक पथरी है जो करवट बदलने पर हिलती है और छाया बनाती है।",
+     "meaning": "Bladder stones are often secondary to outlet obstruction; mobility helps distinguish them from an adherent calcified tumour."
+    },
+    {
+     "en": "An immobile polypoidal soft-tissue lesion (2.1 × 1.6 cm) with internal vascularity is seen arising from the right lateral wall of the bladder; neoplasm needs to be ruled out and cystoscopy is advised.",
+     "hindi": "मूत्राशय की दाईं दीवार से निकलती 2.1 × 1.6 सेमी की न हिलने वाली गाँठ है जिसमें खून का बहाव है – ट्यूमर की संभावना; सिस्टोस्कोपी की सलाह।",
+     "meaning": "Vascularity separates tumour from a blood clot or debris; cystoscopy with biopsy is the definitive test."
+    },
+    {
+     "en": "Floating low-level internal echoes are seen in the urinary bladder; correlate with urine routine examination and culture.",
+     "hindi": "मूत्राशय के पेशाब में तैरते हुए बारीक कण हैं; पेशाब की जाँच और कल्चर से मिलान करें।",
+     "meaning": "Internal echoes may represent infection (pus cells), haematuria or crystals; USG cannot confirm cystitis, which is a clinical/urine diagnosis."
+    },
+    {
+     "en": "A thin-walled cystic dilatation of the left distal ureter protruding into the bladder ('cobra-head' appearance) is seen, suggestive of ureterocele.",
+     "hindi": "बाईं मूत्र-नली का निचला सिरा गुब्बारे की तरह मूत्राशय के अंदर उभरा है ('कोबरा-हेड' दिखावट) – यूरेटेरोसील।",
+     "meaning": "May be simple (orthotopic) in adults or associated with a duplex kidney in children."
+    },
+    {
+     "en": "An outpouching from the posterolateral bladder wall communicating with the lumen is seen, suggestive of a bladder diverticulum.",
+     "hindi": "मूत्राशय की पीछे की दीवार से बाहर निकली एक थैली है जो मूत्राशय से जुड़ी है – ब्लैडर डायवर्टिकुलम।",
+     "meaning": "Diverticula can cause stasis, infection and stones and may hide tumours; post-void scans show whether they empty."
+    },
+    {
+     "en": "Coarse calcifications are noted in the prostate, likely corpora amylacea/prostatic calculi.",
+     "hindi": "प्रोस्टेट में कुछ कैल्शियम के कण हैं – आमतौर पर उम्र से जुड़े, हानिरहित।",
+     "meaning": "Usually incidental and common with age; they can be associated with chronic prostatitis."
+    },
+    {
+     "en": "A hypoechoic area is seen in the peripheral zone of the prostate on transrectal scan; correlation with PSA and DRE, and MRI prostate, is advised.",
+     "hindi": "TRUS पर प्रोस्टेट के बाहरी हिस्से (peripheral zone) में गहरा भाग है; PSA, डिजिटल जाँच (DRE) और MRI से आगे जाँच की सलाह।",
+     "meaning": "About 70% of prostate cancers arise in the peripheral zone, but a hypoechoic area is non-specific; multiparametric MRI and biopsy guide diagnosis."
+    },
+    {
+     "en": "Urinary bladder is collapsed with a Foley catheter balloon in situ and could not be evaluated.",
+     "hindi": "मूत्राशय में फ़ोले कैथेटर का गुब्बारा है और मूत्राशय खाली है, इसलिए ठीक से जाँच नहीं हो सकी।",
+     "meaning": "Bladder wall and lumen cannot be assessed when empty; clamp the catheter or fill the bladder if evaluation is needed."
+    }
+   ]
+  },
+  {
+   "title": "Bowel, peritoneum & abdominal wall",
+   "items": [
+    {
+     "en": "Mild free fluid noted in the pelvis.",
+     "hindi": "पेट के निचले हिस्से (pelvis) में थोड़ा खाली पानी (free fluid) दिख रहा है।",
+     "meaning": "A small amount of pelvic fluid can be physiological in women of reproductive age (e.g. after ovulation), but in trauma, acute pain or a positive pregnancy test it may indicate blood, pus or inflammation and must be interpreted clinically."
+    },
+    {
+     "en": "Gross ascites with floating bowel loops.",
+     "hindi": "पेट में बहुत ज़्यादा पानी (जलोदर – ascites) है और आँतें उसमें तैर रही हैं।",
+     "meaning": "Large-volume ascites; USG cannot tell the cause, and diagnostic paracentesis (SAAG, protein, cells) is used for that."
+    },
+    {
+     "en": "Moderate ascites with fine internal echoes and thin septations is noted; exudative (e.g. tubercular) ascites should be considered and a diagnostic tap is advised.",
+     "hindi": "पेट में मध्यम पानी है जिसमें बारीक कण और पतली झिल्लियाँ हैं – यह गाढ़ा (exudative) पानी हो सकता है, जैसे TB में; जाँच के लिए पानी निकालने (tap) की सलाह।",
+     "meaning": "Echoes and septations suggest infected, haemorrhagic, malignant or tubercular fluid rather than simple transudate, but only fluid analysis can confirm."
+    },
+    {
+     "en": "A non-compressible, blind-ending tubular structure measuring 9 mm in diameter is seen in the right iliac fossa with surrounding echogenic inflamed fat and an appendicolith, suggestive of acute appendicitis.",
+     "hindi": "दाईं निचली तरफ़ 9 मिमी मोटी, दबाने पर न दबने वाली, एक सिरे से बंद नली (अपेंडिक्स) है; आसपास की चर्बी सूजी है और अंदर पथरी (appendicolith) है – एक्यूट अपेंडिसाइटिस का संकेत।",
+     "meaning": "Outer diameter over 6 mm, non-compressibility and periappendiceal fat inflammation are the key graded-compression signs; an appendicolith increases the risk of perforation."
+    },
+    {
+     "en": "Appendix could not be visualised; no secondary signs of appendicitis (free fluid, inflamed fat, collection) are seen in the right iliac fossa.",
+     "hindi": "अपेंडिक्स नहीं दिखा; दाईं निचली तरफ़ अपेंडिसाइटिस के दूसरे संकेत (पानी, सूजी चर्बी, मवाद) भी नहीं हैं।",
+     "meaning": "Non-visualisation does not exclude appendicitis (especially with obesity, bowel gas or retrocaecal appendix); clinical review, repeat scan or CT may be needed."
+    },
+    {
+     "en": "A localised collection with internal echoes and surrounding inflamed bowel is seen in the right iliac fossa, suggestive of appendicular abscess/phlegmon.",
+     "hindi": "दाईं निचली तरफ़ मवाद जैसा जमाव है और आसपास आँतें सूजी हैं – अपेंडिक्स का फोड़ा या सूजन का गुच्छा (phlegmon)।",
+     "meaning": "Suggests perforated appendicitis; CT helps plan drainage or surgery."
+    },
+    {
+     "en": "A target (doughnut) appearance in transverse section and a pseudokidney appearance in longitudinal section are seen in the right upper abdomen, suggestive of ileocolic intussusception.",
+     "hindi": "दाएँ ऊपरी पेट में आड़े सेक्शन में 'निशाना/डोनट' और लंबे सेक्शन में 'नकली गुर्दे' जैसी आकृति है – आँत का आँत में घुस जाना (ileocolic intussusception)।",
+     "meaning": "USG is the investigation of choice in children; absent wall flow, trapped fluid or free fluid may indicate compromised bowel, and USG can also guide reduction."
+    },
+    {
+     "en": "Multiple dilated fluid-filled small bowel loops (up to 3.6 cm) with to-and-fro peristalsis are seen, suggestive of mechanical small bowel obstruction.",
+     "hindi": "छोटी आँत के कई लूप पानी से भरे और फैले (3.6 सेमी तक) हैं, उनमें आगे-पीछे की हलचल है – आँतों में रुकावट (obstruction) का संकेत।",
+     "meaning": "Small bowel over about 2.5–3 cm with active to-and-fro peristalsis suggests mechanical obstruction; CT identifies the transition point and cause."
+    },
+    {
+     "en": "Dilated, fluid- and gas-filled bowel loops with absent peristalsis are seen, suggestive of paralytic ileus.",
+     "hindi": "आँतें फैली हुई हैं, उनमें पानी और गैस है पर कोई हलचल (peristalsis) नहीं – आँतों का सुस्त पड़ जाना (paralytic ileus)।",
+     "meaning": "Common after surgery, with electrolyte imbalance or peritonitis; aperistaltic loops in obstruction may also indicate late ischaemia."
+    },
+    {
+     "en": "Circumferential wall thickening (8 mm) of the terminal ileum and caecum with enlarged mesenteric lymph nodes is seen; ileocaecal tuberculosis and Crohn's disease are the main differentials.",
+     "hindi": "छोटी आँत के अंतिम हिस्से (terminal ileum) और सीकम की दीवार 8 मिमी मोटी है और पास की लसीका-ग्रंथियाँ बढ़ी हैं – आँतों की TB या क्रोन रोग की संभावना।",
+     "meaning": "USG shows bowel wall thickening but cannot distinguish TB from Crohn's; colonoscopy with biopsy and CT/MR enterography are needed."
+    },
+    {
+     "en": "Multiple enlarged, matted mesenteric lymph nodes, some with central necrosis, are seen.",
+     "hindi": "आँतों की झिल्ली (mesentery) में कई बढ़ी हुई, आपस में चिपकी लसीका-ग्रंथियाँ हैं, कुछ के बीच में गलाव (necrosis) है।",
+     "meaning": "Necrotic matted nodes are classically seen in abdominal tuberculosis in India, though lymphoma and metastases are differentials; tissue diagnosis may be needed."
+    },
+    {
+     "en": "A 1.5 cm defect is seen in the linea alba at the umbilicus with herniation of omentum, reducible on compression, suggestive of umbilical hernia.",
+     "hindi": "नाभि पर पेट की दीवार में 1.5 सेमी का छेद है जिससे चर्बी (omentum) बाहर निकलती है और दबाने पर वापस जाती है – नाभि का हर्निया।",
+     "meaning": "Neck size and content help surgical planning; absent reducibility, thickened bowel wall and absent flow suggest incarceration or strangulation."
+    },
+    {
+     "en": "Right inguinal hernia containing bowel loops with peristalsis is seen on Valsalva; the hernial sac is reducible.",
+     "hindi": "दाईं जाँघ के जोड़ (inguinal) में हर्निया है जिसमें खाँसने/ज़ोर लगाने पर हिलती हुई आँतें आती हैं; यह वापस अंदर चली जाती हैं।",
+     "meaning": "Dynamic scanning with Valsalva shows content and reducibility; the relation of the neck to the inferior epigastric vessels helps separate indirect from direct hernia."
+    },
+    {
+     "en": "An enhanced peritoneal stripe with reverberation artefacts is seen anterior to the liver, raising suspicion of pneumoperitoneum; erect chest X-ray or CT is advised.",
+     "hindi": "लिवर के आगे पेट की झिल्ली पर चमकीली रेखा और दोहराती चमक (reverberation) है – पेट में खाली हवा (pneumoperitoneum) का शक; खड़े होकर छाती का X-ray या CT कराएँ।",
+     "meaning": "Free air suggests perforated hollow viscus; USG can detect it but CT is the confirmatory test."
+    },
+    {
+     "en": "Evaluation of the retroperitoneum and bowel is limited by excessive bowel gas.",
+     "hindi": "आँतों में बहुत गैस होने के कारण पीछे के अंगों और आँतों की जाँच सीमित रही।",
+     "meaning": "States a technical limitation honestly; a repeat scan after preparation, or CT, may be needed if clinically important."
+    }
+   ]
+  },
+  {
+   "title": "Uterus & endometrium",
+   "items": [
+    {
+     "en": "Uterus is bulky (10.2 × 6.1 × 5.8 cm) with a well-defined hypoechoic intramural fibroid measuring 3.2 × 2.8 cm in the anterior wall.",
+     "hindi": "गर्भाशय बड़ा (10.2 × 6.1 × 5.8 सेमी) है और उसकी आगे की दीवार में 3.2 × 2.8 सेमी की साफ़ किनारों वाली रसौली (fibroid) है।",
+     "meaning": "Fibroids (leiomyomas) are the commonest uterine tumours; location, size and relation to the cavity determine symptoms and treatment options."
+    },
+    {
+     "en": "A submucosal fibroid (2.1 cm) is seen indenting the endometrial cavity, with less than 50% intramural component (FIGO type 1).",
+     "hindi": "2.1 सेमी की रसौली अंदरूनी परत के नीचे है और गर्भाशय की गुहा (cavity) में उभरी है – FIGO टाइप 1 सबम्यूकोसल फ़ाइब्रॉइड।",
+     "meaning": "Submucosal fibroids commonly cause heavy bleeding and infertility; saline infusion sonography or hysteroscopy defines cavity involvement."
+    },
+    {
+     "en": "Uterus is bulky and globular with asymmetric thickening of the posterior myometrium, myometrial cysts, fan-shaped shadowing and an ill-defined endometrial–myometrial junction, suggestive of adenomyosis.",
+     "hindi": "गर्भाशय बड़ा और गोल है, पीछे की दीवार ज़्यादा मोटी है, उसमें छोटे सिस्ट, पंखे जैसी छायाएँ और धुंधली अंदरूनी सीमा है – एडिनोमायोसिस का संकेत।",
+     "meaning": "These are MUSA consensus features; transvaginal scan is more accurate than transabdominal, and MRI helps when findings are uncertain or coexist with fibroids."
+    },
+    {
+     "en": "Endometrial thickness is 8 mm with a trilaminar appearance, consistent with late proliferative phase.",
+     "hindi": "अंदरूनी परत (endometrium) 8 मिमी की और तीन-परत वाली है – माहवारी चक्र के बीच के (late proliferative) चरण के अनुरूप।",
+     "meaning": "Normal cyclical endometrium; endometrial thickness must always be read against the day of the menstrual cycle."
+    },
+    {
+     "en": "Endometrium is thickened (14 mm) and heterogeneous in a postmenopausal woman with bleeding; endometrial sampling is advised.",
+     "hindi": "रजोनिवृत्ति (menopause) के बाद खून आने वाली महिला में अंदरूनी परत मोटी (14 मिमी) और असमान है; परत का नमूना (biopsy) लेने की सलाह।",
+     "meaning": "In postmenopausal bleeding, endometrium over 4 mm needs histological evaluation to exclude hyperplasia or carcinoma; USG cannot make that distinction."
+    },
+    {
+     "en": "Endometrial thickness is 3 mm in this postmenopausal woman, within normal limits.",
+     "hindi": "रजोनिवृत्ति के बाद अंदरूनी परत 3 मिमी है, जो सामान्य है।",
+     "meaning": "A thin (4 mm or less), well-seen endometrium has a very low risk of cancer, but persistent bleeding still needs gynaecological review."
+    },
+    {
+     "en": "A well-defined echogenic lesion (1.1 cm) is seen within the endometrial cavity with a single feeding vessel (pedicle artery sign), suggestive of endometrial polyp.",
+     "hindi": "गर्भाशय की गुहा में 1.1 सेमी की चमकीली गाँठ है जिसे एक ही नस से खून मिलता है (pedicle artery sign) – एंडोमेट्रियल पॉलिप।",
+     "meaning": "Best seen in the proliferative phase or with saline infusion; hysteroscopy confirms and removes it."
+    },
+    {
+     "en": "An intrauterine contraceptive device (Copper-T) is seen in situ within the endometrial cavity, with its upper end near the fundus.",
+     "hindi": "गर्भाशय की गुहा में कॉपर-टी अपनी सही जगह पर है, ऊपरी सिरा गर्भाशय के ऊपरी भाग (fundus) के पास है।",
+     "meaning": "Confirms correct IUCD position; 3D USG best shows the arms in the coronal plane."
+    },
+    {
+     "en": "The IUCD is displaced into the lower uterine segment/cervical canal.",
+     "hindi": "कॉपर-टी अपनी जगह से खिसककर गर्भाशय के निचले हिस्से/गर्भाशय-ग्रीवा (cervix) में आ गया है।",
+     "meaning": "A low-lying IUCD may be less effective; if the device is not seen in the uterus, an X-ray abdomen is needed to look for perforation or confirm expulsion."
+    },
+    {
+     "en": "A fluid collection with internal echoes is seen distending the endometrial cavity, suggestive of haematometra/pyometra; correlate clinically.",
+     "hindi": "गर्भाशय की गुहा में कणों वाला तरल भरा है – खून (haematometra) या मवाद (pyometra) जमा होना; जाँच से मिलान करें।",
+     "meaning": "Often due to cervical stenosis or obstruction; in postmenopausal women, underlying cervical or endometrial malignancy must be excluded."
+    },
+    {
+     "en": "Multiple small anechoic cysts are seen in the cervix, likely Nabothian cysts.",
+     "hindi": "गर्भाशय-ग्रीवा (cervix) में कई छोटे पानी वाले सिस्ट हैं – नैबोथियन सिस्ट, जो सामान्य और हानिरहित हैं।",
+     "meaning": "Common benign retention cysts that need no follow-up."
+    },
+    {
+     "en": "Two separate endometrial echoes are seen at the fundus, suggestive of a Müllerian duct anomaly (septate vs bicornuate uterus); 3D ultrasound or MRI is advised for classification.",
+     "hindi": "गर्भाशय के ऊपरी भाग में दो अलग अंदरूनी परतें दिख रही हैं – गर्भाशय की जन्मजात बनावट-भिन्नता (septate या bicornuate); 3D USG या MRI से पक्का करें।",
+     "meaning": "The external fundal contour, best seen on 3D USG or MRI, distinguishes septate (normal outer contour) from bicornuate (fundal cleft) uterus."
+    },
+    {
+     "en": "The cervix is bulky with an ill-defined heterogeneous hypoechoic mass showing increased vascularity; correlation with clinical examination and cervical biopsy is advised.",
+     "hindi": "गर्भाशय-ग्रीवा फूली हुई है और उसमें खून-बहाव वाली धुंधली गाँठ है; डॉक्टरी जाँच और ग्रीवा की बायोप्सी से मिलान की सलाह।",
+     "meaning": "Cervical cancer is diagnosed clinically and by biopsy; MRI is used for local staging and USG mainly looks for hydronephrosis and gross spread."
+    }
+   ]
+  },
+  {
+   "title": "Ovaries & adnexa",
+   "items": [
+    {
+     "en": "Both ovaries are enlarged (right 12.5 mL, left 13.1 mL) with multiple small peripherally arranged follicles and increased central stroma, suggestive of polycystic ovarian morphology.",
+     "hindi": "दोनों अंडाशय (ovaries) बड़े (दायाँ 12.5, बायाँ 13.1 मि.ली.) हैं और उनमें किनारों पर कई छोटे फ़ॉलिकल हैं, बीच का भाग बढ़ा है – पॉलीसिस्टिक ओवेरियन मॉर्फ़ोलॉजी (PCOM)।",
+     "meaning": "PCOM (volume 10 mL or more, or 20 or more follicles per ovary on a high-frequency transvaginal probe) is only one criterion of PCOS; it is not used within 8 years of menarche and the diagnosis needs clinical/biochemical correlation."
+    },
+    {
+     "en": "A well-defined thin-walled anechoic cyst measuring 3.5 cm is seen in the right ovary, likely a functional (follicular) cyst.",
+     "hindi": "दाएँ अंडाशय में 3.5 सेमी का पतली दीवार वाला साफ़ पानी का सिस्ट है – संभवतः हार्मोन से बनने वाला सामान्य (functional) सिस्ट।",
+     "meaning": "A simple cyst in a premenopausal woman is almost always benign (O-RADS 1 if 3 cm or less, O-RADS 2 if larger and under 10 cm); most resolve over 1–2 cycles."
+    },
+    {
+     "en": "A cyst with fine reticular (lace-like) internal echoes and a retracting clot, without internal vascularity, is seen in the left ovary, suggestive of haemorrhagic cyst; follow-up scan in 8–12 weeks is advised.",
+     "hindi": "बाएँ अंडाशय में जाली जैसी बारीक रेखाओं और सिकुड़ते थक्के वाला सिस्ट है जिसमें खून का बहाव नहीं है – खून भरा (haemorrhagic) सिस्ट; 8–12 हफ़्ते बाद दोबारा स्कैन कराएँ।",
+     "meaning": "A typical haemorrhagic cyst is benign and usually resolves; persistence on follow-up needs re-evaluation."
+    },
+    {
+     "en": "A unilocular cyst with homogeneous low-level (ground-glass) internal echoes and no vascularity is seen in the right ovary, suggestive of endometrioma.",
+     "hindi": "दाएँ अंडाशय में एक खाने वाला सिस्ट है जिसमें एक-से बारीक कण (ground-glass) भरे हैं और खून का बहाव नहीं – एंडोमेट्रियोमा ('चॉकलेट सिस्ट')।",
+     "meaning": "Associated with endometriosis, pain and infertility; any solid vascular component should prompt MRI because of a small malignancy risk."
+    },
+    {
+     "en": "A cystic lesion with an echogenic mural (Rokitansky) nodule showing posterior acoustic shadowing and echogenic lines and dots ('dot-dash' pattern) is seen, suggestive of mature cystic teratoma (dermoid).",
+     "hindi": "सिस्ट में एक चमकीली गाँठ (Rokitansky nodule) है जो छाया बनाती है, और बाल जैसी रेखाएँ-बिंदु हैं – डर्मॉइड सिस्ट (mature cystic teratoma)।",
+     "meaning": "Classic features of dermoid; it carries a risk of torsion, and CT/MRI can confirm fat."
+    },
+    {
+     "en": "Right ovary is enlarged (6.5 cm) and oedematous with peripherally displaced follicles and reduced intraovarian flow; ovarian torsion is suspected and urgent gynaecological review is advised.",
+     "hindi": "दायाँ अंडाशय बढ़ा (6.5 सेमी) और सूजा है, फ़ॉलिकल किनारों पर धकेले गए हैं और खून का बहाव कम है – अंडाशय में मरोड़ (torsion) का शक; तुरंत स्त्री-रोग विशेषज्ञ को दिखाएँ।",
+     "meaning": "Torsion is a clinical-surgical emergency; preserved Doppler flow does not exclude torsion, and a twisted pedicle (whirlpool sign) is a helpful sign."
+    },
+    {
+     "en": "A tubular, fluid-filled, folded structure with incomplete septa is seen in the left adnexa, separate from the ovary, suggestive of hydrosalpinx.",
+     "hindi": "बाईं तरफ़ अंडाशय से अलग एक मुड़ी हुई, पानी से भरी नली है जिसमें अधूरी दीवारें हैं – फ़ैलोपियन ट्यूब में पानी भरना (hydrosalpinx)।",
+     "meaning": "Usually sequel of PID, endometriosis or surgery and important in infertility; thick walls with cogwheel appearance suggest acute salpingitis/pyosalpinx."
+    },
+    {
+     "en": "A complex multiloculated adnexal collection with internal echoes and indistinct ovary is seen, suggestive of tubo-ovarian abscess in the clinical setting of pelvic inflammatory disease.",
+     "hindi": "अंडाशय और ट्यूब मिलकर एक जटिल मवाद वाला गुच्छा बन गए हैं – पेल्विक इन्फ़्लेमेटरी डिज़ीज़ (PID) में ट्यूबो-ओवेरियन फोड़ा।",
+     "meaning": "USG supports the clinical diagnosis of PID; it may also guide drainage."
+    },
+    {
+     "en": "A multilocular solid-cystic adnexal mass (9 × 8 cm) with thick septations, papillary projections and internal vascularity is seen, with mild ascites (O-RADS 5); further evaluation with MRI, CA-125 and gynae-oncology referral is advised.",
+     "hindi": "9 × 8 सेमी की ठोस-तरल मिली गाँठ है जिसमें मोटी दीवारें, उभार और खून का बहाव है, साथ में थोड़ा पानी – O-RADS 5 (कैंसर का ज़्यादा ख़तरा); MRI, CA-125 और कैंसर-विशेषज्ञ से मिलें।",
+     "meaning": "Solid vascular components, papillary projections and ascites are features of high malignancy risk; histology is required for diagnosis."
+    },
+    {
+     "en": "A dominant follicle measuring 19 mm is seen in the right ovary (follicular monitoring, day 13); endometrium 9 mm trilaminar.",
+     "hindi": "दाएँ अंडाशय में 19 मिमी का मुख्य फ़ॉलिकल है (माहवारी का 13वाँ दिन); अंदरूनी परत 9 मिमी, तीन-परत वाली।",
+     "meaning": "A follicle of about 18–25 mm is pre-ovulatory; serial scans document growth and rupture in infertility work-up."
+    },
+    {
+     "en": "The previously seen dominant follicle has collapsed with a small amount of free fluid in the pouch of Douglas, suggestive of recent ovulation.",
+     "hindi": "पहले दिखा मुख्य फ़ॉलिकल अब पिचक गया है और गर्भाशय के पीछे थोड़ा पानी है – हाल ही में अंडा निकलने (ovulation) का संकेत।",
+     "meaning": "Indirect evidence of ovulation used in follicular monitoring."
+    },
+    {
+     "en": "A thick-walled cystic structure with a peripheral ring of vascularity is seen in the left ovary, likely corpus luteum.",
+     "hindi": "बाएँ अंडाशय में मोटी दीवार वाली थैली है जिसके चारों ओर खून का बहाव का घेरा है – संभवतः कॉर्पस ल्यूटियम (अंडा निकलने के बाद बनने वाली सामान्य संरचना)।",
+     "meaning": "A normal post-ovulation structure; the peripheral 'ring of fire' pattern is also seen with ectopic pregnancy, so location (inside vs outside the ovary) matters."
+    },
+    {
+     "en": "Both ovaries are small and atrophic in this postmenopausal woman, consistent with age.",
+     "hindi": "रजोनिवृत्ति के बाद दोनों अंडाशय छोटे और सिकुड़े हैं – उम्र के अनुसार सामान्य।",
+     "meaning": "Postmenopausal ovaries are often difficult to see; non-visualisation without an adnexal mass is usually acceptable."
+    },
+    {
+     "en": "A simple anechoic cyst (4 cm) is seen in the left adnexa, separate from the ipsilateral ovary, likely paraovarian cyst.",
+     "hindi": "बाईं तरफ़ अंडाशय से अलग 4 सेमी का साफ़ पानी का सिस्ट है – संभवतः पैराओवेरियन सिस्ट।",
+     "meaning": "Separation from the ovary (the ovary moves apart on probe pressure) distinguishes it from an ovarian cyst; it is usually benign."
+    }
+   ]
+  },
+  {
+   "title": "Obstetrics",
+   "items": [
+    {
+     "en": "Single live intrauterine gestation corresponding to 8 weeks 1 day by CRL (17 mm); cardiac activity present (FHR 160 bpm).",
+     "hindi": "गर्भाशय में एक जीवित गर्भ है; CRL (17 मिमी) के अनुसार 8 हफ़्ते 1 दिन; दिल की धड़कन है (160 प्रति मिनट)।",
+     "meaning": "Confirms intrauterine location, viability and dating; CRL between 7 and 14 weeks is the most accurate dating method."
+    },
+    {
+     "en": "An intrauterine gestational sac (MSD 12 mm) with a yolk sac is seen; no embryo is visualised yet. Early pregnancy of uncertain viability; follow-up scan in 7–10 days is advised.",
+     "hindi": "गर्भाशय में गर्भ की थैली (MSD 12 मिमी) और योक सैक दिख रहे हैं, पर भ्रूण अभी नहीं दिखा – शुरुआती गर्भ जिसकी जीवितता अभी तय नहीं; 7–10 दिन बाद दोबारा स्कैन कराएँ।",
+     "meaning": "This may simply be very early pregnancy; failure must not be diagnosed unless SRU criteria are met."
+    },
+    {
+     "en": "A gestational sac with MSD 27 mm and no embryo is seen, findings diagnostic of failed pregnancy (anembryonic pregnancy).",
+     "hindi": "गर्भ की थैली 27 मिमी की है पर उसमें भ्रूण नहीं है – यह असफल गर्भ (anembryonic pregnancy/blighted ovum) की पुष्टि करता है।",
+     "meaning": "Per SRU criteria, MSD of 25 mm or more with no embryo on transvaginal scan is diagnostic of pregnancy failure."
+    },
+    {
+     "en": "An embryo with CRL 8 mm is seen without cardiac activity, consistent with missed miscarriage.",
+     "hindi": "8 मिमी के भ्रूण में दिल की धड़कन नहीं है – गर्भ रुक जाना (missed miscarriage)।",
+     "meaning": "Per SRU criteria, CRL of 7 mm or more without cardiac activity on transvaginal scan is diagnostic of pregnancy failure."
+    },
+    {
+     "en": "No intrauterine gestational sac is seen; a heterogeneous adnexal mass separate from the left ovary with moderate echogenic free fluid in the pouch of Douglas is noted in this patient with positive urine pregnancy test, suggestive of ectopic pregnancy.",
+     "hindi": "गर्भाशय में गर्भ नहीं है; बाईं तरफ़ अंडाशय से अलग एक गाँठ और गर्भाशय के पीछे खून जैसा पानी है, पेशाब में प्रेग्नेंसी टेस्ट पॉज़िटिव है – बच्चेदानी से बाहर का गर्भ (ectopic pregnancy) का संकेत।",
+     "meaning": "An emergency; serum beta-hCG and immediate gynaecological review are required, and echogenic fluid suggests haemoperitoneum."
+    },
+    {
+     "en": "Nuchal translucency measures 1.6 mm at CRL 62 mm, within normal limits; nasal bone is visualised.",
+     "hindi": "CRL 62 मिमी पर गर्दन के पीछे का पानी (NT) 1.6 मिमी है, जो सामान्य है; नाक की हड्डी दिख रही है।",
+     "meaning": "NT is measured at CRL 45–84 mm (11–13+6 weeks) and combined with age and serum markers to estimate aneuploidy risk; it is a screening test, not a diagnosis."
+    },
+    {
+     "en": "Single live intrauterine fetus in cephalic presentation with average gestational age of 32 weeks 3 days (±2 weeks); estimated fetal weight 1850 g.",
+     "hindi": "गर्भ में एक जीवित शिशु है जिसका सिर नीचे है; औसत गर्भावस्था 32 हफ़्ते 3 दिन (±2 हफ़्ते); अनुमानित वज़न 1850 ग्राम।",
+     "meaning": "Third-trimester biometry has wider error (±2–3 weeks, EFW about ±15%), so growth is judged against the early-pregnancy dating, not by re-dating."
+    },
+    {
+     "en": "Placenta is anterior, low-lying, with its lower edge 15 mm from the internal os; follow-up transvaginal scan at 32 weeks is advised.",
+     "hindi": "आँवल (placenta) आगे की दीवार पर नीचे है; उसका किनारा गर्भाशय-मुख (internal os) से 15 मिमी दूर है – 32 हफ़्ते पर योनि-मार्ग (TVS) से दोबारा स्कैन कराएँ।",
+     "meaning": "A placental edge less than 20 mm from the os is 'low-lying'; many migrate upward as the lower segment forms."
+    },
+    {
+     "en": "Placenta completely covers the internal cervical os, consistent with placenta praevia.",
+     "hindi": "आँवल (placenta) गर्भाशय-मुख को पूरी तरह ढक रहा है – प्लेसेंटा प्रीविया।",
+     "meaning": "Risk of antepartum haemorrhage; with a previous caesarean scar, placenta accreta spectrum must be actively looked for."
+    },
+    {
+     "en": "Liquor is adequate (AFI 12 cm).",
+     "hindi": "गर्भ का पानी (liquor) पर्याप्त है (AFI 12 सेमी)।",
+     "meaning": "AFI between 5 and 24 cm (or deepest pocket 2–8 cm) is normal."
+    },
+    {
+     "en": "Liquor is reduced (AFI 4.2 cm; single deepest pocket 1.8 cm), suggestive of oligohydramnios.",
+     "hindi": "गर्भ का पानी कम है (AFI 4.2 सेमी; सबसे गहरी जेब 1.8 सेमी) – ओलिगोहाइड्रैम्नियोस।",
+     "meaning": "Causes include ruptured membranes, placental insufficiency/FGR, post-term pregnancy and fetal renal anomalies; the deepest-pocket method causes fewer unnecessary interventions."
+    },
+    {
+     "en": "Liquor is increased (AFI 28 cm; single deepest pocket 9 cm), suggestive of polyhydramnios.",
+     "hindi": "गर्भ का पानी ज़्यादा है (AFI 28 सेमी; सबसे गहरी जेब 9 सेमी) – पॉलीहाइड्रैम्नियोस।",
+     "meaning": "Often idiopathic or due to maternal diabetes, but fetal GI obstruction, neuromuscular and other anomalies must be looked for."
+    },
+    {
+     "en": "Umbilical artery Doppler shows absent end-diastolic flow; urgent obstetric review is advised.",
+     "hindi": "नाल की धमनी (umbilical artery) डॉप्लर में डायस्टोल के समय खून का बहाव नहीं है – तुरंत प्रसूति विशेषज्ञ से मिलें।",
+     "meaning": "AEDF indicates severe placental insufficiency and is associated with high perinatal risk; reversed flow is even more ominous."
+    },
+    {
+     "en": "Estimated fetal weight is below the 10th centile with raised umbilical artery PI and reduced middle cerebral artery PI (low cerebroplacental ratio), suggestive of fetal growth restriction with brain-sparing.",
+     "hindi": "शिशु का अनुमानित वज़न 10वें परसेंटाइल से कम है, नाल की धमनी में रुकावट बढ़ी है और दिमाग़ की धमनी में बहाव बढ़ा है (brain-sparing) – गर्भ में शिशु की बढ़त रुकना (FGR)।",
+     "meaning": "Doppler helps distinguish placental FGR from a constitutionally small fetus and guides monitoring frequency and delivery timing."
+    },
+    {
+     "en": "Cervical length measures 22 mm at 22 weeks on transvaginal scan, suggestive of short cervix.",
+     "hindi": "22 हफ़्ते पर योनि-मार्ग स्कैन में गर्भाशय-ग्रीवा की लंबाई 22 मिमी है – छोटी ग्रीवा (short cervix)।",
+     "meaning": "Cervical length under 25 mm before 24 weeks increases the risk of preterm birth."
+    },
+    {
+     "en": "Atrial width of the lateral ventricle measures 12 mm, suggestive of mild ventriculomegaly.",
+     "hindi": "दिमाग़ के पार्श्व वेंट्रिकल की चौड़ाई 12 मिमी है – हल्का फैलाव (mild ventriculomegaly)।",
+     "meaning": "Atrial width of 10 mm or more is ventriculomegaly; detailed neurosonography, infection screen and karyotype/microarray are considered."
+    },
+    {
+     "en": "Dichorionic diamniotic twin pregnancy with a lambda (twin-peak) sign at the inter-twin membrane.",
+     "hindi": "जुड़वाँ गर्भ, दोनों के अलग आँवल और अलग थैली (DCDA) – झिल्ली के मिलने की जगह पर 'लैम्ब्डा' (twin-peak) चिह्न।",
+     "meaning": "Chorionicity is best determined in the first trimester; a T-sign indicates monochorionic twins, who need closer surveillance (e.g. for TTTS)."
+    },
+    {
+     "en": "No fetal cardiac activity is seen in a fetus of 30 weeks, with overlapping skull bones, consistent with intrauterine fetal death.",
+     "hindi": "30 हफ़्ते के शिशु में दिल की धड़कन नहीं है और सिर की हड्डियाँ एक-दूसरे पर चढ़ी हैं – गर्भ में शिशु की मृत्यु (IUFD)।",
+     "meaning": "Absent cardiac activity confirmed on careful real-time (and colour Doppler) scanning is diagnostic; skull overlap develops days after death."
+    },
+    {
+     "en": "I declare that while conducting this ultrasonography, I have neither detected nor disclosed the sex of the fetus to anybody in any manner (PC-PNDT Act).",
+     "hindi": "मैं घोषणा करता/करती हूँ कि इस सोनोग्राफ़ी के दौरान मैंने भ्रूण का लिंग न तो पता किया और न ही किसी को किसी भी तरह बताया (PC-PNDT क़ानून)।",
+     "meaning": "Mandatory declaration in Indian obstetric scan reports and Form F under the PC-PNDT Act, 1994; sex determination is a punishable offence."
+    }
+   ]
+  },
+  {
+   "title": "Scrotum & testes",
+   "items": [
+    {
+     "en": "A large anechoic fluid collection surrounding the right testis is seen, suggestive of right hydrocele; the testis is normal.",
+     "hindi": "दाएँ अंडकोष (testis) के चारों ओर बहुत सारा साफ़ पानी है – हाइड्रोसील; अंडकोष ख़ुद सामान्य है।",
+     "meaning": "USG confirms the diagnosis and, importantly, checks the testis for an underlying tumour or infection; internal echoes suggest haematocele or pyocele."
+    },
+    {
+     "en": "Dilated tortuous veins of the left pampiniform plexus (maximum 3.5 mm) with reflux on Valsalva manoeuvre are seen, suggestive of left varicocele.",
+     "hindi": "बाएँ अंडकोष की नसें मुड़ी और फैली (3.5 मिमी तक) हैं और ज़ोर लगाने (Valsalva) पर खून उल्टा बहता है – बाईं वैरिकोसील।",
+     "meaning": "Varicocele is common and may affect fertility; an isolated right-sided or non-decompressing varicocele should prompt a search for an abdominal/retroperitoneal mass."
+    },
+    {
+     "en": "Left epididymis is enlarged (head 14 mm) and hypoechoic with increased colour flow, suggestive of acute epididymitis.",
+     "hindi": "बाईं एपिडिडिमिस बड़ी (head 14 मिमी), गहरी और ज़्यादा खून-बहाव वाली है – एपिडिडिमाइटिस (सूजन/संक्रमण)।",
+     "meaning": "Hyperaemia on colour Doppler is the key sign; follow-up ensures resolution and excludes abscess or associated orchitis."
+    },
+    {
+     "en": "Right testis is enlarged and heterogeneous with absent intratesticular colour flow compared with the normal left testis, and a twisted spermatic cord (whirlpool sign) is seen; findings are suggestive of testicular torsion. Urgent urology opinion is advised.",
+     "hindi": "दायाँ अंडकोष सूजा और असमान है, उसमें खून का बहाव नहीं है और नस की डोरी में मरोड़ (whirlpool sign) है – अंडकोष में मरोड़ (torsion); तुरंत यूरोलॉजिस्ट को दिखाएँ।",
+     "meaning": "A surgical emergency where salvage depends on time; partial or intermittent torsion may show some flow, so a strong clinical suspicion should not be delayed for imaging."
+    },
+    {
+     "en": "A well-defined hypoechoic intratesticular lesion (1.8 cm) with internal vascularity is seen in the left testis; testicular neoplasm needs to be ruled out and tumour markers are advised.",
+     "hindi": "बाएँ अंडकोष के अंदर 1.8 सेमी की गहरी गाँठ है जिसमें खून का बहाव है – अंडकोष के ट्यूमर की संभावना; ट्यूमर मार्कर (AFP, β-hCG, LDH) जाँचें।",
+     "meaning": "A solid intratesticular mass in an adult is malignant until proven otherwise; trans-scrotal biopsy is avoided and urology referral is needed."
+    },
+    {
+     "en": "Multiple tiny non-shadowing echogenic foci are seen in both testes, suggestive of testicular microlithiasis.",
+     "hindi": "दोनों अंडकोषों में कई छोटे चमकीले कण हैं जो छाया नहीं बनाते – टेस्टिकुलर माइक्रोलिथियासिस।",
+     "meaning": "Commonly defined as five or more microliths per image; if isolated without risk factors, self-examination is usually advised rather than routine USG follow-up."
+    },
+    {
+     "en": "A 1.2 cm anechoic cyst is seen in the head of the right epididymis, suggestive of epididymal cyst/spermatocele.",
+     "hindi": "दाईं एपिडिडिमिस के सिर पर 1.2 सेमी का पानी का सिस्ट है – एपिडिडिमल सिस्ट या स्पर्मेटोसील, जो हानिरहित है।",
+     "meaning": "Benign and common; the two cannot be reliably distinguished on USG and the distinction rarely matters."
+    },
+    {
+     "en": "The right testis is not visualised in the scrotum; a small oval hypoechoic structure (1.5 × 0.8 cm), likely the testis, is seen in the right inguinal canal, suggestive of undescended testis.",
+     "hindi": "दायाँ अंडकोष थैली (scrotum) में नहीं है; दाईं जाँघ की नली (inguinal canal) में 1.5 × 0.8 सेमी की अंडाकार संरचना है – संभवतः न उतरा हुआ अंडकोष (undescended testis)।",
+     "meaning": "USG locates most inguinal testes, but a non-visualised testis does not mean it is absent; intra-abdominal testes need laparoscopy or MRI."
+    },
+    {
+     "en": "The right testis is enlarged and hypoechoic with markedly increased vascularity, suggestive of orchitis.",
+     "hindi": "दायाँ अंडकोष बड़ा, गहरा और बहुत ज़्यादा खून-बहाव वाला है – ऑर्काइटिस (अंडकोष में सूजन/संक्रमण), जैसे गलसुआ (mumps) में।",
+     "meaning": "Often accompanies epididymitis or mumps; follow-up may be needed to exclude abscess or later atrophy."
+    },
+    {
+     "en": "Discontinuity of the tunica albuginea with a heterogeneous testicular contour and haematocele is seen, suggestive of testicular rupture.",
+     "hindi": "अंडकोष की बाहरी झिल्ली (tunica albuginea) फटी है, अंडकोष की बनावट बिगड़ी है और खून जमा है – चोट से अंडकोष का फटना (testicular rupture)।",
+     "meaning": "A surgical emergency after blunt trauma; early exploration improves testicular salvage."
+    },
+    {
+     "en": "The left testis is smaller than the right (volume 9 mL versus 15 mL), suggestive of left testicular atrophy.",
+     "hindi": "बायाँ अंडकोष दाएँ से छोटा है (9 मि.ली. बनाम 15 मि.ली.) – बाएँ अंडकोष का सिकुड़ना (atrophy)।",
+     "meaning": "Causes include varicocele, previous torsion, orchitis or maldescent; testicular volume asymmetry is clinically relevant in infertility evaluation."
+    },
+    {
+     "en": "A right inguinoscrotal hernia containing omentum is seen, separate from the right testis.",
+     "hindi": "दाईं जाँघ के जोड़ से अंडकोष की थैली तक हर्निया है जिसमें चर्बी (omentum) है; अंडकोष अलग और सामान्य है।",
+     "meaning": "Distinguishes a hernia from other scrotal swellings; bowel content with absent peristalsis or flow raises concern for strangulation."
+    }
+   ]
+  },
+  {
+   "title": "Thyroid & neck",
+   "items": [
+    {
+     "en": "A well-defined solid isoechoic nodule measuring 1.8 × 1.2 cm with smooth margins and no echogenic foci is seen in the right lobe (ACR TI-RADS 3); follow-up ultrasound is advised.",
+     "hindi": "थायरॉयड के दाएँ लोब में 1.8 × 1.2 सेमी की ठोस, आसपास जैसी चमक वाली, चिकने किनारों वाली गाँठ है (TI-RADS 3); आगे फ़ॉलो-अप स्कैन की सलाह।",
+     "meaning": "TR3 (mildly suspicious): FNA is recommended at 2.5 cm or more and follow-up at 1.5 cm or more."
+    },
+    {
+     "en": "A solid markedly hypoechoic, taller-than-wide nodule (1.2 cm) with punctate echogenic foci is seen in the left lobe (ACR TI-RADS 5); FNAC is advised.",
+     "hindi": "बाएँ लोब में 1.2 सेमी की ठोस, बहुत गहरी, चौड़ाई से ज़्यादा ऊँची गाँठ है जिसमें बारीक चमकीले कण (microcalcification) हैं – TI-RADS 5; सुई से जाँच (FNAC) की सलाह।",
+     "meaning": "TR5 (highly suspicious): FNA is recommended at 1 cm or more; papillary carcinoma is the main concern."
+    },
+    {
+     "en": "A purely cystic (anechoic) nodule measuring 1.5 cm is seen in the left lobe (ACR TI-RADS 1), benign.",
+     "hindi": "बाएँ लोब में 1.5 सेमी की पूरी तरह पानी वाली गाँठ (सिस्ट) है – TI-RADS 1, हानिरहित।",
+     "meaning": "Purely cystic and spongiform nodules are benign and need no FNA."
+    },
+    {
+     "en": "A spongiform nodule composed of multiple tiny cystic spaces is seen in the right lobe (ACR TI-RADS 1).",
+     "hindi": "दाएँ लोब में स्पंज जैसी (कई छोटे-छोटे पानी वाले खानों वाली) गाँठ है – TI-RADS 1, हानिरहित।",
+     "meaning": "Spongiform appearance indicates a benign colloid/hyperplastic nodule."
+    },
+    {
+     "en": "Thyroid gland is diffusely enlarged with heterogeneous hypoechoic echotexture, micronodulation and echogenic fibrous septa, suggestive of chronic lymphocytic (Hashimoto's) thyroiditis; correlate with thyroid function and anti-TPO antibodies.",
+     "hindi": "थायरॉयड पूरा बढ़ा हुआ, असमान और गहरा है, उसमें छोटी गाँठें और चमकीली रेखाएँ हैं – हाशिमोटो थायरॉयडाइटिस का संकेत; थायरॉयड टेस्ट और anti-TPO से मिलान करें।",
+     "meaning": "USG supports but does not diagnose Hashimoto's thyroiditis, which is confirmed by antibodies; nodules in such glands are assessed with the same TI-RADS criteria."
+    },
+    {
+     "en": "Thyroid gland is diffusely enlarged and hypoechoic with markedly increased vascularity ('thyroid inferno') on colour Doppler, suggestive of Graves' disease; correlate with thyroid function tests.",
+     "hindi": "थायरॉयड बढ़ा और गहरा है, कलर डॉप्लर पर बहुत ज़्यादा खून का बहाव ('थायरॉयड इन्फ़र्नो') है – ग्रेव्स रोग का संकेत; थायरॉयड टेस्ट से मिलान करें।",
+     "meaning": "Marked hypervascularity supports hyperthyroidism of Graves' disease rather than destructive thyroiditis, which usually shows reduced flow."
+    },
+    {
+     "en": "Both thyroid lobes are enlarged with multiple nodules of varying sizes and echogenicity, suggestive of multinodular goitre; the dominant nodule in the right lobe is TI-RADS 3 (2.6 cm).",
+     "hindi": "थायरॉयड के दोनों लोब बढ़े हैं और उनमें अलग-अलग आकार की कई गाँठें हैं – मल्टीनोड्यूलर गॉइटर; दाएँ लोब की सबसे बड़ी गाँठ (2.6 सेमी) TI-RADS 3 है।",
+     "meaning": "Each significant nodule is scored separately (up to four most suspicious); retrosternal extent and tracheal compression need CT or clinical assessment."
+    },
+    {
+     "en": "Multiple enlarged round hypoechoic lymph nodes with loss of the fatty hilum, intranodal necrosis and matting are seen at left level V; tubercular lymphadenitis is a strong consideration and FNAC is advised.",
+     "hindi": "गर्दन के बाएँ लेवल V में कई बढ़ी, गोल, गहरी लसीका-ग्रंथियाँ हैं जिनका चर्बी वाला केंद्र मिट गया है, अंदर गलाव है और वे आपस में चिपकी हैं – TB की संभावना ज़्यादा; FNAC की सलाह।",
+     "meaning": "Necrosis and matting are typical of tuberculosis in India, but metastatic nodes (e.g. from papillary thyroid or squamous cancers) can look similar, so cytology is essential."
+    },
+    {
+     "en": "Multiple small oval lymph nodes with preserved echogenic fatty hilum and hilar vascularity are seen at bilateral level II, likely reactive.",
+     "hindi": "गर्दन के दोनों तरफ़ लेवल II में कई छोटी अंडाकार लसीका-ग्रंथियाँ हैं जिनका चर्बी वाला केंद्र और बीच से खून का बहाव सामान्य है – संभवतः सामान्य प्रतिक्रिया (reactive) वाली।",
+     "meaning": "An oval shape (long-to-short axis ratio over 2), echogenic hilum and hilar vascularity are benign features."
+    },
+    {
+     "en": "A well-defined anechoic cystic lesion (2.2 cm) is seen in the midline of the neck in relation to the hyoid bone, suggestive of thyroglossal duct cyst; the thyroid gland is normally located.",
+     "hindi": "गर्दन के बीच में हायॉइड हड्डी के पास 2.2 सेमी का पानी वाला सिस्ट है – थायरोग्लॉसल डक्ट सिस्ट; थायरॉयड अपनी सही जगह पर है।",
+     "meaning": "Confirming a normally sited thyroid before surgery is important so that ectopic thyroid tissue is not removed."
+    },
+    {
+     "en": "A well-defined oval hypoechoic lesion (1.4 × 0.8 cm) with a polar feeding vessel is seen posterior to the inferior pole of the left thyroid lobe, suggestive of parathyroid adenoma; correlate with serum calcium and PTH.",
+     "hindi": "बाएँ थायरॉयड लोब के निचले सिरे के पीछे 1.4 × 0.8 सेमी की अंडाकार गहरी गाँठ है जिसे एक सिरे से नस मिलती है – पैराथायरॉयड एडिनोमा का संकेत; कैल्शियम और PTH से मिलान करें।",
+     "meaning": "USG combined with sestamibi scan (or 4D-CT) localises adenomas before surgery; imaging is for localisation, not diagnosis, of hyperparathyroidism."
+    },
+    {
+     "en": "A 7 mm calculus is seen in the left submandibular (Wharton's) duct with ductal dilatation and an enlarged gland, suggestive of sialolithiasis.",
+     "hindi": "बाईं सबमैंडिबुलर लार-ग्रंथि की नली में 7 मिमी की पथरी है, नली फैली है और ग्रंथि सूजी है – लार-ग्रंथि की पथरी (sialolithiasis)।",
+     "meaning": "The submandibular gland is the commonest site of salivary stones; small or non-calcified stones may be missed."
+    }
+   ]
+  },
+  {
+   "title": "Breast",
+   "items": [
+    {
+     "en": "An oval, circumscribed, parallel (wider-than-tall) hypoechoic mass measuring 2.1 × 1.4 cm is seen in the right breast at 10 o'clock, 3 cm from the nipple, likely fibroadenoma (BI-RADS 3); follow-up ultrasound in 6 months is advised.",
+     "hindi": "दाएँ स्तन में 10 बजे की दिशा, निप्पल से 3 सेमी दूर, 2.1 × 1.4 सेमी की अंडाकार, साफ़ किनारों वाली, चौड़ाई में फैली गाँठ है – संभवतः फ़ाइब्रोएडिनोमा (BI-RADS 3); 6 महीने बाद दोबारा स्कैन।",
+     "meaning": "BI-RADS 3 means probably benign (malignancy risk 2% or less); short-interval follow-up or biopsy depending on clinical concern."
+    },
+    {
+     "en": "An irregular, non-parallel (taller-than-wide) hypoechoic mass with spiculated margins and posterior acoustic shadowing is seen in the left breast at 2 o'clock, highly suggestive of malignancy (BI-RADS 5); core biopsy is advised.",
+     "hindi": "बाएँ स्तन में 2 बजे की दिशा में अनियमित, ऊँचाई में बढ़ी, काँटेदार किनारों वाली गाँठ है जो पीछे छाया बनाती है – कैंसर की बहुत ज़्यादा संभावना (BI-RADS 5); कोर बायोप्सी की सलाह।",
+     "meaning": "BI-RADS 5 carries 95% or greater likelihood of malignancy; tissue diagnosis and axillary assessment are needed."
+    },
+    {
+     "en": "A simple anechoic cyst (1.2 cm) with thin wall and posterior acoustic enhancement is seen in the left breast (BI-RADS 2).",
+     "hindi": "बाएँ स्तन में 1.2 सेमी का साफ़ पानी वाला, पतली दीवार का सिस्ट है – BI-RADS 2 (हानिरहित)।",
+     "meaning": "Simple cysts are benign and need no follow-up; aspiration is done only for symptoms."
+    },
+    {
+     "en": "A cyst with homogeneous low-level internal echoes and no solid component or vascularity is seen (complicated cyst, BI-RADS 3).",
+     "hindi": "सिस्ट में एक-से बारीक कण हैं पर कोई ठोस भाग या खून का बहाव नहीं है – कॉम्प्लिकेटेड सिस्ट (BI-RADS 3)।",
+     "meaning": "Usually benign; follow-up or aspiration is advised, and any solid vascular component raises the category."
+    },
+    {
+     "en": "An ill-defined collection with internal debris, surrounding oedema and peripheral hyperaemia is seen in the right breast of this lactating woman, suggestive of breast abscess.",
+     "hindi": "स्तनपान कराने वाली महिला के दाएँ स्तन में मवाद वाला जमाव है, आसपास सूजन और खून का बहाव बढ़ा है – स्तन में फोड़ा (abscess)।",
+     "meaning": "USG differentiates abscess from mastitis and guides aspiration or drainage; a non-resolving 'abscess' in a non-lactating woman needs evaluation for malignancy."
+    },
+    {
+     "en": "Dilated retroareolar ducts (up to 4 mm) with echogenic contents are seen, suggestive of duct ectasia.",
+     "hindi": "निप्पल के पीछे की दूध की नलियाँ फैली (4 मिमी तक) हैं और उनमें गाढ़ा पदार्थ है – डक्ट एक्टेसिया।",
+     "meaning": "A benign condition of perimenopausal women; an intraductal solid vascular lesion would instead suggest papilloma and need biopsy."
+    },
+    {
+     "en": "Bilateral breasts show normal fibroglandular parenchyma with no focal solid or cystic lesion (BI-RADS 1).",
+     "hindi": "दोनों स्तनों की बनावट सामान्य है, कोई गाँठ या सिस्ट नहीं – BI-RADS 1 (सामान्य)।",
+     "meaning": "Negative study; USG does not replace mammography for screening women aged 40 years and above."
+    },
+    {
+     "en": "An enlarged left axillary lymph node with eccentric cortical thickening (4 mm) and effaced fatty hilum is seen.",
+     "hindi": "बाईं बगल (axilla) की लसीका-ग्रंथि बढ़ी है, उसकी बाहरी परत एक तरफ़ 4 मिमी मोटी है और चर्बी वाला केंद्र दब गया है।",
+     "meaning": "Cortical thickness over 3 mm (commonly quoted) or loss of the fatty hilum is suspicious and may need FNAC or core biopsy."
+    },
+    {
+     "en": "Correlation with mammography is advised for complete evaluation.",
+     "hindi": "पूरी जाँच के लिए मैमोग्राफ़ी से मिलान करवाने की सलाह दी जाती है।",
+     "meaning": "USG and mammography are complementary; microcalcifications and architectural distortion are better shown on mammography."
+    },
+    {
+     "en": "Breast implants are seen intact with no evidence of intracapsular or extracapsular rupture on ultrasound.",
+     "hindi": "स्तन इम्प्लांट सही-सलामत हैं; अल्ट्रासाउंड पर फटने के कोई संकेत नहीं।",
+     "meaning": "MRI is the most sensitive test for implant rupture; USG findings such as the stepladder or snowstorm signs suggest rupture."
+    }
+   ]
+  },
+  {
+   "title": "Vascular Doppler",
+   "items": [
+    {
+     "en": "Left common femoral and popliteal veins are non-compressible, distended and contain echogenic intraluminal thrombus with absent colour flow, suggestive of acute deep vein thrombosis.",
+     "hindi": "बाएँ पैर की फ़ीमोरल और पॉप्लिटियल नसें दबाने पर नहीं दबतीं, फूली हैं और उनमें खून का थक्का है, कलर फ़्लो नहीं – डीप वेन थ्रॉम्बोसिस (DVT)।",
+     "meaning": "Non-compressibility is the key diagnostic sign; distension and hypoechoic thrombus suggest an acute rather than chronic clot."
+    },
+    {
+     "en": "Right lower limb deep veins are fully compressible with normal phasic flow and augmentation; no evidence of deep vein thrombosis.",
+     "hindi": "दाएँ पैर की गहरी नसें पूरी तरह दबती हैं, साँस के साथ बहाव और दबाने पर बहाव-वृद्धि सामान्य है – DVT नहीं है।",
+     "meaning": "A negative complete compression study largely excludes proximal DVT; limited studies may need a repeat in about a week if symptoms persist."
+    },
+    {
+     "en": "Incompetent saphenofemoral junction with reflux lasting more than 0.5 seconds on Valsalva and dilated tortuous great saphenous vein tributaries, consistent with primary varicose veins.",
+     "hindi": "जाँघ के जोड़ पर सैफ़ीनो-फ़ीमोरल जंक्शन का वाल्व ख़राब है, ज़ोर लगाने पर 0.5 सेकंड से ज़्यादा खून उल्टा बहता है और ग्रेट सैफ़ीनस नस की शाखाएँ फूली-मुड़ी हैं – वैरिकोज़ वेन्स।",
+     "meaning": "Reflux over 0.5 s in superficial veins (over 1 s in femoral/popliteal veins) is the commonly used threshold; mapping guides treatment."
+    },
+    {
+     "en": "A heterogeneous plaque at the origin of the right ICA causes 50–69% stenosis (PSV 160 cm/s, ICA/CCA ratio 2.5).",
+     "hindi": "दाईं इंटरनल कैरोटिड धमनी (ICA) के शुरू में असमान प्लाक है जो 50–69% रुकावट कर रहा है (PSV 160 सेमी/सेकंड, ICA/CCA अनुपात 2.5)।",
+     "meaning": "Graded by SRU consensus velocity criteria; management depends on symptoms and degree of stenosis, and CTA/MRA may confirm."
+    },
+    {
+     "en": "Carotid intima-media thickness is increased (1.1 mm) bilaterally, without plaque.",
+     "hindi": "दोनों तरफ़ कैरोटिड धमनी की अंदरूनी-बीच वाली परत की मोटाई (CIMT) 1.1 मिमी है, जो बढ़ी हुई है; प्लाक नहीं है।",
+     "meaning": "CIMT over 0.9 mm (commonly quoted) is a marker of subclinical atherosclerosis and cardiovascular risk."
+    },
+    {
+     "en": "The infrarenal abdominal aorta is aneurysmally dilated to 4.6 cm (outer-to-outer) over a length of 6 cm with eccentric mural thrombus, suggestive of abdominal aortic aneurysm.",
+     "hindi": "गुर्दों के नीचे पेट की महाधमनी (aorta) 6 सेमी लंबाई में 4.6 सेमी तक फूली है और उसकी दीवार पर थक्का जमा है – एब्डॉमिनल एओर्टिक एन्यूरिज़्म (AAA)।",
+     "meaning": "An aorta of 3 cm or more is aneurysmal; size and growth rate decide surveillance interval and referral, and CTA is used for planning repair."
+    },
+    {
+     "en": "Tardus-parvus waveforms are seen in the right intrarenal arteries with prolonged acceleration time, suggestive of proximal right renal artery stenosis.",
+     "hindi": "दाएँ गुर्दे के अंदर की धमनियों में धीमा और कमज़ोर (tardus-parvus) बहाव है – दाईं रीनल धमनी की शुरुआत में सिकुड़न (stenosis) का संकेत।",
+     "meaning": "An indirect sign of upstream stenosis; direct signs are renal artery PSV over about 180–200 cm/s and renal-aortic ratio over 3.5, with CTA/MRA confirmation."
+    },
+    {
+     "en": "The portal vein is distended with echogenic intraluminal thrombus and no colour flow, suggestive of portal vein thrombosis.",
+     "hindi": "पोर्टल वेन फूली है और उसमें चमकीला थक्का है, खून का बहाव नहीं – पोर्टल वेन थ्रॉम्बोसिस।",
+     "meaning": "Flow within the thrombus suggests tumour thrombus (e.g. from HCC); chronic cases show cavernous transformation with periportal collaterals."
+    },
+    {
+     "en": "Hepatofugal (reversed) flow is seen in the main portal vein, consistent with advanced portal hypertension.",
+     "hindi": "मुख्य पोर्टल वेन में खून लिवर से बाहर की ओर (उल्टा – hepatofugal) बह रहा है – गंभीर पोर्टल हाइपरटेंशन।",
+     "meaning": "Reversed portal flow indicates advanced portal hypertension with portosystemic shunting."
+    },
+    {
+     "en": "A pseudoaneurysm sac (2.4 cm) with a swirling 'yin-yang' colour pattern and to-and-fro flow in its neck is seen arising from the right common femoral artery at the puncture site.",
+     "hindi": "सुई लगाने की जगह पर दाईं फ़ीमोरल धमनी से जुड़ी 2.4 सेमी की थैली है जिसमें खून 'यिन-यांग' की तरह घूमता है और गर्दन में आगे-पीछे बहता है – स्यूडोएन्यूरिज़्म।",
+     "meaning": "A complication of arterial puncture; USG-guided compression or thrombin injection are treatment options decided by the treating team."
+    },
+    {
+     "en": "Triphasic waveforms are seen throughout the right lower limb arteries with no haemodynamically significant stenosis.",
+     "hindi": "दाएँ पैर की सभी धमनियों में तीन-चरण वाला (triphasic) सामान्य बहाव है; कोई महत्वपूर्ण सिकुड़न नहीं।",
+     "meaning": "A triphasic waveform is the normal high-resistance pattern of resting limb arteries."
+    },
+    {
+     "en": "The left superficial femoral artery is occluded in its mid segment with reconstitution distally via collaterals; monophasic dampened waveforms are seen below the knee, consistent with peripheral arterial disease.",
+     "hindi": "बाईं सुपरफ़िशियल फ़ीमोरल धमनी बीच में पूरी बंद है और नीचे छोटी नसों (collaterals) से भरती है; घुटने के नीचे बहाव कमज़ोर (monophasic) है – परिधीय धमनी रोग (PAD)।",
+     "meaning": "Doppler maps the site and length of disease; a PSV ratio of 2 or more across a lesion indicates 50% or greater stenosis."
+    },
+    {
+     "en": "Intrarenal resistive index is raised bilaterally (0.78).",
+     "hindi": "दोनों गुर्दों के अंदर की धमनियों का रेज़िस्टिव इंडेक्स (RI) 0.78 है, जो बढ़ा हुआ है।",
+     "meaning": "RI of 0.70 or more is non-specific and occurs in medical renal disease, obstruction, ageing, hypotension and bradycardia."
+    }
+   ]
+  },
+  {
+   "title": "Musculoskeletal",
+   "items": [
+    {
+     "en": "The plantar fascia is thickened (6 mm) and hypoechoic at its calcaneal insertion, suggestive of plantar fasciitis.",
+     "hindi": "एड़ी की हड्डी से जुड़ने की जगह पर प्लांटर फ़ेशिया 6 मिमी मोटी और गहरी है – प्लांटर फ़ेसाइटिस।",
+     "meaning": "Thickness over 4 mm with hypoechogenicity supports the diagnosis; comparison with the other foot is helpful."
+    },
+    {
+     "en": "A full-thickness tear of the supraspinatus tendon is seen with a fluid-filled defect (1.2 cm) extending from the bursal to the articular surface.",
+     "hindi": "सुप्रास्पाइनेटस टेंडन (कंधे की नस) में पूरी मोटाई का 1.2 सेमी का फटाव है जिसमें पानी भरा है।",
+     "meaning": "USG is comparable to MRI for full-thickness rotator cuff tears in experienced hands; tear size and retraction guide surgical decisions."
+    },
+    {
+     "en": "A focal hypoechoic defect involving the articular surface of the supraspinatus tendon, suggestive of partial-thickness tear.",
+     "hindi": "सुप्रास्पाइनेटस टेंडन की अंदरूनी सतह पर आंशिक फटाव (partial-thickness tear) है।",
+     "meaning": "Partial tears are harder to detect than full-thickness tears and can be mimicked by anisotropy, so imaging in two planes is essential."
+    },
+    {
+     "en": "Moderate joint effusion is seen in the suprapatellar recess of the right knee.",
+     "hindi": "दाएँ घुटने के ऊपर (suprapatellar recess) मध्यम मात्रा में जोड़ का पानी (effusion) है।",
+     "meaning": "USG detects effusion and synovitis and can guide aspiration but cannot tell infected from non-infected fluid."
+    },
+    {
+     "en": "An anechoic fluid collection is seen in the posteromedial popliteal fossa extending between the semimembranosus tendon and medial head of gastrocnemius, suggestive of Baker's (popliteal) cyst.",
+     "hindi": "घुटने के पीछे अंदर की तरफ़ सेमीमेम्ब्रेनोसस और गैस्ट्रोक्नीमियस के बीच पानी की थैली है – बेकर सिस्ट।",
+     "meaning": "The communicating neck is diagnostic; a ruptured Baker's cyst can mimic DVT clinically, so the deep veins should also be checked."
+    },
+    {
+     "en": "A well-defined, compressible, oval subcutaneous lesion isoechoic to fat with thin echogenic lines parallel to the skin and no internal vascularity is seen, suggestive of lipoma.",
+     "hindi": "त्वचा के नीचे दबने वाली अंडाकार गाँठ है जो चर्बी जैसी दिखती है, उसमें त्वचा के समानांतर पतली चमकीली रेखाएँ हैं और खून का बहाव नहीं – लाइपोमा (चर्बी की गाँठ)।",
+     "meaning": "Typical superficial lipomas need no further imaging; large, deep, growing or vascular lesions need MRI to exclude liposarcoma."
+    },
+    {
+     "en": "A well-defined anechoic multilocular cystic lesion arising near the scapholunate region on the dorsum of the wrist is seen, suggestive of ganglion cyst.",
+     "hindi": "कलाई के पीछे स्कैफ़ो-ल्यूनेट जगह के पास कई खानों वाली साफ़ पानी की थैली है – गैंग्लियन सिस्ट।",
+     "meaning": "The commonest soft-tissue mass of the hand and wrist; USG shows its origin and guides aspiration."
+    },
+    {
+     "en": "Fluid distending the tendon sheath with synovial thickening and hyperaemia on power Doppler is seen around the flexor tendon, suggestive of tenosynovitis.",
+     "hindi": "फ़्लेक्सर टेंडन की परत में पानी भरा है, परत मोटी है और पावर डॉप्लर पर खून का बहाव बढ़ा है – टेनोसाइनोवाइटिस।",
+     "meaning": "Causes include overuse, inflammatory arthritis and infection; USG cannot determine which."
+    },
+    {
+     "en": "Complete tear of the Achilles tendon is seen about 5 cm above its calcaneal insertion with a 3 cm gap between the retracted tendon ends on plantar flexion.",
+     "hindi": "एड़ी से लगभग 5 सेमी ऊपर एकिलीज़ टेंडन पूरी तरह फटा है और पंजा मोड़ने पर भी सिरों के बीच 3 सेमी का फ़ासला है।",
+     "meaning": "Dynamic assessment of the gap helps decide between surgical and conservative management."
+    },
+    {
+     "en": "The median nerve cross-sectional area at the carpal tunnel inlet is 13 mm², supportive of carpal tunnel syndrome.",
+     "hindi": "कलाई की सुरंग (carpal tunnel) के शुरू में मीडियन नर्व का क्षेत्रफल 13 वर्ग मिमी है – कार्पल टनल सिंड्रोम को समर्थन।",
+     "meaning": "CSA of 10 mm² or more (commonly quoted) supports CTS; nerve conduction studies remain the reference test."
+    },
+    {
+     "en": "A subcutaneous collection with internal debris, posterior enhancement and peripheral hyperaemia is seen in the left thigh, suggestive of abscess; surrounding cobblestone appearance indicates cellulitis.",
+     "hindi": "बाईं जाँघ में त्वचा के नीचे मवाद वाला जमाव है जिसके किनारों पर खून का बहाव बढ़ा है – फोड़ा (abscess); आसपास 'कोबलस्टोन' दिखावट सेल्युलाइटिस दर्शाती है।",
+     "meaning": "USG distinguishes drainable abscess from cellulitis alone and can guide drainage."
+    },
+    {
+     "en": "The right hip alpha angle is 55° at 6 weeks of age (Graf type IIa, physiologically immature); follow-up scan is advised.",
+     "hindi": "6 हफ़्ते के शिशु के दाएँ कूल्हे का अल्फ़ा कोण 55° है (Graf टाइप IIa – उम्र के हिसाब से अभी अपरिपक्व); दोबारा स्कैन की सलाह।",
+     "meaning": "Alpha 60° or more is normal (type I); 50–59° under 3 months is physiological immaturity, while lower angles indicate dysplasia or decentring needing treatment."
+    },
+    {
+     "en": "A linear echogenic foreign body (8 mm) with surrounding hypoechoic halo is seen in the subcutaneous tissue of the sole.",
+     "hindi": "तलवे में त्वचा के नीचे 8 मिमी की चमकीली रेखा जैसी बाहरी वस्तु (foreign body) है जिसके चारों ओर गहरा घेरा है।",
+     "meaning": "USG detects radiolucent foreign bodies such as wood and plastic that X-ray misses; the hypoechoic halo represents inflammation or granulation."
+    }
+   ]
+  },
+  {
+   "title": "Chest/POCUS",
+   "items": [
+    {
+     "en": "Moderate right pleural effusion (estimated volume ~600 mL) is seen; the fluid is anechoic without septations.",
+     "hindi": "दाएँ फेफड़े के बाहर मध्यम मात्रा में पानी (pleural effusion, लगभग 600 मि.ली.) है; पानी साफ़ है, झिल्लियाँ नहीं।",
+     "meaning": "An anechoic effusion may be a transudate or an exudate, so fluid analysis is needed; USG volume estimates are approximate."
+    },
+    {
+     "en": "Left pleural effusion with internal echoes and multiple septations is seen, suggestive of complex (exudative) effusion; empyema should be considered in the clinical context.",
+     "hindi": "बाएँ फेफड़े के बाहर कणों और कई झिल्लियों वाला पानी है – जटिल (exudative) पानी; बीमारी के अनुसार मवाद (empyema) की संभावना।",
+     "meaning": "Septations and echoes indicate an exudate and may predict the need for chest tube drainage or fibrinolysis; USG guides safe aspiration."
+    },
+    {
+     "en": "Absent lung sliding with a lung point is seen in the left anterior chest, consistent with pneumothorax.",
+     "hindi": "बाएँ सीने के आगे फेफड़े का खिसकना (lung sliding) नहीं दिख रहा और 'लंग पॉइंट' मिला है – न्यूमोथोरैक्स (फेफड़े के बाहर हवा)।",
+     "meaning": "The lung point is highly specific; absent sliding alone also occurs with apnoea, mainstem intubation, pleurodesis and bullae."
+    },
+    {
+     "en": "Multiple bilateral B-lines (three or more per intercostal space) are seen in several zones, consistent with diffuse interstitial syndrome, e.g. cardiogenic pulmonary oedema.",
+     "hindi": "दोनों फेफड़ों के कई हिस्सों में हर पसली-बीच की जगह में 3 या ज़्यादा B-लाइनें हैं – फेफड़ों में पानी (जैसे हृदय-जनित पल्मोनरी ओडीमा) का संकेत।",
+     "meaning": "Diffuse bilateral B-lines suggest pulmonary oedema but are also seen in ARDS and interstitial lung disease; focal B-lines suggest pneumonia or contusion."
+    },
+    {
+     "en": "Hepatisation of the right lower lobe with dynamic air bronchograms is seen, suggestive of consolidation.",
+     "hindi": "दाएँ फेफड़े का निचला हिस्सा लिवर जैसा ठोस (hepatisation) दिखता है और उसमें हिलते हवा-कण (dynamic air bronchograms) हैं – न्यूमोनिया/कंसॉलिडेशन।",
+     "meaning": "Dynamic air bronchograms favour pneumonia over resorptive atelectasis."
+    },
+    {
+     "en": "Bilateral lung sliding with A-lines is seen in all zones (A-profile).",
+     "hindi": "दोनों तरफ़ सभी हिस्सों में फेफड़ा खिसक रहा है और A-लाइनें दिख रही हैं (A-profile) – सामान्य हवा-भरा फेफड़ा।",
+     "meaning": "Normal aeration pattern; in a breathless patient the BLUE protocol then directs a search for DVT/PE or COPD/asthma."
+    },
+    {
+     "en": "Circumferential pericardial effusion measuring 12 mm in diastole is seen (moderate), with no sonographic features of tamponade.",
+     "hindi": "दिल के चारों ओर 12 मिमी पानी (pericardial effusion) है – मध्यम मात्रा; टैम्पोनाड के कोई संकेत नहीं।",
+     "meaning": "Effusion is graded small (under 10 mm), moderate (10–20 mm) or large (over 20 mm); haemodynamic effect matters more than size."
+    },
+    {
+     "en": "Large pericardial effusion with right atrial systolic collapse, right ventricular diastolic collapse and a plethoric IVC is seen, suggestive of cardiac tamponade; urgent clinical review is advised.",
+     "hindi": "दिल के चारों ओर बहुत पानी है, दाएँ अलिंद और निलय पिचक रहे हैं और IVC फूली है – कार्डियक टैम्पोनाड का संकेत; तुरंत डॉक्टर को दिखाएँ।",
+     "meaning": "Tamponade is a clinical diagnosis supported by these echo signs and requires urgent drainage by the treating team."
+    },
+    {
+     "en": "eFAST is negative: no free fluid in the hepatorenal, splenorenal, pelvic or pericardial windows, and lung sliding is present bilaterally.",
+     "hindi": "eFAST नेगेटिव: लिवर-गुर्दा, तिल्ली-गुर्दा, पेल्विस और दिल के आसपास कोई पानी नहीं; दोनों फेफड़े खिसक रहे हैं।",
+     "meaning": "A negative FAST does not exclude solid-organ, bowel or retroperitoneal injury; repeat scans or CT are used according to clinical status."
+    },
+    {
+     "en": "FAST is positive: free fluid is seen in Morison's pouch (hepatorenal space).",
+     "hindi": "FAST पॉज़िटिव: लिवर और दाएँ गुर्दे के बीच (Morison's pouch) खाली पानी दिख रहा है।",
+     "meaning": "In trauma, free fluid is presumed to be blood; an unstable patient with positive FAST usually goes for surgery, a stable one for CT."
+    },
+    {
+     "en": "IVC measures 2.4 cm with less than 50% inspiratory collapse, suggestive of raised right atrial pressure.",
+     "hindi": "IVC (बड़ी नस) 2.4 सेमी चौड़ी है और साँस लेने पर 50% से कम पिचकती है – दाएँ अलिंद का दबाव बढ़ा होने का संकेत।",
+     "meaning": "Per ASE, IVC over 2.1 cm with under 50% collapse suggests RA pressure about 15 mmHg; it is unreliable in ventilated patients and athletes."
+    },
+    {
+     "en": "Right hemidiaphragm shows paradoxical motion on sniff test on M-mode, suggestive of diaphragmatic paralysis.",
+     "hindi": "सूँघने की जाँच (sniff test) में M-mode पर दाहिना डायफ्राम उल्टी दिशा में चलता है – डायफ्राम का लकवा (paralysis)।",
+     "meaning": "Paradoxical movement indicates paralysis; reduced excursion suggests weakness, and fluoroscopy was the traditional alternative."
+    },
+    {
+     "en": "Optic nerve sheath diameter measures 6.2 mm bilaterally, raising concern for elevated intracranial pressure.",
+     "hindi": "दोनों आँखों की ऑप्टिक नर्व शीथ का व्यास 6.2 मिमी है – दिमाग़ में दबाव (intracranial pressure) बढ़ने की आशंका।",
+     "meaning": "ONSD above about 5–5.7 mm (cut-offs vary) suggests raised ICP; it is a supportive bedside tool, not a substitute for CT or invasive monitoring."
+    }
+   ]
+  },
+  {
+   "title": "Normal-study sentences",
+   "items": [
+    {
+     "en": "Liver is normal in size (13.8 cm) and echotexture. No focal lesion is seen. Intrahepatic biliary radicles are not dilated. Portal vein is normal in calibre (10 mm).",
+     "hindi": "लिवर का आकार (13.8 सेमी) और बनावट सामान्य है। कोई गाँठ नहीं। लिवर के अंदर की पित्त नलियाँ फैली नहीं हैं। पोर्टल वेन सामान्य चौड़ाई (10 मिमी) की है।",
+     "meaning": "Standard normal liver description, which should always include size, echotexture, focal lesions, ducts and portal vein."
+    },
+    {
+     "en": "Gallbladder is well distended with a thin wall and anechoic lumen. No calculus, sludge or mass is seen. CBD is normal in calibre (4 mm).",
+     "hindi": "पित्ताशय अच्छी तरह भरा है, दीवार पतली है और अंदर साफ़ है। कोई पथरी, गाद या गाँठ नहीं। CBD सामान्य (4 मिमी) है।",
+     "meaning": "A distended gallbladder (fasting state) is required before a normal report can be given."
+    },
+    {
+     "en": "Pancreas is normal in size and echotexture. Main pancreatic duct is not dilated. No peripancreatic collection is seen.",
+     "hindi": "पैंक्रियास का आकार और बनावट सामान्य है। मुख्य नली फैली नहीं है। आसपास कोई पानी नहीं।",
+     "meaning": "If parts of the pancreas are not seen, this should be stated rather than reported as normal."
+    },
+    {
+     "en": "Spleen is normal in size (10.2 cm) and echotexture. No focal lesion is seen.",
+     "hindi": "तिल्ली का आकार (10.2 सेमी) और बनावट सामान्य है। कोई गाँठ नहीं।",
+     "meaning": "Normal spleen description with length measurement."
+    },
+    {
+     "en": "Both kidneys are normal in size, shape and position (right 10.4 cm, left 10.8 cm) with normal cortical echogenicity and maintained corticomedullary differentiation. No calculus, hydronephrosis or mass is seen.",
+     "hindi": "दोनों गुर्दे आकार, बनावट और जगह में सामान्य हैं (दायाँ 10.4, बायाँ 10.8 सेमी); बाहरी परत की चमक सामान्य है और अंदर-बाहर का फ़र्क साफ़ है। कोई पथरी, सूजन या गाँठ नहीं।",
+     "meaning": "Standard normal kidney description; small stones (a few mm) can still be missed by USG."
+    },
+    {
+     "en": "Urinary bladder is well distended with normal wall thickness. No intraluminal calculus or mass is seen.",
+     "hindi": "मूत्राशय अच्छी तरह भरा है, दीवार की मोटाई सामान्य है। अंदर कोई पथरी या गाँठ नहीं।",
+     "meaning": "Wall can only be judged in a well-distended bladder."
+    },
+    {
+     "en": "Prostate is normal in size (volume 18 mL) and echotexture.",
+     "hindi": "प्रोस्टेट सामान्य आकार (18 मि.ली.) और बनावट का है।",
+     "meaning": "Transabdominal USG assesses size but not internal zonal pathology or cancer."
+    },
+    {
+     "en": "Uterus is anteverted and normal in size (7.6 × 4.4 × 3.8 cm) with homogeneous myometrium. Endometrial thickness is 6 mm. Both ovaries are normal in size and echotexture. No adnexal mass is seen.",
+     "hindi": "गर्भाशय आगे झुका (anteverted) और सामान्य आकार (7.6 × 4.4 × 3.8 सेमी) का है, दीवार एक-सी है। अंदरूनी परत 6 मिमी। दोनों अंडाशय सामान्य हैं। कोई गाँठ नहीं।",
+     "meaning": "Standard normal female pelvis description; endometrial thickness should be related to the cycle day (LMP)."
+    },
+    {
+     "en": "No free fluid is seen in the peritoneal cavity. No significant lymphadenopathy is seen. No pleural effusion is seen.",
+     "hindi": "पेट में कोई खाली पानी नहीं। कोई महत्वपूर्ण बढ़ी हुई लसीका-ग्रंथि नहीं। फेफड़ों के बाहर पानी नहीं।",
+     "meaning": "Routine negative statements that complete an abdominal report."
+    },
+    {
+     "en": "Abdominal aorta and IVC are normal in calibre.",
+     "hindi": "पेट की महाधमनी (aorta) और IVC की चौड़ाई सामान्य है।",
+     "meaning": "Brief normal vascular statement, useful especially in older patients for AAA exclusion."
+    },
+    {
+     "en": "Both testes are normal in size and echotexture with normal vascularity. Both epididymides are normal. No hydrocele or varicocele is seen.",
+     "hindi": "दोनों अंडकोष आकार और बनावट में सामान्य हैं, खून का बहाव सामान्य है। दोनों एपिडिडिमिस सामान्य। हाइड्रोसील या वैरिकोसील नहीं।",
+     "meaning": "Standard normal scrotal description."
+    },
+    {
+     "en": "Both thyroid lobes and isthmus are normal in size and echotexture with normal vascularity. No focal nodule is seen. No significant cervical lymphadenopathy.",
+     "hindi": "थायरॉयड के दोनों लोब और बीच का भाग (isthmus) आकार, बनावट और खून-बहाव में सामान्य हैं। कोई गाँठ नहीं। गर्दन में महत्वपूर्ण लसीका-ग्रंथियाँ नहीं।",
+     "meaning": "Standard normal thyroid description; USG does not assess thyroid function."
+    },
+    {
+     "en": "Visualised bowel loops are normal in calibre with normal peristalsis. No bowel wall thickening is seen.",
+     "hindi": "दिखी हुई आँतें सामान्य चौड़ाई की हैं और उनकी हलचल सामान्य है। आँत की दीवार मोटी नहीं।",
+     "meaning": "'Visualised' honestly signals that not all bowel can be seen on USG."
+    }
+   ]
+  },
+  {
+   "title": "Impression & recommendation phrases",
+   "items": [
+    {
+     "en": "No obvious sonographic abnormality detected.",
+     "hindi": "अल्ट्रासाउंड में कोई स्पष्ट असामान्यता नहीं मिली।",
+     "meaning": "It means the organs examined looked normal within the limits of ultrasound on that day; it does NOT mean the patient has no disease, because USG cannot assess organ function, may miss small or early lesions, and cannot see organs hidden by gas, bone or body habitus (e.g. most bowel, retroperitoneum)."
+    },
+    {
+     "en": "Clinical correlation is advised.",
+     "hindi": "मरीज़ के लक्षणों और जाँच के साथ मिलान करने की सलाह दी जाती है।",
+     "meaning": "The finding is not specific on its own; the treating doctor must interpret it with the history, examination and lab results."
+    },
+    {
+     "en": "Suggested CECT abdomen for further evaluation.",
+     "hindi": "आगे की जाँच के लिए कॉन्ट्रास्ट वाला CT पेट (CECT abdomen) कराने का सुझाव।",
+     "meaning": "USG has detected an abnormality that it cannot fully characterise or stage; contrast CT gives better anatomical detail."
+    },
+    {
+     "en": "Findings are suggestive of acute pancreatitis; correlate with serum amylase and lipase.",
+     "hindi": "निष्कर्ष एक्यूट पैंक्रियाटाइटिस की ओर इशारा करते हैं; सीरम एमाइलेज़ और लाइपेज़ से मिलान करें।",
+     "meaning": "'Suggestive of' means the picture fits but the diagnosis rests on clinical and laboratory criteria."
+    },
+    {
+     "en": "Study is limited due to excessive bowel gas and body habitus.",
+     "hindi": "आँतों में ज़्यादा गैस और शरीर की बनावट (मोटापा) के कारण जाँच सीमित रही।",
+     "meaning": "Some areas were not adequately seen, so a 'normal' report for those areas is not reliable."
+    },
+    {
+     "en": "Repeat scan in a fasting state (6–8 hours) is advised.",
+     "hindi": "6–8 घंटे खाली पेट रहकर दोबारा स्कैन कराने की सलाह।",
+     "meaning": "Needed when the gallbladder is contracted or bowel gas has limited the study."
+    },
+    {
+     "en": "Follow-up scan after the next menstrual cycle is advised.",
+     "hindi": "अगली माहवारी के बाद दोबारा स्कैन कराने की सलाह।",
+     "meaning": "Used for presumed functional/haemorrhagic ovarian cysts, which usually resolve, to confirm that they have done so."
+    },
+    {
+     "en": "MRCP is suggested for evaluation of the distal CBD.",
+     "hindi": "CBD के निचले हिस्से की जाँच के लिए MRCP कराने का सुझाव।",
+     "meaning": "MRCP shows the whole biliary tree without radiation or contrast and detects distal CBD stones and strictures that USG often misses."
+    },
+    {
+     "en": "Ultrasound-guided FNAC/biopsy is advised for tissue diagnosis.",
+     "hindi": "सही निदान के लिए अल्ट्रासाउंड की मदद से सुई द्वारा नमूना (FNAC/बायोप्सी) लेने की सलाह।",
+     "meaning": "Imaging can suggest but not prove the nature of a lesion; cytology or histology is needed."
+    },
+    {
+     "en": "Further evaluation with MRI is recommended.",
+     "hindi": "आगे MRI से जाँच कराने की सलाह।",
+     "meaning": "MRI offers better soft-tissue characterisation, e.g. for adnexal masses, liver lesions and uterine anomalies."
+    },
+    {
+     "en": "Compared with the previous scan dated 12/03/2026, the lesion has increased in size from 2.1 cm to 2.9 cm.",
+     "hindi": "12/03/2026 के पिछले स्कैन की तुलना में गाँठ 2.1 सेमी से बढ़कर 2.9 सेमी हो गई है।",
+     "meaning": "Comparison with prior studies is essential; interval growth changes management more than a single measurement does."
+    },
+    {
+     "en": "Urgent surgical referral is advised.",
+     "hindi": "तुरंत सर्जन को दिखाने की सलाह।",
+     "meaning": "Used for time-critical findings such as testicular or ovarian torsion, ectopic pregnancy or strangulated hernia, which should also be communicated directly to the referring doctor."
+    },
+    {
+     "en": "A normal ultrasound does not exclude early appendicitis or bowel perforation.",
+     "hindi": "सामान्य अल्ट्रासाउंड से शुरुआती अपेंडिसाइटिस या आँत में छेद होने की संभावना ख़त्म नहीं होती।",
+     "meaning": "Reminds the clinician of the negative predictive limits of USG so that decisions remain clinical."
+    },
+    {
+     "en": "Findings were communicated to the referring clinician at the time of reporting.",
+     "hindi": "रिपोर्ट बनाते समय ही निष्कर्ष भेजने वाले डॉक्टर को बता दिए गए।",
+     "meaning": "Documentation of direct communication of urgent or unexpected findings, which is good practice and medicolegally important."
+    }
+   ]
+  }
+ ]
+}

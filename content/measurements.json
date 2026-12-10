@@ -1,0 +1,1149 @@
+{
+ "tables": [
+  {
+   "title": "Liver",
+   "rows": [
+    {
+     "parameter": "Liver span (mid-clavicular line, craniocaudal)",
+     "normal": "≤15.5 cm commonly quoted (typical adult 13–15.5 cm); >15.5–16 cm suggests hepatomegaly",
+     "how_measured": "Longitudinal (sagittal) scan along the right mid-clavicular line, from the dome of the diaphragm to the inferior tip of the right lobe, in quiet or deep inspiration",
+     "factors": "Height, body habitus and sex (men slightly larger); depth of inspiration; Riedel lobe (tongue-like inferior extension of the right lobe, commoner in women) can give a falsely high value; children need age-based values",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Caudate lobe to right lobe ratio (C/RL)",
+     "normal": "<0.60 normal; 0.60–0.65 indeterminate; >0.65 suggests cirrhosis (commonly quoted, Harbin criteria)",
+     "how_measured": "Transverse image just below the portal bifurcation: caudate width from its lateral margin to the medial wall of the main/right portal vein; right lobe width from that same line to the lateral liver surface",
+     "factors": "Insensitive in early cirrhosis; caudate hypertrophy also occurs in Budd-Chiari syndrome; plane selection and inter-observer variability",
+     "refs": [
+      "RUMACK",
+      "DAHNERT"
+     ]
+    },
+    {
+     "parameter": "Hepatic veins",
+     "normal": "Triphasic spectral waveform (A, S, D waves); calibre commonly quoted ≤10 mm near the IVC confluence (variable)",
+     "how_measured": "Subcostal oblique or intercostal view; diameter measured about 1–2 cm from the IVC; pulsed Doppler sample in the middle or right hepatic vein during quiet breathing or brief breath-hold",
+     "factors": "Respiration and cardiac cycle; right heart failure, tricuspid regurgitation and fluid overload distend veins; fatty liver and cirrhosis dampen the waveform (biphasic/monophasic); Valsalva",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Main portal vein diameter",
+     "normal": "≤13 mm in quiet respiration (commonly quoted); >13 mm suggests portal hypertension (specific but not sensitive); normal respiratory variation in calibre (loss of variation also suggests portal hypertension)",
+     "how_measured": "Oblique subcostal or right intercostal view where the portal vein crosses anterior to the IVC at the porta hepatis; inner-to-inner, perpendicular to the vessel axis, patient supine, quiet breathing",
+     "factors": "Deep inspiration and Valsalva increase calibre; post-prandial increase; posture; collaterals may decompress a hypertensive system so a normal diameter does not exclude portal hypertension",
+     "refs": [
+      "RUMACK",
+      "DAHNERT"
+     ]
+    },
+    {
+     "parameter": "Main portal vein velocity and direction",
+     "normal": "Hepatopetal (towards liver), mildly phasic flow; mean velocity ~15–18 cm/s; commonly quoted >16 cm/s as normal (lower values support portal hypertension)",
+     "how_measured": "Pulsed-wave Doppler in the main portal vein with angle of insonation ≤60° and angle correction; sample volume covering most of the lumen; fasting patient",
+     "factors": "Fasting vs post-prandial (velocity increases after meals); respiration and exercise; angle error; cardiac pulsatility increased in right heart failure/tricuspid regurgitation; reversed (hepatofugal) flow in advanced portal hypertension",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Hepatic artery resistive index (RI)",
+     "normal": "~0.55–0.70 commonly quoted (fasting)",
+     "how_measured": "Pulsed Doppler of the proper/common hepatic artery at the porta hepatis; RI = (PSV − EDV)/PSV",
+     "factors": "Post-prandial rise; age; liver transplant (early post-operative RI may be transiently high); cirrhosis and hepatic congestion change the value",
+     "refs": [
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Liver stiffness (shear-wave elastography, ARFI-based)",
+     "normal": "≤5 kPa (≈1.3 m/s) high probability of normal; <9 kPa in absence of other signs rules out compensated advanced chronic liver disease; >13 kPa highly suggestive of it (SRU 2020 consensus; values are vendor-specific)",
+     "how_measured": "Right intercostal approach, ROI 1.5–2 cm below the liver capsule, after ≥4 h fasting, breath-hold in neutral respiration; median of ~10 valid measurements with IQR/median ≤30% (kPa)",
+     "factors": "Fasting (food raises stiffness), acute hepatitis, congestion (heart failure), cholestasis, obesity, inflammation; different machines are not interchangeable",
+     "refs": [
+      "SRU_ELASTO",
+      "WFUMB_ELASTO"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gallbladder & bile ducts",
+   "rows": [
+    {
+     "parameter": "Gallbladder size (fasting)",
+     "normal": "Length ~7–10 cm; transverse diameter ≤4 cm commonly quoted (>4 cm transverse suggests hydropic/obstructed gallbladder)",
+     "how_measured": "Longitudinal and transverse scans after 6–8 hours of fasting; length along the long axis from fundus to neck; transverse at the widest point",
+     "factors": "Fasting state (contracts after meals); prolonged fasting, TPN, diabetes, pregnancy, post-vagotomy and octreotide cause a large gallbladder; folds (Phrygian cap) affect length",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Gallbladder wall thickness",
+     "normal": "≤3 mm in the fasting, well-distended state",
+     "how_measured": "Anterior wall (adjacent to the liver), with the beam perpendicular to the wall, outer-to-inner; avoid posterior wall (acoustic enhancement)",
+     "factors": "Post-prandial contraction falsely thickens the wall; non-specific thickening in hepatitis, hypoalbuminaemia, ascites, CCF, renal failure, dengue and adenomyomatosis, not only cholecystitis",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Common bile duct (CBD) diameter",
+     "normal": "≤6 mm commonly quoted (≤4–5 mm in young adults); allow roughly +1 mm per decade after 60 (commonly quoted, e.g. ~7 mm at 70); post-cholecystectomy up to ~10 mm may be normal (commonly quoted)",
+     "how_measured": "Longitudinal oblique view at the porta hepatis where the duct crosses anterior to the right hepatic artery and portal vein; inner wall to inner wall at its widest visible point; distal duct via transverse view through the pancreatic head",
+     "factors": "Age, previous cholecystectomy, prior obstruction, inner-to-inner vs outer-to-outer technique, respiration; sources vary (some use 7 mm); normal calibre does not exclude a stone",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON",
+      "DAHNERT"
+     ]
+    },
+    {
+     "parameter": "Common hepatic duct (CHD)",
+     "normal": "≤4–5 mm commonly quoted",
+     "how_measured": "At the porta hepatis anterior to the right portal vein, inner-to-inner",
+     "factors": "Age, post-cholecystectomy, obstruction; boundary with CBD (cystic duct insertion) usually not seen, so 'extrahepatic duct' measurement is often reported instead",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Intrahepatic biliary radicles (IHBR)",
+     "normal": "≤2 mm, or <40% of the diameter of the adjacent portal vein branch (commonly quoted); parallel-channel/'double-barrel' appearance or branching tubular channels indicate dilatation",
+     "how_measured": "Right and left duct branches anterior to the corresponding portal vein branches on subcostal/intercostal views; colour Doppler distinguishes ducts (no flow) from vessels",
+     "factors": "Hepatic artery branches can mimic ducts (colour Doppler resolves); cirrhosis or fibrosis may prevent dilatation despite obstruction; ageing",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pancreas",
+   "rows": [
+    {
+     "parameter": "Pancreatic head (AP)",
+     "normal": "≤3 cm commonly quoted",
+     "how_measured": "Transverse epigastric scan, AP dimension perpendicular to the long axis of the gland, head lying to the right of the SMV",
+     "factors": "Age (gland shrinks and becomes echogenic with age); children and young adults have relatively larger, less echogenic glands; obesity; bowel gas; water-filled stomach window helps",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Pancreatic body and tail (AP)",
+     "normal": "Body ≤2.5 cm; tail ≤2.5 cm (commonly quoted; some sources give body ≤2–2.5 cm)",
+     "how_measured": "Transverse scan anterior to the splenic vein/SMA for body; tail via transverse epigastric view, left intercostal (through spleen) or with water-filled stomach",
+     "factors": "Age, fatty replacement, bowel gas (tail often not seen), respiration",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Main pancreatic duct (MPD)",
+     "normal": "≤3 mm in the head; ≤2 mm in body/tail (commonly quoted); calibre increases slightly with age",
+     "how_measured": "Transverse scan through the body, inner wall to inner wall, excluding the posterior wall of stomach/splenic vein",
+     "factors": "Age, secretin stimulation (transient dilatation), chronic pancreatitis, obstruction at ampulla/head; splenic vein or stomach wall can mimic the duct",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Pancreatic echogenicity",
+     "normal": "Iso- to hyperechoic relative to normal liver in adults; increases with age",
+     "how_measured": "Compared with the left lobe of liver at the same depth",
+     "factors": "Age, obesity, diabetes, steroid therapy (fatty replacement); children: relatively hypoechoic; fatty liver makes comparison unreliable",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spleen",
+   "rows": [
+    {
+     "parameter": "Spleen length (bipolar)",
+     "normal": "≤12 cm commonly quoted (≤13 cm in some sources, especially for tall men); massive splenomegaly commonly defined as >20 cm",
+     "how_measured": "Longest dimension through the hilum in the coronal or intercostal oblique plane, supine or right lateral decubitus, in quiet respiration",
+     "factors": "Height, sex (men larger), body habitus, athletes, respiration and posture; children need age-specific limits; infections such as malaria, typhoid and viral illness cause transient enlargement",
+     "refs": [
+      "RUMACK",
+      "HAGEN",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Spleen dimensions and splenic index",
+     "normal": "Approximately 12 × 7 × 4 cm (length × width × thickness, commonly quoted); splenic index (L × W × T) 120–480 cm³ commonly quoted",
+     "how_measured": "Length and thickness on the longitudinal coronal view through the hilum; width on transverse view; volume ≈ L × W × T × 0.52",
+     "factors": "Same as length; oblique sections underestimate or overestimate",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Splenic vein diameter",
+     "normal": "≤10 mm commonly quoted; >10 mm suggests portal hypertension; normal respiratory variation",
+     "how_measured": "At the splenic hilum or posterior to the pancreatic body, inner-to-inner, quiet respiration",
+     "factors": "Deep inspiration and Valsalva increase calibre; portal hypertension; splenorenal shunt can decompress the vein",
+     "refs": [
+      "RUMACK",
+      "DAHNERT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kidneys",
+   "rows": [
+    {
+     "parameter": "Renal length",
+     "normal": "10–12 cm in adults (left often slightly longer); difference between the two kidneys ≤2 cm commonly quoted (some use 1.5 cm)",
+     "how_measured": "Longest pole-to-pole measurement on a true longitudinal image (supine, decubitus or prone); take the longest of several measurements",
+     "factors": "Height and BMI, age (decreases after ~60 years), sex, pregnancy (~1 cm increase), hydration, early diabetes (enlarged), solitary kidney (compensatory hypertrophy), oblique sectioning (under-measurement)",
+     "refs": [
+      "RUMACK",
+      "HAGEN",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Renal width and AP thickness",
+     "normal": "Width ~5–7.5 cm; AP thickness ~3–5 cm (commonly quoted)",
+     "how_measured": "Transverse section at the hilum",
+     "factors": "Body size, age, hydration, oblique planes",
+     "refs": [
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Parenchymal and cortical thickness",
+     "normal": "Parenchymal thickness (sinus fat to capsule) ~15–20 mm; cortical thickness ≥7 mm (commonly quoted)",
+     "how_measured": "Longitudinal mid-kidney section: parenchyma from outer margin of renal sinus fat to capsule; cortex from base of medullary pyramid to capsule",
+     "factors": "Age (thinning with age), chronic kidney disease, scarring (focal thinning), hydronephrosis (stretching); measurement site",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Cortical echogenicity",
+     "normal": "Renal cortex hypoechoic or isoechoic to normal liver (right) and spleen (left); clear corticomedullary differentiation",
+     "how_measured": "Compared with adjacent liver/spleen at the same depth with appropriate gain",
+     "factors": "Fatty liver makes the kidney look falsely hypoechoic; neonates and infants normally have relatively echogenic cortex and prominent hypoechoic pyramids; gain and probe settings",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Intrarenal resistive index (RI)",
+     "normal": "<0.70 in adults (commonly quoted); RI ≥0.70 abnormal but non-specific; side-to-side difference >0.05–0.10 suggestive of unilateral pathology",
+     "how_measured": "Pulsed Doppler of interlobar or arcuate arteries at upper, mid and lower poles; average of several readings; RI = (PSV − EDV)/PSV",
+     "factors": "Age (rises in elderly), heart rate (bradycardia raises RI), blood pressure, aortic stiffness, renal vein/pelvic pressure, young children (physiologically higher RI)",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Main renal artery Doppler",
+     "normal": "PSV <180 cm/s (some use <200 cm/s); renal–aortic ratio (RAR) <3.5; intrarenal acceleration time <70 ms (0.07 s) commonly quoted",
+     "how_measured": "Pulsed Doppler at origin, mid and hilar segments with angle ≤60°; aortic PSV at renal artery level for RAR; intrarenal waveform for acceleration time",
+     "factors": "Body habitus and bowel gas limit study; cardiac output, aortic disease, accessory renal arteries (missed), age",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Renal pelvis anteroposterior diameter (APD)",
+     "normal": "Adults: no universally agreed cut-off; APD up to ~10 mm without calyceal dilatation is commonly regarded as acceptable (extrarenal pelvis, full bladder); postnatal (UTD 2014) <10 mm normal; fetal: <4 mm at 16–27 weeks and <7 mm at ≥28 weeks",
+     "how_measured": "Transverse image at the renal hilum, maximum AP diameter of the intrarenal pelvis",
+     "factors": "Bladder distension, hydration/diuresis, pregnancy (physiological, right > left), extrarenal pelvis, parapelvic cysts mimic dilatation; calyceal dilatation is more important than APD alone",
+     "refs": [
+      "UTD",
+      "RUMACK"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Urinary bladder",
+   "rows": [
+    {
+     "parameter": "Bladder wall thickness",
+     "normal": "≤3 mm when well distended; ≤5 mm when non-distended (commonly quoted)",
+     "how_measured": "Anterior or posterior wall perpendicular to beam, outer to inner surface, preferably at bladder volume >~250 mL",
+     "factors": "Degree of filling (main factor), outlet obstruction, cystitis, neurogenic bladder, children (similar thresholds)",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Bladder volume",
+     "normal": "Normal adult functional capacity ~400–600 mL (commonly quoted); volume = length × width × height × 0.52 (ellipsoid formula; some machines use other correction factors ~0.5–0.7)",
+     "how_measured": "Maximal transverse width and AP depth on transverse view, craniocaudal length on sagittal view",
+     "factors": "Bladder shape (formula less accurate for irregular bladders), over-distension, catheter, diverticula, hydration",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Post-void residual urine (PVR)",
+     "normal": "<50 mL normal; 50–100 mL borderline; >100–200 mL significant (thresholds vary between guidelines; elderly may tolerate higher values; lower thresholds apply in children)",
+     "how_measured": "Ellipsoid volume formula immediately (ideally within a few minutes) after voiding",
+     "factors": "Delay before scanning, anxiety/unfamiliar setting (inhibited voiding), over-distension before voiding, day-to-day variability (repeat measurement advised), diverticula",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prostate",
+   "rows": [
+    {
+     "parameter": "Prostate volume",
+     "normal": "≤20–25 mL in normal adult men (1 mL ≈ 1 g); >25–30 mL generally regarded as enlarged (commonly quoted)",
+     "how_measured": "Transverse (width) and AP diameters on transverse view, craniocaudal length on sagittal view; volume = L × W × AP × 0.52; transabdominal with moderately full bladder or transrectal (more accurate)",
+     "factors": "Age (BPH increases volume), route (TAUS vs TRUS), over-filled bladder compresses gland, median lobe protrusion, inter-observer variability",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Prostate dimensions",
+     "normal": "Approximately 4 cm (transverse) × 3 cm (AP) × 3 cm (length) commonly quoted",
+     "how_measured": "As above",
+     "factors": "Age, BPH, route of scanning",
+     "refs": [
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Zonal anatomy",
+     "normal": "Young adult glandular prostate: peripheral zone ~70%, central zone ~25%, transition zone ~5%; transition-zone enlargement is the site of BPH",
+     "how_measured": "Best assessed on TRUS or MRI; zones poorly distinguished transabdominally",
+     "factors": "Age (TZ enlarges with BPH, compressing the PZ)",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Intravesical prostatic protrusion (IPP)",
+     "normal": "Grade I <5 mm; grade II 5–10 mm; grade III >10 mm; >10 mm associated with bladder outlet obstruction (commonly quoted)",
+     "how_measured": "Midsagittal transabdominal view, distance from tip of protrusion to base of bladder circumference, bladder volume ~100–200 mL",
+     "factors": "Bladder filling volume, median lobe size",
+     "refs": [
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uterus",
+   "rows": [
+    {
+     "parameter": "Uterus size – nulliparous adult",
+     "normal": "~7–8 cm length × 4–5 cm width × 3–4 cm AP (commonly quoted); corpus:cervix ratio ~2:1",
+     "how_measured": "Length from fundus to external os on midsagittal view; AP perpendicular to length on the same view; width on transverse view at the fundus/cornua",
+     "factors": "Parity, age, phase of menstrual cycle, hormonal status (OCP, HRT), bladder filling (TAS), version/flexion, fibroids/adenomyosis",
+     "refs": [
+      "HAGEN",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Uterus size – multiparous",
+     "normal": "Larger by ~1–2 cm in each dimension (length up to ~9–10 cm, commonly quoted)",
+     "how_measured": "As above",
+     "factors": "Number of deliveries, age",
+     "refs": [
+      "HAGEN",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Uterus size – postmenopausal",
+     "normal": "Progressively smaller; length typically ~3.5–6.5 cm (commonly quoted); corpus:cervix ratio approaches 1:1",
+     "how_measured": "As above",
+     "factors": "Years since menopause, HRT (prevents atrophy), tamoxifen, fibroids",
+     "refs": [
+      "HAGEN",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Paediatric uterus",
+     "normal": "Neonate: prominent (maternal hormones), spade-shaped, cervix larger than corpus (corpus:cervix ~1:2), echogenic endometrium may be seen; prepubertal: tubular, ~2.5–4 cm long, corpus:cervix ~1:1; post-pubertal: pear-shaped, corpus:cervix ~2:1 to 3:1",
+     "how_measured": "Transabdominal with full bladder, midsagittal length",
+     "factors": "Age, pubertal stage, precocious puberty (early adult configuration), exogenous oestrogen",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Cervix length (non-pregnant adult)",
+     "normal": "~2.5–3.5 cm (commonly quoted)",
+     "how_measured": "Midsagittal view from internal to external os",
+     "factors": "Parity, age, previous cervical surgery (LEEP/cone)",
+     "refs": [
+      "HAGEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Endometrium",
+   "rows": [
+    {
+     "parameter": "Endometrial thickness – menstrual phase (days 1–4)",
+     "normal": "~1–4 mm, thin echogenic line, may contain fluid/blood",
+     "how_measured": "Midsagittal plane, double-layer thickness at its thickest part, outer edge to outer edge (basal layers), excluding any intracavitary fluid; TVS preferred",
+     "factors": "Cycle day, bleeding, clots",
+     "refs": [
+      "HAGEN",
+      "IETA"
+     ]
+    },
+    {
+     "parameter": "Endometrial thickness – proliferative phase (days 5–14)",
+     "normal": "Early ~5–7 mm; periovulatory up to ~11 mm with trilaminar ('triple-line') appearance",
+     "how_measured": "As above",
+     "factors": "Cycle day, ovulation induction drugs, OCP (thin), individual variation",
+     "refs": [
+      "HAGEN",
+      "IETA"
+     ]
+    },
+    {
+     "parameter": "Endometrial thickness – secretory phase (days 15–28)",
+     "normal": "~7–16 mm, homogeneously echogenic",
+     "how_measured": "As above",
+     "factors": "Cycle day, progesterone, early pregnancy",
+     "refs": [
+      "HAGEN",
+      "IETA"
+     ]
+    },
+    {
+     "parameter": "Postmenopausal endometrium – with bleeding",
+     "normal": "≤4 mm (ACOG; some guidelines use ≤5 mm) has very low risk of carcinoma; above threshold or poorly seen → sampling/hysteroscopy",
+     "how_measured": "Midsagittal TVS, double-layer thickness",
+     "factors": "HRT, tamoxifen, fluid in cavity, fibroids and adenomyosis obscuring the endometrium, poor visualisation (then not reliable)",
+     "refs": [
+      "IETA",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Postmenopausal endometrium – without bleeding",
+     "normal": "No universally agreed threshold; ~11 mm commonly quoted as the cut-off for further evaluation (controversial)",
+     "how_measured": "As above",
+     "factors": "HRT, tamoxifen, obesity, years since menopause; incidental thickening is common",
+     "refs": [
+      "CALLEN",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Endometrium on HRT / tamoxifen",
+     "normal": "Sequential HRT: varies with phase (scan soon after withdrawal bleed); continuous combined HRT: usually thin (≤~5 mm commonly accepted); tamoxifen: often thickened with subendometrial cysts – thickness alone unreliable",
+     "how_measured": "As above; timing relative to HRT cycle",
+     "factors": "Type and phase of HRT, duration of tamoxifen",
+     "refs": [
+      "CALLEN",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ovary",
+   "rows": [
+    {
+     "parameter": "Ovarian volume – reproductive age",
+     "normal": "~3–10 mL (commonly quoted); length ~2.5–5 cm",
+     "how_measured": "Three orthogonal diameters (TVS preferred); volume = L × W × AP × 0.52 (0.523)",
+     "factors": "Phase of cycle (dominant follicle/corpus luteum increase volume), age, OCP use (smaller), pregnancy, PCOS",
+     "refs": [
+      "HAGEN",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Ovarian volume – postmenopausal",
+     "normal": "Typically ≤2–3 mL (commonly quoted; slightly higher values reported in early menopause)",
+     "how_measured": "As above; often difficult to visualise",
+     "factors": "Years since menopause, HRT",
+     "refs": [
+      "HAGEN",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Polycystic ovarian morphology (PCOM)",
+     "normal": "PCOM if ovarian volume ≥10 mL (Rotterdam: >10 mL) and/or follicle number per ovary ≥20 (2023 guideline, TVS ≥8 MHz) [Rotterdam 2003: ≥12 follicles of 2–9 mm]; one ovary is sufficient",
+     "how_measured": "TVS in early follicular phase; count all 2–9 mm follicles in the whole ovary; exclude dominant follicle (>10 mm) or corpus luteum from volume",
+     "factors": "Not to be used within 8 years of menarche (adolescents); OCP use; transabdominal route underestimates follicle count; probe frequency",
+     "refs": [
+      "PCOS_GUIDE",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Follicles",
+     "normal": "Antral follicles 2–9 mm; dominant follicle selected at ~10 mm, grows ~1–3 mm/day (commonly ~2 mm/day) to ~18–25 mm before ovulation",
+     "how_measured": "Mean of two or three orthogonal diameters on TVS (follicular monitoring)",
+     "factors": "Cycle day, ovulation induction drugs, age, ovarian reserve",
+     "refs": [
+      "CALLEN",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Physiological simple cyst / follicle (premenopausal)",
+     "normal": "Simple cyst ≤3 cm = normal follicle (O-RADS 1); simple cyst >3 cm and <10 cm almost certainly benign (O-RADS 2)",
+     "how_measured": "Largest diameter of the cyst",
+     "factors": "Cycle phase, menopausal status (different thresholds), hormonal treatment",
+     "refs": [
+      "ORADS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Testis & scrotum",
+   "rows": [
+    {
+     "parameter": "Testis dimensions",
+     "normal": "~4–5 cm length × 2–3 cm width × ~3 cm AP (commonly quoted)",
+     "how_measured": "Longitudinal (length, AP) and transverse (width) views with a high-frequency linear probe, scrotum supported",
+     "factors": "Age and pubertal stage, varicocele, previous orchitis/torsion, maldescent, endocrine disorders",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Testicular volume",
+     "normal": "Adult ~12–30 mL commonly quoted (values depend on formula); <~12 mL often regarded as small",
+     "how_measured": "L × W × H × 0.52 (ellipsoid) or × 0.71 (Lambert formula, better agrees with orchidometer)",
+     "factors": "Formula used, age, puberty, varicocele, atrophy; side-to-side asymmetry is more meaningful than a single value",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Epididymis",
+     "normal": "Head ~5–12 mm (commonly quoted); body ~2–4 mm; tail ~2–5 mm; iso- to slightly hyperechoic to testis",
+     "how_measured": "Longitudinal view at upper pole (head), posterior to testis (body), lower pole (tail)",
+     "factors": "Post-vasectomy (head enlargement, tubular ectasia), epididymitis, age",
+     "refs": [
+      "RUMACK",
+      "HAGEN"
+     ]
+    },
+    {
+     "parameter": "Pampiniform plexus veins (varicocele)",
+     "normal": "Normal veins ≤2–3 mm; varicocele commonly diagnosed when veins >3 mm with reflux on Valsalva (reflux >1–2 s commonly quoted)",
+     "how_measured": "Supine at rest and during Valsalva (and standing if needed); largest vein diameter; colour/spectral Doppler for reflux",
+     "factors": "Posture (larger standing), Valsalva effort, room temperature, hydration",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thyroid",
+   "rows": [
+    {
+     "parameter": "Thyroid lobe dimensions",
+     "normal": "Length 4–6 cm × transverse 1.3–1.8 cm × AP 0.8–1.6 cm (commonly quoted)",
+     "how_measured": "Linear high-frequency probe, neck extended; length on longitudinal view, transverse and AP on transverse view at the widest part of each lobe",
+     "factors": "Age, sex, body size, iodine status, pregnancy (mild enlargement), puberty; AP diameter >2 cm is commonly taken as enlarged",
+     "refs": [
+      "HAGEN",
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Isthmus thickness (AP)",
+     "normal": "≤3–5 mm commonly quoted",
+     "how_measured": "Transverse midline view anterior to the trachea, AP thickness",
+     "factors": "Thyroiditis, goitre, body size; neck extension",
+     "refs": [
+      "HAGEN",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Thyroid volume",
+     "normal": "Each lobe = L × W × AP × 0.52 (ellipsoid); total commonly quoted ~10–15 mL in women and ~12–18 mL in men; goitre thresholds used in iodine surveys: >18 mL women, >25 mL men",
+     "how_measured": "Sum of both lobe volumes (isthmus usually excluded unless thick)",
+     "factors": "Iodine intake, age, sex, body weight, pregnancy, thyroiditis; formula underestimates irregular glands",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Thyroid echogenicity",
+     "normal": "Homogeneous, hyperechoic relative to the strap muscles; normal parenchymal vascularity",
+     "how_measured": "Compared with adjacent strap and sternocleidomastoid muscles",
+     "factors": "Hashimoto's/Graves' disease (hypoechoic), gain settings, age",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "ACR TI-RADS size thresholds for FNA/follow-up",
+     "normal": "TR1–TR2: no FNA; TR3: FNA ≥2.5 cm, follow-up ≥1.5 cm; TR4: FNA ≥1.5 cm, follow-up ≥1.0 cm; TR5: FNA ≥1.0 cm, follow-up ≥0.5 cm",
+     "how_measured": "Maximum diameter of the nodule in any plane; points summed from composition, echogenicity, shape, margin and echogenic foci",
+     "factors": "Inter-observer variability in scoring; clinical risk factors (radiation, family history, suspicious nodes) may override thresholds",
+     "refs": [
+      "ACR_TIRADS",
+      "ATA_THYROID"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aorta & vessels",
+   "rows": [
+    {
+     "parameter": "Abdominal aorta diameter (infrarenal)",
+     "normal": "<2 cm (commonly quoted; up to ~2.5 cm proximally); ectasia ~2.5–3 cm; abdominal aortic aneurysm ≥3 cm",
+     "how_measured": "Outer wall to outer wall (some guidelines use inner-to-inner), perpendicular to the vessel long axis in transverse and longitudinal planes, at the widest point",
+     "factors": "Age, sex (men larger), body surface area, tortuosity (oblique cuts overestimate), measurement convention",
+     "refs": [
+      "RUMACK",
+      "AIUM"
+     ]
+    },
+    {
+     "parameter": "Inferior vena cava (IVC) diameter and collapsibility",
+     "normal": "≤2.1 cm with >50% collapse on sniff → RA pressure ~3 mmHg (0–5); >2.1 cm with <50% collapse → ~15 mmHg (10–20); other combinations ~8 mmHg (ASE)",
+     "how_measured": "Subcostal long-axis view, 1–2 cm caudal to the hepatic vein junction (or ~0.5–3 cm from the right atrium), at end-expiration and with a sniff",
+     "factors": "Mechanical ventilation (collapsibility not applicable; distensibility used instead), trained athletes (normally dilated IVC), raised intra-abdominal pressure, respiratory effort, probe angle (cylinder effect)",
+     "refs": [
+      "FAST_ACEP",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Common carotid artery (CCA) PSV",
+     "normal": "No single fixed normal value; varies with age, cardiac output and blood pressure; mainly used as the denominator of the ICA/CCA ratio",
+     "how_measured": "Pulsed Doppler ~2 cm below the bifurcation, angle ≤60°, sample volume mid-lumen",
+     "factors": "Age, cardiac output, heart rate, aortic valve disease, proximal stenosis, angle error",
+     "refs": [
+      "SRU_CAROTID",
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Internal carotid artery stenosis (SRU 2003)",
+     "normal": "Normal: ICA PSV <125 cm/s, no plaque; <50%: PSV <125 cm/s, ICA/CCA ratio <2.0; 50–69%: PSV 125–230 cm/s, ratio 2.0–4.0, EDV 40–100 cm/s; ≥70%: PSV >230 cm/s, ratio >4.0, EDV >100 cm/s; near-occlusion: variable; occlusion: no flow",
+     "how_measured": "Highest PSV at or just beyond the stenosis with angle ≤60°; grey-scale plaque estimate",
+     "factors": "Contralateral severe stenosis/occlusion (falsely high velocities), cardiac output, tandem lesions, tortuosity, calcified plaque (shadowing)",
+     "refs": [
+      "SRU_CAROTID"
+     ]
+    },
+    {
+     "parameter": "Carotid intima-media thickness (CIMT)",
+     "normal": "<0.9 mm commonly quoted; plaque = focal thickening ≥1.5 mm or protrusion ≥0.5 mm / ≥50% of surrounding IMT (Mannheim consensus)",
+     "how_measured": "Far wall of the distal CCA ~1 cm proximal to the bulb, plaque-free segment, end-diastole, longitudinal view, ideally automated edge detection",
+     "factors": "Age, sex, hypertension, diabetes, smoking; near vs far wall; segment measured; inter-observer variability",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Lower-limb venous reflux thresholds",
+     "normal": "Abnormal reflux: superficial veins, deep femoral and calf veins >0.5 s; femoral and popliteal veins >1 s; perforators >0.35 s (commonly quoted)",
+     "how_measured": "Standing or reverse Trendelenburg; spectral Doppler during Valsalva or distal augmentation/cuff release",
+     "factors": "Posture (supine underestimates reflux), effort of manoeuvre, temperature, time of day, hydration",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Peripheral arterial waveform and stenosis",
+     "normal": "Resting limb arteries: triphasic (high-resistance) waveform; PSV ratio ≥2 across a lesion indicates ≥50% diameter stenosis (commonly quoted)",
+     "how_measured": "Pulsed Doppler with angle ≤60° proximal to, at and beyond the lesion",
+     "factors": "Exercise and warmth (loss of reversed flow, hyperaemia), cardiac output, proximal disease, calcified vessels (shadowing), age",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bowel & appendix",
+   "rows": [
+    {
+     "parameter": "Appendix diameter",
+     "normal": "≤6 mm outer wall to outer wall and compressible (commonly quoted); >6 mm non-compressible suggests appendicitis; wall ≥3 mm also abnormal",
+     "how_measured": "Graded compression with linear probe in the right iliac fossa; maximal outer diameter on transverse view",
+     "factors": "Lymphoid hyperplasia in children, intraluminal faecal content or gas, obesity, retrocaecal/pelvic position, cystic fibrosis; 6–7 mm is a grey zone",
+     "refs": [
+      "RUMACK",
+      "MIDDLETON"
+     ]
+    },
+    {
+     "parameter": "Bowel wall thickness",
+     "normal": "≤3 mm in distended bowel; ≤5 mm in collapsed bowel (commonly quoted)",
+     "how_measured": "Linear probe, outer to inner (serosa to mucosa), perpendicular to the wall",
+     "factors": "Degree of distension (collapsed bowel looks thicker), peristalsis, oblique cuts, site (stomach antrum is normally thicker)",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Small bowel loop diameter",
+     "normal": "≤2.5–3 cm (commonly quoted); >3 cm with fluid and to-and-fro peristalsis suggests mechanical obstruction",
+     "how_measured": "Inner diameter of fluid-filled loops in transverse section",
+     "factors": "Ileus, gastroenteritis, recent meal, location (jejunum slightly wider); the radiographic '3-6-9' rule (3 cm small bowel, 6 cm colon, 9 cm caecum) is an X-ray rule",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Infant pylorus (hypertrophic pyloric stenosis)",
+     "normal": "Abnormal if single-wall muscle thickness ≥3 mm and channel length ≥15–17 mm (commonly quoted), with failure of the canal to open",
+     "how_measured": "Right upper quadrant, longitudinal and transverse views through the pylorus, after giving fluid if needed; observe for several minutes",
+     "factors": "Pylorospasm (transient thickening), prematurity/small infants (lower values), gastric over-distension displacing the pylorus posteriorly",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lymph nodes",
+   "rows": [
+    {
+     "parameter": "Cervical lymph node short-axis diameter",
+     "normal": "Commonly quoted upper limits: ~8 mm for level II (jugulodigastric) and ~5–7 mm for other levels; a general short-axis cut-off of 10 mm is also widely used; size alone is unreliable",
+     "how_measured": "Maximum short-axis (transverse) diameter on transverse view",
+     "factors": "Age (children have larger reactive nodes), recent infection, level of neck, oral/dental sepsis",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Long-to-short axis (L/S) ratio",
+     "normal": ">2 (oval) favours benign/reactive; <2 (round) suspicious for metastasis or lymphoma",
+     "how_measured": "Longest axis ÷ short axis in the same plane",
+     "factors": "Submandibular and parotid nodes are normally rounder; tubercular nodes may be round",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Nodal morphology and vascularity",
+     "normal": "Echogenic fatty hilum with hilar vascularity is normal; absent hilum, peripheral/chaotic vascularity, necrosis, microcalcification, cystic change or matting are suspicious",
+     "how_measured": "Grey-scale and colour/power Doppler at low PRF",
+     "factors": "Age-related fatty change, Doppler sensitivity, operator experience",
+     "refs": [
+      "RUMACK",
+      "GRAINGER"
+     ]
+    },
+    {
+     "parameter": "Axillary lymph node cortex",
+     "normal": "Cortical thickness ≤3 mm (commonly quoted); eccentric cortical thickening or effaced hilum suspicious",
+     "how_measured": "Maximal cortical thickness perpendicular to the long axis",
+     "factors": "Recent vaccination (including COVID-19) on the same arm, inflammation, breast infection",
+     "refs": [
+      "ACR_BIRADS",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Mesenteric lymph nodes",
+     "normal": "Mesenteric lymphadenitis commonly defined as a cluster of ≥3 nodes with short axis ≥5 mm (some use 8 mm in children); small nodes are normal in children",
+     "how_measured": "Short-axis diameter in the right iliac fossa/mesentery",
+     "factors": "Age (children have more prominent nodes), viral illness, inflammatory bowel disease",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Obstetrics",
+   "rows": [
+    {
+     "parameter": "Mean sac diameter (MSD) and early-pregnancy milestones",
+     "normal": "MSD = (L + W + AP)/3; on TVS a sac is usually seen by ~5 weeks; failed pregnancy is diagnostic if MSD ≥25 mm with no embryo or CRL ≥7 mm with no cardiac activity; MSD 16–24 mm without embryo is suspicious (SRU)",
+     "how_measured": "Inner-to-inner sac diameters in three orthogonal planes on TVS",
+     "factors": "Uncertain LMP, irregular cycles, TAS vs TVS (TAS less sensitive), operator; a small sac relative to CRL (MSD − CRL <5 mm) is associated with poor outcome",
+     "refs": [
+      "SRU_EARLYPREG",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Crown-rump length (CRL)",
+     "normal": "Most accurate dating 7–13+6 weeks (±5–7 days); used for NT measurement at CRL 45–84 mm",
+     "how_measured": "Midsagittal image of a neutral (not flexed/extended) embryo, crown to rump, excluding yolk sac and limbs",
+     "factors": "Fetal flexion/extension, oblique planes, IVF dates take precedence when available",
+     "refs": [
+      "CALLEN",
+      "SRU_EARLYPREG"
+     ]
+    },
+    {
+     "parameter": "Nuchal translucency (NT)",
+     "normal": "<3 mm (or <95th centile for CRL) normal; ≥3.5 mm (≈99th centile) abnormal – detailed anomaly scan, fetal echo and genetic testing offered",
+     "how_measured": "CRL 45–84 mm (11+0 to 13+6 weeks), midsagittal, head neutral, image magnified so head and thorax fill the screen, inner-to-inner at the widest part, amnion seen separately",
+     "factors": "Gestational age/CRL (NT rises with CRL), neck flexion/extension, cord round neck, operator certification",
+     "refs": [
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Amniotic fluid index (AFI)",
+     "normal": "5–24 cm normal (some use 5–25 cm); <5 cm oligohydramnios; ≥25 cm (or >24 cm) polyhydramnios",
+     "how_measured": "Sum of the deepest vertical pockets (free of cord and limbs) in four quadrants, probe perpendicular to the floor",
+     "factors": "Gestational age, maternal hydration, probe pressure, cord loops (use colour Doppler), fetal position",
+     "refs": [
+      "CALLEN",
+      "ISUOG_FGR"
+     ]
+    },
+    {
+     "parameter": "Single deepest pocket (SDP / DVP)",
+     "normal": "2–8 cm normal; <2 cm oligohydramnios; ≥8 cm polyhydramnios (preferred over AFI for oligohydramnios – fewer unnecessary interventions)",
+     "how_measured": "Deepest vertical pocket free of cord and limbs, minimum width ~1 cm",
+     "factors": "As for AFI; also used per sac in twins",
+     "refs": [
+      "CALLEN",
+      "ISUOG_TWINS"
+     ]
+    },
+    {
+     "parameter": "Cervical length",
+     "normal": "≥25 mm before 24 weeks; <25 mm = short cervix (increased preterm birth risk)",
+     "how_measured": "TVS with empty bladder, sagittal view of whole canal, internal to external os, light probe pressure, shortest of three good measurements",
+     "factors": "Full bladder (falsely long), probe pressure, uterine contractions, TAS (unreliable), funnelling, multiple pregnancy",
+     "refs": [
+      "CALLEN",
+      "ISUOG_MIDTRI"
+     ]
+    },
+    {
+     "parameter": "Lateral ventricle atrial width",
+     "normal": "<10 mm (mean ~6–8 mm, stable from 15 weeks to term); 10–15 mm mild–moderate ventriculomegaly; >15 mm severe",
+     "how_measured": "Axial transventricular plane, at the level of the glomus of choroid plexus, perpendicular to the ventricle axis, inner-to-inner (ISUOG)",
+     "factors": "Plane obliquity, calliper placement, male fetuses slightly larger; near-field ventricle obscured by reverberation",
+     "refs": [
+      "ISUOG_MIDTRI",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Cisterna magna",
+     "normal": "2–10 mm; >10 mm = enlarged (mega cisterna magna/posterior fossa anomaly to be assessed); obliterated (<2 mm) in Chiari II malformation",
+     "how_measured": "Transcerebellar plane, from posterior edge of cerebellar vermis to inner occipital bone, midline",
+     "factors": "Plane angle (too coronal falsely enlarges), gestational age",
+     "refs": [
+      "ISUOG_MIDTRI",
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Nuchal fold",
+     "normal": "<6 mm at 18–22 weeks; ≥6 mm is a soft marker for aneuploidy (commonly quoted)",
+     "how_measured": "Transcerebellar plane, outer edge of occipital bone to outer skin edge",
+     "factors": "Gestational age, plane angulation, neck hyperextension",
+     "refs": [
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Placental edge to internal os",
+     "normal": "≥20 mm from internal os normal; <20 mm = low-lying placenta; covering the os = placenta praevia; reassess at ~32 weeks by TVS",
+     "how_measured": "TVS, distance from lower placental edge to internal os",
+     "factors": "Gestational age (lower segment formation causes apparent 'migration'), full bladder, contractions, posterior placenta (fetal head shadow)",
+     "refs": [
+      "CALLEN",
+      "ISUOG_MIDTRI"
+     ]
+    },
+    {
+     "parameter": "Fetal heart rate",
+     "normal": "110–160 bpm in second and third trimesters; in early pregnancy rises from ~100–120 bpm at 6 weeks to ~170 bpm at ~9 weeks, then gradually falls",
+     "how_measured": "M-mode (preferred in first trimester, avoiding pulsed Doppler on embryo) or pulsed Doppler later",
+     "factors": "Gestational age, fetal activity, maternal fever, drugs, hypoxia",
+     "refs": [
+      "CALLEN"
+     ]
+    },
+    {
+     "parameter": "Placental thickness",
+     "normal": "Approximately equals gestational age in weeks in mm (±10 mm); commonly quoted <4 cm at term",
+     "how_measured": "Perpendicular to the uterine wall at the cord insertion/mid-portion",
+     "factors": "Gestational age, myometrial contraction, oblique measurement, maternal diabetes, hydrops, infection (thick placenta)",
+     "refs": [
+      "CALLEN",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paediatric",
+   "rows": [
+    {
+     "parameter": "Kidney length by age",
+     "normal": "No single reliable formula; approximate values: newborn ~4–5 cm, 1 year ~6 cm, 5 years ~8 cm, 10 years ~9 cm, adult size (10–12 cm) by late adolescence; compare with age/height nomograms (e.g. Rosenbaum)",
+     "how_measured": "Longest pole-to-pole length, supine or prone",
+     "factors": "Height and weight (better correlation than age), prematurity, hydronephrosis, solitary kidney",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Neonatal kidney appearance",
+     "normal": "Cortex isoechoic or slightly hyperechoic to liver and prominent hypoechoic medullary pyramids are normal in neonates and young infants (first few months)",
+     "how_measured": "Grey-scale comparison with liver/spleen",
+     "factors": "Age, prematurity, hydration; pyramids must not be mistaken for dilated calyces",
+     "refs": [
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Spleen length by age (upper limits)",
+     "normal": "Commonly quoted approximate upper limits (Rosenberg): 3 months 6 cm; 6 months 6.5 cm; 1 year 7 cm; 2 years 8 cm; 4 years 9 cm; 6 years 9.5 cm; 8 years 10 cm; 10 years 11 cm; 12 years 11.5 cm; 15 years 12 cm (girls) / 13 cm (boys)",
+     "how_measured": "Longest coronal length through the hilum",
+     "factors": "Height, sex, recent infection",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Pylorus (infant)",
+     "normal": "Abnormal if muscle thickness ≥3 mm and channel length ≥15–17 mm (see Bowel & appendix)",
+     "how_measured": "Longitudinal and transverse views through the pylorus",
+     "factors": "Pylorospasm, prematurity",
+     "refs": [
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Appendix (child)",
+     "normal": "≤6 mm and compressible, as in adults",
+     "how_measured": "Graded compression, linear probe",
+     "factors": "Lymphoid hyperplasia (larger normal appendix in children), intraluminal content",
+     "refs": [
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Common bile duct (child)",
+     "normal": "Commonly quoted ≤2 mm in infants (first year) and ≤4 mm in older children; approaches adult values (≤6–7 mm) in adolescence",
+     "how_measured": "Inner-to-inner at the porta hepatis",
+     "factors": "Age, choledochal cyst, obstruction",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Infant hip – Graf alpha angle",
+     "normal": "Type I (mature): alpha ≥60°; type IIa: 50–59° under 3 months (physiologically immature); type IIb: 50–59° over 3 months; type IIc/D: 43–49°; types III/IV (decentred): <43°",
+     "how_measured": "Standard coronal plane with straight iliac line, lower limb of ilium and labrum visible; alpha = angle between baseline (ilium) and bony roof line",
+     "factors": "Age at scan (best from ~6 weeks unless risk factors), probe tilt/plane errors, infant movement",
+     "refs": [
+      "GRAF"
+     ]
+    },
+    {
+     "parameter": "Paediatric hip joint effusion",
+     "normal": "Anterior synovial recess (femoral neck to joint capsule) ≤5 mm and side-to-side difference <2 mm commonly quoted; greater values indicate effusion",
+     "how_measured": "Anterior sagittal oblique view along the femoral neck, both hips compared",
+     "factors": "Hip position, age, transient synovitis vs septic arthritis cannot be distinguished by fluid alone",
+     "refs": [
+      "RUMACK",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Musculoskeletal",
+   "rows": [
+    {
+     "parameter": "Plantar fascia thickness",
+     "normal": "≤4 mm at the calcaneal insertion; >4 mm with hypoechogenicity supports plantar fasciitis",
+     "how_measured": "Longitudinal view at the medial calcaneal tubercle, high-frequency linear probe, foot dorsiflexed",
+     "factors": "Body weight, activity level, age, anisotropy (probe angle), comparison with asymptomatic side",
+     "refs": [
+      "RADIOPAEDIA",
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Achilles tendon thickness (AP)",
+     "normal": "~≤6 mm commonly quoted (some up to 7 mm); fusiform thickening and loss of fibrillar pattern suggest tendinopathy",
+     "how_measured": "Transverse/longitudinal view ~2–6 cm proximal to the calcaneal insertion",
+     "factors": "Sex, height, weight, athletic activity, age, anisotropy",
+     "refs": [
+      "RADIOPAEDIA",
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Median nerve cross-sectional area (CSA)",
+     "normal": "<10 mm² at the carpal tunnel inlet (pisiform level), commonly quoted; ≥10–12 mm² supports carpal tunnel syndrome (study cut-offs vary 9–12 mm²)",
+     "how_measured": "Transverse view at the pisiform/tunnel inlet, tracing inside the hyperechoic epineurium",
+     "factors": "Height/weight, wrist position, tracing technique, diabetes, hypothyroidism, pregnancy",
+     "refs": [
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Supraspinatus tendon thickness",
+     "normal": "~5–6 mm (commonly quoted range ~4–7 mm); comparison with the opposite shoulder is more useful than an absolute value",
+     "how_measured": "Long-axis view in modified Crass position, from bursal to articular surface over the greater tuberosity",
+     "factors": "Age, sex, body size, arm position, anisotropy, tendinopathy (thick) vs tear (thin/defect)",
+     "refs": [
+      "RADIOPAEDIA",
+      "RUMACK"
+     ]
+    },
+    {
+     "parameter": "Subacromial–subdeltoid bursa",
+     "normal": "Thin hypoechoic line ≤2 mm (commonly quoted); thicker fluid/synovium suggests bursitis or full-thickness cuff tear",
+     "how_measured": "Over the supraspinatus in long axis",
+     "factors": "Arm position, dependent fluid shift, probe pressure",
+     "refs": [
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chest/heart POCUS",
+   "rows": [
+    {
+     "parameter": "Pleural effusion volume (Balik formula)",
+     "normal": "V (mL) ≈ 20 × maximal interpleural separation (mm); approximate only. USG can detect as little as ~5–20 mL of pleural fluid",
+     "how_measured": "Supine (trunk ~15° elevated), posterior axillary line at the lung base, end-expiration, maximal distance between parietal and visceral pleura",
+     "factors": "Patient position, respiratory phase, lung collapse, loculation (formula invalid), mechanical ventilation",
+     "refs": [
+      "LUS_INTL",
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Pericardial effusion size",
+     "normal": "Trivial: seen only in systole; small <10 mm; moderate 10–20 mm; large >20 mm (end-diastolic echo-free space)",
+     "how_measured": "Parasternal long-axis or subcostal views, end-diastole, maximal echo-free space",
+     "factors": "Loculation, epicardial fat mimicking effusion, pleural effusion confusion (descending aorta landmark), haemodynamics matter more than size",
+     "refs": [
+      "ASE_PERICARD"
+     ]
+    },
+    {
+     "parameter": "Optic nerve sheath diameter (ONSD)",
+     "normal": "Adult ≤5 mm commonly quoted (cut-offs for raised ICP vary ~5.0–5.9 mm); children ≤4.5 mm and infants (<1 year) ≤4.0 mm commonly quoted",
+     "how_measured": "Linear probe on closed upper eyelid with thick gel and minimal pressure, measured 3 mm behind the globe, transverse and sagittal views, both eyes averaged; low acoustic output (ophthalmic settings)",
+     "factors": "Probe pressure, plane (oblique overestimates), artefacts, inter-observer variability; not a substitute for CT or invasive ICP monitoring",
+     "refs": [
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Diaphragm excursion and thickening",
+     "normal": "Quiet breathing excursion ~1–2.5 cm (commonly quoted mean ~1.8 cm men, ~1.6 cm women); deep breathing ~5–7 cm; paradoxical motion on sniff = paralysis; thickening fraction <20% suggests paralysis/dysfunction (commonly quoted)",
+     "how_measured": "M-mode, subcostal anterior approach using liver (right) or spleen (left) as window for excursion; zone of apposition with linear probe for thickness",
+     "factors": "Posture (supine vs sitting), effort, sex, body habitus, mechanical ventilation (passive excursion is not muscle function), left side harder to image",
+     "refs": [
+      "RADIOPAEDIA"
+     ]
+    },
+    {
+     "parameter": "Lung B-lines",
+     "normal": "≤2 B-lines per intercostal space can be normal (especially in dependent lower zones); ≥3 per space = positive zone; ≥2 positive zones bilaterally = diffuse interstitial syndrome",
+     "how_measured": "Eight-zone (or 6/28-zone) protocol, probe perpendicular to ribs, count per intercostal space",
+     "factors": "Dependent zones in supine patients, elderly, probe type and depth, fibrotic lung disease",
+     "refs": [
+      "LUS_INTL",
+      "BLUE"
+     ]
+    },
+    {
+     "parameter": "IVC for volume status (bedside)",
+     "normal": "See Aorta & vessels table (ASE criteria: ≤2.1 cm with >50% collapse normal RA pressure)",
+     "how_measured": "Subcostal long axis 1–2 cm from the right atrial junction",
+     "factors": "Mechanical ventilation, athletes, intra-abdominal pressure, respiratory effort",
+     "refs": [
+      "FAST_ACEP",
+      "RADIOPAEDIA"
+     ]
+    }
+   ]
+  }
+ ],
+ "factors_general": [
+  "Age: organs change size with age – kidneys, spleen, liver and uterus shrink in the elderly, CBD and pancreatic duct widen slightly, renal RI rises; children need age- or height-based nomograms, not adult values.",
+  "Sex: men generally have larger liver, spleen, kidneys, thyroid and aorta; sex-specific cut-offs exist for some organs (e.g. thyroid volume, spleen length in adolescents).",
+  "Height, weight and BMI: body size correlates with organ size (kidney, liver, spleen); obesity degrades image quality and increases measurement error and depth-related attenuation.",
+  "Pregnancy: kidneys enlarge (~1 cm) with physiological hydronephrosis (right > left); thyroid enlarges mildly; uterus, cervix and ovaries change throughout gestation; IVC compression in supine position.",
+  "Fasting vs post-prandial state: the gallbladder contracts and its wall appears thick after meals; portal vein calibre and velocity and hepatic artery RI rise after food; liver stiffness rises after meals; bowel gas increases.",
+  "Hydration and bladder filling: dehydration reduces IVC calibre and renal pelvis size; diuresis and a full bladder can cause mild pelvicalyceal dilatation; bladder wall thickness and prostate/uterus measurements depend on bladder volume.",
+  "Menstrual cycle: endometrial thickness, ovarian volume and follicle size vary with cycle day – always note the LMP/day of cycle.",
+  "Menopause and hormones: uterus, endometrium and ovaries atrophy after menopause; HRT, tamoxifen and oral contraceptives alter endometrial thickness and ovarian appearance.",
+  "Respiration and breath-hold: portal, splenic and hepatic veins and the IVC change calibre with respiration; liver span and spleen length depend on depth of inspiration; Valsalva distends veins.",
+  "Posture: varicocele and venous reflux are larger standing; spleen and kidney measurements vary between supine, decubitus and prone positions; IVC measurements depend on position.",
+  "Machine, probe and settings: frequency, gain, dynamic range, harmonics and compound imaging change echogenicity and edge definition; elastography values differ between vendors and are not interchangeable.",
+  "Measurement technique: inner-to-inner vs outer-to-outer callipers, oblique (non-orthogonal) planes, Doppler angle >60° and choice of volume formula (e.g. 0.52 vs 0.71 for testis) all change the result.",
+  "Inter- and intra-observer variability: small structures (ducts, CIMT, NT, nerves) have proportionally large measurement errors; repeat measurements and comparison with previous studies improve reliability.",
+  "Disease and treatment: cirrhosis, heart failure, renal failure, previous surgery (e.g. cholecystectomy widens the CBD) and drugs can alter 'normal' values – interpret every number in clinical context."
+ ]
+}

@@ -1,0 +1,1013 @@
+{
+  "chapter_id": "breast",
+  "chapter_no": 12,
+  "chapter_title": "Breast and Axilla",
+  "chapter_hindi": "स्तन और बगल (एक्सिला)",
+  "volume": 3,
+  "intro": "Breast ultrasound is performed with a high-frequency linear transducer (commonly 10–18 MHz) with the patient supine and the ipsilateral arm raised above the head; a contralateral posterior oblique position flattens the lateral breast. No preparation is needed. The whole breast is scanned systematically in radial and antiradial planes (or overlapping transverse and sagittal sweeps), including the retroareolar region and the axillary tail, and each lesion is documented in two orthogonal planes with side, clock-face position and distance from the nipple. Normal layers from superficial to deep are: skin (thin echogenic line, commonly up to ~2 mm), subcutaneous fat (hypoechoic lobules), echogenic fibroglandular tissue with Cooper ligaments, retromammary fat and the pectoralis muscle over the ribs. Focus, gain and depth must be optimised; compression helps separate fat lobules from masses. Ultrasound is the first-line breast imaging test in women under about 30 years and in pregnancy or lactation, and is complementary to mammography (the standard screening test) in older women, dense breasts and palpable lumps. Findings are described with the ACR BI-RADS ultrasound lexicon and given a final assessment category (0–6). The axilla (levels I–III) is examined for lymph nodes in every patient with a suspicious lesion.",
+  "intro_hindi": "स्तन की जाँच ऊँची फ़्रीक्वेंसी वाले linear probe से, मरीज़ को लिटाकर और हाथ सिर के ऊपर रखकर की जाती है। हर गाँठ की जगह घड़ी की सुई (clock-face) और निप्पल से दूरी के रूप में बताई जाती है और उसे BI-RADS श्रेणी (0–6) दी जाती है। 30 वर्ष से कम उम्र, गर्भावस्था और स्तनपान में USG पहली जाँच है, जबकि बड़ी उम्र में यह मैमोग्राफी की सहायक जाँच है।",
+  "technique_points": [
+    "Use a linear probe of at least 10–12 MHz centre frequency; patient supine with ipsilateral arm above the head, oblique for the lateral breast.",
+    "Scan the whole breast systematically (radial/antiradial or overlapping grid sweeps), including the retroareolar region and axillary tail.",
+    "Document every lesion in two orthogonal planes with and without calipers, giving side, clock position and distance from the nipple, and three dimensions.",
+    "Describe masses using the BI-RADS lexicon: shape, orientation, margin, echo pattern, posterior features, calcifications and associated features.",
+    "Optimise focus and gain; use compression to distinguish fat lobules and to show mobility of cyst contents; avoid heavy pressure over ducts.",
+    "Use colour/power Doppler with low settings to separate debris from vascular solid tissue; elastography is an optional adjunct.",
+    "Always examine the axilla (levels I–III) when a suspicious lesion is found, and describe nodal cortex, hilum and vascularity.",
+    "End with a BI-RADS final assessment category and a clear management recommendation (follow-up interval or biopsy)."
+  ],
+  "sections": [
+    {
+      "title": "Reporting approach",
+      "diseases": [
+        {
+          "id": "br-birads-approach",
+          "name": "BI-RADS ultrasound approach",
+          "alt_names": "Breast Imaging Reporting and Data System (ACR BI-RADS, 5th edition 2013) — ultrasound lexicon and assessment categories",
+          "hindi_name": "स्तन की गाँठों को वर्गीकृत करने की BI-RADS पद्धति",
+          "organ": "Breast",
+          "tags": [
+            "Focal",
+            "Neoplastic",
+            "Benign",
+            "Malignant"
+          ],
+          "normal": "A normal breast shows skin, subcutaneous fat, fibroglandular tissue with Cooper ligaments, retromammary fat and pectoralis muscle; background echotexture may be homogeneous-fat, homogeneous-fibroglandular or heterogeneous.",
+          "abnormal": "Every mass is described with the US lexicon: shape (oval, round, irregular); orientation (parallel = wider-than-tall, or not parallel = taller-than-wide); margin (circumscribed, or not circumscribed — indistinct, angular, microlobulated, spiculated); echo pattern (anechoic, hyperechoic, complex cystic and solid, hypoechoic, isoechoic, heterogeneous); posterior features (none, enhancement, shadowing, combined); calcifications (in a mass, outside a mass, intraductal); associated features (architectural distortion, duct changes, skin thickening/retraction, oedema, vascularity — absent, internal, rim — and elasticity). Special cases: simple cyst, clustered microcysts, complicated cyst, mass in or on skin, foreign body including implants, intramammary and axillary lymph nodes, vascular abnormalities, postsurgical fluid collection and fat necrosis. Location is given by side, clock-face position and distance from the nipple.",
+          "doppler": "Vascularity is a lexicon descriptor (absent, internal, rim) but is not used on its own to assign a category.",
+          "advanced": "Elasticity assessment (soft, intermediate, hard) is included as an associated feature in BI-RADS 5th edition; it is supplementary and should not downgrade a lesion with suspicious B-mode features.",
+          "grading": "Final assessment categories: 0 — incomplete, needs additional imaging/prior comparison; 1 — negative; 2 — benign (0% likelihood of malignancy); 3 — probably benign (≤ 2%), short-interval (commonly 6-month) follow-up; 4 — suspicious (> 2% to < 95%), tissue diagnosis: 4A low (> 2–10%), 4B moderate (> 10–50%), 4C high (> 50 to < 95%); 5 — highly suggestive of malignancy (≥ 95%), biopsy; 6 — known biopsy-proven malignancy.",
+          "signs": [
+            "Benign pattern: oval, parallel, circumscribed",
+            "Suspicious: irregular, not parallel, spiculated/angular/microlobulated margins",
+            "Posterior shadowing and echogenic halo",
+            "Final category guided by the MOST suspicious feature"
+          ],
+          "report": "Right breast 10 o'clock, 3 cm from the nipple: an irregular, not-parallel, hypoechoic mass with angular and spiculated margins, posterior acoustic shadowing and internal vascularity, measuring 14 × 12 × 15 mm. Right axilla: one node with cortical thickening of 4 mm.",
+          "impression": "Right breast mass at 10 o'clock — BI-RADS 5; ultrasound-guided core biopsy of the mass and axillary node advised.",
+          "ddx": [
+            "Category depends on the lesion; see individual entries"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "BI-RADS is a standardised risk-stratification and management system; it guides follow-up or biopsy rather than giving a histological diagnosis.",
+          "limitations": "Inter-observer variability exists, especially in category 3 vs 4A; USG lexicon applies only to what is visible — mammographic calcifications and distortion may be occult on USG.",
+          "next_investigations": "Category 3: follow-up USG at about 6 months (then at 12 and 24 months); category 4–5: US-guided core needle biopsy; correlate with mammography (age-appropriate) and clinical findings.",
+          "hindi_explanation": "BI-RADS स्तन की गाँठ को आकार, किनारे, दिशा और छाया जैसे गुणों के आधार पर 0 से 6 तक की श्रेणियों में बाँटता है। श्रेणी 2 हानिरहित, 3 लगभग हानिरहित (फॉलो-अप), 4 और 5 संदिग्ध (बायोप्सी ज़रूरी) और 6 पहले से सिद्ध कैंसर दर्शाती है।",
+          "pearl": "Assign the category by the most suspicious feature present — one malignant feature outweighs several benign ones.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cystic lesions and benign breast change",
+      "diseases": [
+        {
+          "id": "br-cyst",
+          "name": "Breast cyst (simple and complicated)",
+          "alt_names": "Simple cyst; complicated cyst; clustered microcysts; apocrine cysts",
+          "hindi_name": "स्तन में पानी की थैली (सिस्ट)",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "Fibroglandular tissue is echogenic with no fluid-filled lesions; small ducts are not dilated.",
+          "abnormal": "Breast cysts are the commonest breast masses in women aged about 35–50 years, related to hormonal stimulation, often multiple and bilateral. Simple cyst: oval or round, circumscribed, anechoic, imperceptible thin wall, posterior acoustic enhancement (and thin edge shadows) — BI-RADS 2. Complicated cyst: homogeneous low-level internal echoes or a fluid–debris level that may shift with position, no solid component, no internal vascularity, no thick wall — commonly BI-RADS 2 when multiple/bilateral, and BI-RADS 3 (short-term follow-up or aspiration) when solitary and new. Clustered microcysts: cluster of tiny anechoic cysts (each < 2–3 mm) with thin septa (< 0.5 mm) and no solid component — usually BI-RADS 2, or 3 if new/non-palpable and deep.",
+          "doppler": "No internal vascularity in simple and complicated cysts. Any internal or septal flow indicates a solid component (see complex cystic and solid mass).",
+          "advanced": "Strain elastography may show a characteristic 'bull's-eye' or BGR (blue–green–red) artefact in cysts on some systems.",
+          "grading": "BI-RADS: simple cyst 2; complicated cyst 2 or 3; clustered microcysts 2 or 3; complex cystic and solid mass 4.",
+          "signs": [
+            "Anechoic, circumscribed, oval lesion",
+            "Posterior acoustic enhancement",
+            "Mobile low-level echoes / fluid–debris level (complicated)",
+            "No vascularity, no wall nodule"
+          ],
+          "report": "Left breast 2 o'clock, 4 cm from the nipple: an oval, circumscribed, anechoic lesion measuring 12 × 8 mm with thin wall and posterior acoustic enhancement, no internal vascularity. Few similar smaller cysts bilaterally.",
+          "impression": "Bilateral simple breast cysts — BI-RADS 2 (benign).",
+          "ddx": [
+            "Fibroadenoma (hypoechoic, may mimic complicated cyst)",
+            "Galactocele",
+            "Abscess",
+            "Intracystic papilloma or carcinoma (solid component)",
+            "Oil cyst of fat necrosis"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG is the definitive test for a simple cyst (BI-RADS 2) and is far superior to mammography for separating cystic from solid masses.",
+          "limitations": "Small deep cysts and technical artefacts (low gain, wrong focus) can make a cyst look solid or a solid lesion look cystic; complicated cysts can be indistinguishable from homogeneous hypoechoic solid masses.",
+          "next_investigations": "None for simple cysts; aspiration or 6-month follow-up for solitary complicated cysts; aspiration for symptomatic relief if large or painful.",
+          "hindi_explanation": "स्तन की सिस्ट पानी से भरी थैली होती है, जो 35–50 वर्ष की महिलाओं में आम है। USG में साधारण सिस्ट पूरी काली (anechoic), चिकनी दीवार वाली और पीछे चमक (enhancement) वाली दिखती है और हानिरहित होती है (BI-RADS 2)।",
+          "pearl": "Ultrasound's single most important contribution in breast imaging is confidently calling a simple cyst — no follow-up needed.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-complex-cystic-solid",
+          "name": "Complex cystic and solid breast mass",
+          "alt_names": "Complex cyst (older term); intracystic mass; cystic mass with solid component",
+          "hindi_name": "स्तन की ऐसी गाँठ जिसमें पानी और ठोस दोनों भाग हों",
+          "organ": "Breast",
+          "tags": [
+            "Focal",
+            "Neoplastic"
+          ],
+          "normal": "Benign cysts have no wall thickening, septal thickening or mural nodules.",
+          "abnormal": "A mass containing both anechoic (cystic) and echogenic (solid) components: thick wall (commonly ≥ 0.5 mm), thick septations (≥ 0.5 mm), intracystic solid mass/mural nodule, or predominantly solid mass with cystic foci. Causes range from benign (intraductal/intracystic papilloma, fibrocystic change, fat necrosis, abscess, haematoma, galactocele, phyllodes, complex fibroadenoma) to malignant (intracystic/encysted papillary carcinoma, invasive ductal carcinoma with necrosis, metaplastic or mucinous carcinoma). The risk of malignancy is substantially higher than for complicated cysts.",
+          "doppler": "Internal vascularity in the solid component or a feeding vessel in a mural nodule confirms tissue (not debris) and favours a neoplasm.",
+          "advanced": "Elastography and CEUS may help separate debris from solid tissue but do not replace biopsy.",
+          "grading": "BI-RADS 4 (most often 4A–4C depending on features); biopsy is recommended.",
+          "signs": [
+            "Thick wall or thick septations",
+            "Mural nodule with vascular stalk",
+            "Mixed cystic–solid architecture",
+            "Solid component enhancing on CEUS"
+          ],
+          "report": "Right breast 11 o'clock, 2 cm from the nipple: a 16 × 12 mm oval cystic lesion with a 6 mm solid mural nodule along its superior wall showing a vascular stalk on colour Doppler.",
+          "impression": "Complex cystic and solid mass, right breast — BI-RADS 4B; ultrasound-guided core biopsy of the solid component advised.",
+          "ddx": [
+            "Intracystic papilloma",
+            "Intracystic (encysted) papillary carcinoma",
+            "Complicated cyst with debris/clot",
+            "Abscess",
+            "Fat necrosis",
+            "Phyllodes tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG identifies the cystic–solid nature and directs biopsy, but cannot separate benign from malignant causes.",
+          "limitations": "Debris and clot can mimic mural nodules; aspiration may collapse the lesion and make later biopsy difficult — biopsy the solid component first or place a marker clip.",
+          "next_investigations": "US-guided core (or vacuum-assisted) biopsy of the solid component; mammography (age-appropriate); MRI in selected cases.",
+          "hindi_explanation": "जिस गाँठ में पानी के साथ ठोस भाग भी हो, उसमें कैंसर का ख़तरा साधारण सिस्ट से अधिक होता है। USG में मोटी दीवार, मोटे पर्दे या अंदर उभरी ठोस गाँठ दिखती है, और ठोस भाग में Doppler पर खून का बहाव हो सकता है; बायोप्सी ज़रूरी है।",
+          "pearl": "A vascular stalk into an intracystic nodule proves it is tissue, not debris — biopsy it (BI-RADS 4).",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-galactocele",
+          "name": "Galactocele",
+          "alt_names": "Milk retention cyst; lacteal cyst",
+          "hindi_name": "स्तन में दूध से भरी थैली",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Obstetric",
+            "Focal"
+          ],
+          "normal": "During lactation the breast is enlarged with prominent echogenic fibroglandular tissue and mildly dilated ducts containing anechoic or echogenic milk.",
+          "abnormal": "A milk-filled cyst caused by ductal obstruction, occurring during lactation or after cessation of breast-feeding (and occasionally in pregnancy). Appearance varies with milk content: anechoic cyst; complex cyst with internal echoes; fat–fluid level (echogenic fat layer on top, i.e. non-dependent, unlike debris); or a homogeneous echogenic mass with posterior enhancement or shadowing (inspissated, 'pseudolipoma'). It is usually circumscribed, oval, and compressible.",
+          "doppler": "No internal vascularity.",
+          "advanced": "",
+          "grading": "Usually BI-RADS 2 when typical in the clinical context; BI-RADS 3/4 if atypical.",
+          "signs": [
+            "Cyst in lactating/recently lactating woman",
+            "Fat–fluid level with fat floating on top",
+            "Variable echogenicity depending on milk content",
+            "Avascular"
+          ],
+          "report": "Left breast 3 o'clock: a 2.5 × 2.0 cm circumscribed oval lesion with a non-dependent echogenic layer and fluid–fluid level, no internal vascularity, in a lactating woman.",
+          "impression": "Left breast cystic lesion with fat–fluid level — consistent with galactocele (BI-RADS 2).",
+          "ddx": [
+            "Breast abscess (lactational)",
+            "Lactating adenoma",
+            "Complicated cyst",
+            "Fibroadenoma",
+            "Pregnancy-associated breast cancer"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical appearance in a lactating woman is highly suggestive; aspiration of milk confirms.",
+          "limitations": "Inspissated galactoceles look solid; any atypical solid-looking mass in pregnancy/lactation needs biopsy because pregnancy-associated breast cancer can be missed.",
+          "next_investigations": "Aspiration (diagnostic and therapeutic) if symptomatic or atypical; biopsy for atypical solid features.",
+          "hindi_explanation": "स्तनपान कराने वाली महिलाओं में दूध की नली रुकने से दूध से भरी थैली बन जाती है जिसे गैलेक्टोसील कहते हैं। USG में यह सिस्ट जैसी दिखती है, कभी-कभी ऊपर चमकीली चर्बी की परत और नीचे तरल (fat–fluid level) दिखता है।",
+          "pearl": "In a galactocele, the echogenic fat layer floats on top (non-dependent) — debris and pus settle at the bottom.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-fibrocystic-change",
+          "name": "Fibrocystic change",
+          "alt_names": "Fibrocystic breast disease (older term); benign breast change; mammary dysplasia (obsolete)",
+          "hindi_name": "स्तन में रेशेदार ऊतक और छोटी-छोटी सिस्ट (फाइब्रोसिस्टिक बदलाव)",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Diffuse",
+            "Chronic",
+            "Functional"
+          ],
+          "normal": "Fibroglandular tissue is uniformly echogenic with no cysts or prominent ducts.",
+          "abnormal": "A very common benign condition in women aged about 30–50 years, presenting with cyclical pain, lumpiness or nodularity, often bilateral and premenstrually worse. USG shows heterogeneous or nodular fibroglandular tissue, multiple simple and complicated cysts of varying size, clustered microcysts, mildly dilated ducts, and areas of fibrosis that may cause focal posterior shadowing. It represents a spectrum of histological changes (cysts, apocrine metaplasia, stromal fibrosis, adenosis).",
+          "doppler": "Not routinely required; no abnormal vascularity.",
+          "advanced": "",
+          "grading": "Typically BI-RADS 2; focal shadowing fibrosis or solid-appearing areas may need BI-RADS 3/4 depending on features.",
+          "signs": [
+            "Multiple bilateral cysts of varying size",
+            "Clustered microcysts",
+            "Heterogeneous nodular fibroglandular tissue",
+            "Mild duct prominence"
+          ],
+          "report": "Both breasts show heterogeneous fibroglandular tissue with multiple simple cysts, the largest measuring 9 mm in the right upper outer quadrant, and a few clusters of microcysts. No solid mass. Axillae normal.",
+          "impression": "Fibrocystic changes in both breasts — BI-RADS 2.",
+          "ddx": [
+            "Multiple fibroadenomas",
+            "Diffuse carcinoma (rare)",
+            "Sclerosing adenosis (focal)",
+            "Duct ectasia"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "'Fibrocystic change' is a clinicopathological term; USG supports it by showing cysts and heterogeneous tissue and, importantly, excludes a dominant suspicious mass.",
+          "limitations": "Nodular tissue and fibrosis can mask or mimic small cancers; focal shadowing areas may need biopsy.",
+          "next_investigations": "Age-appropriate mammography; targeted biopsy for any dominant or suspicious focal lesion.",
+          "hindi_explanation": "फाइब्रोसिस्टिक बदलाव में स्तन में रेशेदार ऊतक और कई छोटी-छोटी सिस्ट बन जाती हैं, जिससे मासिक धर्म से पहले दर्द और गाँठें महसूस होती हैं। USG में दोनों स्तनों में कई सिस्ट और असमान ऊतक दिखता है; यह हानिरहित है।",
+          "pearl": "The job of USG in 'lumpy breasts' is to find a dominant suspicious mass among benign changes — evaluate any discrete palpable lump separately.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-sebaceous-cyst",
+          "name": "Sebaceous / epidermal inclusion cyst of breast skin",
+          "alt_names": "Epidermoid cyst; epidermal inclusion cyst; sebaceous cyst (pilar cyst variants); 'mass in or on skin'",
+          "hindi_name": "स्तन की त्वचा में बनी सिस्ट (सिबेसियस/एपिडर्मल सिस्ट)",
+          "organ": "Breast skin",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "Breast skin is a thin echogenic layer (commonly up to about 2 mm, slightly thicker at the areola and inframammary fold) with no focal lesions.",
+          "abnormal": "A round or oval circumscribed lesion located within the dermis or in the subcutaneous fat immediately beneath it, in continuity with the skin (BI-RADS special case 'mass in or on skin'). Typically hypoechoic with homogeneous low-level internal echoes or a laminated/'onion-ring' pattern from keratin, with posterior acoustic enhancement. A thin hypoechoic tract to the skin surface (corresponding to a punctum) and a 'claw sign' of the dermis around the lesion help confirm its skin origin. Rupture causes inflammation with ill-defined margins and surrounding hyperaemia.",
+          "doppler": "Avascular internally; peripheral hyperaemia when inflamed or ruptured.",
+          "advanced": "",
+          "grading": "BI-RADS 2 when the dermal origin is clearly shown.",
+          "signs": [
+            "Lesion in the dermis / continuous with skin",
+            "Tract to skin surface (punctum)",
+            "Onion-ring or homogeneous internal echoes",
+            "Posterior enhancement; avascular"
+          ],
+          "report": "Left breast 6 o'clock, periphery: a 10 × 8 mm oval, circumscribed, hypoechoic lesion with internal echoes and posterior enhancement within the dermis and subcutaneous layer, with a thin tract extending to the skin surface. No internal vascularity.",
+          "impression": "Left breast dermal lesion consistent with epidermal inclusion cyst — BI-RADS 2.",
+          "ddx": [
+            "Breast parenchymal mass (fibroadenoma, carcinoma)",
+            "Complicated cyst",
+            "Abscess",
+            "Skin metastasis or dermatofibrosarcoma (rare)",
+            "Pilomatricoma"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Showing the lesion arising within the skin with a dermal tract allows a confident benign diagnosis.",
+          "limitations": "Deep lesions may appear to lie within the breast parenchyma and mimic solid masses; inflamed cysts can look suspicious.",
+          "next_investigations": "None for typical lesions; clinical inspection for punctum; biopsy only if atypical.",
+          "hindi_explanation": "स्तन की त्वचा के अंदर बनी गोल सिस्ट को एपिडर्मल इन्क्लूज़न या सिबेसियस सिस्ट कहते हैं। USG में यह त्वचा से जुड़ी, अंदर हल्की गूँज (echoes) वाली गोल गाँठ दिखती है, कभी-कभी त्वचा तक पतली नली भी दिखती है; यह हानिरहित है।",
+          "pearl": "Before calling a superficial mass a breast lesion, check if it is IN the skin — use plenty of gel or a stand-off for near-field detail.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Benign solid lesions",
+      "diseases": [
+        {
+          "id": "br-fibroadenoma",
+          "name": "Fibroadenoma",
+          "alt_names": "Simple fibroadenoma; complex fibroadenoma; juvenile (cellular) fibroadenoma; giant fibroadenoma",
+          "hindi_name": "स्तन की सौम्य (कैंसर-रहित) ठोस गाँठ — 'ब्रेस्ट माउस'",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal fibroglandular tissue is echogenic; fat lobules are hypoechoic and should not be mistaken for masses (they are compressible and continuous with fat in another plane).",
+          "abnormal": "Commonest benign solid breast tumour, a fibroepithelial lesion most frequent in women aged about 15–35 years; clinically a firm, smooth, mobile ('breast mouse') lump, multiple in a minority. Classic USG: oval shape, parallel orientation (wider-than-tall), circumscribed margins, homogeneous hypoechoic or isoechoic echotexture, often with a thin echogenic pseudocapsule and 2–3 gentle macrolobulations; posterior features none or mild enhancement. Internal echogenic septa may be seen. Involuting fibroadenomas in older women develop coarse calcification with shadowing (mammographic 'popcorn' calcification). Juvenile fibroadenomas in adolescents can grow rapidly and become large (giant fibroadenoma, commonly > 5 cm). Complex fibroadenomas contain cysts, sclerosing adenosis or calcification.",
+          "doppler": "Avascular or with a few internal/peripheral vessels; vascularity does not reliably separate it from malignancy.",
+          "advanced": "Usually soft to intermediate on strain/shear-wave elastography; this can support downgrading a BI-RADS 4A lesion in some protocols but should not override suspicious B-mode features.",
+          "grading": "Typical features in a young woman: BI-RADS 3 (follow-up at about 6, 12 and 24 months) or biopsy-proven BI-RADS 2. Growing lesions (commonly > 20% increase in volume in 6 months) or atypical features: BI-RADS 4.",
+          "signs": [
+            "Oval, parallel (wider-than-tall)",
+            "Circumscribed margin with thin echogenic pseudocapsule",
+            "Homogeneous hypoechoic, ≤ 3 gentle lobulations",
+            "Coarse 'popcorn' calcification when involuting"
+          ],
+          "report": "Right breast 9 o'clock, 3 cm from the nipple: an oval, parallel, circumscribed, homogeneously hypoechoic mass measuring 18 × 10 × 12 mm with mild posterior enhancement and no internal vascularity. No axillary lymphadenopathy.",
+          "impression": "Right breast solid mass with benign features, likely fibroadenoma — BI-RADS 3; follow-up USG in 6 months advised (or biopsy if clinically indicated).",
+          "ddx": [
+            "Phyllodes tumour (larger, rapidly growing, clefts)",
+            "Circumscribed carcinoma (medullary, mucinous, triple-negative)",
+            "Complicated cyst",
+            "Lactating adenoma / tubular adenoma",
+            "Fat lobule (pseudolesion)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Classic features are highly suggestive and permit BI-RADS 3 follow-up, but definitive diagnosis requires histology and some cancers appear circumscribed.",
+          "limitations": "Cannot reliably distinguish fibroadenoma from benign phyllodes tumour or some circumscribed carcinomas; lesions in women over about 35–40 years or with any suspicious feature need biopsy.",
+          "next_investigations": "Follow-up USG for typical BI-RADS 3 lesions; US-guided core biopsy if growing, > 2–3 cm, symptomatic, or in older women; mammography in women ≥ 40 (or as indicated).",
+          "hindi_explanation": "फाइब्रोएडिनोमा युवा महिलाओं में होने वाली सबसे आम सौम्य (कैंसर-रहित) गाँठ है जो हाथ लगाने पर खिसकती है। USG में यह अंडाकार, चिकने किनारों वाली, चौड़ाई में ज़्यादा (wider-than-tall) और एकसमान गहरी (hypoechoic) गाँठ दिखती है।",
+          "pearl": "Wider-than-tall, oval, circumscribed, ≤ 3 gentle lobulations, thin echogenic capsule — Stavros-type benign features; any single suspicious feature overrides them.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-phyllodes-tumour",
+          "name": "Phyllodes tumour",
+          "alt_names": "Phyllodes tumor (benign, borderline, malignant); cystosarcoma phyllodes (obsolete term)",
+          "hindi_name": "फिलोड्स ट्यूमर — तेज़ी से बढ़ने वाली बड़ी स्तन गाँठ",
+          "organ": "Breast",
+          "tags": [
+            "Neoplastic",
+            "Benign",
+            "Malignant",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "No solid mass is present in the normal breast.",
+          "abnormal": "A rare fibroepithelial tumour with a hypercellular stroma, typically in women aged about 40–50 years (older than the usual fibroadenoma age), presenting as a rapidly enlarging, often large (> 3 cm) painless mass. USG: oval or lobulated, circumscribed, hypoechoic and heterogeneous solid mass, often with cystic spaces or slit-like clefts (leaf-like fronds give the name), and posterior acoustic enhancement. It may be indistinguishable from a fibroadenoma, particularly when small. Malignant phyllodes spreads haematogenously (lungs, bone); axillary nodal spread is uncommon.",
+          "doppler": "Often shows internal vascularity, more marked in larger lesions; not specific for grade.",
+          "advanced": "",
+          "grading": "Histological grading into benign, borderline and malignant based on stromal cellularity, atypia, mitoses, margins and stromal overgrowth; imaging cannot grade reliably.",
+          "signs": [
+            "Large, rapidly growing circumscribed lobulated mass",
+            "Internal cystic spaces / slit-like clefts",
+            "Posterior enhancement",
+            "Older age than typical fibroadenoma"
+          ],
+          "report": "Left breast upper outer quadrant: a large, oval, lobulated, circumscribed, heterogeneous hypoechoic solid mass measuring 6.2 × 4.5 × 5.0 cm with multiple internal slit-like cystic spaces, posterior acoustic enhancement and internal vascularity. No axillary lymphadenopathy.",
+          "impression": "Large rapidly growing fibroepithelial-appearing mass with internal clefts — phyllodes tumour to be considered; BI-RADS 4; core biopsy advised.",
+          "ddx": [
+            "Fibroadenoma (including giant/juvenile)",
+            "Circumscribed carcinoma",
+            "Sarcoma / metaplastic carcinoma",
+            "Complex cystic and solid mass of other cause"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Size, growth and clefts suggest phyllodes, but it often overlaps with fibroadenoma; histology is required.",
+          "limitations": "Core biopsy may undersample and under-call phyllodes; USG cannot grade the tumour or reliably separate it from fibroadenoma.",
+          "next_investigations": "US-guided core biopsy (often multiple cores); excision decided by the surgical team; chest imaging if malignant histology.",
+          "hindi_explanation": "फिलोड्स ट्यूमर स्तन की एक दुर्लभ गाँठ है जो 40–50 वर्ष की महिलाओं में तेज़ी से बड़ी होती है; यह सौम्य, बीच की या घातक हो सकती है। USG में यह बड़ी, गोल-मटोल गाँठ दिखती है जिसमें पत्ती जैसी दरारें या छोटी सिस्ट होती हैं।",
+          "pearl": "A 'fibroadenoma' that grows fast, is large or occurs in a woman over 35–40 should be biopsied to exclude phyllodes tumour.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-intraductal-papilloma",
+          "name": "Intraductal papilloma",
+          "alt_names": "Central (solitary, large-duct) papilloma; peripheral (multiple) papillomas; intracystic papilloma",
+          "hindi_name": "स्तन की दूध-नली के अंदर बनी छोटी गाँठ (पैपिलोमा)",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Subareolar ducts are thin (commonly ≤ 2–3 mm) with anechoic lumen and no intraluminal mass.",
+          "abnormal": "Benign papillary tumour arising from ductal epithelium; commonest cause of spontaneous single-duct serous or bloody nipple discharge in women aged about 35–55 years. Central papillomas are solitary and subareolar; peripheral papillomas are often multiple and carry a higher association with atypia/carcinoma. USG: a dilated duct containing an intraluminal hypoechoic or isoechoic solid nodule, an oval circumscribed solid mass within or along a duct, or an intracystic solid mass (complex cystic and solid). The duct may be dilated proximal to the lesion.",
+          "doppler": "A vascular stalk (feeding vessel) entering the nodule confirms solid tissue and distinguishes it from inspissated debris or clot.",
+          "advanced": "",
+          "grading": "Usually BI-RADS 4A (biopsy recommended because papillary lesions may harbour atypia or carcinoma).",
+          "signs": [
+            "Dilated duct with intraluminal solid nodule",
+            "Vascular stalk on Doppler",
+            "Intracystic mass",
+            "Subareolar location (central type)"
+          ],
+          "report": "Right breast 12 o'clock, retroareolar: a dilated duct measuring 4 mm containing an oval, circumscribed, 7 × 4 mm intraluminal solid nodule with a vascular stalk on colour Doppler.",
+          "impression": "Intraductal solid lesion, right retroareolar region — likely intraductal papilloma; BI-RADS 4A; US-guided biopsy advised.",
+          "ddx": [
+            "Inspissated secretions in duct ectasia (avascular, mobile)",
+            "Ductal carcinoma in situ / papillary carcinoma",
+            "Intracystic carcinoma",
+            "Blood clot",
+            "Nipple adenoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG shows the intraductal mass and its vascular stalk, but papilloma cannot be separated from papillary carcinoma without histology.",
+          "limitations": "Small papillomas within non-dilated ducts are easily missed; scanning radially with plenty of gel and gentle pressure (to avoid collapsing ducts) is needed.",
+          "next_investigations": "US-guided core or vacuum-assisted biopsy; galactography (an X-ray contrast study of the duct) or MRI if the lesion is not seen on USG; age-appropriate mammography.",
+          "hindi_explanation": "इंट्राडक्टल पैपिलोमा दूध की नली के अंदर बनी छोटी सौम्य गाँठ है, जिससे निप्पल से खून या पानी जैसा स्राव हो सकता है। USG में फैली हुई नली के अंदर ठोस गाँठ दिखती है, जिसमें Doppler पर खून की नली (stalk) दिख सकती है।",
+          "pearl": "Bloody single-duct nipple discharge: scan the retroareolar ducts radially — a vascular intraductal nodule is a papilloma until biopsy proves otherwise.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-lipoma",
+          "name": "Breast lipoma",
+          "alt_names": "Lipoma of breast; fat-containing benign tumour",
+          "hindi_name": "स्तन में चर्बी की गाँठ (लाइपोमा)",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Subcutaneous and intramammary fat lobules are hypoechoic to isoechoic, separated by echogenic Cooper ligaments.",
+          "abnormal": "A benign tumour of mature fat, presenting as a soft, mobile, painless lump. USG: oval, circumscribed, parallel mass that is isoechoic or slightly hyperechoic to surrounding fat, with thin echogenic internal septa/striations parallel to the skin and a thin capsule; it is compressible and lacks posterior shadowing. Usually located in the subcutaneous fat.",
+          "doppler": "Avascular or minimal flow.",
+          "advanced": "",
+          "grading": "BI-RADS 2 when typical; mammography (radiolucent mass with thin capsule) confirms fat content.",
+          "signs": [
+            "Oval, circumscribed, compressible mass",
+            "Iso- to hyperechoic relative to fat",
+            "Thin echogenic septa parallel to skin",
+            "Avascular"
+          ],
+          "report": "Left breast 4 o'clock, subcutaneous plane: an oval, circumscribed, compressible mass measuring 3.0 × 1.2 cm, isoechoic to fat with thin internal echogenic striations parallel to the skin and no vascularity.",
+          "impression": "Left breast lipoma — BI-RADS 2.",
+          "ddx": [
+            "Prominent fat lobule (pseudolipoma)",
+            "Hamartoma (fibroadenolipoma — mixed fat and glandular tissue)",
+            "Fat necrosis / oil cyst",
+            "Liposarcoma (rare)",
+            "Inspissated galactocele"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical features of a compressible fat-echogenicity mass are characteristic; mammography confirms fat if needed.",
+          "limitations": "Lipomas can be hard to separate from normal fat lobules; atypical, growing, heterogeneous or vascular fatty masses need further evaluation.",
+          "next_investigations": "None for typical lesions; mammography to confirm fat; MRI or biopsy for atypical fatty masses.",
+          "hindi_explanation": "लाइपोमा चर्बी से बनी मुलायम और हिलने वाली सौम्य गाँठ है। USG में यह आसपास की चर्बी जैसी चमक वाली, अंडाकार, दबाने पर दबने वाली गाँठ दिखती है जिसमें पतली चमकीली रेखाएँ होती हैं।",
+          "pearl": "Compress it: a lipoma deforms with pressure and matches the echogenicity of fat; true solid tumours do not.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-lactating-adenoma",
+          "name": "Lactating adenoma",
+          "alt_names": "Lactational adenoma; adenoma of pregnancy",
+          "hindi_name": "गर्भावस्था/स्तनपान के समय स्तन की सौम्य गाँठ",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Obstetric",
+            "Focal"
+          ],
+          "normal": "In pregnancy and lactation the fibroglandular tissue becomes bulky and hypoechoic to mixed in echogenicity, with mildly prominent ducts and increased vascularity.",
+          "abnormal": "Commonest breast mass presenting during pregnancy and lactation, thought to arise from hormonal stimulation of pre-existing tubular adenoma, fibroadenoma or normal tissue. USG: oval, parallel, circumscribed, hypoechoic or isoechoic solid mass, often with posterior enhancement and fine internal echogenic bands (fibrous septa or milk). May grow rapidly and can infarct, producing heterogeneity, pain and irregular margins that mimic malignancy. Tends to regress after cessation of lactation.",
+          "doppler": "Often shows internal vascularity, consistent with its hormonally stimulated state.",
+          "advanced": "",
+          "grading": "BI-RADS 3 or 4 depending on features; biopsy is often performed because pregnancy-associated breast cancer must be excluded.",
+          "signs": [
+            "Circumscribed oval solid mass in pregnancy/lactation",
+            "Posterior enhancement",
+            "Internal echogenic bands",
+            "Internal vascularity"
+          ],
+          "report": "Right breast 8 o'clock: an oval, parallel, circumscribed, hypoechoic solid mass measuring 22 × 12 mm with posterior enhancement, internal echogenic septa and internal vascularity, in a 28-week pregnant woman.",
+          "impression": "Circumscribed vascular solid mass in pregnancy — lactating adenoma or fibroadenoma likely; BI-RADS 4A; core biopsy advised to exclude pregnancy-associated carcinoma.",
+          "ddx": [
+            "Fibroadenoma (enlarging in pregnancy)",
+            "Galactocele",
+            "Pregnancy-associated breast cancer",
+            "Abscess",
+            "Phyllodes tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Benign features in the right context are suggestive, but histology is needed because cancers in pregnancy can also appear circumscribed.",
+          "limitations": "Physiological changes of pregnancy reduce lesion conspicuity; infarction can make it look malignant.",
+          "next_investigations": "US-guided core biopsy (safe in pregnancy/lactation; inform pathologist of lactational status); mammography with shielding if malignancy is suspected.",
+          "hindi_explanation": "गर्भावस्था या स्तनपान के दौरान हार्मोन के असर से बनने वाली सौम्य गाँठ को लैक्टेटिंग एडिनोमा कहते हैं। USG में यह अंडाकार, चिकने किनारों वाली ठोस गाँठ दिखती है; कैंसर से अलग करने के लिए अक्सर बायोप्सी की जाती है।",
+          "pearl": "USG is the first-line breast imaging test in pregnancy and lactation — but never dismiss a persistent mass as 'just hormonal' without tissue diagnosis.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-fat-necrosis",
+          "name": "Fat necrosis of breast",
+          "alt_names": "Steatonecrosis; oil cyst; post-traumatic / post-surgical fat necrosis",
+          "hindi_name": "स्तन की चर्बी का चोट या ऑपरेशन के बाद नष्ट होना",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Traumatic",
+            "Iatrogenic",
+            "Focal"
+          ],
+          "normal": "Subcutaneous fat lobules are uniform and hypoechoic to isoechoic with intact Cooper ligaments.",
+          "abnormal": "Benign inflammatory process following trauma (including seat-belt injury), surgery (lumpectomy, reduction, reconstruction), radiotherapy, biopsy or anticoagulation; often in the superficial/subcutaneous fat. USG appearance evolves: early — increased echogenicity of fat with oedema; oil cyst — anechoic or hypoechoic cyst, sometimes with echogenic mural nodules, fluid–fluid level or mobile internal echoes; later — complex cystic mass or an irregular hypoechoic mass with posterior shadowing (fibrosis) that mimics carcinoma. Rim calcification develops with time.",
+          "doppler": "Usually avascular; mild peripheral flow in the inflammatory phase.",
+          "advanced": "",
+          "grading": "BI-RADS 2 when typical (oil cyst with matching history/mammography); BI-RADS 4 for irregular shadowing masses.",
+          "signs": [
+            "Oil cyst (anechoic or with mobile echoes)",
+            "Hyperechoic oedematous fat (early)",
+            "Irregular shadowing mass (late, mimics cancer)",
+            "Rim calcification on mammography ('eggshell')"
+          ],
+          "report": "Left breast 2 o'clock near the lumpectomy scar: a 12 × 9 mm oval, circumscribed, anechoic lesion with a thin echogenic rim and few mobile internal echoes; surrounding fat is mildly hyperechoic. No internal vascularity.",
+          "impression": "Oil cyst at lumpectomy site — fat necrosis; BI-RADS 2 (correlate with mammography).",
+          "ddx": [
+            "Recurrent or primary carcinoma",
+            "Complicated cyst",
+            "Abscess",
+            "Haematoma / seroma",
+            "Granulomatous mastitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "An oil cyst at a known trauma/surgical site is highly suggestive, but late irregular forms cannot be separated from carcinoma on USG.",
+          "limitations": "Appearances are highly variable and overlap with malignancy; USG cannot identify the fat content as reliably as mammography or MRI.",
+          "next_investigations": "Mammography (radiolucent oil cyst with rim calcification is characteristic) or MRI (fat signal); biopsy if indeterminate or suspicious.",
+          "hindi_explanation": "चोट, ऑपरेशन या रेडियोथेरेपी के बाद स्तन की चर्बी नष्ट होकर तेल की थैली (oil cyst) या सख़्त गाँठ बना सकती है। USG में इसका रूप बदलता रहता है और कभी-कभी यह कैंसर जैसी दिखती है, इसलिए मैमोग्राफी या बायोप्सी की ज़रूरत पड़ती है।",
+          "pearl": "Fat necrosis is the great mimic of breast cancer after surgery or trauma — mammography showing a lucent oil cyst often solves it.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inflammatory and ductal conditions",
+      "diseases": [
+        {
+          "id": "br-mastitis",
+          "name": "Mastitis",
+          "alt_names": "Lactational (puerperal) mastitis; non-lactational / periductal mastitis; idiopathic granulomatous mastitis (variant)",
+          "hindi_name": "स्तन में सूजन/संक्रमण (मैस्टाइटिस)",
+          "organ": "Breast",
+          "tags": [
+            "Inflammatory",
+            "Infective",
+            "Acute",
+            "Diffuse"
+          ],
+          "normal": "Skin is thin (commonly up to ~2 mm), subcutaneous fat lobules are well defined and there is no fluid collection or lymphatic dilatation.",
+          "abnormal": "Inflammation of breast tissue, most often lactational (Staphylococcus aureus via cracked nipple, milk stasis) or non-lactational periductal mastitis (associated with smoking). USG shows skin thickening, increased echogenicity of subcutaneous fat with loss of definition of fat lobules, interstitial oedema with dilated lymphatics (reticular / 'cobblestone' pattern), ill-defined hypoechoic areas of inflamed parenchyma and reactive axillary lymph nodes — WITHOUT a drainable collection. Idiopathic granulomatous mastitis presents with irregular hypoechoic tubular lesions and small collections and can mimic carcinoma.",
+          "doppler": "Increased vascularity in the inflamed tissue and skin.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Skin thickening and subcutaneous oedema",
+            "Hyperechoic fat with dilated lymphatics (cobblestone)",
+            "Hyperaemia on colour Doppler",
+            "No discrete fluid collection"
+          ],
+          "report": "Left breast upper outer quadrant shows skin thickening (4 mm), increased echogenicity of the subcutaneous fat with dilated lymphatic channels and increased vascularity. No focal collection. Few reactive left axillary nodes with preserved fatty hila.",
+          "impression": "Features consistent with left mastitis in a lactating woman; no abscess at present.",
+          "ddx": [
+            "Breast abscess",
+            "Inflammatory breast carcinoma",
+            "Idiopathic granulomatous mastitis",
+            "Diffuse oedema from radiotherapy, heart failure or venous obstruction"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Mastitis is a clinical diagnosis; USG supports it and mainly excludes an abscess.",
+          "limitations": "Findings are non-specific and identical to inflammatory carcinoma; early abscess may be missed.",
+          "next_investigations": "Clinical follow-up; repeat USG if not resolving to look for abscess; mammography and biopsy (including skin punch) if not responding to treatment, to exclude inflammatory carcinoma, especially in non-lactating women.",
+          "hindi_explanation": "मैस्टाइटिस में स्तन में संक्रमण या सूजन होती है, अक्सर स्तनपान के दौरान। USG में त्वचा मोटी, चर्बी सूजी हुई और Doppler में खून का बहाव बढ़ा हुआ दिखता है, लेकिन मवाद की थैली नहीं होती।",
+          "pearl": "'Mastitis' that does not settle with antibiotics, especially in a non-lactating woman, must be investigated for inflammatory breast carcinoma.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-abscess",
+          "name": "Breast abscess",
+          "alt_names": "Lactational (puerperal) breast abscess; non-lactational / subareolar abscess",
+          "hindi_name": "स्तन में मवाद की थैली (फोड़ा)",
+          "organ": "Breast",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Breast tissue is free of fluid collections; skin and subcutaneous fat are normal.",
+          "abnormal": "Localised pus collection, usually complicating lactational mastitis (peripheral, S. aureus) or non-lactational periductal mastitis (subareolar, recurrent, in smokers, may form mammary duct fistula). USG: irregular or oval hypoechoic to anechoic collection with internal echoes, debris, septations or fluid–debris level, a thick echogenic hyperaemic wall, and surrounding oedematous hyperechoic fat; posterior enhancement is common; may be multiloculated. Movement of internal echoes on compression ('swirling') helps confirm fluid. Associated skin thickening and reactive axillary nodes.",
+          "doppler": "No internal flow in the collection; peripheral (rim) hyperaemia.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Hypoechoic collection with internal echoes and debris",
+            "Thick hyperaemic wall, avascular centre",
+            "Mobile contents on compression",
+            "Surrounding oedematous fat"
+          ],
+          "report": "Right breast 10 o'clock, 3 cm from the nipple: an irregular, thick-walled hypoechoic collection measuring 3.4 × 2.6 × 2.8 cm (volume approx. 13 mL) with internal echoes and mobile debris, no internal vascularity and peripheral hyperaemia. Overlying skin thickening and surrounding oedema. Reactive right axillary nodes.",
+          "impression": "Right breast abscess (approx. 13 mL); US-guided aspiration/drainage and culture advised.",
+          "ddx": [
+            "Mastitis without collection",
+            "Galactocele (infected)",
+            "Necrotic carcinoma",
+            "Inflammatory breast carcinoma",
+            "Idiopathic granulomatous mastitis",
+            "Haematoma"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably confirms a drainable collection and guides aspiration, which provides the definitive diagnosis.",
+          "limitations": "Early phlegmon without liquefaction may be indeterminate; a necrotic tumour can mimic an abscess.",
+          "next_investigations": "US-guided needle aspiration for culture and sensitivity (repeat as needed); follow-up USG until resolution; biopsy of any residual mass, particularly in non-lactating women.",
+          "hindi_explanation": "स्तन के संक्रमण में मवाद जमा होकर फोड़ा (abscess) बन जाता है, जो प्रायः स्तनपान के दौरान होता है। USG में मोटी दीवार वाली गंदे तरल से भरी थैली दिखती है जिसके चारों ओर Doppler में खून का बहाव बढ़ा होता है।",
+          "pearl": "Follow every non-lactational 'abscess' to complete resolution — a necrotic carcinoma can present as an abscess.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-duct-ectasia",
+          "name": "Duct ectasia",
+          "alt_names": "Mammary duct ectasia; periductal mastitis–duct ectasia complex; plasma cell mastitis (variant)",
+          "hindi_name": "स्तन की दूध-नलियों का फैल जाना",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Chronic",
+            "Inflammatory",
+            "Degenerative"
+          ],
+          "normal": "Subareolar ducts normally measure up to about 2–3 mm, contain no echoes and taper towards the periphery.",
+          "abnormal": "Dilatation of the large subareolar ducts (commonly > 2–3 mm) with periductal inflammation and fibrosis, typically in peri- and postmenopausal women; presents with thick, sticky, green/cream nipple discharge, nipple retraction (classically slit-like) or a subareolar lump. USG: tubular anechoic or fluid-filled ducts converging on the nipple, often containing echogenic inspissated secretions that may shift with compression; periductal hypoechoic thickening. Chronic disease shows periductal fibrosis and coarse rod-like (secretory) calcifications, best seen on mammography.",
+          "doppler": "Intraluminal echogenic content is avascular; any intraductal flow suggests a papilloma or carcinoma.",
+          "advanced": "",
+          "grading": "Usually BI-RADS 2 when ducts contain only anechoic fluid or mobile avascular debris.",
+          "signs": [
+            "Dilated tubular subareolar ducts > ~2–3 mm",
+            "Avascular echogenic inspissated secretions",
+            "Periductal thickening",
+            "Slit-like nipple retraction (clinical)"
+          ],
+          "report": "Both retroareolar regions show multiple dilated ducts, the largest measuring 4 mm on the right, containing low-level echogenic material without vascularity on colour Doppler. No intraductal solid mass.",
+          "impression": "Bilateral retroareolar duct ectasia — BI-RADS 2.",
+          "ddx": [
+            "Intraductal papilloma (vascular nodule)",
+            "Ductal carcinoma in situ",
+            "Periareolar abscess",
+            "Physiological duct prominence (pregnancy/lactation)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG directly shows duct dilatation and avascular contents; Doppler is needed to exclude an intraductal solid lesion.",
+          "limitations": "Echogenic secretions can mimic an intraductal mass; heavy probe pressure collapses ducts; mammography is better for calcifications.",
+          "next_investigations": "Age-appropriate mammography; biopsy if an intraductal vascular nodule or suspicious calcification is present; cytology of discharge has limited value.",
+          "hindi_explanation": "डक्ट एक्टेसिया में निप्पल के पीछे की दूध-नलियाँ चौड़ी हो जाती हैं और उनमें गाढ़ा स्राव भर जाता है, जिससे निप्पल से हरा या गाढ़ा स्राव निकल सकता है। USG में फैली हुई नलियाँ और अंदर बिना खून के बहाव वाला गाढ़ा पदार्थ दिखता है।",
+          "pearl": "Intraductal echoes WITHOUT flow and that move on compression = secretions; WITH a vascular stalk = papilloma/neoplasm.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Breast malignancy",
+      "diseases": [
+        {
+          "id": "br-carcinoma",
+          "name": "Breast carcinoma",
+          "alt_names": "Breast cancer; invasive ductal carcinoma (invasive carcinoma of no special type); invasive lobular carcinoma; DCIS; special types (mucinous, medullary-like, tubular, papillary)",
+          "hindi_name": "स्तन का कैंसर",
+          "organ": "Breast",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal fibroglandular tissue shows preserved Cooper ligaments and no focal mass, distortion or suspicious calcification.",
+          "abnormal": "Commonest cancer in Indian women, often presenting at a younger age and later stage than in Western populations. Invasive carcinoma of no special type is most common. Suspicious USG features (BI-RADS lexicon): irregular shape; not-parallel orientation (taller-than-wide, i.e. AP > transverse); non-circumscribed margins — spiculated, angular, microlobulated or indistinct; thick echogenic halo; hypoechoic or heterogeneous echotexture; posterior acoustic shadowing; architectural distortion and interruption of tissue planes/Cooper ligaments; duct extension and branch pattern; echogenic foci (calcifications) within a mass; skin thickening or retraction; and abnormal axillary nodes. Some cancers (triple-negative, mucinous, medullary-like, high-grade) can be oval and circumscribed with posterior enhancement. Invasive lobular carcinoma may show only subtle shadowing or distortion without a discrete mass.",
+          "doppler": "Internal vascularity with penetrating or branching vessels is common but non-specific; absence of flow does not exclude cancer.",
+          "advanced": "Malignant lesions are usually stiff on strain or shear-wave elastography (high elasticity score/ high shear-wave velocity); elastography is an adjunct and does not replace biopsy.",
+          "grading": "BI-RADS 4A–4C or 5 on imaging; histological grade (Nottingham), receptor status (ER, PR, HER2, Ki-67) and TNM staging are determined after biopsy.",
+          "signs": [
+            "Taller-than-wide (not parallel) orientation",
+            "Spiculated / angular / microlobulated margins",
+            "Posterior acoustic shadowing and echogenic halo",
+            "Architectural distortion, duct extension",
+            "Abnormal axillary nodes"
+          ],
+          "report": "Left breast 2 o'clock, 4 cm from the nipple: an irregular, not-parallel (taller-than-wide), hypoechoic mass measuring 21 × 18 × 23 mm with spiculated and angular margins, echogenic halo, posterior acoustic shadowing, few internal echogenic foci and internal vascularity. Left axilla shows two level I nodes with eccentric cortical thickening (5 mm) and effaced fatty hila.",
+          "impression": "Left breast mass highly suggestive of malignancy — BI-RADS 5, with suspicious left axillary nodes; US-guided core biopsy of the mass and node advised.",
+          "ddx": [
+            "Fat necrosis",
+            "Radial scar / complex sclerosing lesion",
+            "Idiopathic granulomatous mastitis",
+            "Post-surgical scar",
+            "Diabetic mastopathy",
+            "Phyllodes tumour / fibroadenoma (circumscribed cancers)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG features can be highly suggestive (BI-RADS 5), but diagnosis always requires histology (triple assessment: clinical, imaging, pathology).",
+          "limitations": "USG is poor at detecting microcalcifications (mammography is superior) and DCIS without a mass; small cancers in fatty or heterogeneous breasts can be missed; highly operator-dependent; not a stand-alone screening tool for average-risk women.",
+          "next_investigations": "US-guided core needle biopsy with receptor studies; bilateral diagnostic mammography; breast MRI in selected cases (lobular cancer, dense breasts, high-risk); staging CT/bone scan or PET-CT for locally advanced disease.",
+          "hindi_explanation": "स्तन कैंसर भारत में महिलाओं का सबसे आम कैंसर है। USG में यह प्रायः अनियमित, ऊँचाई में ज़्यादा (taller-than-wide), काँटेदार किनारों वाली गहरी गाँठ के रूप में दिखता है जिसके पीछे छाया (shadow) होती है; पुष्टि बायोप्सी से होती है।",
+          "pearl": "Taller-than-wide + spiculated/angular margins + posterior shadowing = classic malignant triad on USG; but microcalcifications are a mammographic finding — USG can miss them.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-inflammatory-carcinoma",
+          "name": "Inflammatory breast carcinoma",
+          "alt_names": "Inflammatory breast cancer (IBC); T4d breast carcinoma",
+          "hindi_name": "सूजन जैसा दिखने वाला आक्रामक स्तन कैंसर",
+          "organ": "Breast",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Diffuse",
+            "Acute"
+          ],
+          "normal": "Skin thickness is normal (commonly up to ~2 mm) without subcutaneous oedema or lymphatic dilatation.",
+          "abnormal": "An aggressive clinical form of breast cancer (stage T4d) defined clinically by rapid onset (within about 6 months) of erythema, oedema and peau d'orange involving at least one-third of the breast, caused by tumour emboli in dermal lymphatics. USG: diffuse skin thickening, increased echogenicity of subcutaneous fat with dilated lymphatic channels (oedema), architectural distortion, and an underlying irregular hypoechoic mass or diffuse hypoechoic infiltrate (a discrete mass may be absent). Axillary and sometimes supraclavicular/internal mammary nodes are commonly involved.",
+          "doppler": "Increased vascularity in skin and parenchyma; hypervascular mass if present.",
+          "advanced": "",
+          "grading": "Clinical TNM T4d; imaging BI-RADS 4C–5 when a mass or suspicious nodes are shown.",
+          "signs": [
+            "Diffuse skin thickening and lymphoedema",
+            "Underlying irregular mass or infiltrate",
+            "Suspicious axillary nodes",
+            "Rapid onset without fever (clinical)"
+          ],
+          "report": "Right breast shows diffuse skin thickening (6 mm), subcutaneous oedema with dilated lymphatics, and an ill-defined irregular hypoechoic infiltrative area of approx. 5 cm in the upper outer quadrant with internal vascularity. Multiple right axillary nodes show cortical thickening and loss of fatty hila.",
+          "impression": "Diffuse skin thickening with underlying infiltrative mass and suspicious axillary nodes — inflammatory breast carcinoma likely; BI-RADS 5; core biopsy and skin punch biopsy advised.",
+          "ddx": [
+            "Mastitis / breast abscess",
+            "Idiopathic granulomatous mastitis",
+            "Post-radiotherapy oedema",
+            "Lymphoma",
+            "Oedema from heart failure or venous/lymphatic obstruction"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "IBC is a clinical diagnosis with histological confirmation; USG supports it by showing skin changes, a target for biopsy and nodal disease.",
+          "limitations": "Skin and oedema findings are identical to mastitis; a discrete mass may not be visible.",
+          "next_investigations": "Core biopsy of mass/parenchyma and skin punch biopsy; bilateral mammography; breast MRI; systemic staging (CT or PET-CT) because metastases are common at presentation.",
+          "hindi_explanation": "इन्फ्लेमेटरी ब्रेस्ट कैंसर तेज़ी से बढ़ने वाला कैंसर है जिसमें स्तन लाल, सूजा हुआ और संतरे के छिलके जैसा (peau d'orange) दिखता है, जिससे यह संक्रमण जैसा लगता है। USG में त्वचा मोटी, सूजन, नीचे अनियमित गाँठ और बगल में संदिग्ध लिम्फ नोड दिख सकते हैं।",
+          "pearl": "Red, swollen breast without fever that does not respond to a short antibiotic course = inflammatory carcinoma until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Male breast",
+      "diseases": [
+        {
+          "id": "br-gynaecomastia",
+          "name": "Gynaecomastia",
+          "alt_names": "Gynecomastia; male breast enlargement (true glandular); pseudogynaecomastia (fat only — differential)",
+          "hindi_name": "पुरुषों में स्तन का बढ़ना",
+          "organ": "Male breast",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Functional"
+          ],
+          "normal": "The normal male breast consists of subcutaneous fat with only a small rudimentary retroareolar duct–stroma complex.",
+          "abnormal": "Benign proliferation of ductal and stromal tissue, unilateral or bilateral (often asymmetric), centred behind the nipple. Causes: physiological (neonatal, pubertal, older age), drugs (e.g. spironolactone, anabolic steroids, antiandrogens, some antipsychotics), liver cirrhosis, hypogonadism, hyperthyroidism, chronic kidney disease, and hormone-secreting tumours (testicular — Leydig cell/hCG-producing germ cell tumours; adrenal). USG patterns: nodular (early/florid) — fan- or disc-shaped hypoechoic retroareolar tissue; dendritic (chronic/fibrous) — hypoechoic tissue with finger-like projections into the fat; diffuse glandular — resembles a heterogeneously dense female breast. Pseudogynaecomastia shows fat only without glandular tissue.",
+          "doppler": "Usually little or no increased vascularity.",
+          "advanced": "",
+          "grading": "Pattern-based (nodular, dendritic, diffuse) rather than a numerical grade. Typical gynaecomastia is BI-RADS 2.",
+          "signs": [
+            "Retroareolar hypoechoic tissue centred on nipple",
+            "Fan/disc-shaped (nodular) or finger-like (dendritic)",
+            "Often bilateral and asymmetric",
+            "No discrete eccentric mass"
+          ],
+          "report": "Both retroareolar regions show subareolar hypoechoic glandular tissue with finger-like projections into the surrounding fat, measuring 2.8 cm (right) and 2.2 cm (left), centred on the nipple. No discrete mass. Axillae normal.",
+          "impression": "Bilateral gynaecomastia (dendritic pattern) — BI-RADS 2.",
+          "ddx": [
+            "Male breast carcinoma (eccentric irregular mass)",
+            "Pseudogynaecomastia (fatty)",
+            "Lipoma",
+            "Abscess",
+            "Epidermal inclusion cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical centrally located glandular tissue on USG (or mammography) is diagnostic; the underlying cause needs clinical and laboratory evaluation.",
+          "limitations": "Nodular gynaecomastia, especially when unilateral, may mimic carcinoma; USG cannot determine the cause.",
+          "next_investigations": "Clinical/drug history, liver, renal and thyroid function, hormonal profile (testosterone, LH, oestradiol, β-hCG); scrotal USG if a testicular tumour is suspected; mammography (in men ≥ about 25) and biopsy for eccentric or suspicious masses.",
+          "hindi_explanation": "गाइनेकोमैस्टिया में पुरुषों के निप्पल के पीछे स्तन ग्रंथि ऊतक बढ़ जाता है, जो किशोरावस्था, बुढ़ापे, दवाओं या हार्मोन बदलाव से हो सकता है। USG में निप्पल के ठीक पीछे पंखे या उंगलियों जैसे आकार का गहरा (hypoechoic) ऊतक दिखता है।",
+          "pearl": "Gynaecomastia is central and symmetric about the nipple; cancer is usually eccentric — and always consider a testicular tumour in a young man with unexplained gynaecomastia.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-male-breast-cancer",
+          "name": "Male breast cancer",
+          "alt_names": "Carcinoma of the male breast",
+          "hindi_name": "पुरुषों में स्तन का कैंसर",
+          "organ": "Male breast",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "The male breast shows subcutaneous fat with little or no retroareolar glandular tissue.",
+          "abnormal": "Accounts for about 1% of all breast cancers, typically in men aged 60–70 years; risk factors include BRCA2 (and BRCA1) mutation, Klinefelter syndrome, family history, oestrogen exposure, liver disease and chest-wall radiation. Most are invasive ductal carcinomas, usually hormone-receptor positive. USG: a hypoechoic solid mass, typically subareolar but eccentric to the nipple, with irregular or microlobulated/indistinct margins, sometimes circumscribed (papillary types may appear complex cystic and solid); posterior features variable. Nipple retraction, skin thickening or ulceration and abnormal axillary nodes are often present because of the small amount of breast tissue.",
+          "doppler": "Internal vascularity is common.",
+          "advanced": "Usually stiff on elastography (adjunct only).",
+          "grading": "BI-RADS 4–5; staging as for female breast cancer (TNM).",
+          "signs": [
+            "Eccentric subareolar hypoechoic solid mass",
+            "Irregular or microlobulated margins",
+            "Nipple/skin involvement",
+            "Suspicious axillary nodes"
+          ],
+          "report": "Left breast: an irregular hypoechoic solid mass measuring 18 × 15 mm with microlobulated margins and internal vascularity, located eccentrically at 2 o'clock adjacent to the nipple, with overlying skin thickening. One left axillary node shows cortical thickening of 4 mm.",
+          "impression": "Eccentric suspicious solid mass in the left male breast — BI-RADS 5; core biopsy of mass and axillary node advised.",
+          "ddx": [
+            "Gynaecomastia (central, nodular)",
+            "Abscess",
+            "Epidermal inclusion cyst",
+            "Lipoma",
+            "Metastasis or lymphoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Eccentric irregular mass strongly suggests carcinoma, but histology is required.",
+          "limitations": "Can be difficult to distinguish from asymmetric nodular gynaecomastia; small lesions behind the nipple may be obscured by shadowing.",
+          "next_investigations": "Diagnostic mammography and US-guided core biopsy; genetic counselling/BRCA testing as per guidelines; staging investigations.",
+          "hindi_explanation": "पुरुषों में भी स्तन कैंसर हो सकता है, ख़ासकर 60–70 वर्ष की उम्र में। USG में निप्पल के पास पर उससे हटकर (eccentric) अनियमित किनारों वाली ठोस गाँठ दिखती है; बायोप्सी से पुष्टि की जाती है।",
+          "pearl": "Eccentric mass = think cancer; central fan-shaped tissue = gynaecomastia. Male breast cancer often presents late with nipple and skin involvement.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lymph nodes and breast implants",
+      "diseases": [
+        {
+          "id": "br-intramammary-lymph-node",
+          "name": "Intramammary lymph node",
+          "alt_names": "Intramammary node; benign intramammary lymph node",
+          "hindi_name": "स्तन के अंदर स्थित सामान्य लिम्फ नोड",
+          "organ": "Breast",
+          "tags": [
+            "Benign",
+            "Normal-variant",
+            "Focal"
+          ],
+          "normal": "Intramammary nodes are a normal finding, most often in the upper outer quadrant and axillary tail.",
+          "abnormal": "A small (usually < 1 cm), oval, circumscribed, parallel lesion with a thin uniform hypoechoic cortex and an echogenic fatty hilum ('kidney-' or 'reniform' shape), commonly located in the upper outer quadrant and often close to a vessel. It is a BI-RADS special case and is benign when typical. Abnormal features — cortical thickening, loss of fatty hilum, rounding, interval enlargement — suggest metastasis, lymphoma or reactive change and need evaluation as for axillary nodes.",
+          "doppler": "Hilar vascular pattern (a vessel entering at the hilum); peripheral or chaotic flow is abnormal.",
+          "advanced": "",
+          "grading": "Typical intramammary node: BI-RADS 2.",
+          "signs": [
+            "Reniform oval lesion with echogenic fatty hilum",
+            "Thin uniform hypoechoic cortex",
+            "Hilar vessel on Doppler",
+            "Upper outer quadrant location"
+          ],
+          "report": "Right breast 10 o'clock, 6 cm from the nipple: an oval, circumscribed, 7 × 4 mm lesion with thin hypoechoic cortex and echogenic fatty hilum, showing hilar vascularity.",
+          "impression": "Benign intramammary lymph node — BI-RADS 2.",
+          "ddx": [
+            "Fibroadenoma",
+            "Fat necrosis",
+            "Metastatic or lymphomatous node",
+            "Complicated cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "The reniform shape with fatty hilum and hilar flow is characteristic.",
+          "limitations": "Nodes without a visible hilum may look like solid masses; abnormal intramammary nodes need the same work-up as other suspicious lesions.",
+          "next_investigations": "None when typical; biopsy if features are suspicious or in a patient with known malignancy and change on follow-up.",
+          "hindi_explanation": "स्तन के अंदर, ख़ासकर ऊपर-बाहरी भाग में, छोटे सामान्य लिम्फ नोड हो सकते हैं। USG में ये गुर्दे (kidney) के आकार के, बीच में चमकीले वसा वाले भाग (fatty hilum) के साथ दिखते हैं और हानिरहित होते हैं।",
+          "pearl": "Look for the echogenic fatty hilum — a small 'mass' with a hilum and hilar vessel is a lymph node, not a tumour.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-axillary-lymphadenopathy",
+          "name": "Axillary lymphadenopathy",
+          "alt_names": "Enlarged axillary lymph nodes; reactive vs metastatic axillary nodes",
+          "hindi_name": "बगल (एक्सिला) में लिम्फ नोड का बढ़ना",
+          "organ": "Axilla",
+          "tags": [
+            "Focal",
+            "Inflammatory",
+            "Malignant",
+            "Acquired"
+          ],
+          "normal": "Normal axillary nodes are oval (long-to-short axis ratio commonly > 2), with a thin, uniform hypoechoic cortex (commonly ≤ 3 mm, some use 2.5 mm), a large echogenic fatty hilum and hilar vascularity.",
+          "abnormal": "Axillary nodes are grouped in levels relative to pectoralis minor (I lateral/inferior, II behind, III medial/infraclavicular). Suspicious (metastatic) features: cortical thickness > 3 mm (commonly quoted) and especially eccentric or focal cortical bulging; compression or effacement of the fatty hilum; round shape (L/S < 2); hypoechoic node with absent hilum; non-hilar (peripheral or chaotic) vascularity; indistinct margins or perinodal extension; microcalcification; matting. Benign reactive nodes show uniform (concentric) mild cortical thickening with a preserved hilum and hilar flow (e.g. infection, recent vaccination including COVID-19, inflammatory arthritis). Causes of abnormal nodes include breast cancer, lymphoma, melanoma, other metastases, tuberculosis (necrosis, matting, calcification — common in India), sarcoidosis and silicone (snowstorm appearance).",
+          "doppler": "Hilar flow pattern favours benign; peripheral, capsular or mixed chaotic flow favours malignancy.",
+          "advanced": "Elastography (stiff nodes) is an adjunct; it does not replace sampling.",
+          "grading": "No formal US grading; nodes are reported by level, size, cortical thickness, hilum and vascularity. In known breast cancer, the most suspicious node is sampled and may be clip-marked.",
+          "signs": [
+            "Cortical thickness > 3 mm, especially eccentric",
+            "Loss / effacement of fatty hilum",
+            "Round shape (L/S < 2)",
+            "Peripheral or chaotic vascularity",
+            "Necrosis or matting (TB, metastasis)"
+          ],
+          "report": "Left axilla, level I: two lymph nodes measuring 18 × 14 mm and 12 × 10 mm, rounded, with eccentric cortical thickening up to 6 mm, effaced fatty hila and peripheral vascularity. Right axilla shows normal-appearing nodes with thin cortex and preserved hila.",
+          "impression": "Suspicious left axillary lymph nodes; US-guided FNA/core biopsy advised; correlate with left breast findings.",
+          "ddx": [
+            "Reactive lymphadenitis (infection, vaccination)",
+            "Metastasis from breast cancer",
+            "Lymphoma",
+            "Tuberculous lymphadenitis",
+            "Silicone lymphadenopathy",
+            "Accessory breast tissue / hidradenitis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG features stratify nodes as benign-appearing or suspicious, but cytology or histology is required for diagnosis.",
+          "limitations": "Micrometastases occur in normal-appearing nodes, so a normal axillary USG does not exclude nodal disease (sentinel node biopsy is still used); level III and internal mammary nodes are harder to assess.",
+          "next_investigations": "US-guided FNA or core biopsy of the most suspicious node; mammography and breast USG to look for a primary; CT/PET-CT for lymphoma or systemic staging; TB work-up (cytology, AFB/NAAT) where relevant.",
+          "hindi_explanation": "बगल के लिम्फ नोड संक्रमण, टीकाकरण, टीबी या कैंसर (जैसे स्तन कैंसर, लिम्फोमा) में बढ़ सकते हैं। USG में सामान्य नोड अंडाकार होते हैं और बीच में चमकीला वसा भाग (hilum) होता है; मोटी या एक तरफ़ उभरी बाहरी परत (cortex > 3 mm), गोल आकार और hilum का न दिखना संदिग्ध माना जाता है।",
+          "pearl": "Eccentric cortical bulge with effaced hilum is the most worrying single nodal feature; uniform cortical thickening after vaccination is usually reactive.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "br-implant-rupture",
+          "name": "Breast implant rupture",
+          "alt_names": "Silicone implant rupture — intracapsular and extracapsular; saline implant deflation",
+          "hindi_name": "स्तन में लगाए गए इम्प्लांट का फटना",
+          "organ": "Breast",
+          "tags": [
+            "Iatrogenic",
+            "Acquired",
+            "Chronic"
+          ],
+          "normal": "An intact silicone implant is anechoic internally, with an echogenic trilaminar shell (implant shell and surrounding fibrous capsule) and anterior reverberation artefact; normal radial folds are echogenic lines extending inwards from and continuous with the shell.",
+          "abnormal": "Intracapsular rupture (commonest): the shell ruptures but silicone is contained by the fibrous capsule; the collapsed shell floats inside the silicone and appears as multiple parallel or wavy horizontal echogenic lines within the implant — the 'stepladder sign' (US equivalent of the MRI 'linguine sign'). Diffuse low-level internal echoes may also be seen. Extracapsular rupture: free silicone outside the capsule within breast tissue or axillary nodes produces a highly echogenic area with posterior 'dirty' acoustic noise that obscures deeper structures — the 'snowstorm sign'; silicone granulomas may appear as hypoechoic masses. Saline implant rupture causes deflation, which is usually clinically obvious.",
+          "doppler": "Not contributory.",
+          "advanced": "",
+          "grading": "Intracapsular vs extracapsular rupture.",
+          "signs": [
+            "Stepladder sign — intracapsular rupture",
+            "Snowstorm sign — extracapsular silicone (tissue or nodes)",
+            "Internal low-level echoes",
+            "Contour deformity / collapse"
+          ],
+          "report": "Left silicone implant shows multiple parallel echogenic lines within its lumen (stepladder sign). A focal echogenic area with posterior dirty acoustic noise (snowstorm appearance) is seen lateral to the implant and in a left axillary node.",
+          "impression": "Left silicone implant rupture with intracapsular and extracapsular components (stepladder and snowstorm signs); MRI breast (silicone protocol) advised for confirmation.",
+          "ddx": [
+            "Normal radial folds (continuous with shell)",
+            "Reverberation artefact",
+            "Peri-implant seroma / breast implant-associated anaplastic large cell lymphoma (late seroma or mass)",
+            "Capsular contracture",
+            "Silicone injection granulomas"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Stepladder and snowstorm signs are useful, but USG has lower sensitivity than MRI for intracapsular rupture; MRI is the reference imaging.",
+          "limitations": "Posterior implant wall and deep rupture are hard to assess; radial folds and reverberation artefacts mimic rupture; snowstorm artefact obscures deeper tissue.",
+          "next_investigations": "MRI with silicone-sensitive sequences (linguine, keyhole/noose, teardrop signs); for a late peri-implant seroma (commonly > 1 year after surgery), US-guided aspiration for cytology, CD30 immunohistochemistry and flow cytometry to exclude BIA-ALCL.",
+          "hindi_explanation": "सिलिकॉन ब्रेस्ट इम्प्लांट फट सकता है — या तो सिलिकॉन कैप्सूल के अंदर ही रहता है (intracapsular) या बाहर ऊतक में फैल जाता है (extracapsular)। USG में अंदर सीढ़ी जैसी कई समानांतर रेखाएँ (stepladder sign) और बाहर फैले सिलिकॉन में बर्फ़ीले तूफ़ान जैसा चमकीला शोर (snowstorm sign) दिखता है।",
+          "pearl": "Stepladder = intracapsular (US twin of MRI 'linguine sign'); snowstorm = extracapsular free silicone in tissue or nodes.",
+          "refs": [
+            "ACR_BIRADS",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

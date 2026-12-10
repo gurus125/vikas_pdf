@@ -1,0 +1,1413 @@
+{
+ "signs": [
+  {
+   "name": "WES sign (wall–echo–shadow; double-arc shadow sign)",
+   "modality": "US – B-mode",
+   "category": "Gallbladder",
+   "appearance": "Three layers in the GB fossa from superficial to deep: echogenic GB wall, thin hypoechoic bile rim, then the bright arc of stones with dense posterior acoustic shadowing.",
+   "mechanism": "A contracted gallbladder is completely filled with stones, so the lumen is not seen; only the wall, a sliver of bile and the stone surface are visible.",
+   "diseases": [
+    "Contracted gallbladder packed with calculi",
+    "Chronic calculous cholecystitis"
+   ],
+   "significance": "Confirms cholelithiasis when the GB 'cannot be found'. Differentials: porcelain GB, emphysematous cholecystitis and gas-filled duodenum (dirty shadow).",
+   "hindi": "पित्ताशय पथरी से पूरा भर जाए तो दीवार, पतली पित्त-परत और पथरी की चमकीली रेखा के पीछे काली छाया दिखती है—इसे WES या 'डबल-आर्क' चिन्ह कहते हैं।",
+   "not_to_confuse": "The 'double-wall sign' (Rigler sign) of pneumoperitoneum is an X-ray sign: both sides of the bowel wall are outlined by free gas. It is unrelated to the GB double-arc (WES) sign."
+  },
+  {
+   "name": "Sonographic Murphy sign",
+   "modality": "US – B-mode (probe palpation)",
+   "category": "Gallbladder / inflammation",
+   "appearance": "Maximal focal tenderness when the probe presses directly over the sonographically localised gallbladder.",
+   "mechanism": "Pressure on an inflamed gallbladder produces pain; ultrasound confirms the tender point is the GB itself.",
+   "diseases": [
+    "Acute calculous cholecystitis"
+   ],
+   "significance": "Positive sign plus gallstones has a high positive predictive value for acute cholecystitis. May be absent in gangrenous cholecystitis, after analgesia and in diabetics/elderly.",
+   "hindi": "प्रोब से ठीक पित्ताशय के ऊपर दबाने पर सबसे ज़्यादा दर्द होना—तीव्र पित्ताशय-सूजन (acute cholecystitis) का संकेत।",
+   "not_to_confuse": "Clinical Murphy sign is elicited by the examiner's hand (inspiratory arrest on palpation below the right costal margin); the sonographic sign localises tenderness precisely to the GB."
+  },
+  {
+   "name": "Comet-tail artefact (adenomyomatosis / colloid)",
+   "modality": "US – B-mode",
+   "category": "Artefact / gallbladder & thyroid",
+   "appearance": "Short, bright, tapering V-shaped trail of echoes deep to a tiny echogenic focus.",
+   "mechanism": "Closely spaced reverberations within small strong reflectors (cholesterol crystals in Rokitansky–Aschoff sinuses; inspissated colloid).",
+   "diseases": [
+    "Gallbladder adenomyomatosis",
+    "Colloid nodule / colloid cyst of thyroid",
+    "Surgical clips, metallic foreign body"
+   ],
+   "significance": "Highly suggestive of benign adenomyomatosis in a thickened GB wall; in thyroid cystic nodules large comet-tails indicate colloid and argue for benignity.",
+   "hindi": "किसी छोटे चमकीले बिंदु के पीछे धूमकेतु की पूँछ जैसी घटती चमकीली लकीर; पित्ताशय की दीवार में यह adenomyomatosis और थायरॉइड में colloid का संकेत।",
+   "not_to_confuse": "CT 'comet-tail sign' of round atelectasis (curving vessels/bronchi into a subpleural mass) and the CT comet-tail sign of a phlebolith are different signs."
+  },
+  {
+   "name": "Ring-down artefact",
+   "modality": "US – B-mode",
+   "category": "Artefact / gas",
+   "appearance": "Long, continuous, parallel bright streak extending deep from a gas focus, not tapering.",
+   "mechanism": "Resonance of fluid trapped between small gas bubbles emits sound continuously back to the probe.",
+   "diseases": [
+    "Pneumobilia",
+    "Emphysematous cholecystitis",
+    "Bowel gas",
+    "Gas-forming abscess",
+    "Portal venous gas"
+   ],
+   "significance": "Indicates gas. In emphysematous cholecystitis (a surgical emergency), intramural gas foci may show ring-down and the lumen may look 'effervescent'.",
+   "hindi": "हवा के छोटे बुलबुलों के पीछे दूर तक जाती लगातार चमकीली लकीर; यह गैस की पहचान है।",
+   "not_to_confuse": "Lung B-lines are similar vertical artefacts arising from the pleural line but are a separate, specific lung sign."
+  },
+  {
+   "name": "Twinkling artefact",
+   "modality": "US – colour Doppler",
+   "category": "Artefact / calculi",
+   "appearance": "Rapidly alternating red-blue mosaic colour signal deep to an echogenic focus.",
+   "mechanism": "Rough, strongly reflecting surfaces create phase jitter that the Doppler processor interprets as motion.",
+   "diseases": [
+    "Renal and ureteric calculi",
+    "Bladder calculi",
+    "Parenchymal calcification",
+    "Encrusted stents"
+   ],
+   "significance": "Increases sensitivity for small stones that do not shadow; machine-dependent and not completely specific.",
+   "hindi": "कलर डॉप्लर में पथरी के पीछे टिमटिमाते रंग; छोटी पथरी पहचानने में मदद करता है।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Sludge ball (tumefactive sludge)",
+   "modality": "US – B-mode ± colour Doppler",
+   "category": "Gallbladder",
+   "appearance": "Rounded mass-like echogenic aggregate in the GB lumen without shadowing.",
+   "mechanism": "Aggregation of viscous sludge in biliary stasis.",
+   "diseases": [
+    "Prolonged fasting / TPN",
+    "Pregnancy",
+    "Critical illness"
+   ],
+   "significance": "Mimics polyp or carcinoma; lack of internal vascularity, mobility/shape change on repositioning and resolution on follow-up favour sludge.",
+   "hindi": "पित्ताशय में गाढ़े पित्त का गोला जो गाँठ जैसा लगता है; करवट बदलने पर खिसकता है और उसमें ख़ून का बहाव नहीं होता।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Parallel channel / double-barrel (shotgun) sign",
+   "modality": "US – B-mode + colour Doppler",
+   "category": "Biliary",
+   "appearance": "A dilated bile duct runs parallel to the adjacent portal vein (or branch), giving two tubes of similar calibre side by side.",
+   "mechanism": "Bile ducts accompany portal vein branches in the portal triads; when the duct dilates it becomes as large as the vein.",
+   "diseases": [
+    "Obstructive jaundice: CBD calculus",
+    "Periampullary / pancreatic head carcinoma",
+    "Cholangiocarcinoma"
+   ],
+   "significance": "Reliable sign of biliary dilatation; colour Doppler shows flow only in the vein.",
+   "hindi": "फूली हुई पित्त नली पोर्टल नस के साथ-साथ चलती है और दो नलियाँ (दोनाली बंदूक जैसी) दिखती हैं।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Too-many-tubes sign",
+   "modality": "US – B-mode + colour Doppler",
+   "category": "Biliary",
+   "appearance": "Excess of branching tubular channels in the liver, especially in the periphery where ducts are normally invisible.",
+   "mechanism": "Dilated intrahepatic ducts add to the normal portal and hepatic veins.",
+   "diseases": [
+    "Intrahepatic biliary dilatation from any distal obstruction"
+   ],
+   "significance": "Suggests obstruction; colour Doppler confirms the extra tubes are avascular ducts.",
+   "hindi": "लिवर में ज़रूरत से ज़्यादा नलियाँ दिखना—फूली हुई पित्त नलियों का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Central dot sign",
+   "modality": "US – B-mode + colour Doppler (also CT)",
+   "category": "Biliary / congenital",
+   "appearance": "Dilated saccular intrahepatic ducts surrounding a small dot-like portal vein radicle; colour Doppler shows flow in the central dot.",
+   "mechanism": "Portal radicles become surrounded by ectatic ducts in ductal-plate malformation.",
+   "diseases": [
+    "Caroli disease / Caroli syndrome"
+   ],
+   "significance": "Highly suggestive of Caroli disease; MRCP confirms communication of cysts with the bile ducts.",
+   "hindi": "फूली हुई पित्त-थैलियों के बीच में पोर्टल नस का छोटा बिंदु, जिसमें डॉप्लर पर बहाव दिखता है—Caroli रोग का संकेत।",
+   "not_to_confuse": "On contrast CT the central dot enhances; the sign is shared by US and CT."
+  },
+  {
+   "name": "Triangular cord sign",
+   "modality": "US – B-mode (high-frequency)",
+   "category": "Biliary / paediatric",
+   "appearance": "Triangular or tubular echogenic area just anterior (cranial) to the portal vein bifurcation.",
+   "mechanism": "Fibrotic remnant of the obliterated extrahepatic bile duct at the porta hepatis.",
+   "diseases": [
+    "Biliary atresia"
+   ],
+   "significance": "Specific for biliary atresia in an infant with conjugated jaundice; thickness ≥3–4 mm is commonly quoted. Abnormal/absent GB supports the diagnosis. Sensitivity is moderate, so a negative sign does not exclude it.",
+   "hindi": "नवजात में पोर्टल नस के विभाजन के ठीक आगे चमकीली त्रिकोणीय पट्टी—biliary atresia का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Mirizzi syndrome appearance",
+   "modality": "US – B-mode",
+   "category": "Biliary",
+   "appearance": "Stone impacted in the GB neck or cystic duct with dilatation of the common hepatic duct and intrahepatic ducts, but normal-calibre CBD below the stone.",
+   "mechanism": "Extrinsic compression (and later fistulation) of the common hepatic duct by an impacted stone.",
+   "diseases": [
+    "Mirizzi syndrome"
+   ],
+   "significance": "Suggestive on US; MRCP/ERCP defines the anatomy and any cholecystocholedochal fistula before surgery.",
+   "hindi": "पित्ताशय की गर्दन में फँसी पथरी पास की पित्त नली (CHD) को दबाती है; ऊपर की नलियाँ फूल जाती हैं पर नीचे CBD सामान्य रहती है।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Mickey Mouse sign (porta hepatis)",
+   "modality": "US – B-mode + colour Doppler",
+   "category": "Normal anatomy / biliary",
+   "appearance": "On transverse section of the porta: portal vein forms the 'head', CBD (anterolateral, right) and hepatic artery (anteromedial, left) form the 'ears'.",
+   "mechanism": "Normal relationship of the portal triad structures.",
+   "diseases": [
+    "Normal porta hepatis",
+    "Dilated CBD (enlarged right 'ear')"
+   ],
+   "significance": "Helps locate and measure the CBD; a right 'ear' as large as the head indicates CBD dilatation.",
+   "hindi": "पोर्टा हेपेटिस के आड़े चित्र में पोर्टल नस सिर और CBD व हेपेटिक धमनी दो कान जैसे दिखते हैं।",
+   "not_to_confuse": "The 'Mickey Mouse' appearance of the midbrain in progressive supranuclear palsy is an MRI sign."
+  },
+  {
+   "name": "Bright liver (liver–kidney contrast)",
+   "modality": "US – B-mode",
+   "category": "Liver / diffuse",
+   "appearance": "Liver markedly more echogenic than the right renal cortex; with increasing severity, portal vein walls and diaphragm become blurred.",
+   "mechanism": "Fat droplets in hepatocytes increase scattering and attenuation.",
+   "diseases": [
+    "Fatty liver (MASLD, alcohol)",
+    "Also fibrosis, glycogen storage disease"
+   ],
+   "significance": "Good sensitivity for moderate–severe steatosis, poor for mild; cannot reliably separate fat from fibrosis.",
+   "hindi": "लिवर का किडनी से बहुत ज़्यादा चमकीला दिखना—फैटी लिवर का संकेत।",
+   "not_to_confuse": "Compare with renal cortex only if the kidney is normal; renal parenchymal disease alters the comparison."
+  },
+  {
+   "name": "Starry-sky liver",
+   "modality": "US – B-mode",
+   "category": "Liver / diffuse",
+   "appearance": "Diffusely hypoechoic liver parenchyma with accentuated bright walls of the portal venules ('stars').",
+   "mechanism": "Hepatocyte oedema lowers parenchymal echogenicity, making portal triad walls stand out.",
+   "diseases": [
+    "Acute viral hepatitis",
+    "Also: leukaemic/lymphomatous infiltration, toxic shock, normal young adults"
+   ],
+   "significance": "Non-specific with low sensitivity; most patients with acute hepatitis have a normal-looking liver. Supportive only.",
+   "hindi": "लिवर गहरा दिखे और पोर्टल नसों की दीवारें तारों की तरह चमकें—यह 'तारों भरा आसमान' कई बार तीव्र हेपेटाइटिस में।",
+   "not_to_confuse": "'Starry sky' in histology (Burkitt lymphoma) and the hepatic 'starry sky' on US are unrelated."
+  },
+  {
+   "name": "Periportal cuffing (periportal oedema)",
+   "modality": "US – B-mode (also CT)",
+   "category": "Liver",
+   "appearance": "Hypoechoic or anechoic band surrounding the portal vein branches.",
+   "mechanism": "Fluid or lymphoedema in the periportal connective tissue spaces.",
+   "diseases": [
+    "Acute hepatitis",
+    "Congestive heart failure / fluid overload",
+    "Liver trauma",
+    "Post-liver transplantation",
+    "Lymphatic obstruction at porta"
+   ],
+   "significance": "Non-specific; GB wall thickening often coexists in acute hepatitis.",
+   "hindi": "पोर्टल नसों के चारों ओर काली (पानी वाली) पट्टी—सूजन या पानी भरने का संकेत।",
+   "not_to_confuse": "Periportal echogenic thickening in schistosomiasis is periportal fibrosis ('pipe-stem' / Symmers fibrosis) – opposite echogenicity. CT equivalent is the 'periportal collar'."
+  },
+  {
+   "name": "Bull's-eye / target lesion (liver)",
+   "modality": "US – B-mode",
+   "category": "Liver / focal",
+   "appearance": "Lesion with a hypoechoic peripheral halo and an iso- or hyperechoic centre.",
+   "mechanism": "Halo represents compressed liver and proliferating tumour cells at the periphery (or oedema).",
+   "diseases": [
+    "Hepatic metastases (lung, breast, colon)",
+    "Lymphoma",
+    "Hepatic candidiasis (in immunocompromised)"
+   ],
+   "significance": "Multiple target lesions are strongly suggestive of metastases; a primary must be sought. Candidiasis shows 'wheel-within-a-wheel' and bull's-eye lesions in neutropenic patients.",
+   "hindi": "लिवर में ऐसी गाँठें जिनके चारों ओर काला घेरा और बीच में चमक हो—अक्सर कैंसर का फैलाव (metastasis)।",
+   "not_to_confuse": "Barium 'bull's-eye' lesions are ulcerated submucosal nodules in the stomach/small bowel (e.g. melanoma metastases)."
+  },
+  {
+   "name": "Spoke-wheel pattern (FNH)",
+   "modality": "US – colour/power Doppler and CEUS",
+   "category": "Liver / focal",
+   "appearance": "Central feeding artery with branches radiating outward like the spokes of a wheel; CEUS shows centrifugal arterial filling.",
+   "mechanism": "Large central dystrophic artery in focal nodular hyperplasia supplying the lesion from the centre.",
+   "diseases": [
+    "Focal nodular hyperplasia"
+   ],
+   "significance": "Highly suggestive of FNH; the lesion is often near-isoechoic on B-mode with a central scar that may be faintly visible.",
+   "hindi": "गाँठ के बीच से पहिए की तीलियों की तरह फैलती धमनियाँ—FNH का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Water-lily sign",
+   "modality": "US – B-mode (also CT/MRI)",
+   "category": "Liver / parasitic",
+   "appearance": "Detached, undulating, floating membranes inside a hydatid cyst.",
+   "mechanism": "Separation of the endocyst (laminated membrane) from the pericyst after rupture or degeneration (WHO CE3a).",
+   "diseases": [
+    "Hydatid cyst (Echinococcus granulosus), CE3a"
+   ],
+   "significance": "Pathognomonic of hydatid disease.",
+   "hindi": "हाइडैटिड सिस्ट में झिल्ली अलग होकर पानी में तैरती दिखती है, जैसे पानी पर कुमुदिनी (water-lily)।",
+   "not_to_confuse": "Also seen on CT and MRI; on chest X-ray a ruptured pulmonary hydatid with floating membrane gives the 'water-lily'/'camalote' sign."
+  },
+  {
+   "name": "Double-line sign (laminated membrane)",
+   "modality": "US – B-mode",
+   "category": "Liver / parasitic",
+   "appearance": "Two parallel echogenic lines separated by a hypoechoic layer forming the wall of a cyst.",
+   "mechanism": "The inner laminated membrane (endocyst) and the host-derived outer pericyst.",
+   "diseases": [
+    "Hydatid cyst, CE1"
+   ],
+   "significance": "Distinguishes an early (CE1) hydatid cyst from a simple cyst.",
+   "hindi": "सिस्ट की दीवार में दो समानांतर चमकीली रेखाएँ—शुरुआती हाइडैटिड सिस्ट का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Hydatid sand ('snowflake sign')",
+   "modality": "US – B-mode",
+   "category": "Liver / parasitic",
+   "appearance": "Fine echogenic particles settling in the dependent part of a unilocular cyst that swirl like falling snowflakes when the patient changes position.",
+   "mechanism": "Free scolices and brood capsules (hydatid sand) in the cyst fluid.",
+   "diseases": [
+    "Hydatid cyst, CE1"
+   ],
+   "significance": "Supports hydatid aetiology of an otherwise simple-looking cyst.",
+   "hindi": "करवट बदलने पर सिस्ट के अंदर बर्फ़ के कणों की तरह गिरते चमकीले कण—हाइडैटिड रेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Daughter cysts / cyst-within-cyst (honeycomb, rosette)",
+   "modality": "US – B-mode",
+   "category": "Liver / parasitic",
+   "appearance": "Multiple smaller cysts within a larger mother cyst, arranged peripherally (rosette/wheel-spoke) or filling it (honeycomb), separated by echogenic matrix.",
+   "mechanism": "Endogenous daughter cyst formation in an active hydatid cyst (WHO CE2; CE3b when in solid matrix).",
+   "diseases": [
+    "Hydatid cyst, CE2 / CE3b"
+   ],
+   "significance": "Characteristic of active hydatid disease.",
+   "hindi": "बड़ी सिस्ट के अंदर कई छोटी-छोटी सिस्टें (बेटी सिस्टें)—सक्रिय हाइडैटिड रोग।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Target sign (bowel)",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal",
+   "appearance": "Transverse view of a bowel segment showing concentric alternating hypoechoic and echogenic rings (multiple concentric ring sign in intussusception).",
+   "mechanism": "Layers of intussuscipiens and intussusceptum (bowel wall + mesenteric fat), or layered thickening of an inflamed bowel wall.",
+   "diseases": [
+    "Ileocolic intussusception (children)",
+    "Acute appendicitis (transverse view of inflamed appendix)",
+    "Bowel wall oedema/inflammation"
+   ],
+   "significance": "In a child with colicky pain, a 3–5 cm target mass in the right abdomen has very high accuracy for intussusception.",
+   "hindi": "आँत के आड़े चित्र में निशाने (target) जैसे एक के अंदर एक घेरे—अक्सर बच्चों में आँत का आँत में घुसना (intussusception)।",
+   "not_to_confuse": "CT target sign = layered mural enhancement of oedematous bowel; MRI target sign = neurofibroma (T2); plain X-ray target sign = soft-tissue mass with fat lucency in intussusception."
+  },
+  {
+   "name": "Doughnut sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal",
+   "appearance": "Transverse view of a thick hypoechoic bowel wall ring around a central echogenic (mucosa/gas) core.",
+   "mechanism": "Concentric circumferential wall thickening.",
+   "diseases": [
+    "Intussusception",
+    "Hypertrophic pyloric stenosis (transverse)",
+    "Bowel wall thickening: carcinoma, lymphoma, Crohn's disease, TB"
+   ],
+   "significance": "Non-specific marker of circumferential bowel wall thickening; context determines the cause.",
+   "hindi": "आँत की मोटी काली दीवार और बीच में चमकीला केंद्र—डोनट जैसा; आँत की दीवार मोटी होने का संकेत।",
+   "not_to_confuse": "Nuclear-medicine 'doughnut sign' (photopenic centre with rim activity) occurs in late/missed testicular torsion on scintigraphy and some bone lesions."
+  },
+  {
+   "name": "Pseudokidney sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal",
+   "appearance": "Longitudinal view of a bowel segment resembling a kidney: thick hypoechoic wall ('cortex') around an echogenic centre ('sinus').",
+   "mechanism": "Thickened bowel wall surrounding compressed mucosa, gas and mesenteric fat.",
+   "diseases": [
+    "Intussusception (longitudinal)",
+    "Colonic/gastric carcinoma",
+    "Lymphoma",
+    "Crohn's disease / intestinal TB"
+   ],
+   "significance": "Indicates marked bowel wall thickening; in adults raises concern for malignancy and warrants CT/endoscopy.",
+   "hindi": "आँत का लंबवत चित्र किडनी जैसा दिखना—आँत की दीवार बहुत मोटी होने का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Crescent-in-doughnut sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal / paediatric",
+   "appearance": "Transverse view of intussusception showing an echogenic crescent (mesenteric fat) inside the hypoechoic outer doughnut.",
+   "mechanism": "Mesentery dragged into the intussuscipiens along with the intussusceptum.",
+   "diseases": [
+    "Ileocolic intussusception"
+   ],
+   "significance": "Supports intussusception; lymph nodes may be seen within the crescent.",
+   "hindi": "डोनट जैसे घेरे के अंदर चमकीला अर्धचंद्र (चर्बी)—intussusception का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Keyboard sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal",
+   "appearance": "Dilated fluid-filled jejunal loop in which the valvulae conniventes project into the lumen like piano keys.",
+   "mechanism": "Fluid distension outlines the circular mucosal folds of the jejunum.",
+   "diseases": [
+    "Small-bowel obstruction",
+    "Paralytic ileus (less often)"
+   ],
+   "significance": "Supports small-bowel dilatation and localises it to jejunum.",
+   "hindi": "पानी से फूली छोटी आँत में म्यूकोसा की तहें पियानो की चाबियों जैसी दिखना—छोटी आँत की रुकावट का संकेत।",
+   "not_to_confuse": "The X-ray 'stepladder' pattern of air-fluid levels and 'stack of coins' (barium) are separate signs."
+  },
+  {
+   "name": "To-and-fro peristalsis",
+   "modality": "US – real-time B-mode",
+   "category": "Gastrointestinal",
+   "appearance": "Vigorous back-and-forth movement of bowel contents in dilated loops without effective forward propagation.",
+   "mechanism": "Hyperperistalsis against a mechanical obstruction.",
+   "diseases": [
+    "Mechanical small-bowel obstruction (early)"
+   ],
+   "significance": "Favours mechanical obstruction over ileus; absent peristalsis in dilated loops later suggests ileus or ischaemia/strangulation.",
+   "hindi": "फूली आँत के अंदर सामग्री का आगे-पीछे हिलना, आगे न बढ़ना—यांत्रिक रुकावट का संकेत।",
+   "not_to_confuse": "A 'to-and-fro' Doppler waveform in the neck of a pseudoaneurysm is a different vascular sign."
+  },
+  {
+   "name": "Cervix sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal / paediatric",
+   "appearance": "Longitudinal view of the pylorus: thickened hypoechoic muscle indents the fluid-filled antrum, resembling the uterine cervix.",
+   "mechanism": "Hypertrophied pyloric muscle.",
+   "diseases": [
+    "Hypertrophic pyloric stenosis"
+   ],
+   "significance": "Supportive; diagnosis rests on measurements – muscle thickness ≥3 mm and channel length ≥15–17 mm (commonly quoted) with failure of the canal to open.",
+   "hindi": "पाइलोरस की मोटी मांसपेशी गर्भाशय-ग्रीवा (cervix) जैसी दिखती है—नवजात में पाइलोरिक स्टेनोसिस।",
+   "not_to_confuse": "'Double-track', 'string' and 'shoulder' signs on barium meal are fluoroscopic signs of the same disease; US measurement has replaced barium."
+  },
+  {
+   "name": "Antral nipple sign",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal / paediatric",
+   "appearance": "Redundant pyloric mucosa protruding into the fluid-filled gastric antrum like a nipple.",
+   "mechanism": "Mucosa is pushed into the antrum by the hypertrophied, elongated pyloric canal.",
+   "diseases": [
+    "Hypertrophic pyloric stenosis"
+   ],
+   "significance": "Supportive secondary sign; persists during real-time observation (unlike transient pylorospasm).",
+   "hindi": "पाइलोरस की म्यूकोसा पेट के एंट्रम में निप्पल की तरह उभरी दिखना—पाइलोरिक स्टेनोसिस।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Shoulder sign (pyloric stenosis)",
+   "modality": "US – B-mode",
+   "category": "Gastrointestinal / paediatric",
+   "appearance": "Thickened pyloric muscle bulging into the distended antrum, forming a 'shoulder'.",
+   "mechanism": "Hypertrophied muscle mass impressing on the fluid-filled antrum.",
+   "diseases": [
+    "Hypertrophic pyloric stenosis"
+   ],
+   "significance": "Secondary sign; confirm with measurements.",
+   "hindi": "मोटी पाइलोरिक मांसपेशी का एंट्रम में कंधे की तरह उभरना।",
+   "not_to_confuse": "'Shoulder sign' is also a barium sign of pyloric stenosis, and 'shouldering' describes a carcinoma margin on barium and the Codman triangle on bone X-ray."
+  },
+  {
+   "name": "Whirlpool sign",
+   "modality": "US – B-mode + colour Doppler (also CT)",
+   "category": "Vascular / torsion",
+   "appearance": "Circular or spiral swirl of vessels and soft tissue when the probe follows the twisted pedicle; colour Doppler shows coiled flow.",
+   "mechanism": "Twisting of a vascular pedicle around its axis.",
+   "diseases": [
+    "Midgut volvulus (SMV wrapping clockwise around SMA)",
+    "Ovarian (adnexal) torsion",
+    "Testicular torsion (spermatic cord twist)"
+   ],
+   "significance": "Direct sign of torsion/volvulus, more reliable than absent flow (flow may persist in partial torsion). Midgut volvulus is a surgical emergency.",
+   "hindi": "नस और ऊतक का भँवर (whirlpool) की तरह घूमा हुआ दिखना—मरोड़ (torsion/volvulus) का सीधा संकेत।",
+   "not_to_confuse": "CT 'whirl sign' in volvulus is the same concept; barium 'corkscrew' duodenum indicates midgut volvulus."
+  },
+  {
+   "name": "String sign (carotid near-occlusion)",
+   "modality": "US – colour/power and spectral Doppler (also CTA/DSA)",
+   "category": "Vascular",
+   "appearance": "Thin, threadlike trickle of flow through a critically narrowed ICA, often with collapsed distal lumen and dampened waveform.",
+   "mechanism": "Very tight (pre-occlusive) stenosis permits only a narrow flow channel.",
+   "diseases": [
+    "Carotid near-occlusion (critical ICA stenosis)"
+   ],
+   "significance": "Separating near-occlusion from complete occlusion is crucial; use low PRF and power Doppler, confirm with CTA/MRA. Velocities may be falsely low.",
+   "hindi": "कैरोटिड धमनी में धागे जैसी पतली ख़ून की धारा—लगभग पूरी बंद धमनी का संकेत।",
+   "not_to_confuse": "String sign of Crohn's disease (narrowed terminal ileum) and string sign of pyloric stenosis (elongated narrow canal) are barium/fluoroscopy signs; US correlates are bowel-wall thickening and pyloric muscle thickness."
+  },
+  {
+   "name": "Halo sign (temporal arteritis)",
+   "modality": "US – colour Doppler (high-frequency)",
+   "category": "Vascular / vasculitis",
+   "appearance": "Homogeneous, hypoechoic, circumferential wall thickening around the lumen of the temporal (or axillary) artery; compression sign: the thickened wall remains visible when the artery is compressed.",
+   "mechanism": "Inflammatory oedema of the arterial wall.",
+   "diseases": [
+    "Giant cell (temporal) arteritis"
+   ],
+   "significance": "High specificity in experienced hands; EULAR recommends US as first-line imaging in suspected GCA. Halo regresses within days of steroids.",
+   "hindi": "टेम्पोरल धमनी की दीवार के चारों ओर काला घेरा—जायंट सेल आर्टेराइटिस का संकेत।",
+   "not_to_confuse": "Thyroid nodule halo and CT lung 'halo sign' (aspergillosis) are unrelated."
+  },
+  {
+   "name": "Macaroni sign",
+   "modality": "US – B-mode (high-frequency)",
+   "category": "Vascular / vasculitis",
+   "appearance": "Long-segment, smooth, homogeneous, moderately echogenic circumferential thickening of the common carotid artery wall, resembling macaroni in long axis.",
+   "mechanism": "Inflammatory/fibrotic thickening of the arterial wall in large-vessel vasculitis.",
+   "diseases": [
+    "Takayasu arteritis"
+   ],
+   "significance": "Characteristic of Takayasu arteritis in a young woman; distinguishes it from focal atherosclerotic plaque.",
+   "hindi": "गर्दन की कैरोटिड धमनी की दीवार लंबाई में एक-सी मोटी, मैकरोनी जैसी—ताकायासु धमनी-शोथ का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Yin-yang sign",
+   "modality": "US – colour Doppler",
+   "category": "Vascular",
+   "appearance": "Swirling bidirectional flow in a sac adjacent to an artery: half red, half blue.",
+   "mechanism": "Turbulent circular flow within the cavity of a pseudoaneurysm (or saccular aneurysm).",
+   "diseases": [
+    "Pseudoaneurysm (post-femoral puncture, trauma, pancreatitis)",
+    "Saccular aneurysm"
+   ],
+   "significance": "Combined with a neck showing a 'to-and-fro' spectral waveform it is diagnostic of pseudoaneurysm.",
+   "hindi": "धमनी के पास की थैली में आधा लाल और आधा नीला घूमता ख़ून (यिन-यांग)—स्यूडोएन्यूरिज़्म का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Tardus-parvus waveform",
+   "modality": "US – spectral Doppler",
+   "category": "Vascular",
+   "appearance": "Delayed systolic upstroke (prolonged acceleration time) and low, rounded systolic peak downstream of a stenosis.",
+   "mechanism": "Proximal stenosis dampens the pressure wave.",
+   "diseases": [
+    "Renal artery stenosis",
+    "Transplant renal/hepatic artery stenosis",
+    "Severe aortic stenosis (bilateral carotids)"
+   ],
+   "significance": "Indirect sign of proximal stenosis; acceleration time >0.07 s is commonly quoted. Absence does not exclude stenosis.",
+   "hindi": "धीमी उठान और छोटी चोटी वाली तरंग—पहले कहीं धमनी सँकरी होने का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Bag of worms (varicocele)",
+   "modality": "Clinical description; US – B-mode + colour Doppler",
+   "category": "Vascular / scrotal",
+   "appearance": "Multiple tortuous dilated anechoic tubular channels of the pampiniform plexus above and behind the testis, filling with colour and showing reflux on Valsalva.",
+   "mechanism": "Venous valvular incompetence of the (usually left) testicular vein.",
+   "diseases": [
+    "Varicocele"
+   ],
+   "significance": "Commonly quoted: veins >3 mm with reflux on Valsalva. A new right-sided or non-decompressing varicocele warrants abdominal US for a renal/retroperitoneal mass.",
+   "hindi": "अंडकोष के ऊपर फूली टेढ़ी-मेढ़ी नसें, कीड़ों के गुच्छे जैसी—वैरिकोसील।",
+   "not_to_confuse": "'Bag of worms' was originally a palpation (clinical) description; the US criteria are vein diameter and reflux."
+  },
+  {
+   "name": "Halo sign (thyroid nodule)",
+   "modality": "US – B-mode",
+   "category": "Thyroid",
+   "appearance": "Hypoechoic rim around a thyroid nodule.",
+   "mechanism": "Pseudocapsule of compressed parenchyma, fibrous capsule or perinodular vessels.",
+   "diseases": [
+    "Follicular adenoma",
+    "Adenomatous (hyperplastic) nodule",
+    "Follicular carcinoma (thick/irregular halo)"
+   ],
+   "significance": "A thin, complete, regular halo favours a benign nodule; a thick, irregular or incomplete halo is suspicious. Not scored in ACR TI-RADS.",
+   "hindi": "थायरॉइड गाँठ के चारों ओर पतला काला घेरा; पतला-नियमित घेरा अक्सर सामान्य गाँठ में।",
+   "not_to_confuse": "CT halo sign (ground-glass rim around a lung nodule, angioinvasive aspergillosis) and temporal-arteritis halo sign are different."
+  },
+  {
+   "name": "Thyroid inferno",
+   "modality": "US – colour/power Doppler",
+   "category": "Thyroid",
+   "appearance": "Markedly increased, diffuse, pulsatile colour flow throughout the thyroid gland, like flames.",
+   "mechanism": "Hypervascularity due to TSH-receptor antibody stimulation.",
+   "diseases": [
+    "Graves' disease (untreated)",
+    "Sometimes hypertrophic phase of Hashimoto thyroiditis"
+   ],
+   "significance": "Supports Graves' disease; contrasts with reduced flow in painless/subacute thyroiditis (destructive thyrotoxicosis). Diagnosis needs thyroid function and antibodies.",
+   "hindi": "थायरॉइड में आग की लपटों जैसा भरपूर कलर फ़्लो—ग्रेव्स रोग का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "White knight (and giraffe pattern)",
+   "modality": "US – B-mode",
+   "category": "Thyroid",
+   "appearance": "White knight: uniformly hyperechoic pseudonodules within a background of chronic thyroiditis. Giraffe pattern: hypoechoic areas separated by echogenic fibrous septa.",
+   "mechanism": "Regenerative/hyperplastic nodules and fibrosis in Hashimoto thyroiditis.",
+   "diseases": [
+    "Hashimoto (chronic lymphocytic) thyroiditis"
+   ],
+   "significance": "Described as benign patterns that usually do not need FNA (Bonavita pattern recognition).",
+   "hindi": "हाशिमोटो थायरॉइडाइटिस में सफ़ेद, चमकीली छद्म-गाँठें (white knight) या जिराफ़ की खाल जैसा पैटर्न—आमतौर पर सौम्य।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Polar vessel sign",
+   "modality": "US – colour Doppler",
+   "category": "Parathyroid",
+   "appearance": "A feeding artery (branch of the inferior thyroid artery) entering one pole of an oval hypoechoic nodule posterior to the thyroid, often with peripheral arc-like flow.",
+   "mechanism": "Extrathyroidal arterial supply of a parathyroid adenoma.",
+   "diseases": [
+    "Parathyroid adenoma"
+   ],
+   "significance": "Helps distinguish a parathyroid adenoma from a lymph node (hilar flow) or a thyroid nodule.",
+   "hindi": "थायरॉइड के पीछे गाँठ के एक सिरे (pole) से घुसती धमनी—पैराथायरॉइड एडिनोमा का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Double contour sign",
+   "modality": "US – B-mode (high-frequency)",
+   "category": "Musculoskeletal",
+   "appearance": "Irregular hyperechoic band on the surface of hyaline articular cartilage, parallel to the subchondral bone line, independent of insonation angle.",
+   "mechanism": "Monosodium urate crystal deposition on the cartilage surface.",
+   "diseases": [
+    "Gout"
+   ],
+   "significance": "Specific for gout (part of ACR/EULAR 2015 classification imaging criteria); may regress with urate-lowering therapy.",
+   "hindi": "जोड़ की कार्टिलेज की ऊपरी सतह पर एक और चमकीली रेखा—गाउट (यूरेट क्रिस्टल) का संकेत।",
+   "not_to_confuse": "Must be distinguished from the thin, angle-dependent cartilage interface sign and from CPPD deposition, which lies within the cartilage."
+  },
+  {
+   "name": "Cobblestone appearance",
+   "modality": "US – B-mode",
+   "category": "Soft tissue",
+   "appearance": "Hyperechoic fat lobules separated by branching hypoechoic or anechoic fluid strands in the subcutaneous tissue.",
+   "mechanism": "Oedema fluid tracking along interlobular septa of subcutaneous fat.",
+   "diseases": [
+    "Cellulitis",
+    "Also non-infective oedema: lymphoedema, heart failure, venous insufficiency"
+   ],
+   "significance": "Non-specific (any subcutaneous oedema). Look for a drainable abscess; hyperaemia favours cellulitis.",
+   "hindi": "त्वचा के नीचे चर्बी के टुकड़ों के बीच पानी की लकीरें—पत्थर-जड़ी सड़क जैसा—सेल्युलाइटिस या सूजन।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Cold abscess appearance",
+   "modality": "US – B-mode + colour Doppler",
+   "category": "Soft tissue / infection",
+   "appearance": "Hypoechoic or complex collection with debris, minimal wall and little or no surrounding hyperaemia, often tracking along tissue planes or connecting to a node, bone or spine.",
+   "mechanism": "Tuberculous caseation produces pus with a limited acute inflammatory response.",
+   "diseases": [
+    "Tuberculous lymphadenitis (collar-stud abscess)",
+    "Psoas abscess with spinal TB",
+    "Chest wall TB"
+   ],
+   "significance": "A descriptive term rather than an eponymous sign; aspiration for AFB/GeneXpert confirms. Calcification and matted nodes support TB.",
+   "hindi": "टीबी में बना फोड़ा जिसमें सूजन/गर्मी कम होती है—काला-सा तरल, आसपास ख़ून का बहाव कम।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Stepladder sign (breast implant)",
+   "modality": "US – B-mode",
+   "category": "Breast implant",
+   "appearance": "Multiple parallel horizontal echogenic lines within the implant lumen, like rungs of a ladder.",
+   "mechanism": "Collapsed, floating implant shell inside an intact fibrous capsule.",
+   "diseases": [
+    "Intracapsular silicone implant rupture"
+   ],
+   "significance": "Most reliable US sign of intracapsular rupture; MRI (linguine sign) is more sensitive.",
+   "hindi": "स्तन के सिलिकॉन इम्प्लांट के अंदर सीढ़ी के डंडों जैसी समानांतर रेखाएँ—इम्प्लांट के अंदर फटने का संकेत।",
+   "not_to_confuse": "The 'stepladder' pattern of multiple air-fluid levels on an erect abdominal X-ray in small-bowel obstruction is an X-ray sign."
+  },
+  {
+   "name": "Snowstorm sign (free silicone)",
+   "modality": "US – B-mode",
+   "category": "Breast implant",
+   "appearance": "Highly echogenic area with a well-defined anterior margin and 'echogenic noise' / dirty shadowing obscuring deeper tissue.",
+   "mechanism": "Free silicone mixed with tissue scatters and slows sound (reverberations).",
+   "diseases": [
+    "Extracapsular silicone implant rupture",
+    "Silicone granuloma / migrated silicone in axillary nodes"
+   ],
+   "significance": "Characteristic of free silicone outside the capsule.",
+   "hindi": "स्तन में फैला सिलिकॉन बर्फ़ीले तूफ़ान जैसा सफ़ेद धुंधला दिखता है—इम्प्लांट के बाहर तक फटने का संकेत।",
+   "not_to_confuse": "Distinct from the 'snowstorm' (vesicular) appearance of a complete hydatidiform mole."
+  },
+  {
+   "name": "A-lines",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Horizontal, equally spaced echogenic lines deep to the pleural line, repeating at multiples of the probe–pleura distance.",
+   "mechanism": "Reverberation between the probe and the highly reflective pleura–air interface.",
+   "diseases": [
+    "Normal aerated lung",
+    "Pneumothorax (A-lines without lung sliding)",
+    "COPD/asthma, pulmonary embolism (A-profile)"
+   ],
+   "significance": "A-lines with sliding = normal aeration; A-lines without sliding suggest pneumothorax (BLUE protocol).",
+   "hindi": "फेफड़े की झिल्ली (pleura) के नीचे बराबर दूरी पर आड़ी चमकीली रेखाएँ—सामान्य हवा वाला फेफड़ा।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "B-lines",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Vertical, hyperechoic, laser-like lines arising from the pleural line, extending to the bottom of the screen without fading, erasing A-lines and moving with lung sliding.",
+   "mechanism": "Reverberation at thickened, fluid-filled interlobular septa/alveoli adjacent to air (interstitial syndrome).",
+   "diseases": [
+    "Pulmonary oedema (cardiogenic)",
+    "Interstitial lung disease",
+    "ARDS",
+    "Pneumonia (focal)",
+    "COVID-19 pneumonia"
+   ],
+   "significance": "≥3 B-lines in a longitudinal intercostal view = positive region; bilateral diffuse B-lines = interstitial syndrome. Presence of B-lines at a site rules out pneumothorax there.",
+   "hindi": "फेफड़े की झिल्ली से नीचे स्क्रीन तक जाती खड़ी चमकीली किरणें—फेफड़े में पानी (oedema) या इंटरस्टिशियल रोग।",
+   "not_to_confuse": "Short, fading comet-tail artefacts (Z-lines) do not reach the screen bottom and are not B-lines."
+  },
+  {
+   "name": "Lung sliding",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Shimmering to-and-fro movement of the pleural line synchronous with respiration.",
+   "mechanism": "Visceral pleura slides over the parietal pleura during breathing.",
+   "diseases": [
+    "Normal lung"
+   ],
+   "significance": "Presence rules out pneumothorax at that site with high negative predictive value. Absent sliding is not specific (apnoea, adhesions, ARDS, right main-bronchus intubation, bullae).",
+   "hindi": "साँस के साथ फेफड़े की झिल्ली का चमकते हुए खिसकना—इसके रहते उस जगह न्यूमोथोरैक्स नहीं।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Seashore sign",
+   "modality": "US – lung (M-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "M-mode: horizontal lines above the pleural line ('waves/sea') and a granular sandy pattern below it ('shore').",
+   "mechanism": "Static chest wall above; moving lung below the pleura creates the granular pattern.",
+   "diseases": [
+    "Normal lung (sliding present)"
+   ],
+   "significance": "Confirms lung sliding on M-mode; excludes pneumothorax at that point.",
+   "hindi": "M-mode में ऊपर समुद्र जैसी लहरें और नीचे रेत जैसा पैटर्न—सामान्य फेफड़ा।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Barcode (stratosphere) sign",
+   "modality": "US – lung (M-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "M-mode: horizontal parallel lines both above and below the pleural line, like a barcode.",
+   "mechanism": "No pleural movement (no sliding).",
+   "diseases": [
+    "Pneumothorax",
+    "Also: apnoea, pleurodesis/adhesions, one-lung intubation"
+   ],
+   "significance": "Supports pneumothorax but is not specific; a lung point confirms it.",
+   "hindi": "M-mode में पूरी स्क्रीन पर आड़ी रेखाएँ (बारकोड)—फेफड़े का खिसकना नहीं; न्यूमोथोरैक्स का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Lung point",
+   "modality": "US – lung (B-mode / M-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Point on the chest wall where normal lung sliding (or B-lines) alternates with absent sliding during respiration; on M-mode, alternation of seashore and barcode patterns.",
+   "mechanism": "Edge of the pneumothorax where the lung intermittently touches the chest wall.",
+   "diseases": [
+    "Pneumothorax"
+   ],
+   "significance": "Specific (close to 100%) for pneumothorax; its location gives a rough idea of size. Absent in complete lung collapse.",
+   "hindi": "वह बिंदु जहाँ फेफड़े का खिसकना कभी दिखे, कभी न दिखे—न्यूमोथोरैक्स का पक्का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Lung pulse",
+   "modality": "US – lung (B-mode / M-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Subtle rhythmic movement of the pleural line synchronous with the heartbeat, without respiratory sliding.",
+   "mechanism": "Cardiac oscillations transmitted through non-ventilated but still apposed lung.",
+   "diseases": [
+    "Apnoea",
+    "Atelectasis",
+    "Selective (one-lung) intubation"
+   ],
+   "significance": "Presence rules out pneumothorax at that site because the pleural layers are in contact.",
+   "hindi": "दिल की धड़कन के साथ फेफड़े की झिल्ली का हल्का धड़कना—यहाँ न्यूमोथोरैक्स नहीं, पर फेफड़े में हवा नहीं जा रही।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Spine sign",
+   "modality": "US – lung/abdomen (coronal flank view)",
+   "category": "Pleura / POCUS",
+   "appearance": "Thoracic vertebral bodies seen continuing above the diaphragm.",
+   "mechanism": "Normally air-filled lung blocks the view of the spine above the diaphragm; pleural fluid (or consolidation) transmits sound.",
+   "diseases": [
+    "Pleural effusion",
+    "Haemothorax (eFAST)",
+    "Lower lobe consolidation"
+   ],
+   "significance": "Simple, sensitive sign of pleural fluid in FAST/eFAST views.",
+   "hindi": "डायाफ्राम के ऊपर भी रीढ़ की हड्डी दिखाई देना—छाती में पानी (pleural effusion) का संकेत।",
+   "not_to_confuse": "Not related to the spine sign on lateral chest X-ray (loss of normal increasing lucency down the spine in lower-lobe disease)."
+  },
+  {
+   "name": "Quad sign",
+   "modality": "US – lung (B-mode)",
+   "category": "Pleura / POCUS",
+   "appearance": "Anechoic effusion bounded by four lines: pleural line (superficial), lung line (deep), and two rib shadows laterally.",
+   "mechanism": "Fluid between the parietal and visceral pleura.",
+   "diseases": [
+    "Pleural effusion"
+   ],
+   "significance": "Confirms pleural effusion with high specificity (BLUE protocol).",
+   "hindi": "पसलियों की दो छायाओं, झिल्ली की रेखा और फेफड़े की रेखा से घिरा काला चौकोर—प्लूरल इफ़्यूज़न।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Sinusoid sign",
+   "modality": "US – lung (M-mode)",
+   "category": "Pleura / POCUS",
+   "appearance": "M-mode: the lung line moves toward and away from the pleural line with respiration, producing a sinusoidal wave.",
+   "mechanism": "Respiratory movement of lung within free pleural fluid.",
+   "diseases": [
+    "Free-flowing pleural effusion"
+   ],
+   "significance": "Confirms effusion and suggests non-viscous fluid (suitable for tapping).",
+   "hindi": "M-mode में फेफड़े की रेखा साँस के साथ लहर (sine wave) की तरह ऊपर-नीचे—खुला बहता प्लूरल तरल।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Shred (fractal) sign",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Irregular, shredded deep border between consolidated lung and aerated lung.",
+   "mechanism": "Interface between consolidated (tissue-like) lung and residual aerated alveoli.",
+   "diseases": [
+    "Pneumonia / non-translobar consolidation"
+   ],
+   "significance": "Highly specific for consolidation.",
+   "hindi": "जमे हुए फेफड़े और हवा वाले फेफड़े के बीच फटी-चिथड़ी, अनियमित सीमा—निमोनिया का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Hepatisation (tissue-like sign)",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Consolidated lung with echotexture resembling liver.",
+   "mechanism": "Alveoli filled with fluid/exudate and cells transmit sound like a solid organ.",
+   "diseases": [
+    "Pneumonia",
+    "Atelectasis",
+    "Pulmonary infarction",
+    "Tumour"
+   ],
+   "significance": "Indicates consolidation; dynamic air bronchograms favour pneumonia over atelectasis.",
+   "hindi": "फेफड़ा लिवर जैसा ठोस दिखना—कंसॉलिडेशन (निमोनिया आदि)।",
+   "not_to_confuse": "Hepatisation is also the classic pathological term (red and grey hepatisation) for lobar pneumonia."
+  },
+  {
+   "name": "Dynamic air bronchogram",
+   "modality": "US – lung (B-mode)",
+   "category": "Lung / POCUS",
+   "appearance": "Echogenic branching dots/lines within consolidated lung that move centrifugally with inspiration.",
+   "mechanism": "Air moving within patent bronchi of consolidated lung.",
+   "diseases": [
+    "Pneumonia"
+   ],
+   "significance": "Strongly favours pneumonia over resorptive atelectasis (static air bronchograms or none).",
+   "hindi": "जमे फेफड़े में साँस के साथ हिलती चमकीली हवा की नलियाँ—निमोनिया का संकेत, अटेलेक्टेसिस नहीं।",
+   "not_to_confuse": "Air bronchogram on chest X-ray/CT is static anatomical depiction, not dynamic."
+  },
+  {
+   "name": "Echogenic swirling pattern (pleural/pericardial fluid)",
+   "modality": "US – B-mode",
+   "category": "Pleura",
+   "appearance": "Numerous echogenic particles swirling within an effusion with respiration or heartbeat.",
+   "mechanism": "Suspended cells, protein, blood or debris moving in the fluid.",
+   "diseases": [
+    "Malignant pleural effusion",
+    "Haemorrhagic effusion",
+    "Exudates / empyema"
+   ],
+   "significance": "Suggests exudative, haemorrhagic or malignant fluid; diagnosis requires thoracentesis.",
+   "hindi": "छाती या दिल की थैली के तरल में घूमते चमकीले कण—ख़ून, मवाद या कैंसर वाला तरल हो सकता है।",
+   "not_to_confuse": "The CT 'swirl sign' (mixed low density within a hyperdense haematoma, e.g. extradural) indicates active bleeding and is a CT sign."
+  },
+  {
+   "name": "Positive FAST: fluid in Morison's pouch",
+   "modality": "US – B-mode (FAST/eFAST)",
+   "category": "Trauma / POCUS",
+   "appearance": "Anechoic or echogenic stripe between the liver and right kidney; may also be seen in splenorenal recess and pelvis.",
+   "mechanism": "Dependent pooling of intraperitoneal fluid in the most dependent upper abdominal recess.",
+   "diseases": [
+    "Haemoperitoneum (blunt trauma, ruptured ectopic)",
+    "Ascites",
+    "Bowel perforation (fluid)"
+   ],
+   "significance": "In an unstable trauma patient a positive FAST usually leads to laparotomy; a negative FAST does not exclude organ injury or retroperitoneal bleed.",
+   "hindi": "लिवर और दाईं किडनी के बीच (मॉरिसन पाउच) में तरल—चोट में पेट के अंदर ख़ून बहने का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "McConnell sign",
+   "modality": "US – echocardiography",
+   "category": "Cardiac / POCUS",
+   "appearance": "Akinesia or hypokinesia of the right ventricular free wall with preserved (or hyperdynamic) motion of the RV apex.",
+   "mechanism": "Acute RV pressure overload; mechanism not fully understood.",
+   "diseases": [
+    "Acute pulmonary embolism"
+   ],
+   "significance": "Specific (but not sensitive) for acute PE; can also occur in RV infarction.",
+   "hindi": "दाएँ वेंट्रिकल की दीवार नहीं हिलती पर सिरा (apex) हिलता है—अचानक फेफड़े की धमनी में थक्का (PE) का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "D-sign",
+   "modality": "US – echocardiography (parasternal short axis)",
+   "category": "Cardiac / POCUS",
+   "appearance": "Interventricular septum flattened toward the left ventricle so the LV looks like the letter 'D'.",
+   "mechanism": "Raised right ventricular pressure and/or volume pushes the septum leftward.",
+   "diseases": [
+    "Acute pulmonary embolism",
+    "Pulmonary hypertension",
+    "RV volume overload"
+   ],
+   "significance": "Indicates RV strain; systolic flattening suggests pressure overload, diastolic flattening volume overload.",
+   "hindi": "दिल के आड़े चित्र में बायाँ वेंट्रिकल 'D' अक्षर जैसा—दाएँ वेंट्रिकल पर दबाव का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Plethoric IVC",
+   "modality": "US – B-mode / M-mode (subcostal)",
+   "category": "Cardiac / POCUS",
+   "appearance": "Dilated IVC with little or no inspiratory collapse.",
+   "mechanism": "Raised right atrial pressure prevents normal respiratory collapse.",
+   "diseases": [
+    "Cardiac tamponade",
+    "Right heart failure",
+    "Tension pneumothorax",
+    "Fluid overload",
+    "Massive PE"
+   ],
+   "significance": "ASE commonly quoted: IVC >2.1 cm with <50% collapse on sniff suggests high RA pressure (about 15 mmHg). In tamponade a plethoric IVC is sensitive but not specific.",
+   "hindi": "IVC का फूला रहना और साँस लेने पर न सिकुड़ना—दाईं ओर दबाव बढ़ा होना (जैसे टैम्पोनेड)।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Right ventricular diastolic collapse (tamponade)",
+   "modality": "US – echocardiography",
+   "category": "Cardiac / POCUS",
+   "appearance": "Inward collapse of the RV free wall during early diastole (and RA collapse in systole) in a patient with pericardial effusion.",
+   "mechanism": "Intrapericardial pressure exceeds right heart pressure.",
+   "diseases": [
+    "Cardiac tamponade"
+   ],
+   "significance": "RV diastolic collapse is specific for tamponade; RA collapse lasting more than one-third of the cardiac cycle is sensitive. Tamponade remains a clinical diagnosis.",
+   "hindi": "पेरिकार्डियल पानी के दबाव से डायस्टोल में दायाँ वेंट्रिकल अंदर दब जाना—टैम्पोनेड का संकेत।",
+   "not_to_confuse": "A 'swinging heart' in a large effusion corresponds to electrical alternans on ECG."
+  },
+  {
+   "name": "Double decidual sac sign",
+   "modality": "US – B-mode (TVS/TAS)",
+   "category": "Obstetric / early pregnancy",
+   "appearance": "Two concentric echogenic rings (decidua capsularis and decidua parietalis) separated by a thin hypoechoic line of endometrial cavity around an eccentric gestational sac.",
+   "mechanism": "Gestational sac implanted within decidua, bulging into the cavity.",
+   "diseases": [
+    "Early intrauterine pregnancy (about 5 weeks)"
+   ],
+   "significance": "Supports an intrauterine sac before the yolk sac is seen, but sensitivity is moderate; definitive IUP requires yolk sac or embryo.",
+   "hindi": "गर्भ-थैली के चारों ओर दो चमकीले घेरे—गर्भाशय के अंदर शुरुआती गर्भ का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Intradecidual sign",
+   "modality": "US – B-mode (TVS)",
+   "category": "Obstetric / early pregnancy",
+   "appearance": "Small anechoic sac with echogenic rim embedded eccentrically in thickened decidua, beside an intact midline endometrial stripe.",
+   "mechanism": "Implantation of the blastocyst within decidua on one side of the cavity.",
+   "diseases": [
+    "Very early intrauterine pregnancy"
+   ],
+   "significance": "Suggestive but with limited reliability; follow-up for yolk sac. A round anechoic structure in a pregnant woman is likely a gestational sac (SRU).",
+   "hindi": "गर्भाशय की परत के अंदर एक तरफ़ छोटी थैली, बीच की रेखा सलामत—बहुत शुरुआती गर्भ।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Pseudogestational sac",
+   "modality": "US – B-mode (TVS)",
+   "category": "Obstetric / ectopic",
+   "appearance": "Central fluid collection in the endometrial cavity with a single thin echogenic rim, often angular, no yolk sac/embryo, sometimes with debris.",
+   "mechanism": "Intracavitary blood/fluid from decidual reaction or bleeding.",
+   "diseases": [
+    "Ectopic pregnancy",
+    "Failed pregnancy / blood in cavity"
+   ],
+   "significance": "With a positive β-hCG and no definite IUP, look carefully for an adnexal mass; double decidual sac and eccentric location favour a true sac.",
+   "hindi": "गर्भाशय के बीच में तरल की नकली थैली, बिना योक-सैक या भ्रूण—एक्टोपिक गर्भ में दिख सकती है।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Ring of fire",
+   "modality": "US – colour Doppler",
+   "category": "Gynaecology / obstetric",
+   "appearance": "Circumferential ring of high-velocity, low-resistance colour flow around an adnexal structure.",
+   "mechanism": "Increased vascularity of luteal or trophoblastic tissue.",
+   "diseases": [
+    "Corpus luteum",
+    "Tubal ectopic pregnancy"
+   ],
+   "significance": "Non-specific – seen in both corpus luteum and ectopic; location matters (ectopic is separate from the ovary and moves separately on probe pressure).",
+   "hindi": "अंडाशय के पास गोल गाँठ के चारों ओर आग के छल्ले जैसा रंगीन बहाव—कॉर्पस ल्यूटियम या एक्टोपिक गर्भ।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Tubal ring (bagel) sign",
+   "modality": "US – B-mode (TVS)",
+   "category": "Obstetric / ectopic",
+   "appearance": "Extra-ovarian adnexal echogenic ring surrounding a small anechoic sac, like a bagel. A solid non-specific extra-ovarian mass is the 'blob sign'.",
+   "mechanism": "Trophoblastic tissue around a gestational sac within the fallopian tube.",
+   "diseases": [
+    "Tubal ectopic pregnancy"
+   ],
+   "significance": "With positive β-hCG and empty uterus, an extra-ovarian tubal ring is highly suggestive of ectopic pregnancy; a yolk sac/embryo in it is diagnostic.",
+   "hindi": "अंडाशय से अलग नली में चमकीला छल्ला जिसके बीच छोटी थैली—एक्टोपिक गर्भ का संकेत।",
+   "not_to_confuse": "Must be separated from a corpus luteum, which lies within the ovary."
+  },
+  {
+   "name": "Lambda (twin-peak) sign",
+   "modality": "US – B-mode",
+   "category": "Obstetric / twins",
+   "appearance": "Triangular projection of placental tissue extending into the base of the inter-twin membrane.",
+   "mechanism": "Chorionic villi extend between the two chorionic layers of a dichorionic membrane.",
+   "diseases": [
+    "Dichorionic diamniotic twins"
+   ],
+   "significance": "Most reliable before 14 weeks for chorionicity (ISUOG); may disappear later in pregnancy.",
+   "hindi": "जुड़वाँ गर्भ में दोनों थैलियों के बीच की झिल्ली के आधार पर त्रिकोण (λ)—दो अलग प्लेसेंटा वाले जुड़वाँ।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "T sign",
+   "modality": "US – B-mode",
+   "category": "Obstetric / twins",
+   "appearance": "Thin inter-twin membrane meeting the placenta at a right angle without intervening placental tissue.",
+   "mechanism": "Membrane consists of two amnion layers only (no chorion).",
+   "diseases": [
+    "Monochorionic diamniotic twins"
+   ],
+   "significance": "Establishes monochorionicity in the first trimester; MCDA twins need surveillance for TTTS from about 16 weeks.",
+   "hindi": "जुड़वाँ के बीच पतली झिल्ली प्लेसेंटा से सीधे 'T' आकार में मिलती है—एक ही प्लेसेंटा वाले जुड़वाँ।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Lemon sign",
+   "modality": "US – B-mode (fetal head, transverse)",
+   "category": "Obstetric / CNS",
+   "appearance": "Concave or flattened frontal bones giving the skull a lemon shape.",
+   "mechanism": "Reduced intracranial pressure from CSF leakage in open spina bifida (Chiari II).",
+   "diseases": [
+    "Open spina bifida (myelomeningocele)"
+   ],
+   "significance": "Seen mainly before 24 weeks; can occur in about 1% of normal fetuses and in encephalocele. Prompts careful spine examination.",
+   "hindi": "भ्रूण के सिर का आगे से दबकर नींबू जैसा आकार—खुली स्पाइना बिफ़िडा का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Banana sign",
+   "modality": "US – B-mode (transcerebellar plane)",
+   "category": "Obstetric / CNS",
+   "appearance": "Cerebellum curved around the brainstem like a banana with obliterated cisterna magna.",
+   "mechanism": "Hindbrain herniation (Chiari II malformation) due to open neural tube defect.",
+   "diseases": [
+    "Open spina bifida (Chiari II)"
+   ],
+   "significance": "More persistent and specific than the lemon sign; an absent cerebellum or obliterated cisterna magna also counts.",
+   "hindi": "सेरिबेलम का केले जैसा मुड़ जाना और सिस्टर्ना मैग्ना ग़ायब—खुली स्पाइना बिफ़िडा।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Double bubble sign",
+   "modality": "US – B-mode (fetal) (also X-ray)",
+   "category": "Obstetric / GI",
+   "appearance": "Two fluid-filled structures in the fetal upper abdomen – stomach and dilated proximal duodenum – that communicate through the pylorus.",
+   "mechanism": "Obstruction at the level of the duodenum.",
+   "diseases": [
+    "Duodenal atresia",
+    "Annular pancreas",
+    "Duodenal web/stenosis",
+    "Malrotation with Ladd bands"
+   ],
+   "significance": "Typically visible after about 24 weeks with polyhydramnios; about 30% associated with trisomy 21 (commonly quoted) – offer karyotyping.",
+   "hindi": "भ्रूण के पेट में दो पानी भरे बुलबुले (पेट और ग्रहणी)—ड्यूओडिनल एट्रेसिया का संकेत।",
+   "not_to_confuse": "On neonatal abdominal X-ray two gas bubbles with no distal gas indicate duodenal atresia; distal gas suggests stenosis, web or malrotation/volvulus."
+  },
+  {
+   "name": "Keyhole sign",
+   "modality": "US – B-mode (fetal)",
+   "category": "Obstetric / urinary",
+   "appearance": "Distended, thick-walled fetal bladder with a dilated proximal (posterior) urethra, giving a keyhole shape.",
+   "mechanism": "Bladder outlet obstruction at the posterior urethra.",
+   "diseases": [
+    "Posterior urethral valves (male fetus)",
+    "Urethral atresia"
+   ],
+   "significance": "Associated hydronephrosis and oligohydramnios indicate poor prognosis (pulmonary hypoplasia).",
+   "hindi": "भ्रूण का फूला मूत्राशय और उसके नीचे फूली मूत्र-नली—चाबी के छेद जैसा—पोस्टीरियर यूरेथ्रल वाल्व।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Dangling choroid sign",
+   "modality": "US – B-mode (fetal head)",
+   "category": "Obstetric / CNS",
+   "appearance": "Choroid plexus of the dependent lateral ventricle hangs away from the medial wall, falling to the dependent side.",
+   "mechanism": "Ventricular enlargement allows the choroid plexus to fall by gravity.",
+   "diseases": [
+    "Fetal ventriculomegaly / hydrocephalus"
+   ],
+   "significance": "Supports ventriculomegaly; diagnosis is by atrial width ≥10 mm.",
+   "hindi": "फैले हुए वेंट्रिकल में कोरॉइड प्लेक्सस लटककर नीचे गिर जाता है—भ्रूण में वेंट्रिकुलोमेगाली।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Spalding sign",
+   "modality": "US – B-mode (classically X-ray)",
+   "category": "Obstetric / fetal demise",
+   "appearance": "Overlapping of fetal skull bones.",
+   "mechanism": "Loss of brain turgor and liquefaction after fetal death.",
+   "diseases": [
+    "Intrauterine fetal death (usually days after demise)"
+   ],
+   "significance": "Late sign; absent cardiac activity on real-time US is the definitive sign of fetal death.",
+   "hindi": "भ्रूण की खोपड़ी की हड्डियों का एक-दूसरे पर चढ़ जाना—गर्भ में शिशु की मृत्यु के कुछ दिन बाद।",
+   "not_to_confuse": "Originally described on abdominal X-ray; may be mimicked by normal skull moulding during labour."
+  },
+  {
+   "name": "Snowstorm appearance (molar pregnancy)",
+   "modality": "US – B-mode",
+   "category": "Obstetric / trophoblastic",
+   "appearance": "Enlarged uterus filled with echogenic tissue containing numerous small cystic spaces (vesicular 'cluster of grapes'/'snowstorm'), no fetus in a complete mole.",
+   "mechanism": "Hydropic swelling of chorionic villi.",
+   "diseases": [
+    "Complete hydatidiform mole",
+    "Partial mole (focal cystic placenta with fetus)"
+   ],
+   "significance": "Suggestive in second trimester; first-trimester moles often look non-specific (failed pregnancy). Very high β-hCG supports; histology confirms. Theca-lutein cysts may coexist.",
+   "hindi": "गर्भाशय में अंगूर के गुच्छे / बर्फ़ीले तूफ़ान जैसा ऊतक, भ्रूण नहीं—मोलर गर्भ।",
+   "not_to_confuse": "Different from the 'snowstorm' of free silicone in breast implant rupture."
+  },
+  {
+   "name": "Rokitansky nodule (dermoid plug)",
+   "modality": "US – B-mode",
+   "category": "Gynaecology / ovarian",
+   "appearance": "Echogenic rounded protuberance projecting into a cyst, often with posterior acoustic shadowing.",
+   "mechanism": "Mural nodule containing hair, sebum, bone/teeth in a mature cystic teratoma.",
+   "diseases": [
+    "Mature cystic teratoma (dermoid cyst)"
+   ],
+   "significance": "Highly characteristic of dermoid; no internal vascularity. O-RADS classifies typical dermoids as almost certainly benign.",
+   "hindi": "सिस्ट के अंदर चमकीला गोल उभार जिसके पीछे छाया—डर्मॉइड सिस्ट का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Tip-of-the-iceberg sign",
+   "modality": "US – B-mode",
+   "category": "Gynaecology / ovarian",
+   "appearance": "Only the anterior echogenic surface of the mass is seen, with dense posterior shadowing obscuring the rest.",
+   "mechanism": "Hair, sebum and calcification strongly attenuate sound.",
+   "diseases": [
+    "Mature cystic teratoma (dermoid)"
+   ],
+   "significance": "Characteristic of dermoid; the mass may be mistaken for bowel gas and missed.",
+   "hindi": "गाँठ का सिर्फ़ ऊपरी चमकीला हिस्सा दिखता है, बाकी छाया में—हिमशैल (iceberg) की नोक जैसा—डर्मॉइड।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Dermoid mesh",
+   "modality": "US – B-mode",
+   "category": "Gynaecology / ovarian",
+   "appearance": "Multiple thin, linear and dot-like echogenic interfaces floating in the cyst.",
+   "mechanism": "Hair strands within the cyst fluid.",
+   "diseases": [
+    "Mature cystic teratoma (dermoid)"
+   ],
+   "significance": "Characteristic finding; combined with fat–fluid level or Rokitansky nodule it is near-diagnostic.",
+   "hindi": "सिस्ट के अंदर बालों की बनी पतली चमकीली रेखाओं और बिंदुओं का जाल—डर्मॉइड।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Ground-glass echoes (endometrioma)",
+   "modality": "US – B-mode",
+   "category": "Gynaecology / ovarian",
+   "appearance": "Unilocular cyst filled with homogeneous low-level internal echoes, with no internal vascularity.",
+   "mechanism": "Old haemorrhage ('chocolate' fluid).",
+   "diseases": [
+    "Ovarian endometrioma"
+   ],
+   "significance": "IOTA: unilocular cyst with ground-glass echoes in a premenopausal woman suggests endometrioma. Echogenic wall foci may be seen; any vascular solid component needs further assessment.",
+   "hindi": "अंडाशय की सिस्ट में दूधिया काँच जैसी एक-सी बारीक गूँज—एंडोमेट्रियोमा (चॉकलेट सिस्ट)।",
+   "not_to_confuse": "Ground-glass opacity on CT chest is unrelated."
+  },
+  {
+   "name": "Cogwheel sign",
+   "modality": "US – B-mode (TVS)",
+   "category": "Gynaecology / tubal",
+   "appearance": "Transverse section of a fluid-filled tube showing thickened endosalpingeal folds projecting into the lumen like a cogwheel.",
+   "mechanism": "Inflammatory thickening of tubal folds.",
+   "diseases": [
+    "Acute salpingitis / pyosalpinx (PID)"
+   ],
+   "significance": "Suggests acute tubal inflammation; correlate with clinical PID.",
+   "hindi": "फूली नली के आड़े चित्र में अंदर की मोटी तहें दाँतेदार पहिए (cogwheel) जैसी—तीव्र नली-सूजन।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Beads-on-a-string sign",
+   "modality": "US – B-mode (TVS)",
+   "category": "Gynaecology / tubal",
+   "appearance": "Small echogenic mural nodules (2–3 mm) along the wall of a dilated tube in cross-section.",
+   "mechanism": "Flattened, degenerated endosalpingeal folds.",
+   "diseases": [
+    "Chronic hydrosalpinx"
+   ],
+   "significance": "Suggests chronic hydrosalpinx; together with tubular shape and incomplete septa helps distinguish it from ovarian cysts.",
+   "hindi": "फूली हुई नली की दीवार पर मोतियों की माला जैसे छोटे उभार—पुराना हाइड्रोसैल्पिंक्स।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Venetian-blind (rain) shadowing",
+   "modality": "US – B-mode",
+   "category": "Gynaecology / uterus",
+   "appearance": "Fan-shaped, alternating thin hypoechoic shadows and echogenic stripes arising within the myometrium.",
+   "mechanism": "Multiple small interfaces (myometrial hypertrophy, ectopic endometrial tissue) cause narrow linear shadows.",
+   "diseases": [
+    "Adenomyosis",
+    "Also fibroids (edge/internal shadowing)"
+   ],
+   "significance": "A MUSA feature of adenomyosis when combined with asymmetric thickening, cysts, hyperechoic islands and translesional vascularity.",
+   "hindi": "गर्भाशय की मांसपेशी में खिड़की की झिलमिली (venetian blind) जैसी पतली छायाएँ—एडिनोमायोसिस।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "Feeding vessel (pedicle artery) sign",
+   "modality": "US – colour Doppler (TVS)",
+   "category": "Gynaecology / endometrium",
+   "appearance": "Single artery entering an endometrial lesion through its stalk.",
+   "mechanism": "Polyps are supplied by a single vascular pedicle.",
+   "diseases": [
+    "Endometrial polyp"
+   ],
+   "significance": "Favours polyp over hyperplasia or submucous fibroid (circumferential flow); multiple vessels raise concern for malignancy (IETA). Hysteroscopy/biopsy confirms.",
+   "hindi": "एंडोमेट्रियम की गाँठ में एक ही धमनी (डंठल से) घुसती दिखे—एंडोमेट्रियल पॉलिप का संकेत।",
+   "not_to_confuse": ""
+  },
+  {
+   "name": "String of pearls (polycystic ovarian morphology)",
+   "modality": "US – B-mode (TVS)",
+   "category": "Gynaecology / ovarian",
+   "appearance": "Multiple small follicles arranged peripherally around an echogenic central stroma.",
+   "mechanism": "Arrested follicular development with increased stroma.",
+   "diseases": [
+    "Polycystic ovarian morphology / PCOS"
+   ],
+   "significance": "Morphology alone is not PCOS; Rotterdam criteria (≥20 follicles per ovary on TVS with modern probes, or ovarian volume ≥10 mL, per 2023 guideline) plus clinical/biochemical features are needed.",
+   "hindi": "अंडाशय के किनारे-किनारे मोतियों की माला जैसे कई छोटे फॉलिकल—PCOS में।",
+   "not_to_confuse": "'String of pearls' / 'string of beads' are also used for fibromuscular dysplasia on angiography and for small-bowel obstruction gas bubbles on X-ray."
+  },
+  {
+   "name": "Sliding sign (negative = POD obliteration)",
+   "modality": "US – real-time TVS",
+   "category": "Gynaecology / endometriosis",
+   "appearance": "Positive: the anterior rectal wall glides smoothly over the posterior cervix/uterus on gentle probe pressure. Negative: no gliding.",
+   "mechanism": "Adhesions from deep endometriosis fix the rectum to the uterus.",
+   "diseases": [
+    "Deep infiltrating endometriosis (pouch of Douglas obliteration)"
+   ],
+   "significance": "Negative sliding sign predicts POD obliteration (IDEA consensus) and guides surgical planning.",
+   "hindi": "TVS में प्रोब दबाने पर मलाशय गर्भाशय पर न फिसले—गहरी एंडोमेट्रियोसिस से चिपकाव का संकेत।",
+   "not_to_confuse": "Not related to lung sliding."
+  }
+ ],
+ "cross_modality": [
+  {
+   "name": "Target sign",
+   "us": "Concentric rings of bowel in transverse section – intussusception (multiple concentric rings), inflamed appendix, bowel wall oedema; 'target' liver lesions = metastases.",
+   "ct_mri": "CT: layered (mucosal/submucosal) enhancement of oedematous bowel wall – inflammatory/ischaemic bowel; target-like liver metastases. MRI: target sign of neurofibroma (T2-bright periphery, dark centre).",
+   "xray": "Plain X-ray: right-upper-quadrant soft-tissue mass with concentric fat lucency in intussusception.",
+   "note": "Same name, different meaning by modality – always state which modality."
+  },
+  {
+   "name": "String sign",
+   "us": "Carotid near-occlusion: thin trickle of flow on colour/power Doppler. Pyloric stenosis on US is diagnosed by muscle thickness/length, not a 'string'.",
+   "ct_mri": "CTA/MRA: thin residual lumen of near-occluded ICA. MR enterography: narrowed terminal ileum in Crohn's disease.",
+   "xray": "Barium: narrowed terminal ileum in Crohn's disease (Kantor's string sign); elongated narrow pyloric canal in hypertrophic pyloric stenosis.",
+   "note": "Crohn's and pyloric string signs are barium/fluoroscopy signs; the US correlates are bowel-wall thickening and pyloric muscle measurements."
+  },
+  {
+   "name": "Double bubble sign",
+   "us": "Prenatal US: fluid-filled stomach and proximal duodenum (usually after ~24 weeks) with polyhydramnios.",
+   "ct_mri": "Not routinely used.",
+   "xray": "Neonatal X-ray: two gas bubbles (stomach, duodenal bulb); no distal gas = duodenal atresia; distal gas = stenosis, web, annular pancreas or malrotation/volvulus.",
+   "note": "Genuine sign on both US (fetal) and X-ray (neonatal)."
+  },
+  {
+   "name": "Coffee-bean sign",
+   "us": "Not an ultrasound sign.",
+   "ct_mri": "CT: whirl sign and closed-loop configuration of volvulus.",
+   "xray": "Abdominal X-ray: massively dilated inverted-U loop with an apposed central wall – sigmoid volvulus (also caecal volvulus).",
+   "note": "X-ray only."
+  },
+  {
+   "name": "Stepladder sign / pattern",
+   "us": "Breast implant intracapsular rupture: parallel echogenic lines within the implant.",
+   "ct_mri": "MRI: equivalent finding is the 'linguine sign' of intracapsular rupture.",
+   "xray": "Erect abdominal X-ray: multiple air-fluid levels at different heights in dilated small bowel – small-bowel obstruction.",
+   "note": "Completely different conditions share the name."
+  },
+  {
+   "name": "Double-wall sign",
+   "us": "US: WES (wall–echo–shadow) / double-arc shadow sign of a contracted GB packed with stones.",
+   "ct_mri": "CT: free gas outlines the bowel wall (pneumoperitoneum) – shown directly on lung windows.",
+   "xray": "X-ray: Rigler (double-wall) sign – gas on both sides of the bowel wall in pneumoperitoneum.",
+   "note": "Rigler/double-wall sign is an X-ray sign of free gas; the GB 'double-arc' is a US sign of stones."
+  },
+  {
+   "name": "Halo sign",
+   "us": "Thyroid: hypoechoic rim around a nodule (thin regular – often benign). Temporal arteritis: hypoechoic arterial wall oedema. Breast: echogenic halo around carcinoma.",
+   "ct_mri": "CT chest: ground-glass halo around a nodule – angioinvasive aspergillosis in neutropenic patients (also other infections, haemorrhagic metastases).",
+   "xray": "Obstetric X-ray (historical): Deuel halo sign – elevated scalp fat line in fetal death/hydrops.",
+   "note": "Four unrelated meanings; specify organ and modality."
+  },
+  {
+   "name": "Central dot sign",
+   "us": "Caroli disease: portal radicle (with colour flow) surrounded by dilated duct.",
+   "ct_mri": "CT/MRI: enhancing central dot within dilated cystic ducts – Caroli disease.",
+   "xray": "None.",
+   "note": "True sign on both US and CT/MRI."
+  },
+  {
+   "name": "Pseudokidney sign",
+   "us": "Kidney-like appearance of thick-walled bowel in long axis – intussusception, bowel tumour, inflammatory thickening.",
+   "ct_mri": "Not a standard CT sign; CT shows the bowel wall thickening directly.",
+   "xray": "None.",
+   "note": "Ultrasound sign."
+  },
+  {
+   "name": "Comet-tail sign",
+   "us": "Reverberation artefact behind tiny reflectors: adenomyomatosis, thyroid colloid, metal.",
+   "ct_mri": "CT chest: comet-tail sign of round atelectasis (vessels and bronchi curving into a subpleural mass). CT KUB: comet-tail sign of a phlebolith (tapering soft-tissue tail).",
+   "xray": "None standard.",
+   "note": "The US artefact and the CT signs are unrelated."
+  },
+  {
+   "name": "Whirlpool / whirl sign",
+   "us": "Twisted vascular pedicle on B-mode/colour Doppler: ovarian or testicular torsion; SMV around SMA in midgut volvulus.",
+   "ct_mri": "CT: whirl sign of mesentery/vessels in volvulus (midgut, caecal, sigmoid) and internal hernia; also ovarian torsion.",
+   "xray": "Upper GI contrast: corkscrew duodenum in midgut volvulus.",
+   "note": "Same concept (twisting) on US and CT."
+  },
+  {
+   "name": "Football sign",
+   "us": "Not an ultrasound sign. Free air on US: bright line with reverberation anterior to the liver (enhanced peritoneal stripe) that shifts with position.",
+   "ct_mri": "CT shows free gas directly.",
+   "xray": "Supine X-ray (especially neonates): large oval lucency of massive pneumoperitoneum with the falciform ligament as the 'lacing'.",
+   "note": "X-ray only."
+  },
+  {
+   "name": "Rigler sign",
+   "us": "Not an ultrasound sign (US free-air sign: enhanced peritoneal stripe with reverberation).",
+   "ct_mri": "CT demonstrates free gas directly.",
+   "xray": "X-ray: gas on both sides of bowel wall (pneumoperitoneum). 'Rigler triad' of gallstone ileus = pneumobilia, small-bowel obstruction and ectopic calcified gallstone (X-ray/CT).",
+   "note": "Two different Rigler eponyms – sign vs triad."
+  },
+  {
+   "name": "Doughnut sign",
+   "us": "Thick hypoechoic bowel wall ring around echogenic centre – intussusception, pyloric stenosis, bowel thickening.",
+   "ct_mri": "CT: may show similar circumferential thickening but the term is mainly US.",
+   "xray": "Nuclear medicine (not X-ray): photopenic centre with rim of increased activity – late/missed testicular torsion on scintigraphy; some bone lesions on bone scan.",
+   "note": "US and nuclear-medicine doughnut signs are unrelated."
+  },
+  {
+   "name": "Bull's-eye sign",
+   "us": "Target liver lesions with hypoechoic halo – metastases, lymphoma, candidiasis.",
+   "ct_mri": "CT/MRI: target appearance of liver metastases; MRI target sign of neurofibroma.",
+   "xray": "Barium: ulcerated submucosal nodules in stomach/small bowel (melanoma metastases, Kaposi sarcoma, lymphoma).",
+   "note": "Context differs by modality."
+  },
+  {
+   "name": "Crescent sign",
+   "us": "Crescent-in-doughnut (intussusception); ovarian crescent sign (rim of normal ovarian tissue beside an adnexal mass, favouring benignity).",
+   "ct_mri": "CT: hyperdense crescent in AAA wall – impending rupture; air-crescent (Monod) sign of aspergilloma/recovering invasive aspergillosis.",
+   "xray": "X-ray: subchondral lucent crescent in femoral head avascular necrosis; air-crescent sign in cavity; barium crescent around an intussusceptum.",
+   "note": "Many unrelated crescent signs – name the organ."
+  },
+  {
+   "name": "Lemon sign",
+   "us": "Fetal frontal bone scalloping in open spina bifida (mainly <24 weeks).",
+   "ct_mri": "Fetal MRI may show the same skull shape but the sign is used on US.",
+   "xray": "None.",
+   "note": "Ultrasound sign; transient and seen in ~1% of normal fetuses."
+  },
+  {
+   "name": "Cupola sign",
+   "us": "Not an ultrasound sign.",
+   "ct_mri": "CT shows free gas directly.",
+   "xray": "Supine X-ray: gas collecting under the central tendon of the diaphragm (pneumoperitoneum).",
+   "note": "X-ray only."
+  },
+  {
+   "name": "Apple-core sign",
+   "us": "Not an ultrasound sign; US may show a pseudokidney or thick-walled bowel segment.",
+   "ct_mri": "CT/CT colonography: short annular constricting colonic mass with shouldered margins.",
+   "xray": "Barium enema: annular constricting carcinoma with overhanging edges.",
+   "note": "Barium/CT sign of colorectal carcinoma."
+  },
+  {
+   "name": "Beak sign",
+   "us": "Claw (beak) sign of organ of origin: organ tissue forming a sharp angle around an exophytic mass (also CT).",
+   "ct_mri": "CT: beak-like tapering at the point of twist in closed-loop obstruction/volvulus; claw sign of organ origin.",
+   "xray": "Barium: bird's-beak of achalasia (oesophagus), sigmoid volvulus on contrast enema; beak of pyloric canal in hypertrophic pyloric stenosis.",
+   "note": "Different 'beaks' – specify organ."
+  },
+  {
+   "name": "Pyloric stenosis signs (double-track vs cervix)",
+   "us": "US (investigation of choice): muscle thickness ≥3 mm, channel length ≥15–17 mm (commonly quoted), cervix, antral nipple and target signs.",
+   "ct_mri": "Not used.",
+   "xray": "Barium meal: string sign, double-track sign (two parallel barium streaks through compressed mucosa), shoulder and beak signs.",
+   "note": "Double-track and string signs are fluoroscopic, not US signs."
+  },
+  {
+   "name": "Fat ring sign",
+   "us": "Not an ultrasound sign. US may show a hyperechoic mesenteric mass with small nodes in mesenteric panniculitis.",
+   "ct_mri": "CT: preserved hypodense fat halo around mesenteric vessels and nodes within a 'misty mesentery' – mesenteric panniculitis (helps distinguish from lymphoma).",
+   "xray": "None.",
+   "note": "CT sign only."
+  },
+  {
+   "name": "Snowstorm sign",
+   "us": "Complete hydatidiform mole (vesicular echogenic intrauterine tissue); free silicone in extracapsular breast implant rupture (echogenic noise with dirty shadowing).",
+   "ct_mri": "MRI: silicone-specific sequences show free silicone.",
+   "xray": "None standard.",
+   "note": "Two unrelated US meanings – uterine vs breast."
+  },
+  {
+   "name": "Swirl sign",
+   "us": "Echogenic swirling particles in pleural/pericardial fluid – exudate, blood or malignancy.",
+   "ct_mri": "Non-contrast CT: hypodense areas within a hyperdense haematoma (e.g. extradural) indicating active bleeding.",
+   "xray": "None.",
+   "note": "Different from the whirl/whirlpool sign of torsion."
+  },
+  {
+   "name": "Spalding sign",
+   "us": "Overlapping fetal skull bones on US after fetal death (late sign).",
+   "ct_mri": "Not used.",
+   "xray": "Classic abdominal X-ray sign of intrauterine fetal death.",
+   "note": "Absent cardiac activity on US is the definitive sign of fetal death."
+  }
+ ]
+}

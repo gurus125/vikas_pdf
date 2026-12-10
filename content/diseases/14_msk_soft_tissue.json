@@ -1,0 +1,1672 @@
+{
+  "chapter_id": "msk",
+  "chapter_no": 14,
+  "chapter_title": "Musculoskeletal System and Soft Tissues",
+  "chapter_hindi": "मांसपेशी-हड्डी तंत्र (मस्कुलोस्केलेटल) और कोमल ऊतक (soft tissues)",
+  "volume": 3,
+  "intro": "Musculoskeletal ultrasound uses a linear high-frequency transducer (typically 7–15 MHz, and up to 18–24 MHz for fingers, small nerves and superficial structures); a curvilinear 2–5 MHz probe is used for deep structures such as the hip in adults or large thighs. No preparation is needed, and the opposite (asymptomatic) side is a valuable built-in control. Normal tendons show a fibrillar echotexture of parallel echogenic lines on long-axis images; ligaments are similar but more compact; muscles are hypoechoic with echogenic fibroadipose septa ('pennate' or 'starry-night' pattern); nerves show a 'honeycomb' (fascicular) pattern on short axis; bone cortex is a bright line with complete posterior shadowing; hyaline cartilage is a thin anechoic band over bone. ANISOTROPY is the key artefact: tendons, ligaments and, to a lesser degree, nerves and muscles appear bright only when the beam is perpendicular to their fibres; if the beam is angled, the normal tendon becomes falsely hypoechoic and can mimic tendinosis or a tear. It is corrected by heel–toe rocking or tilting the probe, and it can be exploited to separate a tendon from surrounding fat. DYNAMIC SCANNING – imaging during movement, muscle contraction, compression or provocative manoeuvres – is a unique strength of ultrasound: it shows tendon gliding and impingement, snapping, subluxation, hernias, gap distance in tears, and compressibility of fluid versus solid tissue. Every structure is examined in long and short axis, with colour/power Doppler (low PRF, minimal probe pressure) for hyperaemia and neovascularity.",
+  "intro_hindi": "मस्कुलोस्केलेटल USG में आम तौर पर हाई-फ्रीक्वेंसी linear probe इस्तेमाल होता है और दूसरी (स्वस्थ) तरफ़ से तुलना की जाती है। सामान्य tendon रेशेदार (fibrillar) चमकीली रेखाओं जैसा दिखता है, लेकिन probe तिरछा होने पर वह झूठा काला दिखने लगता है – इसे anisotropy कहते हैं। USG की ख़ास ताक़त dynamic scanning है, यानी जोड़ या मांसपेशी को हिलाते हुए जाँच करना।",
+  "technique_points": [
+    "Use a linear high-frequency probe; switch to curvilinear for deep structures; use plenty of gel (a gel stand-off for fingers and toes).",
+    "Scan every structure in two orthogonal planes (long and short axis) and compare with the asymptomatic side.",
+    "Correct anisotropy by heel–toe rocking and tilting the probe until the tendon fibres are perpendicular to the beam before calling it abnormal.",
+    "Perform dynamic manoeuvres: active/passive movement, muscle contraction, Valsalva, stress tests and probe compression (fluid is displaceable, synovium is not).",
+    "Use power/colour Doppler with low PRF, low wall filter and minimal probe pressure to show synovial hyperaemia and neovascularity.",
+    "Use sonopalpation (pressing with the probe over the painful point) to correlate findings with symptoms.",
+    "For any soft-tissue mass, record depth (superficial or deep to fascia), size, margins, internal structure, vascularity and relation to nerves/vessels.",
+    "Use US guidance for aspiration, injection and biopsy; report pathology that needs MRI, radiography or referral."
+  ],
+  "sections": [
+    {
+      "title": "Joints and periarticular cysts",
+      "diseases": [
+        {
+          "id": "msk-joint-effusion",
+          "name": "Joint effusion",
+          "alt_names": "Intra-articular fluid; synovial effusion; haemarthrosis; lipohaemarthrosis; pyarthrosis",
+          "hindi_name": "जोड़ में पानी भरना (जॉइंट इफ़्यूज़न)",
+          "organ": "Joints",
+          "tags": [
+            "Acquired",
+            "Inflammatory",
+            "Traumatic",
+            "Acute"
+          ],
+          "normal": "Normal joint recesses contain no or only a trace (thin film of a few millimetres) of anechoic fluid; the joint capsule lies close to bone, e.g. the knee suprapatellar recess appears as a thin hypoechoic line between the suprapatellar and prefemoral fat pads.",
+          "abnormal": "Fluid distends the joint recesses: in the knee, the suprapatellar recess (best seen in slight flexion, about 20–30°, or with quadriceps contraction); in the hip, the anterior recess along the femoral neck; in the elbow, the posterior olecranon recess; in the ankle, the anterior recess. Simple effusion is anechoic; complex effusion contains echoes or debris (haemorrhage, infection, crystals, fibrin). Fluid is compressible and displaceable with probe pressure and joint movement, unlike synovial thickening. A fat–fluid level (echogenic fat layering on top of fluid) indicates lipohaemarthrosis and an intra-articular fracture. In the paediatric hip, a capsule-to-femoral-neck distance of more than about 5 mm, or a difference of more than 2 mm from the other side, is commonly quoted as an effusion.",
+          "doppler": "Fluid has no flow; power Doppler shows hyperaemia in the surrounding synovium in inflammatory or septic arthritis but does not reliably separate the two.",
+          "advanced": "",
+          "grading": "No universal grading; effusion is often described as small, moderate or large, or by depth of the distended recess.",
+          "signs": [
+            "Anechoic or echogenic fluid distending the joint recess",
+            "Compressibility and displaceability of fluid",
+            "Fat–fluid level (lipohaemarthrosis) – intra-articular fracture",
+            "Asymmetry with the opposite side (paediatric hip)"
+          ],
+          "report": "Moderate anechoic effusion is seen in the right knee suprapatellar recess measuring 9 mm in depth, compressible and displaceable. No synovial thickening or hyperaemia. No loose body. Popliteal fossa clear.",
+          "impression": "Moderate simple right knee joint effusion.",
+          "ddx": [
+            "Synovial thickening (synovitis) – not compressible, shows Doppler flow",
+            "Septic arthritis",
+            "Haemarthrosis",
+            "Prepatellar or other bursitis",
+            "Popliteal cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably detects even small effusions and guides aspiration, but cannot determine the nature of the fluid.",
+          "limitations": "USG cannot distinguish septic, inflammatory, crystal-induced or haemorrhagic fluid reliably; deep joints (hip in adults, shoulder glenohumeral) need careful technique.",
+          "next_investigations": "US-guided aspiration for cell count, Gram stain, culture and crystal analysis when infection or crystal disease is suspected; radiograph if trauma (look for fracture); MRI for internal derangement.",
+          "hindi_explanation": "चोट, सूजन (गठिया), संक्रमण या खून बहने से जोड़ में तरल भर जाता है। USG में जोड़ के खाँचों (recess) में काला तरल दिखता है जो probe से दबाने पर हट जाता है। पानी किस प्रकार का है, यह जानने के लिए सुई से निकालकर जाँच करनी पड़ती है।",
+          "pearl": "A fat–fluid level in the suprapatellar recess after trauma means lipohaemarthrosis – look for an intra-articular fracture even if the radiograph seems normal.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "AIUM",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-septic-arthritis",
+          "name": "Septic arthritis and transient synovitis of the hip in children",
+          "alt_names": "Pyogenic arthritis; irritable hip; toxic synovitis; transient synovitis of the hip",
+          "hindi_name": "बच्चों के कूल्हे में मवाद (सेप्टिक आर्थराइटिस) और अस्थायी सूजन (ट्रांज़िएंट साइनोवाइटिस)",
+          "organ": "Joints – hip",
+          "tags": [
+            "Paediatric",
+            "Infective",
+            "Acute",
+            "Emergency",
+            "Inflammatory"
+          ],
+          "normal": "On an anterior sagittal scan along the femoral neck, the anterior hip capsule runs close and parallel to the femoral neck, with a concave contour and little or no fluid; both sides are symmetrical.",
+          "abnormal": "A child with a limp, hip pain or refusal to bear weight shows an anterior hip effusion: the capsule is displaced away from the femoral neck with a convex contour, the anterior recess distended by anechoic or echogenic fluid (more than about 5 mm, or more than 2 mm greater than the normal side – commonly quoted). Transient synovitis (most common cause, typically age 3–8 years, often after a viral illness) usually shows a simple anechoic effusion. Septic arthritis may show echogenic fluid, debris, synovial thickening and adjacent soft-tissue oedema – but a simple-appearing effusion does not exclude infection, and septic joints can have no or little fluid early. Look also for femoral head contour changes (Perthes disease) and metaphyseal/periosteal changes (osteomyelitis).",
+          "doppler": "Synovial and capsular hyperaemia may be seen in septic arthritis, but absence of flow does not exclude it.",
+          "advanced": "",
+          "grading": "Kocher clinical predictors of septic arthritis (not an USG score): fever above 38.5 °C, non-weight-bearing, ESR above 40 mm/h and WBC above 12,000/mm³ – probability of sepsis rises with the number present; CRP is often added.",
+          "signs": [
+            "Convex bulging anterior capsule",
+            "Anterior recess distance >5 mm or >2 mm asymmetry (commonly quoted)",
+            "Echogenic fluid and synovial thickening (favours, but not diagnostic of, sepsis)"
+          ],
+          "report": "Right hip: anechoic joint effusion distending the anterior recess, capsule-to-femoral neck distance 8 mm (left side 3 mm), with a convex capsular contour. No synovial thickening or hyperaemia. Femoral head contour normal. No periosteal fluid.",
+          "impression": "Right hip joint effusion. USG cannot distinguish transient synovitis from septic arthritis – urgent clinical and laboratory correlation; US-guided aspiration if septic arthritis is suspected.",
+          "ddx": [
+            "Transient synovitis",
+            "Septic arthritis",
+            "Perthes disease",
+            "Osteomyelitis of the proximal femur",
+            "Juvenile idiopathic arthritis",
+            "Slipped capital femoral epiphysis (older child)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG is very sensitive for hip effusion and guides aspiration but cannot tell whether the fluid is infected.",
+          "limitations": "Septic and sterile effusions look similar; very early sepsis may have little fluid; USG does not show bone marrow involvement (osteomyelitis).",
+          "next_investigations": "Urgent US-guided hip aspiration (Gram stain, cell count, culture) when septic arthritis is suspected clinically; blood counts, ESR, CRP and blood culture; radiographs; MRI if osteomyelitis or the diagnosis is uncertain; orthopaedic referral.",
+          "hindi_explanation": "बच्चों में कूल्हे का दर्द और लंगड़ाना अक्सर वायरल के बाद होने वाली अस्थायी सूजन से होता है, लेकिन यह मवाद (सेप्टिक आर्थराइटिस) भी हो सकता है जो एक इमरजेंसी है। USG में दोनों में जोड़ में पानी दिखता है और USG से दोनों में अंतर नहीं हो पाता, इसलिए शक होने पर सुई से पानी निकालकर जाँच ज़रूरी है।",
+          "pearl": "Ultrasound finds the effusion; only aspiration tells you if it is pus – never let a 'simple' effusion delay aspiration in a febrile child who will not bear weight.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-rheumatoid-synovitis",
+          "name": "Rheumatoid synovitis (inflammatory arthritis)",
+          "alt_names": "Rheumatoid arthritis synovitis; inflammatory synovitis; tenosynovitis and erosions in RA",
+          "hindi_name": "रूमेटॉइड आर्थराइटिस में जोड़ों की झिल्ली (synovium) की सूजन",
+          "organ": "Joints – hand, wrist and feet",
+          "tags": [
+            "Inflammatory",
+            "Chronic",
+            "Diffuse"
+          ],
+          "normal": "Normal small joints (MCP, PIP, MTP) show a thin capsule, little or no fluid, no hypoechoic synovial tissue and no Doppler signal; bone cortex is smooth.",
+          "abnormal": "Typically symmetric involvement of wrists, MCP (especially 2nd and 3rd), PIP and MTP (especially 5th) joints. OMERACT definitions: synovial hypertrophy is abnormal intra-articular hypoechoic tissue that is non-displaceable and poorly compressible and may show Doppler signal; effusion is anechoic/hypoechoic intra-articular material that is displaceable and compressible without Doppler signal. Bone erosion is an intra-articular cortical discontinuity seen in two perpendicular planes (common at 2nd/5th MCP and 5th MTP). Tenosynovitis (e.g. extensor carpi ulnaris) is frequent. USG detects subclinical synovitis and erosions earlier than clinical examination and radiographs.",
+          "doppler": "Power Doppler shows synovial hyperaemia, indicating active inflammation; it is the key marker of disease activity.",
+          "advanced": "",
+          "grading": "EULAR–OMERACT semi-quantitative scoring (0–3) for each joint. Grey-scale synovial hypertrophy: 0 none; 1 minimal; 2 moderate; 3 marked. Power Doppler: grade 0 – no flow; grade 1 – up to three single vessel signals (or one confluent signal plus up to two single signals); grade 2 – vessel signals in less than half of the synovial area; grade 3 – vessel signals in more than half of the synovial area. A combined score is also used.",
+          "signs": [
+            "Non-compressible hypoechoic synovial hypertrophy",
+            "Power Doppler signal within synovium (active disease)",
+            "Erosion – cortical defect seen in two planes",
+            "Tenosynovitis of ECU and flexor tendons"
+          ],
+          "report": "Right 2nd and 3rd MCP joints show grade 2 synovial hypertrophy with grade 2 power Doppler signal. A 2.5 mm cortical erosion is seen at the radial aspect of the 2nd metacarpal head in two planes. Extensor carpi ulnaris tenosynovitis with hyperaemia. Left hand: grade 1 synovitis of 2nd MCP without Doppler signal.",
+          "impression": "Active inflammatory synovitis of right 2nd/3rd MCP joints with erosion and ECU tenosynovitis – in keeping with inflammatory (rheumatoid) arthritis in the clinical context.",
+          "ddx": [
+            "Psoriatic arthritis (enthesitis, dactylitis)",
+            "Gout",
+            "CPPD arthropathy",
+            "Osteoarthritis with synovitis (DIP/PIP, osteophytes)",
+            "Viral arthritis"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG detects and grades synovitis and erosions, supporting diagnosis and monitoring, but RA is diagnosed clinically with serology (RF, anti-CCP) and classification criteria.",
+          "limitations": "Findings are not specific to RA; Doppler sensitivity depends on machine and settings; some joint surfaces are not accessible; operator dependent.",
+          "next_investigations": "RF, anti-CCP antibodies, ESR/CRP; radiographs of hands and feet for baseline erosions; MRI for equivocal early disease; rheumatology referral.",
+          "hindi_explanation": "रूमेटॉइड आर्थराइटिस में हाथ-पैर के छोटे जोड़ों की अंदरूनी झिल्ली (synovium) में सूजन होती है। USG में जोड़ के अंदर काला मोटा ऊतक दिखता है जो दबाने पर नहीं हटता, Power Doppler में उसमें खून का बहाव दिखता है (सक्रिय रोग), और हड्डी में छोटे गड्ढे (erosion) भी दिख सकते हैं।",
+          "pearl": "Effusion is compressible and displaceable; synovial hypertrophy is not – and only synovium shows power Doppler signal.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-gout",
+          "name": "Gout (gouty arthropathy)",
+          "alt_names": "Monosodium urate (MSU) crystal arthritis; tophaceous gout; podagra",
+          "hindi_name": "गाउट – यूरिक एसिड के क्रिस्टल से होने वाला गठिया",
+          "organ": "Joints",
+          "tags": [
+            "Metabolic",
+            "Inflammatory",
+            "Chronic"
+          ],
+          "normal": "Normal hyaline cartilage appears as a uniform anechoic band with a smooth, thin echogenic chondrosynovial interface (only seen when the beam is perpendicular) and a bright subchondral bone line.",
+          "abnormal": "Most commonly affects the first MTP joint, midfoot, ankle and knee. The DOUBLE CONTOUR SIGN is an ultrasound sign: an irregular hyperechoic layer of urate crystals deposited on the surface of the hyaline cartilage, running parallel to the subchondral bone line, visible regardless of insonation angle (unlike the normal angle-dependent cartilage interface). Tophi appear as heterogeneous hyperechoic aggregates ('wet sugar clumps') often with a hypoechoic rim, in joints, tendons and bursae. Aggregates are hyperechoic foci within synovium or effusion that may produce a 'snowstorm' appearance. Bone erosions are frequently adjacent to tophi. Acute attacks show effusion, synovial hyperaemia and soft-tissue oedema.",
+          "doppler": "Power Doppler shows synovial and peri-tophaceous hyperaemia during acute flares.",
+          "advanced": "",
+          "grading": "The OMERACT definitions of double contour sign, tophus, aggregates and erosion are used; the 2015 ACR/EULAR gout classification criteria accept the ultrasound double contour sign (or DECT urate deposition) as an imaging criterion.",
+          "signs": [
+            "Double contour sign – urate on cartilage surface, angle-independent (US sign)",
+            "Tophus – 'wet sugar clump' hyperechoic aggregate with hypoechoic rim",
+            "'Snowstorm' echogenic aggregates in joint fluid",
+            "Erosions adjacent to tophi"
+          ],
+          "report": "Right first MTP joint: irregular hyperechoic layer over the surface of the metatarsal head cartilage, independent of probe angle (double contour sign). A 9 × 6 mm heterogeneous hyperechoic tophus with hypoechoic rim and an adjacent cortical erosion on the medial aspect. Moderate effusion with echogenic aggregates and synovial hyperaemia.",
+          "impression": "Ultrasound features of gouty arthropathy of right first MTP joint (double contour sign, tophus, erosion) with active synovitis.",
+          "ddx": [
+            "Calcium pyrophosphate deposition (CPPD) – crystals within the cartilage, not on its surface",
+            "Septic arthritis",
+            "Rheumatoid arthritis",
+            "Normal cartilage interface sign (angle-dependent, smooth)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The double contour sign and tophi are highly specific for urate deposition, but definitive diagnosis is by demonstrating needle-shaped, negatively birefringent MSU crystals in joint fluid.",
+          "limitations": "Double contour sign may be absent early or after urate-lowering therapy; operator dependent; normal cartilage interface can mimic it if angle is not varied; septic arthritis can coexist.",
+          "next_investigations": "US-guided joint or tophus aspiration for polarised light microscopy; serum uric acid (may be normal during an attack); dual-energy CT for urate burden; radiographs for erosions.",
+          "hindi_explanation": "गाउट में खून में यूरिक एसिड बढ़ने से उसके क्रिस्टल जोड़ों में जम जाते हैं, ख़ासकर पैर के अँगूठे के जोड़ में। USG में cartilage की सतह पर एक दूसरी चमकीली रेखा दिखती है, जिसे double contour sign कहते हैं, और गीली चीनी के ढेर जैसे सफ़ेद गुच्छे (tophi) दिखते हैं।",
+          "pearl": "Urate lies ON the cartilage surface (double contour – gout); calcium pyrophosphate lies WITHIN the cartilage (CPPD).",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-ddh",
+          "name": "Developmental dysplasia of the hip (Graf hip ultrasound)",
+          "alt_names": "DDH; congenital dislocation of the hip (older term); hip dysplasia in infants",
+          "hindi_name": "डी.डी.एच. – शिशुओं में कूल्हे के जोड़ का ठीक से विकसित न होना",
+          "organ": "Joints – infant hip",
+          "tags": [
+            "Congenital",
+            "Paediatric",
+            "Degenerative"
+          ],
+          "normal": "In the Graf standard coronal plane (straight iliac line, lower limb of os ilium in the acetabular fossa, and the acetabular labrum all visible), the cartilaginous femoral head is hypoechoic with speckled echoes, well contained in a deep bony acetabulum with a sharp bony rim, and covered by the echogenic labrum. Alpha angle is 60° or more.",
+          "abnormal": "Risk factors: female sex, breech presentation, family history, first-born, oligohydramnios and positive Ortolani/Barlow tests. In dysplasia the bony acetabular roof is shallow and the bony rim is rounded or flattened, reducing the alpha angle; the cartilaginous roof covers more of the head, increasing the beta angle. In subluxation/dislocation the femoral head moves laterally and superiorly, deforming the cartilaginous roof upward (type III) or pressing it downward between head and ilium (type IV). Dynamic stress (Harcke) assessment shows instability. Femoral head coverage of less than about 50% on the transverse/coronal view is commonly quoted as abnormal. Best performed at about 6 weeks of age (earlier if clinically unstable); useful until the femoral ossific nucleus obscures the view (about 4–6 months).",
+          "doppler": "Not required.",
+          "advanced": "",
+          "grading": "Graf classification – ALPHA angle (bony roof: baseline vs bony roof line) and BETA angle (cartilaginous roof: baseline vs labrum/cartilage roof line). Type I: α ≥60°, mature hip (Ia β <55°, Ib β >55°). Type IIa: α 50–59°, age under 12 weeks – physiologically immature (IIa+ if appropriate for age, IIa– if lagging). Type IIb: α 50–59°, age over 12 weeks – delayed ossification. Type IIc: α 43–49°, β ≤77° – critical hip. Type D: α 43–49°, β >77° – decentring hip. Type III: α <43°, decentred with cartilaginous roof pushed upward (IIIa without, IIIb with structural echogenic change). Type IV: α <43°, dislocated with cartilaginous roof pressed downward (inferiorly) between head and ilium.",
+          "signs": [
+            "Reduced alpha angle (<60°) – shallow bony acetabulum",
+            "Increased beta angle – cartilaginous roof displaced",
+            "Femoral head coverage <50% (commonly quoted)",
+            "Instability on dynamic stress (Barlow) manoeuvre"
+          ],
+          "report": "Right hip (Graf standard plane, age 7 weeks): alpha angle 52°, beta angle 66°, bony rim rounded, femoral head centred – Graf type IIa. Left hip: alpha 64°, beta 50° – Graf type Ia.",
+          "impression": "Right hip Graf type IIa (physiologically immature for age); left hip normal (type I). Suggest follow-up hip ultrasound in 4–6 weeks.",
+          "ddx": [
+            "Physiological immaturity (type IIa)",
+            "Teratological (fixed) dislocation in neuromuscular/syndromic conditions",
+            "Proximal femoral focal deficiency",
+            "Septic arthritis of infancy"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Hip USG is the standard imaging for screening and classifying DDH in young infants and for monitoring treatment, though protocols (universal vs selective) vary.",
+          "limitations": "Highly technique dependent – an oblique (non-standard) plane changes angles; physiological immaturity in early weeks leads to over-diagnosis; not useful after the ossific nucleus develops (about 4–6 months), when radiographs are preferred.",
+          "next_investigations": "Follow-up USG for type IIa; paediatric orthopaedic referral for type IIb or worse or unstable hips; AP pelvis radiograph after about 4–6 months (Hilgenreiner and Perkin lines, acetabular index).",
+          "hindi_explanation": "कुछ शिशुओं में कूल्हे का प्याला (acetabulum) उथला होता है जिससे जांघ की हड्डी का सिर ढीला रहता है या बाहर निकल जाता है। USG से कूल्हे का alpha और beta कोण नापकर Graf वर्ग बताया जाता है – alpha 60° या अधिक हो तो कूल्हा सामान्य है।",
+          "pearl": "Graf angles are valid only in the standard plane: straight iliac line, lower limb of ilium and labrum must all be seen.",
+          "refs": [
+            "GRAF",
+            "RUMACK",
+            "AIUM",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-bakers-cyst",
+          "name": "Baker's (popliteal) cyst",
+          "alt_names": "Popliteal cyst; gastrocnemius–semimembranosus bursal distension; ruptured Baker's cyst (pseudothrombophlebitis)",
+          "hindi_name": "बेकर सिस्ट – घुटने के पीछे पानी की थैली",
+          "organ": "Knee – popliteal fossa",
+          "tags": [
+            "Acquired",
+            "Benign",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "The gastrocnemius–semimembranosus bursa at the posteromedial knee is normally collapsed or contains a trace of fluid.",
+          "abnormal": "Distension of the gastrocnemius–semimembranosus bursa, usually communicating with the knee joint and associated with joint effusion from osteoarthritis, meniscal tears or inflammatory arthritis (in children often isolated and benign). The diagnostic feature is a fluid collection in the posteromedial popliteal fossa with a NECK extending between the medial head of gastrocnemius and the semimembranosus tendon to the joint, seen on transverse (axial) scanning ('comma' or 'speech-bubble' shape). Contents may be anechoic or contain septa, debris, synovial thickening or loose bodies. Rupture or leakage produces fluid tracking inferiorly along the calf, between medial gastrocnemius and soleus or into subcutaneous tissue, with a pointed inferior margin and surrounding oedema – causing calf pain and swelling that clinically mimics DVT.",
+          "doppler": "No flow in fluid; synovial hyperaemia in inflammatory arthritis. Always examine the popliteal and calf veins with compression and Doppler to exclude DVT, which can coexist.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Neck between medial gastrocnemius and semimembranosus tendon (axial view)",
+            "Pointed/tapering inferior margin with calf fluid – rupture",
+            "Loose bodies or synovial thickening within cyst"
+          ],
+          "report": "A 4.2 × 1.8 × 2.6 cm anechoic cystic lesion with few thin septa is seen in the right posteromedial popliteal fossa with a neck extending between the medial head of gastrocnemius and semimembranosus tendon, communicating with the joint. Fluid is seen tracking inferiorly along the medial gastrocnemius with a tapering lower margin. Popliteal and calf veins are compressible with normal flow.",
+          "impression": "Right Baker's cyst with features of rupture/leakage into the calf. No DVT.",
+          "ddx": [
+            "Deep vein thrombosis",
+            "Popliteal artery aneurysm (Doppler flow)",
+            "Meniscal cyst",
+            "Ganglion",
+            "Soft-tissue sarcoma (cystic/necrotic)",
+            "Medial gastrocnemius tear (tennis leg)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Demonstration of the neck between medial gastrocnemius and semimembranosus is diagnostic.",
+          "limitations": "USG does not show the cause inside the knee (meniscal or cartilage lesion); complex cysts with synovitis may mimic solid masses – any atypical location or solid vascular component needs MRI.",
+          "next_investigations": "Venous Doppler of the leg in all patients with calf symptoms; MRI knee for underlying internal derangement or atypical lesions; radiograph for osteoarthritis.",
+          "hindi_explanation": "घुटने के जोड़ का तरल पीछे की एक थैली (bursa) में भर जाने से घुटने के पीछे सूजन बनती है, जिसे बेकर सिस्ट कहते हैं। USG में इसकी गर्दन (neck) medial gastrocnemius और semimembranosus के बीच दिखती है। यह फट जाए तो पिंडली में दर्द-सूजन होती है जो DVT जैसी लगती है।",
+          "pearl": "A ruptured Baker's cyst mimics DVT (pseudothrombophlebitis) – and the two can coexist, so always assess the veins.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_DVT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-ganglion",
+          "name": "Ganglion cyst",
+          "alt_names": "Ganglion; synovial/ganglion cyst; occult dorsal wrist ganglion; intraneural ganglion; paralabral/parameniscal cyst (related lesions)",
+          "hindi_name": "गैंग्लियॉन सिस्ट – जोड़ या टेंडन के पास जेली भरी गाँठ",
+          "organ": "Soft tissues – wrist and hand",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal",
+            "Degenerative"
+          ],
+          "normal": "Periarticular soft tissues of the wrist show tendons, ligaments and fat without cystic lesions.",
+          "abnormal": "Ganglia are mucin-filled cysts with a fibrous wall, arising from joint capsule or tendon sheath, most commonly at the wrist: dorsal (the commonest, arising from the scapholunate ligament) and volar (radial side, between the radial artery and flexor carpi radialis, arising from radiocarpal or scaphotrapezial joints). USG shows a well-defined, anechoic or hypoechoic, unilocular or multilocular (lobulated, septated) cyst, often with a thin neck or pedicle extending to the joint or tendon sheath, and posterior acoustic enhancement. Old or small ganglia may appear hypoechoic without enhancement. They are non-compressible or only slightly compressible. Small 'occult' dorsal ganglia may cause wrist pain without a palpable lump.",
+          "doppler": "No internal flow; Doppler confirms the relation to adjacent vessels (e.g. radial artery for volar ganglia).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Anechoic lobulated cyst with posterior enhancement",
+            "Neck/pedicle to joint capsule or tendon sheath",
+            "Absent internal vascularity",
+            "Relationship to radial artery (volar ganglion)"
+          ],
+          "report": "A 1.4 × 0.9 × 0.8 cm well-defined, lobulated, anechoic cystic lesion with thin internal septa and posterior acoustic enhancement is seen over the dorsum of the right wrist, with a narrow neck extending to the dorsal scapholunate ligament. No internal vascularity.",
+          "impression": "Dorsal wrist ganglion cyst arising from the scapholunate region.",
+          "ddx": [
+            "Tenosynovitis with fluid",
+            "Giant cell tumour of tendon sheath (solid, vascular)",
+            "Synovial cyst",
+            "Radial artery pseudoaneurysm (volar – Doppler flow)",
+            "Nerve sheath tumour"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A typical anechoic cyst with a pedicle to the joint or tendon sheath and no flow is diagnostic.",
+          "limitations": "Small or hypoechoic ganglia may mimic solid lesions; the exact origin may not be traced; intraosseous ganglia are not seen.",
+          "next_investigations": "Usually none; MRI if a solid component, atypical location or nerve symptoms are present; US-guided aspiration may be offered (with care to avoid the radial artery).",
+          "hindi_explanation": "गैंग्लियॉन कलाई या हाथ में जोड़ या टेंडन के पास जेली जैसे गाढ़े तरल से भरी गाँठ है। USG में यह साफ़ किनारों वाली काली थैली दिखती है जिसकी एक पतली गर्दन जोड़ तक जाती है और अंदर खून का बहाव नहीं होता।",
+          "pearl": "Before aspirating a volar wrist ganglion, use Doppler to locate the radial artery – ganglia often wrap around it, and a pseudoaneurysm can mimic a ganglion.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tendons and tendon sheaths",
+      "diseases": [
+        {
+          "id": "msk-tendinopathy",
+          "name": "Tendinitis / tendinopathy",
+          "alt_names": "Tendinosis; tendinitis (older term – inflammation is minimal histologically); overuse tendinopathy; enthesopathy (at insertion); jumper's knee (patellar tendinopathy)",
+          "hindi_name": "टेंडिनोपैथी – टेंडन (नस/कंडरा) का घिसाव और सूजन",
+          "organ": "Tendons",
+          "tags": [
+            "Degenerative",
+            "Chronic",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "A normal tendon has a uniform fibrillar pattern of parallel echogenic lines on long axis, a smooth outline, uniform thickness comparable to the opposite side and no Doppler flow within it.",
+          "abnormal": "Tendinopathy is mainly a degenerative (angiofibroblastic/mucoid) process from overuse, with little true inflammation. USG shows focal or diffuse (often fusiform) tendon thickening, reduced echogenicity, loss of the normal fibrillar pattern, blurred margins and sometimes intrasubstance calcification or small linear anechoic clefts (interstitial tears). At an insertion (enthesopathy) there may be cortical irregularity, enthesophytes and bursitis. Common sites: rotator cuff (supraspinatus), common extensor origin (lateral epicondyle), patellar tendon (proximal deep fibres), Achilles tendon (2–6 cm above insertion or at insertion), gluteal tendons, and tibialis posterior. Paratenon thickening (paratenonitis) may accompany Achilles disease.",
+          "doppler": "Power Doppler may show neovascularisation (vessels entering the tendon from its deep surface), which correlates with pain in many patients; normal tendons are avascular. Use minimal probe pressure and relaxed tendon (pressure obliterates small vessels).",
+          "advanced": "Shear-wave and strain elastography show softening of tendinopathic tendons (research/adjunct use).",
+          "grading": "No universal US grading; some studies use semi-quantitative neovascularisation scores (e.g. Öhberg score for Achilles).",
+          "signs": [
+            "Fusiform tendon thickening compared with the other side",
+            "Hypoechoic area with loss of fibrillar pattern",
+            "Neovascularisation on power Doppler",
+            "Intrasubstance calcification or clefts"
+          ],
+          "report": "Right Achilles tendon shows fusiform thickening measuring 9 mm in AP diameter (left 5 mm) about 4 cm proximal to its insertion, with hypoechoic heterogeneous echotexture and loss of fibrillar pattern. Power Doppler shows neovascularity entering from the ventral aspect. No tear. Kager fat normal.",
+          "impression": "Right mid-portion Achilles tendinopathy with neovascularisation; no tear.",
+          "ddx": [
+            "Anisotropy artefact",
+            "Partial-thickness tear",
+            "Xanthoma (familial hypercholesterolaemia)",
+            "Gouty tophus in tendon",
+            "Inflammatory enthesitis (spondyloarthropathy)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG findings of thickening, hypoechogenicity and neovascularity are accepted for diagnosing tendinopathy in superficial tendons.",
+          "limitations": "Anisotropy can mimic tendinopathy; deep tendons (e.g. hip, obese patients) are difficult; abnormal-looking tendons can be asymptomatic, so clinical correlation is essential.",
+          "next_investigations": "Usually none; MRI if diagnosis uncertain or associated bone/joint pathology suspected; lipid profile if bilateral nodular Achilles thickening (xanthoma); referral to sports medicine/orthopaedics.",
+          "hindi_explanation": "बार-बार ज़्यादा इस्तेमाल से टेंडन (वह रेशेदार डोरी जो मांसपेशी को हड्डी से जोड़ती है) घिस जाता है और मोटा, कमज़ोर हो जाता है। USG में टेंडन मोटा और काला दिखता है, उसकी सामान्य धारियाँ ग़ायब हो जाती हैं और Doppler में नई खून की नलियाँ दिख सकती हैं।",
+          "pearl": "Before calling a tendon hypoechoic, tilt the probe – anisotropy is the commonest cause of a falsely 'abnormal' tendon.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-tenosynovitis",
+          "name": "Tenosynovitis",
+          "alt_names": "Tendon sheath inflammation; infectious (pyogenic) flexor tenosynovitis; inflammatory, mechanical, crystal or mycobacterial tenosynovitis",
+          "hindi_name": "टेनोसाइनोवाइटिस – टेंडन के आवरण (sheath) की सूजन",
+          "organ": "Tendons – synovial sheaths",
+          "tags": [
+            "Inflammatory",
+            "Infective",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "Tendons with synovial sheaths (hand, wrist, ankle, long head of biceps) are surrounded by a thin, barely visible hypoechoic rim; a small amount of fluid is normal in some sheaths (e.g. long head of biceps, which communicates with the shoulder joint, and peroneal/tibialis posterior sheaths).",
+          "abnormal": "The tendon sheath is distended by anechoic or complex fluid and/or hypoechoic synovial thickening surrounding the tendon, giving a 'target' or 'doughnut' appearance on short axis. Fluid is compressible; thickened synovium is not. The tendon itself may be normal, thickened or partially torn. Causes: overuse/mechanical (e.g. de Quervain), inflammatory arthritis (RA – ECU and flexor tendons), infection (pyogenic flexor tenosynovitis after penetrating injury – surgical emergency; tuberculous/atypical mycobacterial with 'rice bodies'), crystal disease, and foreign body.",
+          "doppler": "Power Doppler shows hyperaemia of the synovial sheath in active tenosynovitis; absence of flow does not exclude infection.",
+          "advanced": "",
+          "grading": "OMERACT tenosynovitis scoring: grey-scale (0–3) for synovial thickening/effusion and power Doppler (0–3) for peritendinous signal within the synovial sheath.",
+          "signs": [
+            "Fluid/synovium surrounding tendon – 'target' on short axis",
+            "Peritendinous power Doppler signal",
+            "Rice bodies in chronic (TB/RA) tenosynovitis",
+            "Echogenic foreign body in sheath"
+          ],
+          "report": "The flexor tendon sheath of the right index finger is distended by complex fluid with echoes and hypoechoic synovial thickening from the A1 pulley to the DIP joint, with marked peritendinous hyperaemia. Flexor tendons are intact. Subcutaneous tissue oedema. No foreign body seen.",
+          "impression": "Complex flexor tenosynovitis of right index finger – in the clinical setting of puncture injury, infectious tenosynovitis must be considered; urgent hand surgery review.",
+          "ddx": [
+            "Tendinopathy without sheath fluid",
+            "Ganglion of tendon sheath",
+            "Giant cell tumour of tendon sheath",
+            "Cellulitis",
+            "Gout"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably demonstrates tendon sheath fluid and synovitis, although the cause requires clinical and laboratory correlation.",
+          "limitations": "USG cannot determine whether fluid is infected; small amounts of fluid can be normal; anisotropy of the curved sheath can mimic fluid.",
+          "next_investigations": "Urgent surgical referral and aspiration for culture if infection is suspected; ESR/CRP, rheumatological serology; MRI for extent in deep or chronic cases; radiograph for foreign body or bone involvement.",
+          "hindi_explanation": "हाथ, कलाई और टखने के कई टेंडन एक नली जैसे आवरण (sheath) में चलते हैं। इस आवरण में सूजन होने पर टेंडन के चारों ओर तरल और मोटी झिल्ली दिखती है, जो short axis में निशाने (target) जैसी लगती है। चोट के बाद उँगली में यह संक्रमण इमरजेंसी है।",
+          "pearl": "Fluid around the long head of biceps often reflects a shoulder joint effusion (the sheath communicates with the joint), not primary tenosynovitis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-de-quervain",
+          "name": "De Quervain tenosynovitis",
+          "alt_names": "De Quervain disease; stenosing tenosynovitis of the first extensor compartment; washerwoman's / mother's wrist",
+          "hindi_name": "डी-क्वेरवेन टेनोसाइनोवाइटिस – कलाई में अँगूठे की ओर के टेंडन की सूजन",
+          "organ": "Wrist – first extensor compartment",
+          "tags": [
+            "Inflammatory",
+            "Degenerative",
+            "Chronic"
+          ],
+          "normal": "Over the radial styloid, the first extensor compartment contains the abductor pollicis longus (APL, volar, often multi-slip) and extensor pollicis brevis (EPB, dorsal) tendons under a thin retinaculum (about 1 mm or less).",
+          "abnormal": "Common in new mothers and in repetitive thumb/wrist use. USG shows thickening of the extensor retinaculum over the first compartment (hypoechoic, often several millimetres), thickening and hypoechogenicity of APL and EPB tendons, and tendon sheath fluid or synovial thickening, often with tenderness on sonopalpation. An intracompartmental septum may divide the compartment into separate APL and EPB subcompartments, with disease sometimes confined to the EPB subcompartment; this is important because an incompletely treated subcompartment is a recognised cause of failed injection or surgery.",
+          "doppler": "Power Doppler hyperaemia of the retinaculum and sheath in active disease.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Thickened hypoechoic retinaculum over the radial styloid",
+            "Thickened APL/EPB tendons with sheath fluid",
+            "Intracompartmental septum (subcompartments)",
+            "Peritendinous hyperaemia"
+          ],
+          "report": "Right first extensor compartment: retinaculum thickened to 2.4 mm (left 0.7 mm) and hypoechoic, with thickened APL and EPB tendons and a small amount of sheath fluid. A vertical septum separates APL and EPB subcompartments. Increased vascularity on power Doppler. Tenderness on sonopalpation.",
+          "impression": "Right de Quervain tenosynovitis with an intracompartmental septum.",
+          "ddx": [
+            "Intersection syndrome (more proximal, crossing of 1st and 2nd compartments)",
+            "Base of thumb (first CMC) osteoarthritis",
+            "Radial styloid fracture",
+            "Superficial radial nerve neuritis (Wartenberg)",
+            "Scaphoid pathology"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Diagnosis is clinical (pain on resisted thumb movement, Finkelstein test); USG supports it and identifies anatomical variants and guides injection.",
+          "limitations": "Mild cases may show subtle changes; anisotropy at the curved radial styloid can mimic thickening; must compare with the other side.",
+          "next_investigations": "Usually none; radiograph if CMC osteoarthritis or fracture is suspected; US-guided injection may be considered on referral.",
+          "hindi_explanation": "अँगूठा हिलाने वाले दो टेंडन (APL और EPB) कलाई के अँगूठे वाली तरफ़ एक सुरंग से गुज़रते हैं। बार-बार इस्तेमाल से यह सुरंग और टेंडन मोटे होकर दर्द करते हैं – यह ख़ासकर नई माताओं में आम है। USG में उस जगह का आवरण (retinaculum) मोटा और काला दिखता है।",
+          "pearl": "Look for a septum dividing APL and EPB – an untreated EPB subcompartment explains many treatment failures.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-trigger-finger",
+          "name": "Trigger finger",
+          "alt_names": "Stenosing flexor tenosynovitis; trigger thumb; A1 pulley thickening",
+          "hindi_name": "ट्रिगर फ़िंगर – उँगली मोड़ने पर अटक जाना",
+          "organ": "Hand – flexor tendons",
+          "tags": [
+            "Degenerative",
+            "Chronic",
+            "Inflammatory"
+          ],
+          "normal": "At the level of the metacarpal head, the A1 pulley is a very thin hypoechoic band (well under 1 mm) wrapping the flexor digitorum superficialis and profundus tendons, which glide smoothly during flexion.",
+          "abnormal": "Common in middle-aged women, diabetics and RA; thumb, ring and middle fingers are most often affected. USG at the MCP level shows a thickened, hypoechoic A1 pulley (compare with adjacent fingers and the other hand), often with thickening of the underlying flexor tendons, a tendon nodule, and sometimes tendon sheath fluid. Dynamic flexion–extension shows the tendon catching or jerking as it passes under the pulley. Occasionally a small pulley ganglion is seen.",
+          "doppler": "Pulley or peritendinous hyperaemia may be present.",
+          "advanced": "",
+          "grading": "Graded clinically (e.g. Quinnell/Green grades by triggering and locking); there is no US grading.",
+          "signs": [
+            "Thickened hypoechoic A1 pulley at MCP level",
+            "Thickened flexor tendons/tendon nodule",
+            "Catching of tendon on dynamic flexion–extension"
+          ],
+          "report": "Right ring finger: A1 pulley at the MCP joint is thickened (1.6 mm vs 0.5 mm in middle finger) and hypoechoic with mild thickening of the flexor tendons. Dynamic scanning shows catching of the tendons beneath the pulley during flexion. Mild peripulley hyperaemia.",
+          "impression": "Right ring finger trigger finger with A1 pulley thickening and dynamic catching.",
+          "ddx": [
+            "Flexor tenosynovitis (RA, infection)",
+            "Pulley ganglion",
+            "Giant cell tumour of tendon sheath",
+            "Dupuytren disease (palmar fascial cords)",
+            "MCP joint locking from other causes"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Trigger finger is a clinical diagnosis; USG confirms pulley thickening, excludes other causes and guides injection.",
+          "limitations": "Pulley thickness values overlap; very thin structures need high-frequency probes; findings may be subtle in early disease.",
+          "next_investigations": "Usually none; rheumatological evaluation if multiple digits are affected; hand surgery referral for persistent triggering.",
+          "hindi_explanation": "उँगली मोड़ने वाले टेंडन हथेली में एक छल्ले (A1 pulley) के नीचे से गुज़रते हैं। यह छल्ला मोटा हो जाने पर टेंडन फँसता है और उँगली मुड़कर अटक जाती है, फिर झटके से खुलती है। USG में मोटा, काला pulley और हिलाने पर टेंडन का अटकना दिखता है।",
+          "pearl": "Dynamic scanning during finger flexion is the key – you can watch the tendon catch beneath the thickened A1 pulley.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-lateral-epicondylitis",
+          "name": "Lateral epicondylitis (tennis elbow)",
+          "alt_names": "Lateral epicondylalgia; common extensor tendinopathy; tennis elbow",
+          "hindi_name": "टेनिस एल्बो – कोहनी के बाहरी हिस्से के टेंडन की बीमारी",
+          "organ": "Elbow – common extensor origin",
+          "tags": [
+            "Degenerative",
+            "Chronic",
+            "Acquired"
+          ],
+          "normal": "The common extensor tendon (mainly extensor carpi radialis brevis deep fibres plus extensor digitorum) arises from the lateral epicondyle as a fibrillar, triangular/beak-shaped echogenic structure with a smooth underlying cortex; the radial collateral ligament lies deep to it.",
+          "abnormal": "A degenerative tendinopathy (angiofibroblastic tendinosis), not primarily inflammatory, usually in people aged 35–55 with repetitive gripping; tennis players are a minority. USG shows thickening and focal or diffuse hypoechogenicity of the common extensor origin with loss of fibrillar pattern, most often in the deep ECRB fibres; intrasubstance linear anechoic clefts (partial tears) or full-thickness tears with fluid-filled gaps; intratendinous calcification; and cortical irregularity or enthesophytes of the lateral epicondyle. The radial collateral ligament may be thickened or torn in advanced disease.",
+          "doppler": "Neovascularity within the tendon on power Doppler is common and correlates with symptoms.",
+          "advanced": "Elastography shows tendon softening (adjunct).",
+          "grading": "",
+          "signs": [
+            "Hypoechoic thickened common extensor origin",
+            "Intrasubstance cleft/tear",
+            "Calcification and epicondylar cortical irregularity",
+            "Power Doppler neovascularity"
+          ],
+          "report": "Right common extensor origin is thickened (5.8 mm) and hypoechoic with loss of fibrillar pattern predominantly in the deep fibres, a 4 mm linear intrasubstance anechoic cleft, and irregularity of the lateral epicondyle cortex. Power Doppler shows neovascularity. Radial collateral ligament intact.",
+          "impression": "Right lateral epicondylitis (common extensor tendinopathy) with a small partial-thickness intrasubstance tear.",
+          "ddx": [
+            "Radial tunnel syndrome (posterior interosseous nerve entrapment)",
+            "Radiocapitellar osteoarthritis or plica",
+            "Radial collateral ligament injury",
+            "Anisotropy artefact"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Diagnosis is clinical; USG confirms tendinopathy, detects tears and guides procedures.",
+          "limitations": "Abnormal tendons may be asymptomatic and mild changes overlap with normal; anisotropy at the curved origin is common; intra-articular causes are not assessed.",
+          "next_investigations": "Usually none; MRI if symptoms persist or intra-articular/ligamentous pathology suspected.",
+          "hindi_explanation": "टेनिस एल्बो में कोहनी के बाहरी उभार (lateral epicondyle) से निकलने वाले कलाई-उँगली खोलने वाले टेंडन बार-बार पकड़ने के काम से घिस जाते हैं। USG में यह टेंडन मोटा और काला दिखता है, उसमें दरार (tear) और Doppler पर नई नलियाँ दिख सकती हैं।",
+          "pearl": "Tennis elbow is a degenerative tendinosis rather than a true 'itis' – the deep ECRB fibres are characteristically affected.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shoulder – rotator cuff and subacromial space",
+      "diseases": [
+        {
+          "id": "msk-rotator-cuff-tear",
+          "name": "Rotator cuff tear",
+          "alt_names": "Supraspinatus tear; full-thickness rotator cuff tear; partial-thickness tear (bursal-sided, articular-sided, intrasubstance/interstitial); massive cuff tear",
+          "hindi_name": "रोटेटर कफ़ टियर – कंधे के टेंडन का फटना",
+          "organ": "Shoulder – rotator cuff",
+          "tags": [
+            "Degenerative",
+            "Traumatic",
+            "Acquired"
+          ],
+          "normal": "In the modified Crass position (hand on back pocket), the supraspinatus is a convex, uniformly echogenic, fibrillar 'beak' inserting on the greater tuberosity footprint, covered by the thin hypoechoic subacromial–subdeltoid (SASD) bursa and peribursal fat; the articular surface lies on the anechoic humeral head cartilage.",
+          "abnormal": "Tears are most common in the supraspinatus, at the anterior (leading) edge close to the footprint (critical zone about 1 cm from insertion), increasing with age. FULL-THICKNESS tear: a hypoechoic or anechoic defect extending from the bursal to the articular surface; in large or massive tears the tendon is not visualised and the deltoid lies directly on the humeral head ('bald head'). PARTIAL-THICKNESS tear: a focal hypo/anechoic defect involving only the bursal surface, only the articular surface (commonest), or within the substance (intrasubstance/interstitial). Secondary/indirect signs: flattening or concavity of the bursal surface (loss of normal convexity of the overlying fat), cartilage interface sign (bright line along cartilage beneath a fluid-filled defect), cortical irregularity of the greater tuberosity, SASD bursal fluid together with joint effusion, and compressibility of the defect with probe pressure. Muscle atrophy and fatty infiltration (increased echogenicity) of supraspinatus/infraspinatus indicate chronicity.",
+          "doppler": "Not routinely required.",
+          "advanced": "",
+          "grading": "Full-thickness tear size (largest dimension, commonly cited DeOrio and Cofield): small <1 cm, medium 1–3 cm, large 3–5 cm, massive >5 cm (or involving two or more tendons). Partial-thickness tears are described by surface (bursal, articular, intrasubstance) and depth; the arthroscopic Ellman classification grades depth as grade 1 <3 mm, grade 2 3–6 mm, grade 3 >6 mm (or more than half of tendon thickness).",
+          "signs": [
+            "Full-thickness hypo/anechoic defect from bursal to articular surface",
+            "Non-visualisation of cuff – deltoid on humeral head ('bald head')",
+            "Loss of bursal surface convexity",
+            "Cartilage interface sign",
+            "Greater tuberosity cortical irregularity",
+            "Compressibility of the defect"
+          ],
+          "report": "Right supraspinatus: a 1.4 cm (transverse) × 1.2 cm (AP) anechoic defect extending from the bursal to the articular surface at the anterior footprint, with loss of bursal convexity, cartilage interface sign and irregularity of the greater tuberosity. Retraction of the torn edge by 8 mm. Fluid in SASD bursa. Infraspinatus, subscapularis and biceps long head intact. No muscle atrophy.",
+          "impression": "Medium-sized full-thickness tear of the right supraspinatus tendon at the anterior footprint.",
+          "ddx": [
+            "Tendinosis (hypoechoic but intact, no volume loss)",
+            "Anisotropy artefact",
+            "Calcific tendinitis",
+            "Rotator interval/biceps pathology",
+            "Partial-thickness vs full-thickness tear"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "In experienced hands, USG accuracy for full-thickness cuff tears is high and comparable to MRI; partial tears are diagnosed with somewhat lower accuracy.",
+          "limitations": "Operator dependent; small partial-thickness and interstitial tears may be missed; labral, cartilage and bone marrow lesions and the posterior/inferior capsule are not assessed; limited by poor shoulder mobility or obesity.",
+          "next_investigations": "MRI or MR arthrography if USG is equivocal, for labral/intra-articular pathology, or for surgical planning (retraction, atrophy, fatty infiltration); radiographs for acromial morphology and arthropathy; orthopaedic referral.",
+          "hindi_explanation": "कंधे को घुमाने वाली मांसपेशियों के टेंडन (rotator cuff), ख़ासकर supraspinatus, उम्र या चोट से फट सकते हैं। USG में टेंडन में काला गड्ढा (defect) दिखता है – अगर यह ऊपर से नीचे तक पूरा हो तो full-thickness tear, और केवल एक सतह पर हो तो partial tear कहते हैं।",
+          "pearl": "Most cuff tears start at the anterior leading edge of supraspinatus near the biceps – scan this area carefully in the modified Crass position.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "AIUM",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-sasd-bursitis-impingement",
+          "name": "Subacromial–subdeltoid bursitis and subacromial impingement",
+          "alt_names": "SASD bursitis; subacromial bursitis; shoulder impingement syndrome; painful arc syndrome",
+          "hindi_name": "सबएक्रोमियल बर्साइटिस और इम्पिंजमेंट – कंधे की थैली (bursa) की सूजन और टेंडन का दबना",
+          "organ": "Shoulder – subacromial space",
+          "tags": [
+            "Inflammatory",
+            "Degenerative",
+            "Chronic"
+          ],
+          "normal": "The SASD bursa is a thin hypoechoic line (commonly quoted as less than about 2 mm) between two echogenic fat layers, lying between the deltoid and the rotator cuff. On dynamic abduction, the supraspinatus and greater tuberosity glide smoothly beneath the acromion.",
+          "abnormal": "Bursitis shows distension of the bursa by anechoic or complex fluid and/or hypoechoic synovial thickening, often greater than 2 mm. Fluid commonly collects laterally or distally beyond the greater tuberosity in dependent parts. Causes include impingement, rotator cuff tear (bursal fluid plus joint fluid), calcific deposit rupture, RA, gout and infection. In subacromial impingement, dynamic scanning during abduction (from neutral, ideally with internal rotation) may show pooling or bunching of bursal fluid/thickened bursa against the lateral acromion, upward displacement or 'snagging' of the supraspinatus beneath the acromion, and reproduction of pain. Supraspinatus tendinopathy often coexists.",
+          "doppler": "Bursal wall hyperaemia in active (inflammatory or infective) bursitis.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Bursal thickness >2 mm (commonly quoted) with fluid or synovium",
+            "Bunching/pooling of bursa under acromion on dynamic abduction",
+            "Abnormal gliding of supraspinatus under acromion",
+            "Associated supraspinatus tendinopathy or tear"
+          ],
+          "report": "Right SASD bursa is distended with fluid and synovial thickening measuring 3.5 mm. Dynamic abduction shows bunching of the bursa against the lateral margin of the acromion with reproduction of pain. Supraspinatus is thickened and hypoechoic without a tear.",
+          "impression": "Right SASD bursitis with dynamic features of subacromial impingement and supraspinatus tendinopathy.",
+          "ddx": [
+            "Rotator cuff tear with bursal fluid",
+            "Calcific tendinitis with bursal rupture",
+            "Septic bursitis",
+            "Adhesive capsulitis (frozen shoulder – clinically restricted external rotation)",
+            "Inflammatory arthritis"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Impingement is a clinical diagnosis; USG supports it with dynamic findings and shows bursitis and associated cuff disease.",
+          "limitations": "Dynamic findings are subjective and also seen in asymptomatic individuals; internal (posterosuperior) impingement and intra-articular causes are not shown.",
+          "next_investigations": "Radiographs (acromial shape, acromioclavicular osteophytes, calcification); MRI if cuff tear or intra-articular pathology suspected; US-guided bursal injection or aspiration on referral; aspiration for culture if infection suspected.",
+          "hindi_explanation": "कंधे में डेल्टॉइड मांसपेशी और rotator cuff के बीच एक पतली थैली (bursa) होती है जो चिकनाई देती है। इसमें सूजन होने पर यह मोटी और तरल से भरी दिखती है। हाथ ऊपर उठाते समय USG करने पर यह थैली और टेंडन acromion हड्डी के नीचे दबते दिखते हैं – इसे impingement कहते हैं।",
+          "pearl": "Impingement is assessed dynamically – a static image cannot show the tendon catching beneath the acromion.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-calcific-tendinitis",
+          "name": "Calcific tendinitis",
+          "alt_names": "Calcific tendinopathy; hydroxyapatite deposition disease (HADD); calcifying tendinitis of the rotator cuff",
+          "hindi_name": "कैल्सिफ़िक टेंडिनाइटिस – टेंडन में कैल्शियम जमा होना",
+          "organ": "Tendons – rotator cuff (also hip, elbow, others)",
+          "tags": [
+            "Degenerative",
+            "Metabolic",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "A normal supraspinatus tendon is uniformly fibrillar without echogenic foci or shadowing.",
+          "abnormal": "Calcium hydroxyapatite crystals deposit within tendons, most commonly the supraspinatus, usually in people aged 30–60. USG shows echogenic foci within the tendon. In the formative/resting phase the deposit is hard and well-defined, arc-shaped or linear, with strong posterior acoustic shadowing; this phase is often minimally painful. In the resorptive phase (often acutely painful) the deposit becomes soft, fragmented, nodular or cloudy with little or no shadowing, may show surrounding hyperaemia, and can rupture into the SASD bursa (bursitis with calcific debris) or erode into the greater tuberosity cortex. Location and size of each deposit should be reported.",
+          "doppler": "Increased vascularity around resorptive (painful) deposits and in the adjacent bursa.",
+          "advanced": "",
+          "grading": "Radiographic Gärtner classification (type I – dense, well-defined; type II – mixed; type III – faint, cloudy, ill-defined, suggesting resorption) is commonly used; USG equivalents are 'hard' shadowing versus 'soft' non-shadowing deposits.",
+          "signs": [
+            "Hyperechoic arc-shaped deposit with strong shadow (formative phase)",
+            "Fragmented/cloudy deposit without shadow (resorptive phase)",
+            "Peri-deposit hyperaemia",
+            "Calcific debris in SASD bursa"
+          ],
+          "report": "Right supraspinatus tendon contains a 12 × 6 mm fragmented, cloudy hyperechoic deposit about 1 cm from the footprint with minimal posterior shadowing and surrounding hyperaemia on power Doppler. SASD bursa is mildly distended with echogenic debris. No tendon tear.",
+          "impression": "Calcific tendinitis of right supraspinatus in the resorptive phase with associated SASD bursitis.",
+          "ddx": [
+            "Dystrophic calcification in degenerative tendon or torn cuff",
+            "Avulsion fracture fragment",
+            "Ossicle or enthesophyte",
+            "Gout / CPPD deposition"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG detects and characterises tendon calcifications reliably and is often more sensitive than radiographs for small deposits.",
+          "limitations": "Deposits under the acromion may be hidden; radiographs show overall calcium burden and are needed for phase classification; coexisting cuff tears must be looked for.",
+          "next_investigations": "Shoulder radiographs (AP in rotation) to confirm and classify; referral for US-guided lavage (barbotage) or other management if symptomatic.",
+          "hindi_explanation": "इसमें कंधे के टेंडन में कैल्शियम के कण जमा हो जाते हैं। सख़्त कैल्शियम USG में चमकीली रेखा जैसा दिखता है जिसके पीछे काली छाया होती है; जब शरीर इसे घोलने लगता है तब यह बादल जैसा टूटा-फूटा दिखता है और बहुत दर्द होता है।",
+          "pearl": "The resorptive phase – soft, non-shadowing deposits with hyperaemia – is usually the most painful, not the dense 'hard' phase.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Achilles tendon, ligaments and plantar fascia",
+      "diseases": [
+        {
+          "id": "msk-achilles-tear",
+          "name": "Achilles tendon tear",
+          "alt_names": "Achilles tendon rupture; full-thickness or partial-thickness Achilles tear; tendo-Achilles rupture",
+          "hindi_name": "एकिलीज़ टेंडन का फटना – एड़ी के ऊपर की मोटी नस (टेंडन) का टूटना",
+          "organ": "Ankle – Achilles tendon",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Degenerative"
+          ],
+          "normal": "The normal Achilles tendon is fibrillar, with parallel anterior and posterior borders on long axis and an AP diameter usually about 6 mm or less (commonly quoted); it is flat to slightly concave anteriorly on short axis, with the echogenic Kager fat pad anteriorly.",
+          "abnormal": "Typically occurs in middle-aged 'weekend athletes' during push-off, often on a background of tendinopathy; risk factors include fluoroquinolones and steroids. Most tears occur 2–6 cm above the calcaneal insertion (the relatively hypovascular watershed zone). FULL-THICKNESS tear: complete discontinuity of fibres with a gap filled by haematoma (hypo/anechoic or mixed), retracted, frayed tendon ends, herniation of Kager fat into the gap, and refractive (edge) shadowing at the torn ends. Dynamic gentle plantar and dorsiflexion shows the ends moving independently and allows measurement of the gap in neutral and in plantar flexion (whether ends appose). The intact plantaris tendon (medial) may mimic residual fibres. PARTIAL tear: focal hypoechoic defect with some continuous fibres, usually within a thickened tendinopathic tendon.",
+          "doppler": "Not required; may show hyperaemia in surrounding tissues.",
+          "advanced": "",
+          "grading": "Described as partial or full-thickness; report location (distance from calcaneal insertion), gap length in neutral and plantar flexion, and whether ends appose.",
+          "signs": [
+            "Tendon discontinuity with haematoma-filled gap",
+            "Retracted, frayed tendon ends with refractive shadowing",
+            "Herniation of Kager fat into the gap",
+            "Independent movement of ends on dynamic flexion",
+            "Intact plantaris tendon may mimic intact fibres"
+          ],
+          "report": "Left Achilles tendon shows complete discontinuity 4.5 cm above its calcaneal insertion with a 2.2 cm gap (neutral) filled with heterogeneous haematoma and herniating Kager fat; frayed retracted ends with edge shadowing. In full plantar flexion the gap reduces to 6 mm without full apposition. Plantaris tendon intact. Proximal tendon thickened (tendinopathic).",
+          "impression": "Full-thickness tear of the left Achilles tendon at the mid-portion, gap 2.2 cm in neutral, 6 mm in plantar flexion.",
+          "ddx": [
+            "Partial-thickness tear",
+            "Achilles tendinopathy",
+            "Medial gastrocnemius tear ('tennis leg')",
+            "Plantaris tendon rupture",
+            "Retrocalcaneal bursitis"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG reliably diagnoses full-thickness tears and measures gap distance dynamically.",
+          "limitations": "Distinguishing an extensive partial tear from a full-thickness tear with interposed haematoma or intact plantaris can be difficult; chronic tears with scar tissue may appear continuous.",
+          "next_investigations": "Clinical Thompson (calf squeeze) test; MRI if USG is equivocal or for chronic tears; orthopaedic referral.",
+          "hindi_explanation": "एकिलीज़ टेंडन पिंडली की मांसपेशी को एड़ी की हड्डी से जोड़ता है। दौड़ते-कूदते समय यह अक्सर एड़ी से 2–6 cm ऊपर फट जाता है। USG में टेंडन में खून भरा गैप और पीछे खिंचे हुए सिरे दिखते हैं; पैर हिलाकर गैप की लंबाई नापी जाती है।",
+          "pearl": "Measure the gap in both neutral and plantar flexion – whether the ends appose in plantar flexion influences the treatment choice.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-ligament-injury",
+          "name": "Ligament injury (sprain and tear)",
+          "alt_names": "Ligament sprain; anterior talofibular ligament (ATFL) tear; medial collateral ligament (MCL) injury; ulnar collateral ligament of thumb (gamekeeper's/skier's thumb, Stener lesion)",
+          "hindi_name": "लिगामेंट चोट – जोड़ को बाँधने वाले बंधन का खिंचना या फटना (मोच)",
+          "organ": "Ligaments",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Normal ligaments are thin, compact, fibrillar echogenic bands connecting two bones, taut on stress and showing anisotropy like tendons. The ATFL runs from the anterior lateral malleolus to the talar neck and is about 2–3 mm thick.",
+          "abnormal": "The ATFL is the most commonly injured ligament (inversion ankle sprain), followed by the calcaneofibular ligament. Grade I sprain: ligament thickened and hypoechoic but fibres continuous. Grade II (partial tear): partial fibre discontinuity, thickening and surrounding fluid. Grade III (complete tear): complete discontinuity or non-visualisation, wavy or retracted ends, anechoic gap or haematoma, with joint gaping on dynamic stress (e.g. anterior drawer for ATFL). An avulsed bone fragment is seen as an echogenic focus with shadowing at the attachment. Chronic injury shows a thickened, scarred or attenuated ligament. In the thumb, a Stener lesion – the torn UCL displaced superficial to the adductor aponeurosis – can be identified on USG and is important because it prevents healing without surgery.",
+          "doppler": "Hyperaemia around acute and healing ligaments; not diagnostic.",
+          "advanced": "",
+          "grading": "Grade I – stretch/sprain without fibre disruption; Grade II – partial tear; Grade III – complete tear (clinical and imaging grading).",
+          "signs": [
+            "Thickened hypoechoic ligament (sprain)",
+            "Fibre discontinuity with fluid-filled gap (tear)",
+            "Gaping on dynamic stress",
+            "Avulsion fragment at insertion",
+            "Stener lesion (thumb UCL)"
+          ],
+          "report": "Right ankle: the ATFL is not visualised as a continuous band; its fibular end is retracted with an anechoic gap and surrounding fluid. Dynamic anterior drawer shows anterior translation of the talus. Calcaneofibular ligament is thickened and hypoechoic but continuous. Small anterolateral joint effusion. No avulsion fragment.",
+          "impression": "Complete (grade III) tear of the right ATFL with grade I sprain of the calcaneofibular ligament.",
+          "ddx": [
+            "Anisotropy artefact",
+            "Avulsion fracture",
+            "Peroneal tendon injury",
+            "Syndesmotic (high ankle) sprain",
+            "Osteochondral lesion of talus (not seen on USG)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG accurately shows superficial ligament tears with dynamic stress, but intra-articular structures and associated bone injury need other imaging.",
+          "limitations": "Deep and intra-articular ligaments (cruciate ligaments, interosseous ligaments) are not assessable; osteochondral and bone marrow injuries are missed; pain may limit stress testing.",
+          "next_investigations": "Radiographs (Ottawa ankle rules) to exclude fracture; MRI for intra-articular injury, high-grade or multi-ligament injuries and persistent instability.",
+          "hindi_explanation": "लिगामेंट हड्डियों को जोड़ने वाली मज़बूत पट्टियाँ हैं। टखना मुड़ने (मोच) से सबसे ज़्यादा ATFL लिगामेंट चोटिल होता है। USG में हल्की मोच में लिगामेंट मोटा और काला दिखता है, जबकि पूरा फटने पर उसके धागे टूटे दिखते हैं और जोड़ हिलाने पर खुल जाता है।",
+          "pearl": "In thumb UCL injury, look for the Stener lesion – a torn ligament trapped superficial to the adductor aponeurosis will not heal on its own.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-plantar-fasciitis",
+          "name": "Plantar fasciitis",
+          "alt_names": "Plantar fasciopathy; plantar heel pain syndrome; (associated) calcaneal spur",
+          "hindi_name": "प्लांटर फ़ेशियाइटिस – एड़ी के नीचे की पट्टी (fascia) की सूजन",
+          "organ": "Foot – plantar fascia",
+          "tags": [
+            "Degenerative",
+            "Inflammatory",
+            "Chronic"
+          ],
+          "normal": "The plantar fascia arises from the medial calcaneal tubercle as a uniform, fibrillar echogenic band; its thickness at the calcaneal origin is about 2–4 mm (commonly quoted), similar on both sides.",
+          "abnormal": "Common cause of heel pain, worst on the first steps in the morning; associated with obesity, prolonged standing, running and flat feet. USG shows thickening of the proximal plantar fascia at its calcaneal attachment to more than 4 mm (commonly quoted cut-off), reduced echogenicity, loss of fibrillar pattern and blurred margins. Perifascial fluid, oedema of the overlying heel fat pad, intrafascial calcification and cortical irregularity or a calcaneal spur may be seen. A partial or complete tear shows a focal anechoic defect, typically after steroid injection or acute injury.",
+          "doppler": "Hyperaemia may be seen in a minority of cases.",
+          "advanced": "Elastography shows softening of the fascia (adjunct/research).",
+          "grading": "Thickness >4 mm at the calcaneal origin is the commonly used criterion; comparison with the asymptomatic side is helpful.",
+          "signs": [
+            "Plantar fascia thickness >4 mm at origin",
+            "Hypoechoic fascia with loss of fibrillar pattern",
+            "Perifascial fluid",
+            "Calcaneal spur (also seen in asymptomatic people)"
+          ],
+          "report": "Right plantar fascia at its calcaneal origin measures 6.1 mm (left 3.0 mm), hypoechoic with loss of fibrillar pattern and a thin rim of perifascial fluid. Small calcaneal spur. No tear. Mid-portion of fascia normal.",
+          "impression": "Right plantar fasciitis (thickness 6.1 mm).",
+          "ddx": [
+            "Plantar fibromatosis (Ledderhose – nodular thickening in mid-portion, sparing the origin)",
+            "Plantar fascia tear",
+            "Calcaneal stress fracture",
+            "Heel fat pad atrophy or contusion",
+            "Tarsal tunnel/Baxter nerve entrapment"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Diagnosis is clinical; USG confirms thickening, excludes tears and fibromatosis, and guides injection.",
+          "limitations": "Calcaneal stress fracture and bone marrow oedema are not seen; spur is a non-specific finding.",
+          "next_investigations": "Usually none; radiograph or MRI for persistent symptoms or suspected stress fracture; podiatry/orthopaedic referral.",
+          "hindi_explanation": "प्लांटर फ़ेशिया तलवे में एड़ी से उँगलियों तक जाने वाली मज़बूत पट्टी है। इसके एड़ी वाले सिरे पर सूजन से सुबह के पहले कदम पर तेज़ दर्द होता है। USG में यह पट्टी 4 mm से ज़्यादा मोटी और काली दिखती है।",
+          "pearl": "Thickening >4 mm at the calcaneal origin with hypoechogenicity is the key sign; a spur alone does not make the diagnosis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Muscle",
+      "diseases": [
+        {
+          "id": "msk-muscle-tear",
+          "name": "Muscle tear (strain) and grades",
+          "alt_names": "Muscle strain; muscle injury; myotendinous junction tear; tennis leg (medial gastrocnemius tear); hamstring tear",
+          "hindi_name": "मांसपेशी का खिंचना या फटना (मसल टियर)",
+          "organ": "Skeletal muscle",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Normal muscle is hypoechoic with regularly arranged echogenic fibroadipose septa – a feather-like (pennate) pattern on long axis and a 'starry-night' pattern on short axis; the myotendinous junction is a smooth echogenic aponeurosis.",
+          "abnormal": "Indirect (strain) injuries occur during eccentric contraction, typically at the myotendinous junction of muscles crossing two joints: hamstrings, rectus femoris, adductors and medial head of gastrocnemius ('tennis leg', where the tear is at its distal junction with the soleus aponeurosis). Grade 1: minimal fibre disruption – normal or subtle ill-defined hyperechoic or hypoechoic area, perifascial fluid. Grade 2: partial tear – focal discontinuity of fibres with hypoechoic/anechoic haematoma and loss of the pennate pattern, involving less than the full cross-section. Grade 3: complete tear – full discontinuity with retraction of muscle ends and a large haematoma; the retracted stump may float in fluid ('bell-clapper' appearance). Haematoma evolves: early echogenic, then hypo/anechoic, then organises into echogenic scar. Imaging around 24–48 hours after injury is often suggested, as very early haematoma can be isoechoic and less conspicuous.",
+          "doppler": "Hyperaemia around the injury in healing; Doppler also helps exclude a vascular cause (pseudoaneurysm) or DVT in calf injuries.",
+          "advanced": "",
+          "grading": "Classic US grading (e.g. Peetrons): Grade 0 – no abnormality; Grade 1 – minimal elongation, less than about 5% of muscle involved; Grade 2 – partial tear with fibre discontinuity and haematoma; Grade 3 – complete tear with retraction. MRI-based systems (British Athletics Muscle Injury Classification) are used in elite sport.",
+          "signs": [
+            "Disruption of pennate/fibrillar muscle pattern",
+            "Intramuscular or intermuscular haematoma",
+            "Retracted muscle end floating in haematoma ('bell-clapper')",
+            "Fluid between medial gastrocnemius and soleus (tennis leg)"
+          ],
+          "report": "Left calf: partial-thickness tear of the distal myotendinous junction of the medial head of gastrocnemius with fibre disruption over 2.5 cm and a 3.8 × 1.2 cm hypoechoic haematoma between gastrocnemius and soleus. No retraction. Calf veins compressible.",
+          "impression": "Grade 2 tear of the left medial gastrocnemius (tennis leg) with intermuscular haematoma; no DVT.",
+          "ddx": [
+            "Ruptured Baker's cyst",
+            "Deep vein thrombosis",
+            "Plantaris tendon rupture",
+            "Muscle contusion (direct trauma)",
+            "Soft-tissue tumour with haemorrhage (if no clear injury)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG accurately detects and grades superficial muscle tears and haematomas and allows dynamic assessment.",
+          "limitations": "Grade 1 injuries can be occult on USG; deep muscles (e.g. iliopsoas, deep hamstring) and large thighs are harder to assess; MRI gives better prognostic information in athletes.",
+          "next_investigations": "MRI for elite athletes, deep injuries, proximal hamstring avulsion or when USG is equivocal; venous Doppler if DVT is suspected; follow-up USG for large haematomas or if a mass persists.",
+          "hindi_explanation": "खेलते समय अचानक खिंचाव से मांसपेशी फट सकती है, अक्सर वहाँ जहाँ मांसपेशी टेंडन से मिलती है। USG में मांसपेशी की पंख जैसी सामान्य बनावट टूटी दिखती है और वहाँ खून (haematoma) जमा होता है। पूरा फटने पर मांसपेशी का सिरा पीछे खिंच जाता है।",
+          "pearl": "In 'tennis leg' the tear is usually at the distal medial gastrocnemius myotendinous junction – check the calf veins too, as DVT can coexist.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-haematoma",
+          "name": "Soft-tissue haematoma",
+          "alt_names": "Intramuscular haematoma; subcutaneous haematoma; Morel-Lavallée lesion (closed degloving injury); rectus sheath haematoma",
+          "hindi_name": "हीमेटोमा – चोट के बाद ऊतक में जमा खून",
+          "organ": "Soft tissues",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Subcutaneous fat is hypoechoic with echogenic septa; muscles show a regular pennate pattern without fluid collections.",
+          "abnormal": "A collection of blood after trauma, surgery, anticoagulation or bleeding disorders. Appearance evolves with time: hyperacute/acute haematoma may be echogenic or isoechoic and poorly defined; over days it becomes hypoechoic and heterogeneous with clot; later it liquefies to anechoic fluid with septa, fluid–debris levels and a thickening wall, and finally organises or resorbs, sometimes leaving a seroma or calcification. A Morel-Lavallée lesion is a closed degloving injury in which fluid collects between subcutaneous fat and the deep fascia, typically over the greater trochanter/lateral thigh, often with fat lobules floating within.",
+          "doppler": "No internal vascularity; Doppler is essential to exclude a pseudoaneurysm (swirling 'yin-yang' flow, to-and-fro neck flow) or an underlying vascular tumour with internal flow.",
+          "advanced": "CEUS (where available) can confirm absence of internal enhancement in a suspected haematoma.",
+          "grading": "",
+          "signs": [
+            "Evolving echogenicity over time",
+            "Fluid–debris level/septations in subacute haematoma",
+            "No internal Doppler flow",
+            "Fluid between fat and fascia (Morel-Lavallée)"
+          ],
+          "report": "A 7.2 × 3.4 × 2.8 cm heterogeneous, predominantly hypoechoic collection with internal septations and fluid–debris level is seen within the right vastus lateralis at the site of injury. No internal vascularity; no pseudoaneurysm. Adjacent muscle oedematous.",
+          "impression": "Subacute intramuscular haematoma of right vastus lateralis; follow-up USG in 4–6 weeks advised to document resolution.",
+          "ddx": [
+            "Haemorrhagic soft-tissue sarcoma",
+            "Abscess",
+            "Pseudoaneurysm",
+            "Seroma",
+            "Myositis ossificans (early)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "In the setting of clear trauma, USG findings are highly suggestive; without trauma, or if it fails to resolve, a haematoma must be presumed to be a possible haemorrhagic tumour.",
+          "limitations": "A haemorrhagic sarcoma can be indistinguishable from a simple haematoma; acute haematoma may be isoechoic and missed; deep haematomas (retroperitoneal, iliopsoas) need CT.",
+          "next_investigations": "Follow-up USG to confirm resolution; contrast-enhanced MRI for any 'haematoma' without adequate trauma, enlarging or persisting beyond the expected time; coagulation profile if spontaneous; CT for deep/retroperitoneal bleeding.",
+          "hindi_explanation": "चोट लगने के बाद मांसपेशी या त्वचा के नीचे खून जमा हो जाता है जिसे हीमेटोमा कहते हैं। शुरुआत में यह USG में चमकीला, फिर कुछ दिनों में काला और पानी जैसा दिखता है और इसके अंदर खून का बहाव नहीं होता। बिना चोट के या ठीक न होने वाला हीमेटोमा कभी-कभी ट्यूमर हो सकता है, इसलिए MRI ज़रूरी है।",
+          "pearl": "Never accept a 'haematoma' without a convincing history of trauma or that fails to resolve – sarcomas can bleed and masquerade as haematomas.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-myositis-ossificans",
+          "name": "Myositis ossificans",
+          "alt_names": "Myositis ossificans circumscripta; post-traumatic heterotopic ossification of muscle",
+          "hindi_name": "मायोसाइटिस ऑसिफ़िकेंस – चोट के बाद मांसपेशी में हड्डी बनना",
+          "organ": "Skeletal muscle",
+          "tags": [
+            "Traumatic",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Normal muscle contains no calcification or mass.",
+          "abnormal": "A benign, self-limiting heterotopic bone formation, usually in young adults after blunt trauma (thigh – quadriceps, brachialis, gluteal muscles), though a history of trauma is absent in some. It shows a ZONAL pattern: immature proliferating tissue centrally and mature ossification peripherally. Early (first few weeks): an ill-defined hypoechoic intramuscular mass with surrounding oedema; USG may detect a thin peripheral echogenic rim of mineralisation before it is visible on radiographs. Intermediate: a well-defined peripheral rim of echogenic calcification with posterior shadowing around a hypoechoic centre. Mature (months): dense, shadowing ossified mass, often separated from adjacent bone cortex by a thin cleft. The lesion matures and often shrinks over months.",
+          "doppler": "Early lesions may show internal or peripheral vascularity, which can mimic a tumour.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Zonal phenomenon – peripheral mineralisation with central hypoechoic tissue (described on CT/radiograph/histology; US correlate is a peripheral echogenic rim)",
+            "Peripheral echogenic rim with shadowing",
+            "Separation from adjacent bone cortex by a cleft (best on CT)"
+          ],
+          "report": "A 4.5 × 2.8 cm intramuscular lesion in the left vastus intermedius, 3 weeks after a blunt injury, with a hypoechoic centre and a thin peripheral rim of echogenic foci with posterior shadowing; mild surrounding oedema and peripheral vascularity. A thin fat/fluid plane separates it from the femoral cortex.",
+          "impression": "Intramuscular lesion with peripheral mineralisation in the left thigh after trauma – features suggest evolving myositis ossificans; correlate with radiograph/CT and follow-up.",
+          "ddx": [
+            "Extraskeletal or parosteal/periosteal osteosarcoma (mineralisation central/disorganised, attached to bone)",
+            "Soft-tissue sarcoma with calcification (synovial sarcoma)",
+            "Organising haematoma",
+            "Abscess (early stage)",
+            "Tumoral calcinosis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG may show early peripheral mineralisation, but the zonal pattern must be confirmed on radiographs/CT, and follow-up is often needed.",
+          "limitations": "Early lesions look like aggressive soft-tissue masses on USG and even on histology; USG cannot show the full mineralisation pattern or relation to bone as well as CT.",
+          "next_investigations": "Radiographs and CT (zonal peripheral ossification, cleft from bone); MRI if uncertain; short-interval follow-up imaging; avoid early biopsy where possible because immature lesions can histologically mimic sarcoma – any biopsy should be at a specialist centre.",
+          "hindi_explanation": "मांसपेशी पर ज़ोर की चोट के बाद कुछ लोगों में उसके अंदर हड्डी जैसी परत बनने लगती है। USG में शुरू में काली गाँठ दिखती है जिसके किनारे पर धीरे-धीरे चमकीला कैल्शियम का घेरा बनता है। यह बीमारी अपने आप ठीक होती है, लेकिन शुरुआत में कैंसर जैसी दिख सकती है।",
+          "pearl": "Myositis ossificans matures from the outside in (peripheral ossification); osteosarcoma mineralises centrally and chaotically.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-pyomyositis",
+          "name": "Pyomyositis",
+          "alt_names": "Tropical pyomyositis; bacterial myositis; intramuscular abscess; psoas abscess (when iliopsoas involved)",
+          "hindi_name": "पायोमायोसाइटिस – मांसपेशी के अंदर मवाद (फोड़ा)",
+          "organ": "Skeletal muscle",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Normal muscle shows a regular fibrillar/pennate pattern with clear fascial planes.",
+          "abnormal": "A primary bacterial infection of skeletal muscle, mostly due to Staphylococcus aureus, common in tropical countries including India and in immunocompromised patients (diabetes, HIV); large muscles of the thigh, gluteal region, calf and iliopsoas are typically affected. Stages: (1) invasive – diffuse muscle swelling, increased or heterogeneous echogenicity, loss of the normal fibrillar pattern, without a drainable collection; (2) suppurative (usually 1–3 weeks) – intramuscular abscess: ill-defined hypo/anechoic collection with debris, posterior enhancement and movement of contents on compression; (3) late/septic – extensive abscess with systemic sepsis. Gas may be present in some infections.",
+          "doppler": "Hyperaemia of surrounding muscle and abscess wall, with no flow in the liquefied centre.",
+          "advanced": "",
+          "grading": "Clinical stages: invasive, suppurative and late (septic).",
+          "signs": [
+            "Swollen muscle with loss of fibrillar pattern (early)",
+            "Intramuscular hypoechoic collection with debris and peripheral hyperaemia",
+            "Swirling of contents on compression"
+          ],
+          "report": "Right thigh: the vastus lateralis is swollen with heterogeneous echotexture and a 6.5 × 3.2 × 3.0 cm intramuscular hypoechoic collection with internal debris, moving on compression, and peripheral hyperaemia without internal flow. Approximate volume 32 mL. Femoral cortex smooth; no subperiosteal fluid.",
+          "impression": "Right vastus lateralis pyomyositis with intramuscular abscess (~32 mL); suitable for US-guided aspiration/drainage – surgical referral.",
+          "ddx": [
+            "Intramuscular haematoma",
+            "Necrotic soft-tissue sarcoma",
+            "Osteomyelitis with soft-tissue abscess",
+            "Necrotising fasciitis",
+            "DVT (for calf symptoms)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects intramuscular abscesses and guides aspiration, but early (invasive) disease is non-specific and extent is better shown on MRI.",
+          "limitations": "Early phase may show only subtle changes; deep muscles (iliopsoas, pelvic) and multifocal disease need MRI/CT; adjacent osteomyelitis may be missed.",
+          "next_investigations": "US-guided aspiration for Gram stain and culture; blood culture, CBC, CRP, blood sugar and HIV status; MRI (or CT for iliopsoas) to define extent and exclude osteomyelitis/septic arthritis.",
+          "hindi_explanation": "पायोमायोसाइटिस में बैक्टीरिया (ज़्यादातर Staphylococcus) से बड़ी मांसपेशियों के अंदर मवाद बन जाता है, जो भारत जैसे गर्म देशों और मधुमेह/HIV के मरीज़ों में आम है। USG में मांसपेशी सूजी हुई और उसके अंदर मवाद भरी काली थैली दिखती है जिसके किनारे पर खून का बहाव बढ़ा होता है।",
+          "pearl": "Fever with a painful, 'woody' thigh or buttock in a diabetic or tropical patient – scan for pyomyositis; early disease may not yet contain pus.",
+          "refs": [
+            "RUMACK",
+            "SUTTON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-muscle-hernia",
+          "name": "Muscle hernia",
+          "alt_names": "Myofascial herniation; fascial defect with muscle herniation (commonly tibialis anterior)",
+          "hindi_name": "मसल हर्निया – मांसपेशी का आवरण (fascia) के छेद से बाहर उभरना",
+          "organ": "Skeletal muscle – fascia",
+          "tags": [
+            "Acquired",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "The deep fascia is a continuous thin echogenic line over the muscle, unchanged with contraction.",
+          "abnormal": "Herniation of muscle through a focal defect in its overlying fascia, most often the tibialis anterior in the leg, sometimes at sites where perforating vessels/nerves pierce the fascia, or after trauma or compartment surgery. Presents as a soft lump that appears on standing or muscle contraction and disappears at rest. USG shows a focal interruption of the echogenic fascia with a convex bulge of hypoechoic muscle through the defect, which increases on dynamic contraction or standing and reduces with relaxation or probe pressure.",
+          "doppler": "Not required; may show a perforating vessel through the defect.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Focal fascial discontinuity",
+            "Muscle bulging through the defect on contraction/standing (dynamic)",
+            "Reduction at rest or with compression"
+          ],
+          "report": "Over the palpable lump in the right anterolateral leg, a 7 mm defect is seen in the fascia overlying the tibialis anterior, through which muscle herniates during dorsiflexion and on standing, reducing at rest. No mass lesion.",
+          "impression": "Right tibialis anterior muscle hernia through a 7 mm fascial defect.",
+          "ddx": [
+            "Lipoma",
+            "Varicose vein/venous malformation",
+            "Soft-tissue tumour",
+            "Ganglion"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Dynamic USG directly demonstrates the fascial defect and herniating muscle, which static MRI may miss.",
+          "limitations": "The hernia may be invisible at rest – dynamic scanning (standing, contraction) is essential; light probe pressure is needed to avoid reducing it.",
+          "next_investigations": "Usually none; MRI only if a mass is suspected.",
+          "hindi_explanation": "मांसपेशी के ऊपर की मज़बूत झिल्ली (fascia) में छोटा छेद होने से मांसपेशी बाहर उभर आती है, ख़ासकर पैर की tibialis anterior मांसपेशी में। यह खड़े होने या मांसपेशी कसने पर दिखती है और आराम में गायब हो जाती है, इसलिए USG हिलाते-डुलाते (dynamic) करना पड़ता है।",
+          "pearl": "A lump that appears only on standing or contraction – scan dynamically with minimal probe pressure for a muscle hernia.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Peripheral nerves",
+      "diseases": [
+        {
+          "id": "msk-carpal-tunnel",
+          "name": "Carpal tunnel syndrome",
+          "alt_names": "Median nerve entrapment at the wrist; median neuropathy at the carpal tunnel",
+          "hindi_name": "कार्पल टनल सिंड्रोम – कलाई में मीडियन नस का दबना",
+          "organ": "Wrist – median nerve",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "On short axis, the median nerve is an oval 'honeycomb' structure (hypoechoic fascicles in echogenic epineurium) lying superficial to the flexor tendons beneath the flexor retinaculum, with a cross-sectional area (CSA) at the tunnel inlet (pisiform level) usually below about 9–10 mm²; it slides with finger flexion.",
+          "abnormal": "The commonest entrapment neuropathy, more frequent in women and associated with pregnancy, diabetes, hypothyroidism, RA, obesity and repetitive wrist use. USG shows swelling of the median nerve proximal to or at the tunnel inlet (pisiform level) with loss of the fascicular pattern (hypoechoic nerve), flattening at the tunnel outlet (hamate level), palmar bowing of the flexor retinaculum, and reduced nerve mobility on dynamic finger flexion. A CSA at the inlet of ≥10–12 mm² is commonly quoted as abnormal (cut-offs vary between studies). A wrist-to-forearm CSA ratio (tunnel inlet vs pronator quadratus level) of about 1.4 or more is also used. USG can identify secondary causes: tenosynovitis, ganglion, accessory or low-lying muscles, tophi, amyloid, and anatomic variants such as a bifid median nerve with persistent median artery.",
+          "doppler": "Intraneural hypervascularity on power Doppler may be seen in compressed nerves; a persistent median artery can be identified (and may be thrombosed).",
+          "advanced": "Shear-wave elastography shows increased nerve stiffness (research/adjunct).",
+          "grading": "CSA at the tunnel inlet: ≥10–12 mm² commonly quoted as abnormal; some studies grade severity by CSA (higher CSA with more severe disease), but electrodiagnostic studies are used for severity grading.",
+          "signs": [
+            "Median nerve CSA ≥10–12 mm² at the pisiform level (commonly quoted)",
+            "Proximal swelling and distal flattening ('notch' sign)",
+            "Palmar bowing of flexor retinaculum",
+            "Loss of fascicular pattern and reduced mobility",
+            "Bifid median nerve/persistent median artery (variant)"
+          ],
+          "report": "Right median nerve CSA at the carpal tunnel inlet (pisiform level) is 15 mm² (pronator quadratus level 8 mm²; ratio 1.9), with hypoechoic swollen appearance, loss of fascicular pattern and flattening at the hamate level. Flexor retinaculum shows palmar bowing. No tenosynovitis, ganglion or anatomical variant. Left median nerve CSA 9 mm².",
+          "impression": "Sonographic features of right carpal tunnel syndrome (median nerve CSA 15 mm²); no secondary space-occupying cause.",
+          "ddx": [
+            "Cervical radiculopathy (C6–C7)",
+            "Pronator syndrome (proximal median nerve entrapment)",
+            "Polyneuropathy",
+            "Space-occupying lesions in the tunnel (ganglion, tenosynovitis, tumour)",
+            "Thoracic outlet syndrome"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG supports the diagnosis and identifies structural causes, but carpal tunnel syndrome is a clinical/electrodiagnostic diagnosis.",
+          "limitations": "CSA cut-offs vary with population and technique; a normal CSA does not exclude CTS; USG does not measure nerve function or severity as nerve conduction studies do.",
+          "next_investigations": "Nerve conduction studies/electromyography (reference standard for functional confirmation and severity); thyroid function, blood sugar if indicated; hand surgery referral for severe or refractory cases.",
+          "hindi_explanation": "कलाई में एक सुरंग (carpal tunnel) होती है जिससे मीडियन नस गुज़रती है। इसके दबने से अँगूठे और पहली तीन उँगलियों में झुनझुनी और सुन्नपन होता है, ख़ासकर रात में। USG में सुरंग के मुहाने पर नस सूजी हुई दिखती है – उसका क्षेत्रफल (CSA) लगभग 10–12 mm² से ज़्यादा होना असामान्य माना जाता है।",
+          "pearl": "Measure median nerve CSA at the tunnel inlet (pisiform level) by tracing just inside the echogenic epineurium – ≥10–12 mm² is the commonly quoted threshold.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-morton-neuroma",
+          "name": "Morton neuroma",
+          "alt_names": "Interdigital (plantar digital) neuroma; Morton metatarsalgia; intermetatarsal neuroma",
+          "hindi_name": "मॉर्टन न्यूरोमा – पैर की उँगलियों के बीच की नस का मोटा होना",
+          "organ": "Foot – intermetatarsal spaces",
+          "tags": [
+            "Degenerative",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "The intermetatarsal spaces contain fat, the common plantar digital nerve and vessels, and the deep transverse metatarsal ligament; no focal mass is present.",
+          "abnormal": "Not a true neoplasm but perineural fibrosis and degeneration of the common plantar digital nerve, typically in middle-aged women wearing narrow high-heeled shoes; most common in the third intermetatarsal space (between 3rd and 4th metatarsal heads), followed by the second. USG (best from the plantar or dorsal approach with dorsal/plantar finger pressure) shows an ovoid or fusiform, well-defined hypoechoic mass in the intermetatarsal space at or just plantar to the level of the metatarsal heads, oriented along the long axis of the metatarsals, sometimes in continuity with the digital nerve. Squeezing the forefoot mediolaterally may displace the mass plantarward with a palpable click (sonographic Mulder sign). An associated intermetatarsal bursa (anechoic, compressible fluid, usually dorsal to the neuroma) is common.",
+          "doppler": "Usually little or no internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Hypoechoic ovoid mass in 3rd (or 2nd) intermetatarsal space at the metatarsal heads",
+            "Sonographic Mulder sign (dynamic click/displacement on squeezing)",
+            "Continuity with plantar digital nerve",
+            "Associated intermetatarsal bursitis"
+          ],
+          "report": "Left foot: a 7 × 4 mm well-defined, ovoid, hypoechoic, non-compressible lesion is seen in the third intermetatarsal space at the level of the metatarsal heads, in continuity with the plantar digital nerve. Lateral compression of the forefoot displaces the lesion plantarward with a palpable click (positive sonographic Mulder sign). Small compressible intermetatarsal bursal fluid dorsal to it. Minimal vascularity.",
+          "impression": "Left third intermetatarsal space Morton neuroma (7 mm) with intermetatarsal bursitis.",
+          "ddx": [
+            "Intermetatarsal bursitis alone (compressible fluid)",
+            "Ganglion",
+            "Plantar plate tear/MTP synovitis",
+            "Stress fracture of metatarsal",
+            "Giant cell tumour of tendon sheath"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG demonstrates the neuroma with good accuracy and correlates it with symptoms, but small neuromas can be asymptomatic or missed.",
+          "limitations": "Small lesions (<5 mm) are often missed or incidental; distinguishing neuroma from bursa can be difficult; stress fractures and plantar plate injuries need other imaging.",
+          "next_investigations": "Usually none; MRI if USG is negative and symptoms persist or alternative pathology suspected; radiograph for stress fracture; US-guided injection on referral.",
+          "hindi_explanation": "पैर की तीसरी और चौथी उँगली के बीच की नस बार-बार दबने से मोटी और रेशेदार हो जाती है, जिससे चलने पर जलन और दर्द होता है। USG में उँगलियों की हड्डियों के बीच एक छोटी काली अंडाकार गाँठ दिखती है, और पंजे को दबाने पर यह 'क्लिक' के साथ खिसकती है (Mulder sign)।",
+          "pearl": "Third web space + hypoechoic ovoid mass + sonographic Mulder click = Morton neuroma.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-pnst",
+          "name": "Peripheral nerve sheath tumour (schwannoma, neurofibroma)",
+          "alt_names": "Benign PNST; schwannoma (neurilemmoma); neurofibroma (localised, diffuse, plexiform – NF1); malignant peripheral nerve sheath tumour (MPNST)",
+          "hindi_name": "पेरिफ़ेरल नर्व शीथ ट्यूमर – नस के आवरण की गाँठ (श्वानोमा, न्यूरोफ़ाइब्रोमा)",
+          "organ": "Peripheral nerves",
+          "tags": [
+            "Neoplastic",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "Peripheral nerves show a fascicular 'honeycomb' pattern on short axis and parallel hypoechoic fascicles on long axis, of uniform calibre along their course.",
+          "abnormal": "A well-defined, oval or fusiform, hypoechoic solid mass oriented along the course of a nerve, typically in the neurovascular bundle of a limb or neck. The key sign is the nerve seen entering and exiting the mass (the 'entering-and-exiting nerve' or 'tail' sign, sometimes called a 'string sign'). A schwannoma is usually eccentric to the nerve (fascicles displaced around it), may show cystic change, and often shows posterior acoustic enhancement; a neurofibroma is usually central and fusiform, with the nerve passing through it. A target-like appearance (echogenic centre, hypoechoic rim) may be seen on USG, corresponding to the MRI target sign. Plexiform neurofibromas (NF1) appear as multiple tortuous, beaded hypoechoic nodules along a nerve ('bag of worms'). Tapping the lesion may produce paraesthesia (Tinel sign). Malignant transformation (MPNST, especially in NF1) is suggested by rapid growth, pain, size >5 cm, irregular margins, heterogeneity and necrosis.",
+          "doppler": "Internal vascularity is common, especially in schwannomas; non-specific.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Nerve entering and exiting the mass ('tail' sign)",
+            "Eccentric (schwannoma) versus central (neurofibroma) relation to nerve",
+            "Posterior acoustic enhancement",
+            "Target appearance (echogenic centre) – mainly an MRI T2 sign",
+            "Split-fat sign – MRI (T1) sign, not USG"
+          ],
+          "report": "A 2.8 × 1.6 × 1.5 cm well-defined, fusiform, hypoechoic solid lesion with posterior acoustic enhancement is seen along the course of the right ulnar nerve in the mid-forearm, with the nerve seen entering and exiting the lesion eccentrically. Internal vascularity present. Probe pressure reproduces paraesthesia.",
+          "impression": "Benign-appearing peripheral nerve sheath tumour of the right ulnar nerve, likely schwannoma; MRI recommended.",
+          "ddx": [
+            "Malignant peripheral nerve sheath tumour",
+            "Intraneural ganglion",
+            "Lymph node",
+            "Soft-tissue sarcoma",
+            "Morton neuroma / traumatic neuroma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Demonstrating continuity with a nerve strongly suggests a nerve sheath tumour, but subtype and benign/malignant nature need MRI and specialist assessment.",
+          "limitations": "Small nerves may not be traceable; USG cannot reliably distinguish schwannoma from neurofibroma or benign from malignant tumour. NOTE: 'string sign' has other meanings – in Crohn's disease it is a barium/fluoroscopy sign of narrowed terminal ileum, in carotid near-occlusion it describes a thin residual lumen on angiography/Doppler, and in hypertrophic pyloric stenosis it is a barium sign of the elongated narrowed pyloric canal; these are unrelated to the nerve sign.",
+          "next_investigations": "MRI with contrast (target sign, split-fat sign, relation to nerve); biopsy only after discussion at a specialist centre (painful, and risk to nerve); PET-CT if MPNST is suspected in NF1.",
+          "hindi_explanation": "नसों के आवरण से बनी गाँठें ज़्यादातर गैर-कैंसर (श्वानोमा या न्यूरोफ़ाइब्रोमा) होती हैं। USG में नस के रास्ते में एक काली अंडाकार गाँठ दिखती है और नस उसके एक सिरे से अंदर जाती और दूसरे सिरे से बाहर निकलती दिखती है। गाँठ दबाने पर झुनझुनी होती है।",
+          "pearl": "Always trace a soft-tissue mass in a neurovascular bundle proximally and distally – a nerve entering and exiting it makes the diagnosis and changes the biopsy approach.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Soft-tissue infection and foreign bodies",
+      "diseases": [
+        {
+          "id": "msk-cellulitis",
+          "name": "Cellulitis",
+          "alt_names": "Subcutaneous soft-tissue infection; phlegmon (when no drainable pus)",
+          "hindi_name": "सेल्युलाइटिस – त्वचा के नीचे की चर्बी में संक्रमण",
+          "organ": "Skin and subcutaneous tissue",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Inflammatory",
+            "Diffuse"
+          ],
+          "normal": "Normal skin is a thin echogenic line; subcutaneous fat is hypoechoic with thin echogenic septa, and the deep fascia is a crisp echogenic line.",
+          "abnormal": "A bacterial infection of the dermis and subcutaneous fat (usually streptococcal or staphylococcal), clinically red, warm, swollen and tender. USG shows skin and subcutaneous thickening with increased echogenicity of fat and loss of definition of fat lobules; as oedema increases, anechoic/hypoechoic fluid strands dissect between hyperechoic fat lobules producing the 'cobblestone' appearance. There is no drainable fluid collection. The deep fascia is normal and without fluid. The main role of USG is to identify an abscess (which changes management), a foreign body, or a DVT mimic. A phlegmon is a more ill-defined hypoechoic area of inflamed tissue without liquefaction.",
+          "doppler": "Increased flow (hyperaemia) in the inflamed subcutaneous tissue. Cobblestoning without hyperaemia suggests non-infective oedema (cardiac failure, venous insufficiency, lymphoedema, hypoalbuminaemia).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "'Cobblestone' pattern – fluid strands between echogenic fat lobules",
+            "Thickened, hyperechoic subcutaneous fat",
+            "Hyperaemia on colour Doppler",
+            "No drainable fluid collection"
+          ],
+          "report": "Left leg: diffuse thickening and increased echogenicity of skin and subcutaneous tissue over the anterolateral aspect with interlobular fluid strands (cobblestone appearance) and increased vascularity. No organised collection, foreign body or fascial fluid. Deep veins compressible.",
+          "impression": "Cellulitis of the left leg without abscess. No DVT.",
+          "ddx": [
+            "Soft-tissue abscess",
+            "Necrotising fasciitis",
+            "Non-infective subcutaneous oedema (cardiac, venous, lymphoedema)",
+            "DVT",
+            "Ruptured Baker's cyst"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Cellulitis is a clinical diagnosis; USG shows non-specific oedema but is valuable to exclude abscess, foreign body and DVT.",
+          "limitations": "Cobblestoning is non-specific; USG cannot reliably exclude early necrotising fasciitis or underlying osteomyelitis.",
+          "next_investigations": "Clinical assessment; venous Doppler if DVT suspected; repeat USG if not improving (to look for abscess); radiograph for gas or foreign body; urgent CT/MRI and surgical review if necrotising infection is suspected.",
+          "hindi_explanation": "सेल्युलाइटिस त्वचा और उसके नीचे की चर्बी में बैक्टीरिया का संक्रमण है जिसमें त्वचा लाल, गर्म और सूजी होती है। USG में चर्बी के टुकड़ों के बीच पानी की लकीरें दिखती हैं, जिससे पत्थर की सड़क जैसा (cobblestone) रूप बनता है; मवाद की थैली नहीं होती।",
+          "pearl": "Cobblestoning is not specific for infection – hyperaemia and the clinical picture distinguish cellulitis from simple oedema.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-soft-tissue-abscess",
+          "name": "Soft-tissue abscess",
+          "alt_names": "Subcutaneous abscess; skin and soft-tissue abscess; furuncle/carbuncle with abscess; injection abscess",
+          "hindi_name": "सॉफ़्ट टिशू एब्सेस – त्वचा के नीचे मवाद की थैली (फोड़ा)",
+          "organ": "Soft tissues",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Subcutaneous tissue shows normal fat lobules and septa without fluid collections.",
+          "abnormal": "A localised collection of pus, often after cellulitis, injection, trauma or infected cyst. USG shows a round, oval or irregular hypoechoic to anechoic collection with internal echoes/debris, septa or fluid–debris level, posterior acoustic enhancement, and an ill-defined or thick echogenic wall; surrounding fat shows cellulitic changes. Applying gentle intermittent probe pressure shows swirling movement of the contents ('pus movement'), confirming liquefaction. Bright echogenic foci with dirty shadowing or reverberation indicate gas. A sinus tract to the skin or a retained foreign body may be seen.",
+          "doppler": "Peripheral hyperaemia in the wall and surrounding tissue with no internal flow in the collection – distinguishes it from a solid hypoechoic mass or lymph node.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Hypo/anechoic collection with debris and posterior enhancement",
+            "Swirling of contents on compression",
+            "Peripheral hyperaemia, no central flow",
+            "Surrounding cobblestone cellulitis",
+            "Gas foci with dirty shadowing"
+          ],
+          "report": "A 3.2 × 2.1 × 1.8 cm irregular, thick-walled, hypoechoic collection with internal debris and swirling on compression is seen in the subcutaneous plane of the right gluteal region, 6 mm deep to the skin, with surrounding cellulitis and peripheral hyperaemia, no internal vascularity. Approximate volume 6 mL. No gas or foreign body. Deep fascia intact.",
+          "impression": "Right gluteal subcutaneous abscess (~6 mL) with surrounding cellulitis.",
+          "ddx": [
+            "Phlegmon (no liquefaction)",
+            "Haematoma",
+            "Infected epidermoid cyst",
+            "Necrotic lymph node",
+            "Necrotic soft-tissue tumour"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG accurately confirms or excludes a drainable superficial collection and guides aspiration/drainage.",
+          "limitations": "Early abscess may be isoechoic and resemble phlegmon; deep or intermuscular extension and bone involvement need MRI/CT.",
+          "next_investigations": "US-guided aspiration for culture or incision and drainage on surgical referral; blood sugar; MRI/CT for deep extension or suspected osteomyelitis.",
+          "hindi_explanation": "त्वचा के नीचे मवाद की थैली बन जाने को फोड़ा (abscess) कहते हैं। USG में यह काली या धूसर थैली दिखती है जिसमें कण तैरते हैं, probe से दबाने पर मवाद हिलता है, और किनारों पर खून का बहाव बढ़ा होता है लेकिन बीच में नहीं।",
+          "pearl": "Gentle compression to show swirling of contents is the simplest way to prove that a hypoechoic lesion is liquid pus.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-necrotising-fasciitis",
+          "name": "Necrotising fasciitis",
+          "alt_names": "Necrotising soft-tissue infection (NSTI); Fournier gangrene (perineum); flesh-eating infection",
+          "hindi_name": "नेक्रोटाइज़िंग फ़ेशियाइटिस – मांसपेशी के आवरण (fascia) का तेज़ी से फैलने वाला जानलेवा संक्रमण",
+          "organ": "Soft tissues – fascia",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "The deep fascia is a thin, crisp echogenic line with no fluid along it; subcutaneous tissue has normal fat lobules and no gas.",
+          "abnormal": "A rapidly progressive, life-threatening infection spreading along fascial planes (polymicrobial or group A streptococcal), with pain out of proportion to skin findings, systemic toxicity, and risk factors such as diabetes. USG findings (when present): diffuse subcutaneous thickening with cobblestoning; thickening and irregularity of the deep fascia; anechoic fluid tracking along the deep fascia (a depth of more than about 4 mm has been commonly quoted); and subcutaneous gas – bright echogenic foci with posterior 'dirty' shadowing and reverberation artefacts that obscure deeper structures. The mnemonic STAFF (Subcutaneous Thickening, Air, Fascial Fluid) is used in point-of-care practice.",
+          "doppler": "Not helpful for diagnosis; hyperaemia may be present or absent.",
+          "advanced": "",
+          "grading": "LRINEC score (laboratory risk indicator based on CRP, WBC, haemoglobin, sodium, creatinine and glucose) is a clinical-laboratory tool, not an imaging grade; its sensitivity is limited.",
+          "signs": [
+            "Fluid along the deep fascia (>~4 mm commonly quoted)",
+            "Subcutaneous gas – echogenic foci with dirty shadowing",
+            "Thickened irregular fascia",
+            "STAFF – subcutaneous thickening, air, fascial fluid"
+          ],
+          "report": "Right thigh: diffuse subcutaneous thickening with cobblestoning; anechoic fluid tracks along the deep fascia up to 6 mm in depth over a long segment; multiple echogenic foci with dirty posterior shadowing in the subcutaneous plane, suggestive of gas. No discrete abscess.",
+          "impression": "Findings highly suspicious for necrotising fasciitis of the right thigh (fascial fluid and soft-tissue gas) – urgent surgical consultation; imaging should not delay surgical exploration.",
+          "ddx": [
+            "Severe cellulitis",
+            "Pyomyositis",
+            "Gas from recent surgery/penetrating injury",
+            "Non-infective fascial oedema",
+            "Gas gangrene (clostridial myonecrosis)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG can support the diagnosis at the bedside when gas or fascial fluid is seen, but a negative scan does not exclude it; diagnosis is clinical and surgical.",
+          "limitations": "Sensitivity is limited, especially early; gas shadowing obscures deeper tissues; extent is underestimated; USG should never delay surgical exploration.",
+          "next_investigations": "Immediate surgical referral for exploration (the definitive diagnostic test); CT (most sensitive for gas) or MRI only if it does not delay surgery; blood cultures and laboratory tests.",
+          "hindi_explanation": "यह मांसपेशियों के ऊपर की झिल्ली (fascia) में बहुत तेज़ी से फैलने वाला जानलेवा संक्रमण है, जिसमें दर्द दिखने वाले घाव से कहीं ज़्यादा होता है। USG में fascia के साथ पानी की परत और गैस के चमकीले बिंदु दिख सकते हैं। इसमें जाँच के लिए ऑपरेशन में देरी नहीं करनी चाहिए।",
+          "pearl": "Necrotising fasciitis is a surgical diagnosis – a normal USG does not exclude it, and imaging must never delay surgical exploration.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-foreign-body",
+          "name": "Soft-tissue foreign body",
+          "alt_names": "Retained foreign body; wooden splinter/thorn; glass fragment; metallic foreign body",
+          "hindi_name": "त्वचा के अंदर फँसी बाहरी वस्तु (काँटा, काँच, लकड़ी, धातु)",
+          "organ": "Soft tissues",
+          "tags": [
+            "Traumatic",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "Normal soft tissues contain no linear or focal bright reflectors other than bone cortex and fascial planes.",
+          "abnormal": "Typically after penetrating injury to the hand or foot, presenting with pain, a non-healing wound, sinus or recurrent infection. All foreign bodies – wood, thorns, plastic, glass and metal – appear hyperechoic on USG, usually as linear or focal bright echoes. Posterior artefacts help characterise them: wood and plastic usually cast clean (sharp) acoustic shadowing; metal and glass typically produce reverberation or comet-tail artefact. After about 24–48 hours, a hypoechoic halo (inflammation, granulation tissue, oedema or haemorrhage) develops around the object, making it more conspicuous. Complications include abscess, tenosynovitis and granuloma. The depth, size, orientation and relation to tendons, nerves and vessels should be reported, and the skin can be marked for removal.",
+          "doppler": "Hyperaemia around the hypoechoic halo; Doppler shows relation to adjacent vessels.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Hyperechoic linear/focal reflector",
+            "Clean posterior shadowing (wood, plastic)",
+            "Reverberation/comet-tail (metal, glass)",
+            "Hypoechoic halo around older foreign body"
+          ],
+          "report": "A 9 mm linear hyperechoic foreign body with clean posterior acoustic shadowing and a surrounding hypoechoic halo is seen in the subcutaneous plane of the plantar aspect of the left forefoot at a depth of 6 mm, oriented obliquely, 4 mm superficial to the flexor tendon. Small surrounding fluid collection. Skin marked.",
+          "impression": "Retained 9 mm foreign body (probably wooden) in the left plantar forefoot with surrounding inflammatory reaction/early abscess.",
+          "ddx": [
+            "Calcification",
+            "Gas bubble",
+            "Sesamoid or accessory ossicle",
+            "Scar tissue/fibrosis",
+            "Tendon (anisotropy)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "USG is the best test for radiolucent foreign bodies (wood, thorns, plastic) and accurately localises all types.",
+          "limitations": "Small objects, those adjacent to bone or deep to gas, and objects after the wound has been explored (with air) may be missed; air, calcification and scar may mimic a foreign body.",
+          "next_investigations": "Radiograph first for radiopaque objects (metal, most glass); US-guided localisation or removal on surgical referral; MRI/CT rarely needed.",
+          "hindi_explanation": "चोट लगने पर काँटा, लकड़ी, काँच या धातु का टुकड़ा त्वचा के अंदर रह सकता है। लकड़ी और काँटे X-ray में नहीं दिखते, लेकिन USG में सभी वस्तुएँ चमकीली दिखती हैं। लकड़ी के पीछे साफ़ काली छाया और धातु/काँच के पीछे पूँछ जैसी गूँज (reverberation) दिखती है।",
+          "pearl": "A normal radiograph does not exclude a wooden foreign body – ultrasound is the investigation of choice for radiolucent objects.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bone",
+      "diseases": [
+        {
+          "id": "msk-osteomyelitis",
+          "name": "Osteomyelitis (sonographic signs)",
+          "alt_names": "Acute haematogenous osteomyelitis; subperiosteal abscess; bone infection",
+          "hindi_name": "ऑस्टियोमायलाइटिस – हड्डी का संक्रमण",
+          "organ": "Bone",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Paediatric"
+          ],
+          "normal": "Bone cortex is a smooth continuous echogenic line with complete posterior shadowing; the periosteum is closely applied and not separately seen; adjacent soft tissues are normal.",
+          "abnormal": "Acute haematogenous osteomyelitis is common in children, usually at the metaphysis of long bones (distal femur, proximal tibia). USG cannot see the medullary cavity, where the infection starts, so early disease is usually invisible. Signs appear as pus spreads: deep soft-tissue oedema adjacent to bone; periosteal elevation by a hypoechoic or anechoic fluid layer (subperiosteal abscess – fluid of more than about 2 mm between cortex and periosteum is commonly quoted as significant); thickened periosteum; later cortical irregularity, erosion or breach, and sequestrum (echogenic fragment) in chronic disease. Adjacent joint effusion suggests septic arthritis, which may coexist, especially in infants and at the hip and shoulder.",
+          "doppler": "Hyperaemia of the periosteum and surrounding soft tissues; subperiosteal pus has no flow.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Subperiosteal fluid collection (periosteal elevation)",
+            "Deep soft-tissue oedema adjacent to bone",
+            "Periosteal thickening and hyperaemia",
+            "Cortical erosion/breach (later)",
+            "Adjacent joint effusion"
+          ],
+          "report": "Left distal femoral metaphysis: a 4 mm hypoechoic subperiosteal collection elevates the periosteum along the anterolateral aspect over 3.5 cm with periosteal hyperaemia and adjacent soft-tissue oedema. Cortex appears smooth. Small knee joint effusion.",
+          "impression": "Subperiosteal collection at left distal femoral metaphysis – suggestive of acute osteomyelitis with subperiosteal abscess; MRI and orthopaedic referral recommended.",
+          "ddx": [
+            "Subperiosteal haematoma (trauma, scurvy, bleeding disorder)",
+            "Ewing sarcoma (periosteal reaction with soft-tissue mass)",
+            "Septic arthritis",
+            "Cellulitis/pyomyositis",
+            "Stress fracture"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG may show subperiosteal abscess earlier than radiographs and guides aspiration, but it cannot assess the marrow and a normal USG does not exclude osteomyelitis.",
+          "limitations": "Medullary infection and early disease are invisible; deep bones (pelvis, spine) are not assessable; chronic osteomyelitis extent is poorly shown.",
+          "next_investigations": "MRI (investigation of choice for marrow involvement and abscess extent); radiographs (changes appear after about 10–14 days); blood culture, CRP/ESR; US-guided aspiration of subperiosteal collection; orthopaedic referral.",
+          "hindi_explanation": "ऑस्टियोमायलाइटिस हड्डी का संक्रमण है जो बच्चों में अक्सर लंबी हड्डियों के सिरों के पास होता है। USG हड्डी के अंदर नहीं देख सकता, पर हड्डी की ऊपरी झिल्ली (periosteum) के नीचे जमा मवाद और आसपास की सूजन दिखा सकता है। पक्की जाँच MRI से होती है।",
+          "pearl": "In a febrile child with limb pain, a subperiosteal fluid collection on USG may be the first imaging sign of osteomyelitis – often days before radiographic changes.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-fracture",
+          "name": "Fracture detection on ultrasound",
+          "alt_names": "Sonographic fracture diagnosis; cortical fracture; paediatric forearm (buckle/torus) fracture; rib and sternal fracture",
+          "hindi_name": "अल्ट्रासाउंड से हड्डी के फ़्रैक्चर (टूटने) की पहचान",
+          "organ": "Bone",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Bone cortex appears as a smooth, continuous, bright echogenic line with complete posterior acoustic shadowing; the periosteum is not separately visible.",
+          "abnormal": "USG can show fractures of superficial bones because a fracture breaks the continuity of the cortical line. Signs: a cortical step-off (offset) or gap/discontinuity, angulation, a 'buckle' or bulge of the cortex in torus fractures of children (distal radius), a subperiosteal haematoma (hypoechoic fluid lifting the periosteum), surrounding soft-tissue haematoma, and joint effusion or lipohaemarthrosis (fat–fluid level) for intra-articular fractures. Useful applications include rib and sternal fractures, paediatric forearm fractures, nasal bone, metacarpals, clavicle, and occult fractures (e.g. greater tuberosity of humerus, stress fractures with periosteal reaction). Point-of-care USG is also used to guide fracture reduction and regional nerve blocks.",
+          "doppler": "Not required; healing stress fractures may show periosteal hyperaemia.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Cortical step-off or discontinuity",
+            "Cortical bulge (torus/buckle fracture in children)",
+            "Subperiosteal haematoma",
+            "Fat–fluid level in joint (lipohaemarthrosis)",
+            "Tenderness on sonopalpation at the cortical defect"
+          ],
+          "report": "At the site of maximal tenderness over the right 7th rib in the anterior axillary line, the cortical line shows a 2 mm step-off with a small adjacent subperiosteal and soft-tissue haematoma. Pleural line slides normally; no pleural effusion.",
+          "impression": "Undisplaced fracture of the right 7th rib (anterior axillary line); no pneumothorax.",
+          "ddx": [
+            "Normal growth plate (physis) in children – symmetric, compare with other side",
+            "Nutrient foramen/vascular channel",
+            "Costochondral junction",
+            "Bone tumour with cortical destruction"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can detect cortical breaks in accessible bones, but radiography (or CT) remains the standard for diagnosis, classification and assessing alignment.",
+          "limitations": "Only the cortex facing the probe is seen; intra-articular, complex, axial-skeleton and hidden surfaces cannot be assessed; growth plates and vascular channels may mimic fractures; displacement and comminution are underestimated.",
+          "next_investigations": "Radiographs in two planes (standard); CT for complex or intra-articular fractures; MRI for occult/stress fractures and bone marrow injury.",
+          "hindi_explanation": "हड्डी की सतह USG में एक चमकीली सीधी रेखा जैसी दिखती है। हड्डी टूटने पर यह रेखा टूटी हुई या सीढ़ी जैसी (step-off) दिखती है और उसके पास खून जमा होता है। USG पसलियों और बच्चों की कलाई के फ़्रैक्चर में उपयोगी है, लेकिन X-ray ही मुख्य जाँच है।",
+          "pearl": "In children, compare with the other side – a physis can mimic a fracture, but it is smooth, symmetric and at a predictable location.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Soft-tissue masses",
+      "diseases": [
+        {
+          "id": "msk-soft-tissue-tumour",
+          "name": "Soft-tissue tumour (sonographic approach and red flags)",
+          "alt_names": "Soft-tissue mass; lump; soft-tissue lesion of indeterminate nature",
+          "hindi_name": "सॉफ़्ट टिशू ट्यूमर – त्वचा/मांसपेशी में गाँठ की जाँच का तरीका",
+          "organ": "Soft tissues",
+          "tags": [
+            "Neoplastic",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "Normal subcutaneous fat, fascia and muscle layers are continuous and symmetrical with the other side, without focal masses.",
+          "abnormal": "Most soft-tissue lumps are benign (lipoma, cysts, ganglia, nerve sheath tumours, vascular anomalies), and USG is the first-line test. A systematic description includes: location and depth (cutaneous, subcutaneous, or deep to the investing fascia/intramuscular); size in three dimensions; shape and margins; echotexture (cystic, solid, mixed; homogeneous or heterogeneous; calcification, fat); compressibility; relation to nerves, vessels, tendons, joints and bone; and vascularity. RED FLAGS that should prompt further imaging/referral (commonly quoted): size greater than 5 cm, location deep to the fascia, increasing size, pain, recurrence after excision, and internal vascularity (especially chaotic or prominent). Benign features include small size, superficial location, typical appearance of a specific benign lesion (e.g. lipoma, ganglion, epidermoid cyst) and stability over time. A lesion that cannot be confidently classified as benign on USG is 'indeterminate' and needs MRI.",
+          "doppler": "Internal vascularity, especially disorganised or high-flow vessels, increases concern for malignancy; avascular lesions can still be malignant (e.g. myxoid tumours).",
+          "advanced": "Elastography and CEUS have been studied but are not established for distinguishing benign from malignant soft-tissue tumours.",
+          "grading": "No validated US scoring system in universal use; triage is based on red flags and whether the lesion has a specific benign appearance. Sarcoma staging (AJCC) and histological grading (FNCLCC) are not sonographic.",
+          "signs": [
+            "Size >5 cm",
+            "Deep to fascia",
+            "Increasing size",
+            "Pain / recurrence after excision",
+            "Internal (chaotic) vascularity",
+            "Heterogeneity with necrosis"
+          ],
+          "report": "A 6.2 × 4.5 × 4.0 cm well-defined, heterogeneous, predominantly hypoechoic solid lesion is seen deep to the fascia within the left vastus medialis, with internal disorganised vascularity. No calcification. Femoral vessels are separate.",
+          "impression": "Indeterminate deep intramuscular solid mass of the left thigh with red-flag features (deep, >5 cm, vascular) – MRI and referral to a sarcoma centre before any biopsy.",
+          "ddx": [
+            "Lipoma",
+            "Peripheral nerve sheath tumour",
+            "Haematoma",
+            "Myositis ossificans",
+            "Soft-tissue sarcoma",
+            "Metastasis or lymphoma"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "USG triages soft-tissue lumps: it confidently identifies many benign lesions and flags those that need MRI and specialist referral; it cannot diagnose sarcoma.",
+          "limitations": "Many solid tumours look similar on USG; low-grade sarcomas may appear well-defined and benign; large or deep masses cannot be fully assessed.",
+          "next_investigations": "MRI with contrast for indeterminate or red-flag lesions; biopsy (core needle) planned and performed at or in consultation with a sarcoma centre so the biopsy tract can be excised; radiographs for calcification/bone involvement; CT chest for staging if sarcoma confirmed.",
+          "hindi_explanation": "शरीर में ज़्यादातर गाँठें गैर-कैंसर (जैसे lipoma, सिस्ट) होती हैं। USG से गाँठ की गहराई, आकार, बनावट और खून का बहाव देखा जाता है। 5 cm से बड़ी, मांसपेशी की झिल्ली के नीचे, बढ़ती हुई, दर्द वाली या ज़्यादा खून के बहाव वाली गाँठ ख़तरे का संकेत है और उसके लिए MRI और विशेषज्ञ केंद्र में जाँच ज़रूरी है।",
+          "pearl": "Any deep or >5 cm soft-tissue mass should be considered a possible sarcoma – refer for MRI and specialist-planned biopsy rather than 'shelling it out'.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-lipoma",
+          "name": "Lipoma",
+          "alt_names": "Subcutaneous lipoma; intramuscular lipoma; angiolipoma (variant)",
+          "hindi_name": "लाइपोमा – चर्बी की नरम गैर-कैंसर गाँठ",
+          "organ": "Soft tissues",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Subcutaneous fat is hypoechoic with thin echogenic septa running roughly parallel to the skin.",
+          "abnormal": "The most common soft-tissue tumour, usually a painless, soft, mobile subcutaneous lump on the trunk, neck or proximal limbs. USG of a subcutaneous lipoma shows a well-defined or sometimes poorly marginated, oval/elliptical mass with its long axis parallel to the skin, compressible with probe pressure. Echogenicity is variable – iso-, hyper- or hypoechoic relative to surrounding fat – with characteristic thin, short echogenic lines (striations) oriented parallel to the skin. A thin echogenic capsule may be seen. There is no posterior shadowing and no calcification. Intramuscular lipomas may be larger and infiltrate between muscle fibres. Angiolipomas are small, often multiple, tender and hyperechoic.",
+          "doppler": "No or minimal internal vascularity (a few vessels may be seen). Prominent or chaotic vascularity is atypical and should raise concern.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Elliptical compressible subcutaneous mass parallel to skin",
+            "Thin echogenic striations parallel to skin",
+            "Absent or minimal vascularity",
+            "No shadowing or calcification"
+          ],
+          "report": "A 3.8 × 1.4 × 2.6 cm well-defined, elliptical, compressible, isoechoic lesion with thin internal echogenic striations parallel to the skin is seen in the subcutaneous plane of the right upper back, superficial to the fascia. No internal vascularity or calcification.",
+          "impression": "Right upper back subcutaneous lipoma.",
+          "ddx": [
+            "Well-differentiated liposarcoma / atypical lipomatous tumour (deep, large, thick septa, nodules)",
+            "Hibernoma",
+            "Epidermoid cyst",
+            "Haemangioma/vascular malformation",
+            "Pseudolipoma (fat herniation)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A small, superficial, compressible lesion with typical features is diagnosed with confidence on USG; deep or atypical lesions require MRI.",
+          "limitations": "Variable echogenicity and ill-defined margins can make lipomas blend with surrounding fat; USG cannot reliably distinguish deep lipoma from atypical lipomatous tumour/well-differentiated liposarcoma.",
+          "next_investigations": "None for typical small superficial lipomas; MRI for lesions >5 cm, deep, growing, painful, with thick septa, nodular or vascular components.",
+          "hindi_explanation": "लाइपोमा चर्बी की नरम, धीरे बढ़ने वाली गैर-कैंसर गाँठ है जो त्वचा के नीचे होती है। USG में यह त्वचा के समानांतर अंडाकार गाँठ दिखती है जिसमें पतली चमकीली रेखाएँ होती हैं, दबाने पर दबती है और अंदर खून का बहाव नहीं होता।",
+          "pearl": "Superficial, small, compressible, with parallel echogenic striations and no flow = lipoma; deep, large or nodular fatty masses need MRI to exclude liposarcoma.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-epidermoid-cyst",
+          "name": "Epidermoid cyst",
+          "alt_names": "Epidermal inclusion cyst; sebaceous cyst (misnomer); infundibular cyst; ruptured epidermoid cyst",
+          "hindi_name": "एपिडर्मॉइड सिस्ट – त्वचा के नीचे केराटिन भरी गाँठ ('सिबेशियस सिस्ट')",
+          "organ": "Skin and subcutaneous tissue",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "The dermis is a thin echogenic layer with hypoechoic subcutaneous fat beneath, without focal lesions.",
+          "abnormal": "A common keratin-filled cyst lined by squamous epithelium, often on the face, neck, trunk and scalp, frequently with a central punctum. USG shows a well-defined, round or oval lesion in the dermis/subcutaneous tissue, hypoechoic to mildly echogenic with diffuse internal echoes (keratin) that can give a 'pseudotestis' appearance; posterior acoustic enhancement; and often a thin hypoechoic tract connecting it to the skin surface (punctum). Laminated keratin may produce concentric rings ('onion-ring' appearance). Internal linear echogenic reflectors or hypoechoic clefts may be seen. A ruptured cyst has lobulated, irregular margins, surrounding inflammatory change and peripheral hyperaemia, and may mimic an abscess or tumour.",
+          "doppler": "No internal vascularity in uncomplicated cysts; peripheral hyperaemia after rupture or infection.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "'Pseudotestis' – homogeneous internal echoes resembling testis",
+            "'Onion-ring' laminated pattern",
+            "Tract/punctum to skin surface",
+            "Posterior acoustic enhancement",
+            "No internal flow"
+          ],
+          "report": "A 1.8 × 1.2 × 1.1 cm well-defined oval lesion with homogeneous low-level internal echoes, posterior acoustic enhancement and a thin hypoechoic tract to the skin surface is seen in the dermis/subcutaneous tissue of the left upper back. No internal vascularity.",
+          "impression": "Left upper back epidermoid (epidermal inclusion) cyst.",
+          "ddx": [
+            "Lipoma",
+            "Pilomatricoma (calcified, children)",
+            "Abscess (for ruptured cyst)",
+            "Dermoid cyst",
+            "Solid skin adnexal tumour"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical intradermal/subcutaneous location, internal echoes, enhancement, punctum and absent flow are characteristic.",
+          "limitations": "Ruptured or infected cysts can mimic abscess or solid tumours; atypical lesions or lesions with internal flow need further evaluation.",
+          "next_investigations": "Usually none; follow-up or MRI/biopsy if internal vascularity, rapid growth or atypical features; surgical referral for symptomatic cysts.",
+          "hindi_explanation": "एपिडर्मॉइड सिस्ट त्वचा के नीचे बनने वाली थैली है जिसमें केराटिन (त्वचा का मृत पदार्थ) भरा होता है; अक्सर इसके ऊपर छोटा काला छेद (punctum) होता है। USG में यह गोल गाँठ दिखती है जिसमें हल्की एक-समान गूँज होती है, कभी-कभी प्याज़ की परतों जैसी, और अंदर खून का बहाव नहीं होता।",
+          "pearl": "A subcutaneous 'mass' with internal echoes, posterior enhancement, a tract to the skin and no Doppler flow is an epidermoid cyst, not a solid tumour.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-vascular-anomaly",
+          "name": "Vascular malformation / haemangioma",
+          "alt_names": "Vascular anomalies (ISSVA): infantile haemangioma, congenital haemangioma (RICH/NICH); venous malformation; lymphatic malformation; arteriovenous malformation (AVM); intramuscular 'haemangioma' (usually a venous malformation)",
+          "hindi_name": "वैस्कुलर मैलफ़ॉर्मेशन / हीमैंजियोमा – खून की नलियों से बनी गाँठ",
+          "organ": "Soft tissues",
+          "tags": [
+            "Vascular",
+            "Congenital",
+            "Benign",
+            "Paediatric"
+          ],
+          "normal": "Normal soft tissues contain discrete arteries and veins of normal calibre without masses or tangled vascular channels.",
+          "abnormal": "The ISSVA classification separates vascular TUMOURS (endothelial proliferation) from vascular MALFORMATIONS (structural errors, present at birth, growing with the child, never involuting). Infantile haemangioma: appears in the first weeks of life, proliferates during the first year, then slowly involutes; USG shows a well-defined solid, hypo- or hyperechoic lobulated mass with high vessel density. Venous malformation (commonest malformation): compressible, hypoechoic or heterogeneous mass with tubular/sinusoidal anechoic channels, phleboliths (echogenic foci with shadowing, highly characteristic), and slow flow. Lymphatic malformation: cysts with septa and no internal flow (macro- or microcystic). AVM: no discrete solid mass, but a tangle of tortuous high-flow vessels with enlarged feeding arteries and arterialised draining veins.",
+          "doppler": "Infantile haemangioma: high vessel density with arterial and venous flow; low-resistance arterial waveforms. Venous malformation: little or no detectable flow at rest; slow monophasic venous flow appearing on compression/release or Valsalva. Lymphatic: no flow except septa. AVM: high-velocity, low-resistance arterial flow, arterialised venous flow, colour aliasing and tissue vibration.",
+          "advanced": "",
+          "grading": "ISSVA classification: vascular tumours (benign, locally aggressive, malignant) versus malformations (simple – capillary, lymphatic, venous, arteriovenous; combined; of major named vessels; associated with other anomalies). Slow-flow vs fast-flow categorisation guides management.",
+          "signs": [
+            "Phleboliths – echogenic foci with shadowing (venous malformation)",
+            "Compressible anechoic channels with slow flow on augmentation",
+            "Solid mass with high vessel density (infantile haemangioma)",
+            "Tangle of high-flow vessels without solid mass (AVM)"
+          ],
+          "report": "A 4.5 × 2.0 × 3.0 cm ill-defined, compressible, heterogeneous lesion with multiple tubular anechoic channels and two echogenic foci with posterior shadowing (phleboliths) is seen within the left vastus lateralis. Colour Doppler shows no flow at rest, with slow venous flow on compression–release. No arterial feeder.",
+          "impression": "Left vastus lateralis slow-flow vascular malformation – venous malformation (commonly called intramuscular haemangioma); MRI for extent.",
+          "ddx": [
+            "Infantile haemangioma (vs malformation – history of appearance and involution)",
+            "Arteriovenous malformation",
+            "Lymphatic malformation",
+            "Soft-tissue sarcoma with vascularity",
+            "Kaposiform haemangioendothelioma (child, with platelet consumption)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG with Doppler characterises most vascular anomalies as high- or low-flow lesions, but extent and treatment planning need MRI.",
+          "limitations": "Deep and extensive lesions cannot be fully mapped; slow flow may not be detected; atypical solid vascular masses must be distinguished from malignant tumours.",
+          "next_investigations": "MRI with contrast (and MR angiography for high-flow lesions) for extent; referral to a multidisciplinary vascular anomalies team; biopsy if atypical features or uncertain diagnosis; coagulation profile (D-dimer, fibrinogen) for extensive venous malformations.",
+          "hindi_explanation": "खून की नलियों की गाँठें दो तरह की होती हैं – हीमैंजियोमा, जो बच्चे में जन्म के बाद बढ़ता है और फिर धीरे-धीरे छोटा हो जाता है, और vascular malformation, जो जन्म से होती है और अपने आप ठीक नहीं होती। USG और Doppler से पता चलता है कि उसमें खून का बहाव धीमा है या तेज़; नसों वाली गाँठ में छोटे कैल्शियम के पत्थर (phlebolith) दिखते हैं।",
+          "pearl": "Phleboliths within a compressible soft-tissue mass are virtually diagnostic of a venous malformation.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "msk-sarcoma",
+          "name": "Soft-tissue sarcoma",
+          "alt_names": "Undifferentiated pleomorphic sarcoma; liposarcoma; synovial sarcoma; leiomyosarcoma; myxofibrosarcoma; MPNST; rhabdomyosarcoma (children)",
+          "hindi_name": "सॉफ़्ट टिशू सार्कोमा – कोमल ऊतक (मांसपेशी, चर्बी आदि) का कैंसर",
+          "organ": "Soft tissues",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "Normal muscle compartments are symmetrical, with intact fascial planes and no masses.",
+          "abnormal": "Rare malignant tumours of mesenchymal origin, most often in the thigh, as a painless enlarging mass in adults; rhabdomyosarcoma is the commonest in children. USG typically shows a large (often >5 cm), deep (subfascial/intramuscular), solid, heterogeneous, predominantly hypoechoic mass with lobulated or infiltrative margins, areas of necrosis or haemorrhage (cystic spaces), and sometimes calcification (e.g. synovial sarcoma). Myxoid tumours may look almost cystic (hypoechoic with enhancement) – Doppler shows they are solid. Synovial sarcoma, typically in young adults near (but not within) the knee or ankle, can appear well-defined and slow-growing, mimicking a benign lesion. Relation to neurovascular bundle and bone should be described.",
+          "doppler": "Internal, often disorganised (chaotic) vascularity with irregular vessels; necrotic and myxoid areas may be avascular. Doppler distinguishes solid myxoid tissue from cysts.",
+          "advanced": "CEUS can show heterogeneous enhancement and help target viable tissue for biopsy (specialised use).",
+          "grading": "Histological grading (FNCLCC grade 1–3) and AJCC staging are pathological/cross-sectional – not sonographic.",
+          "signs": [
+            "Large deep heterogeneous hypoechoic mass",
+            "Internal chaotic vascularity",
+            "Necrosis or haemorrhage within solid mass",
+            "Pseudocystic myxoid tumour with internal flow",
+            "Infiltration of fascia/neurovascular bundle"
+          ],
+          "report": "A 9.4 × 6.8 × 6.0 cm lobulated, heterogeneous, predominantly hypoechoic solid mass with cystic/necrotic areas and internal chaotic vascularity is seen deep to the fascia in the posterior compartment of the right thigh, abutting the sciatic neurovascular bundle. Femoral cortex appears intact.",
+          "impression": "Large deep heterogeneous vascular soft-tissue mass of right thigh – highly suspicious for soft-tissue sarcoma; urgent MRI and referral to a sarcoma centre for biopsy planning.",
+          "ddx": [
+            "Haematoma (organising)",
+            "Abscess",
+            "Benign nerve sheath tumour",
+            "Myositis ossificans",
+            "Lymphoma/metastasis",
+            "Deep lipoma or atypical lipomatous tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG raises suspicion through red-flag features and can guide biopsy, but diagnosis requires histology and staging needs MRI and CT.",
+          "limitations": "Cannot reliably distinguish sarcoma from benign tumours, determine subtype or define full local extent; well-defined slow-growing sarcomas may be falsely reassuring.",
+          "next_investigations": "Contrast MRI for local staging; core needle biopsy planned with, or performed at, a sarcoma centre (biopsy tract placement matters for surgery); CT chest for lung metastases; PET-CT in selected cases.",
+          "hindi_explanation": "सार्कोमा मांसपेशी, चर्बी, नस या अन्य कोमल ऊतकों का दुर्लभ कैंसर है, जो अक्सर जाँघ में बढ़ती हुई बिना दर्द की गाँठ के रूप में आता है। USG में यह बड़ी, मांसपेशी के अंदर गहरी, असमान गाँठ दिखती है जिसमें बेतरतीब खून की नलियाँ और मरे हुए हिस्से होते हैं। पक्का निदान biopsy से होता है।",
+          "pearl": "A 'haematoma' or 'cyst' with internal flow in a deep location may be a sarcoma – myxoid sarcomas can look almost cystic on grey-scale.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

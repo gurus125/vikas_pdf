@@ -1,0 +1,2146 @@
+{
+  "chapter_id": "gynae",
+  "chapter_no": 8,
+  "chapter_title": "Female Reproductive System (Gynaecology)",
+  "chapter_hindi": "स्त्री प्रजनन तंत्र (गायनेकोलॉजी) – गर्भाशय, अंडाशय, नलियाँ और श्रोणि",
+  "volume": 3,
+  "intro": "The female pelvis is examined by two complementary routes. Transabdominal sonography (TAS) uses a curvilinear 2–5 MHz probe through a moderately full urinary bladder, which acts as an acoustic window, displaces bowel and straightens an anteverted uterus; it gives a wide field of view for large masses, fluid above the fundus and the kidneys, and is the only route in children, virgins and women who decline an internal scan. Transvaginal sonography (TVS) uses a 5–9 MHz (often up to 12 MHz) endocavitary probe with an EMPTY bladder; it gives far better resolution of the endometrium, ovaries, follicles and adnexal masses, but a limited field of view (masses above the pelvic brim may be missed). Transperineal/translabial and transrectal routes are alternatives. The normal uterus is pear-shaped with homogeneous medium-level myometrium; in reproductive age it measures about 7–9 cm long with a corpus:cervix ratio of about 2:1. The endometrium changes through the cycle: thin echogenic line during menses (about 1–4 mm); trilaminar ‘triple-line’ pattern in the proliferative phase (about 5–11 mm); thick, uniformly echogenic secretory endometrium after ovulation (about 7–16 mm). Endometrial thickness is the double-layer measurement in the mid-sagittal plane, excluding any cavity fluid, and must always be interpreted with the cycle day, menopausal status, hormone therapy and bleeding history. Normal ovaries lie in the ovarian fossa near the internal iliac vessels and contain follicles; a dominant follicle reaches about 2–2.5 cm before ovulation and is followed by a corpus luteum.",
+  "intro_hindi": "महिला श्रोणि (pelvis) की जाँच दो तरीकों से होती है – पेट के ऊपर से (TAS), जिसमें मूत्राशय भरा होना चाहिए, और योनि के रास्ते (TVS), जिसमें मूत्राशय खाली होना चाहिए और तस्वीर ज़्यादा साफ़ आती है। गर्भाशय की अंदरूनी परत (endometrium) मासिक चक्र के साथ बदलती है – माहवारी में पतली, बीच के दिनों में तीन-रेखा वाली और ओव्यूलेशन के बाद मोटी व चमकीली। इसलिए हर रिपोर्ट में माहवारी का दिन और रजोनिवृत्ति (menopause) की स्थिति ज़रूर लिखनी चाहिए।",
+  "technique_points": [
+    "Always record last menstrual period / cycle day, menopausal status, hormone therapy (HRT, tamoxifen, ovulation induction), pregnancy test result and any IUCD.",
+    "TAS first with a comfortably full bladder for overview (large masses, fluid above fundus, kidneys for hydronephrosis); then TVS with an empty bladder for detail, after verbal consent and with a chaperone.",
+    "Measure the uterus in three planes (length, AP, transverse) and the endometrium as double-layer thickness on the mid-sagittal image at its thickest point, excluding intracavitary fluid.",
+    "Measure each ovary in three planes and calculate volume (0.523 × L × W × H); count follicles when PCOM is a question; describe any adnexal lesion with O-RADS / IOTA lexicon (unilocular, multilocular, solid component, papillary projection, colour score).",
+    "Use colour/power Doppler with low PRF and low wall filter for ovarian and endometrial vascularity; use spectral Doppler for arterial and venous waveforms (e.g. suspected torsion).",
+    "Use the probe actively: gentle pressure for site-specific tenderness, mobility of ovaries (sliding sign) and to separate a lesion from the ovary (paraovarian cyst, tubal ectopic).",
+    "3D ultrasound with a reconstructed coronal plane of the uterus is the preferred US method for congenital uterine anomalies and IUCD position; saline infusion sonohysterography (SIS) clarifies focal endometrial lesions.",
+    "Survey the pouch of Douglas, both paracolic gutters and Morison's pouch for free fluid, and the kidneys for hydronephrosis when a pelvic mass is found."
+  ],
+  "sections": [
+    {
+      "title": "Uterus – myometrium",
+      "diseases": [
+        {
+          "id": "gyn-fibroid",
+          "name": "Uterine fibroid (leiomyoma)",
+          "alt_names": "Leiomyoma; myoma; fibromyoma",
+          "hindi_name": "फाइब्रॉइड – गर्भाशय की मांसपेशी की गाँठ (रसौली)",
+          "organ": "Uterus",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal",
+            "Chronic"
+          ],
+          "normal": "Normal myometrium is homogeneous with medium-level echoes, the uterine outline is smooth and the endometrium is central and undistorted.",
+          "abnormal": "Well-defined, round or oval, usually hypoechoic (sometimes iso- or hyperechoic) solid mass with a whorled internal echotexture, causing a bulky, lobulated uterus. Typical features are edge (refractive) shadows and internal fan-shaped (‘venetian blind’) shadowing. Submucosal fibroids distort the endometrial echo; subserosal ones bulge the contour; pedunculated ones may lie in the adnexa. Degeneration changes the appearance: cystic/hyaline areas, calcification (peripheral rim or coarse, with dense shadowing, typical after menopause) or red degeneration (often in pregnancy, painful, heterogeneous).",
+          "doppler": "Colour Doppler typically shows circumferential (peripheral, rim) flow with a few vessels entering the lesion; a ‘bridging vessel’ from the uterus helps to prove uterine origin of a pedunculated subserosal fibroid. Degenerated fibroids may be avascular.",
+          "advanced": "3D US coronal view and saline infusion sonohysterography (SIS) define the submucosal component before hysteroscopic surgery. Elastography (fibroids usually stiffer than adenomyosis) is research/adjunct only.",
+          "grading": "FIGO (PALM-COEIN) leiomyoma sub-classification: 0 = pedunculated intracavitary; 1 = submucosal, <50% intramural; 2 = submucosal, ≥50% intramural; 3 = 100% intramural but contacts the endometrium; 4 = intramural; 5 = subserosal, ≥50% intramural; 6 = subserosal, <50% intramural; 7 = subserosal pedunculated; 8 = other (cervical, parasitic, broad-ligament). Hybrid lesions are written as two numbers, e.g. 2–5 (touching both endometrium and serosa).",
+          "signs": [
+            "Whorled hypoechoic solid mass",
+            "Edge shadowing and internal fan-shaped shadowing",
+            "Circumferential (rim) vascularity",
+            "Bridging vessel sign for pedunculated subserosal fibroid",
+            "Distortion of the endometrial echo by submucosal fibroid"
+          ],
+          "report": "Uterus is bulky (11.2 × 6.8 × 7.4 cm) with lobulated outline. A well-defined hypoechoic whorled lesion measuring 4.6 × 4.2 cm is seen in the posterior wall of the fundus, intramural in location (FIGO type 4), with edge shadowing and peripheral vascularity on colour Doppler. Endometrium is central and measures 7 mm.",
+          "impression": "Bulky uterus with an intramural posterior-wall fibroid (FIGO 4) measuring 4.6 cm.",
+          "ddx": [
+            "Adenomyoma / focal adenomyosis",
+            "Uterine sarcoma (leiomyosarcoma)",
+            "Solid adnexal mass (ovarian fibroma/thecoma, Brenner tumour) for pedunculated fibroid",
+            "Focal myometrial contraction (transient)",
+            "Endometrial polyp (for type 0 fibroid)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical fibroids are confidently diagnosed, counted, measured and mapped (FIGO type) on combined TAS and TVS.",
+          "limitations": "Very large or multiple fibroids limit penetration and mapping; pedunculated or broad-ligament fibroids can mimic ovarian masses; US cannot reliably separate an atypical fibroid from a sarcoma.",
+          "next_investigations": "SIS or hysteroscopy for submucosal mapping; MRI pelvis for mapping a large multifibroid uterus before myomectomy/embolisation, for uncertain origin, or when sarcoma is suspected.",
+          "hindi_explanation": "फाइब्रॉइड गर्भाशय की मांसपेशी से बनने वाली बहुत आम, अधिकतर साधारण (benign) गाँठ है। USG पर यह गोल, गहरी (hypoechoic) गाँठ दिखती है जिसके किनारों से परछाईं (shadow) बनती है, और डॉप्लर में इसके चारों ओर रक्त-प्रवाह दिखता है।",
+          "pearl": "The FIGO type matters clinically: types 0–2 (submucosal) are most linked with heavy menstrual bleeding and subfertility and are usually managed hysteroscopically.",
+          "refs": [
+            "MUSA",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-adenomyosis",
+          "name": "Adenomyosis",
+          "alt_names": "Uterine adenomyosis; diffuse adenomyosis; focal adenomyosis / adenomyoma; endometriosis interna (old term)",
+          "hindi_name": "एडिनोमायोसिस – गर्भाशय की मांसपेशी में अंदरूनी परत का घुस जाना",
+          "organ": "Uterus",
+          "tags": [
+            "Benign",
+            "Chronic",
+            "Diffuse",
+            "Acquired"
+          ],
+          "normal": "The normal myometrium is homogeneous; on TVS the inner myometrium (junctional zone) forms a thin, regular hypoechoic halo around the endometrium.",
+          "abnormal": "Globally enlarged, ‘globular’ uterus without a discrete mass, often with asymmetric thickening of the anterior and posterior walls (posterior more often). The myometrium is heterogeneous with small myometrial cysts, hyperechoic islands, echogenic subendometrial lines and buds, and fan-shaped (‘venetian blind’) shadowing. The endometrial–myometrial junction is irregular or interrupted and poorly defined. Focal adenomyosis/adenomyoma is a poorly marginated lesion that blends with surrounding myometrium.",
+          "doppler": "Translesional vascularity: vessels cross perpendicularly through the lesion, unlike the circumferential flow around a fibroid.",
+          "advanced": "3D US coronal view assesses the junctional zone (irregularity, interruption). Elastography (adenomyosis softer than fibroids) is investigational. MRI shows junctional zone thickening (commonly quoted ≥12 mm) and is the reference imaging test.",
+          "grading": "MUSA consensus (2015; revised definitions 2022) lists 8 features: asymmetric myometrial thickening, myometrial cysts, hyperechoic islands, fan-shaped shadowing, echogenic subendometrial lines and buds, translesional vascularity, irregular junctional zone, interrupted junctional zone. Revised MUSA treats cysts, hyperechoic islands and echogenic subendometrial lines/buds as ‘direct’ features; the report describes location, diffuse vs focal, extent and involved layers.",
+          "signs": [
+            "Globular, asymmetrically thickened uterus",
+            "Myometrial cysts",
+            "Hyperechoic islands",
+            "Fan-shaped (venetian-blind) shadowing without edge shadows",
+            "Echogenic subendometrial lines and buds",
+            "Translesional vascularity",
+            "Irregular or interrupted junctional zone"
+          ],
+          "report": "Uterus is bulky and globular (9.8 × 6.4 × 6.6 cm) with asymmetric thickening of the posterior myometrium (28 mm vs anterior 15 mm). Posterior myometrium is heterogeneous with small myometrial cysts, hyperechoic islands and fan-shaped shadowing; the junctional zone is irregular. No discrete fibroid. Colour Doppler shows translesional vascularity.",
+          "impression": "Sonographic features of diffuse adenomyosis, predominantly of the posterior wall (MUSA features present).",
+          "ddx": [
+            "Uterine fibroid (well-defined, edge shadowing, rim flow)",
+            "Myometrial contraction",
+            "Uterine sarcoma (rare)",
+            "Normal secretory-phase uterus"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "TVS using MUSA features has good accuracy comparable to MRI in expert hands, but definitive diagnosis is histological.",
+          "limitations": "Operator-dependent; coexisting fibroids and early or mild disease make interpretation difficult; TAS is insensitive.",
+          "next_investigations": "MRI pelvis when TVS is inconclusive, before uterus-sparing surgery, or to separate adenomyoma from fibroid; correlate with symptoms (dysmenorrhoea, heavy menstrual bleeding).",
+          "hindi_explanation": "एडिनोमायोसिस में गर्भाशय की अंदरूनी परत (endometrium) की ग्रंथियाँ मांसपेशी की दीवार में घुस जाती हैं, जिससे दर्दनाक माहवारी और ज़्यादा रक्तस्राव होता है। USG पर गर्भाशय गोल-मटोल और बड़ा, दीवार असमान मोटी, छोटे सिस्ट और पंखे जैसी परछाइयाँ दिखती हैं।",
+          "pearl": "Fan-shaped shadowing with NO edge shadow and vessels running THROUGH the lesion favour adenomyosis; a well-defined mass with edge shadows and rim flow favours fibroid.",
+          "refs": [
+            "MUSA",
+            "CALLEN",
+            "RADIOPAEDIA",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-uterine-sarcoma",
+          "name": "Uterine sarcoma / leiomyosarcoma",
+          "alt_names": "Leiomyosarcoma (LMS); endometrial stromal sarcoma; undifferentiated uterine sarcoma",
+          "hindi_name": "गर्भाशय का सारकोमा – मांसपेशी का दुर्लभ कैंसर",
+          "organ": "Uterus",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "Normal myometrium is homogeneous; benign fibroids are well-defined with edge shadowing and peripheral flow.",
+          "abnormal": "Usually a large, solitary, solid myometrial mass that is heterogeneous with irregular or ill-defined margins, central cystic/necrotic or haemorrhagic areas and little or no acoustic shadowing or calcification. Rapid growth, especially in a peri- or postmenopausal woman not on hormones, raises concern. Endometrial stromal sarcoma may appear as an endometrial/myometrial mass with worm-like extension into the myometrium.",
+          "doppler": "Often irregular, increased central (intralesional) vascularity, in contrast to the peripheral rim pattern of typical fibroids; this is not specific.",
+          "advanced": "No validated elastography or CEUS criteria. MRI with diffusion-weighted imaging and contrast is the preferred imaging test.",
+          "grading": "",
+          "signs": [
+            "Large heterogeneous solitary myometrial mass",
+            "Irregular margins and central necrosis/cystic areas",
+            "Absence of shadowing and calcification",
+            "Irregular central vascularity",
+            "Rapid growth (especially after menopause)"
+          ],
+          "report": "A large heterogeneous solid mass measuring 11.6 × 9.4 cm arises from the uterine fundus with irregular, ill-defined margins, central cystic/necrotic areas and no edge shadowing. Colour Doppler shows irregular internal vascularity. Endometrium cannot be separately defined. Mild free fluid in pouch of Douglas.",
+          "impression": "Large heterogeneous vascular uterine mass with necrosis – atypical for leiomyoma; uterine sarcoma cannot be excluded. MRI pelvis advised.",
+          "ddx": [
+            "Degenerated leiomyoma (most common mimic)",
+            "Cellular/atypical leiomyoma",
+            "Adenomyoma",
+            "Endometrial carcinoma / carcinosarcoma with myometrial invasion",
+            "Lymphoma (rare)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US can only raise suspicion from atypical features; there are no reliable sonographic criteria and diagnosis is histological.",
+          "limitations": "Overlap with degenerated fibroids is large; most rapidly growing ‘fibroids’ in premenopausal women are benign, and sarcoma is rarely recognised before surgery.",
+          "next_investigations": "MRI pelvis with DWI and contrast; CT chest/abdomen for staging if suspected; refer to gynaecological oncology before any morcellation.",
+          "hindi_explanation": "यह गर्भाशय की मांसपेशी का एक दुर्लभ कैंसर है जो साधारण फाइब्रॉइड जैसा दिख सकता है। USG पर बड़ी, असमान, अंदर से गली हुई (necrosis) और ज़्यादा रक्त-प्रवाह वाली गाँठ दिखे, खासकर रजोनिवृत्ति के बाद तेज़ी से बढ़ती हो, तो शक करना चाहिए और MRI करवाना चाहिए।",
+          "pearl": "A ‘fibroid’ that grows after menopause in a woman not on HRT should be treated as suspicious until proven otherwise.",
+          "refs": [
+            "MUSA",
+            "RUMACK",
+            "RADIOPAEDIA",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "gyn-caesarean-scar-niche",
+          "name": "Caesarean scar niche (isthmocele)",
+          "alt_names": "Isthmocele; caesarean scar defect; uterine niche",
+          "hindi_name": "सिज़ेरियन निशान का गड्ढा (आइस्थमोसील)",
+          "organ": "Uterus",
+          "tags": [
+            "Acquired",
+            "Iatrogenic",
+            "Focal",
+            "Chronic"
+          ],
+          "normal": "After caesarean section a healed scar is a thin linear echogenic line in the anterior lower uterine segment with full-thickness myometrium over it.",
+          "abnormal": "A triangular, wedge-shaped or rounded anechoic indentation in the anterior wall of the lower uterine segment/isthmus at the site of the scar, communicating with the cavity, with thinning of the overlying (residual) myometrium. Fluid or blood may collect in the niche, especially in the post-menstrual phase, and it is best seen with a retroflexed or retroverted uterus.",
+          "doppler": "Not required; helps to exclude a vascular lesion (e.g. caesarean scar pregnancy remnant).",
+          "advanced": "Saline or gel infusion sonohysterography outlines the niche and improves measurement.",
+          "grading": "European Niche Taskforce (2019): niche = indentation at the scar site with depth of at least 2 mm. Measure length, depth, width, residual myometrial thickness (RMT) and adjacent myometrial thickness in sagittal and transverse planes; branches and distance to the vesico-vaginal fold are also recorded.",
+          "signs": [
+            "Anechoic triangular defect in anterior lower uterine segment",
+            "Thin residual myometrium over scar",
+            "Fluid/blood trapped in the niche"
+          ],
+          "report": "In the anterior wall of the lower uterine segment, at the site of the previous caesarean scar, a triangular anechoic niche communicating with the endometrial cavity is seen, measuring 6 mm depth × 5 mm length × 8 mm width; residual myometrial thickness over it is 3 mm.",
+          "impression": "Caesarean scar niche (isthmocele) with residual myometrial thickness of 3 mm.",
+          "ddx": [
+            "Nabothian cyst near isthmus",
+            "Caesarean scar pregnancy (if β-hCG positive)",
+            "Fluid in lower cavity from cervical stenosis"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "TVS (with or without SIS) directly shows and measures the defect; clinical relevance depends on symptoms.",
+          "limitations": "Measurements vary with bladder filling, uterine position and technique; small niches are common and often asymptomatic.",
+          "next_investigations": "SIS or gel instillation sonography for accurate measurement; hysteroscopy if symptomatic (postmenstrual spotting, subfertility); always exclude scar pregnancy in early pregnancy.",
+          "hindi_explanation": "पहले हुए सिज़ेरियन ऑपरेशन के निशान पर गर्भाशय की सामने की दीवार में एक छोटा गड्ढा बन सकता है। USG पर यह त्रिकोण आकार की काली (anechoic) जगह दिखती है और इसके ऊपर की मांसपेशी पतली हो जाती है; इससे माहवारी के बाद हल्का खून आना हो सकता है।",
+          "pearl": "In an early pregnancy with a previous caesarean, always check whether the sac is implanted in the niche – caesarean scar pregnancy carries a high risk of rupture and haemorrhage.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Endometrium & cavity",
+      "diseases": [
+        {
+          "id": "gyn-endometrial-hyperplasia",
+          "name": "Endometrial hyperplasia",
+          "alt_names": "Hyperplasia without atypia; atypical hyperplasia / endometrial intraepithelial neoplasia (EIN)",
+          "hindi_name": "एंडोमेट्रियल हाइपरप्लेसिया – गर्भाशय की अंदरूनी परत का ज़्यादा मोटा होना",
+          "organ": "Uterus (endometrium)",
+          "tags": [
+            "Premalignant",
+            "Acquired",
+            "Diffuse",
+            "Chronic"
+          ],
+          "normal": "Endometrial thickness depends on cycle phase (menstrual about 1–4 mm, proliferative about 5–11 mm, secretory about 7–16 mm); after menopause it is usually ≤4–5 mm.",
+          "abnormal": "Endometrium is thicker than expected for the phase or menopausal status, usually diffusely and symmetrically, with homogeneous increased echogenicity; small cystic spaces may be present (especially in cystic glandular hyperplasia). The endometrial–myometrial interface is regular and intact. Focal hyperplasia can mimic a polyp.",
+          "doppler": "No flow or scattered, dispersed vessels without a single feeding vessel; multiple multifocal irregular vessels should raise concern for carcinoma.",
+          "advanced": "SIS distinguishes diffuse thickening from focal lesions; 3D US is optional.",
+          "grading": "Histological (WHO 2014/2020): hyperplasia without atypia vs atypical hyperplasia/EIN. Not graded by US. Commonly quoted postmenopausal thresholds: with bleeding, ET ≤4 mm (ACOG; ≤5 mm in some guidelines) makes significant pathology unlikely; without bleeding, an ET >11 mm is commonly quoted as warranting further evaluation.",
+          "signs": [
+            "Diffuse uniform echogenic thickening",
+            "Small cystic spaces within endometrium",
+            "Intact endometrial–myometrial interface"
+          ],
+          "report": "Endometrium is diffusely thickened, measuring 16 mm (double layer), with homogeneous echogenicity and a few tiny cystic spaces. Endometrial–myometrial interface is regular. No focal intracavitary lesion. No abnormal vascularity on colour Doppler.",
+          "impression": "Diffusely thickened endometrium (16 mm) – endometrial hyperplasia to be ruled out; histopathological correlation advised.",
+          "ddx": [
+            "Normal secretory endometrium",
+            "Endometrial polyp",
+            "Endometrial carcinoma",
+            "Tamoxifen-related change",
+            "Early pregnancy / retained products (check β-hCG)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US detects endometrial thickening but cannot separate hyperplasia from polyp or carcinoma; diagnosis is histological.",
+          "limitations": "Thickness overlaps widely between benign and malignant conditions; axial uterus, fibroids and adenomyosis hamper measurement; menstrual phase must be known.",
+          "next_investigations": "Endometrial sampling (pipelle biopsy) or hysteroscopy with directed biopsy; SIS if a focal lesion is suspected.",
+          "hindi_explanation": "इस स्थिति में हॉर्मोन (estrogen) के ज़्यादा असर से गर्भाशय की अंदरूनी परत ज़रूरत से ज़्यादा मोटी हो जाती है। USG पर परत मोटी और चमकीली दिखती है, पर यह साधारण है या कैंसर की ओर बढ़ रही है, यह केवल बायोप्सी से पता चलता है।",
+          "pearl": "Unopposed oestrogen (obesity, PCOS, anovulation, oestrogen-secreting granulosa cell tumour or thecoma) is the classic cause – look at the ovaries when the endometrium is thick.",
+          "refs": [
+            "IETA",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-endometrial-polyp",
+          "name": "Endometrial polyp",
+          "alt_names": "Uterine polyp; endometrial adenomatous polyp",
+          "hindi_name": "एंडोमेट्रियल पॉलिप – गर्भाशय की अंदरूनी परत का मस्सा",
+          "organ": "Uterus (endometrium)",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "Normal endometrium has a symmetric, uniform echo with a straight central midline echo.",
+          "abnormal": "Focal, round or oval, usually homogeneous hyperechoic lesion within the endometrium or cavity, with preserved endometrial–myometrial interface. It may contain small cystic spaces, distorts or displaces the midline echo and is best seen in the proliferative phase or outlined by fluid. Polyps may be single or multiple, sessile or pedunculated, and may prolapse into the cervix.",
+          "doppler": "Feeding-vessel (pedicle artery) sign: a single vessel entering the lesion from its base/stalk – characteristic of polyps.",
+          "advanced": "Saline infusion sonohysterography outlines a smooth echogenic lesion on a stalk arising from the endometrium, with an intact overlying endometrium; 3D coronal view helps localise.",
+          "grading": "IETA terminology: describe as regular extended lesion, defined by the ‘bright edge’, single vessel (pedicle artery) and position of the stalk.",
+          "signs": [
+            "Feeding-vessel / pedicle artery sign",
+            "Bright edge sign (echogenic interface around the polyp)",
+            "Focal echogenic intracavitary lesion with cystic spaces",
+            "Interrupted or displaced midline echo"
+          ],
+          "report": "A well-defined oval hyperechoic lesion measuring 12 × 8 mm with tiny cystic spaces is seen in the endometrial cavity at the fundus. A single feeding vessel is seen entering it from the posterior wall on colour Doppler. Endometrial–myometrial interface is preserved.",
+          "impression": "Focal echogenic intracavitary lesion with a single feeding vessel – suggestive of an endometrial polyp.",
+          "ddx": [
+            "Submucosal fibroid (FIGO 0/1: hypoechoic, shadowing, circumferential flow)",
+            "Focal endometrial hyperplasia",
+            "Endometrial carcinoma",
+            "Blood clot (no flow, changes shape)",
+            "Retained products of conception"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A focal echogenic lesion with a single feeding vessel strongly suggests polyp, especially on SIS, but histology is needed to exclude atypia or malignancy.",
+          "limitations": "Small polyps can be hidden in thick secretory endometrium; scan in the early proliferative phase in premenopausal women.",
+          "next_investigations": "SIS for confirmation; hysteroscopic polypectomy with histology, particularly in postmenopausal or symptomatic women.",
+          "hindi_explanation": "पॉलिप गर्भाशय की अंदरूनी परत से निकला एक छोटा मुलायम उभार है जो बीच-बीच में खून आने या बाँझपन का कारण बन सकता है। USG पर यह परत के अंदर एक चमकीला गोल धब्बा दिखता है, और डॉप्लर में इसकी डंडी से आती एक ही रक्त-नली (feeding vessel) दिखती है।",
+          "pearl": "Single feeding vessel = polyp; circumferential flow with shadowing = submucosal fibroid; multiple irregular vessels = think carcinoma.",
+          "refs": [
+            "IETA",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-endometrial-carcinoma",
+          "name": "Endometrial carcinoma",
+          "alt_names": "Carcinoma endometrium; uterine corpus cancer; endometrioid adenocarcinoma",
+          "hindi_name": "एंडोमेट्रियल कैंसर – गर्भाशय की अंदरूनी परत का कैंसर",
+          "organ": "Uterus (endometrium)",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "In a postmenopausal woman the endometrium is a thin (usually ≤4–5 mm), uniform echogenic line with a clear interface to the myometrium.",
+          "abnormal": "Thickened endometrium (focal or diffuse) that is heterogeneous (mixed echogenicity), with an irregular, interrupted or ill-defined endometrial–myometrial interface. Polypoid intracavitary mass, intracavitary fluid (haematometra/pyometra from cervical involvement) and a bulky uterus may be seen. Hypoechoic tongues into the myometrium suggest myometrial invasion; extension into the cervical stroma, adnexal masses, ascites and pelvic nodes may be visible in advanced disease.",
+          "doppler": "Multiple vessels, often multifocal origin with irregular, branching course (IETA ‘multiple multifocal’ pattern); low-impedance flow is non-specific.",
+          "advanced": "Expert TVS can estimate depth of myometrial invasion (<50% vs ≥50%) and cervical stromal invasion with accuracy approaching MRI; 3D US is optional.",
+          "grading": "Postmenopausal bleeding triage: double-layer ET ≤4 mm (ACOG; ≤5 mm in some guidelines/SRU) has a very high negative predictive value for carcinoma; thicker or poorly seen endometrium needs tissue sampling. Staging is surgical/pathological (FIGO 2009/2023), MRI being the preferred imaging.",
+          "signs": [
+            "Thickened heterogeneous endometrium in postmenopausal bleeding",
+            "Irregular/interrupted endometrial–myometrial junction",
+            "Multiple multifocal vessels on Doppler",
+            "Intracavitary fluid with thickened irregular endometrium",
+            "Hypoechoic myometrial infiltration"
+          ],
+          "report": "Uterus measures 7.8 × 4.6 × 5.0 cm. Endometrium is thickened (19 mm) and heterogeneous with an irregular, poorly defined endometrial–myometrial interface in the posterior wall, where the lesion appears to extend into the inner half of the myometrium. Colour Doppler shows multiple irregular vessels within the endometrium. Cervix and both ovaries appear normal. No ascites.",
+          "impression": "Thickened heterogeneous vascular endometrium with irregular endomyometrial junction in a postmenopausal woman – suspicious for endometrial carcinoma; histopathological correlation and MRI staging advised.",
+          "ddx": [
+            "Endometrial hyperplasia",
+            "Endometrial polyp",
+            "Submucosal fibroid",
+            "Tamoxifen-related endometrial change",
+            "Carcinosarcoma / uterine sarcoma",
+            "Cervical carcinoma extending upwards"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "TVS triages postmenopausal bleeding (thin endometrium = low risk) and raises suspicion, but diagnosis requires histology.",
+          "limitations": "Thresholds do not apply to asymptomatic women, women on HRT or tamoxifen in the same way; the endometrium cannot be measured reliably in some women (fibroids, adenomyosis, axial uterus); a thin endometrium does not exclude non-endometrioid (type II) cancers if bleeding persists.",
+          "next_investigations": "Endometrial biopsy / hysteroscopy for tissue diagnosis; MRI pelvis for local staging; CT chest/abdomen for high-risk histology.",
+          "hindi_explanation": "यह गर्भाशय की अंदरूनी परत का कैंसर है, जो आमतौर पर रजोनिवृत्ति के बाद खून आने से पता चलता है। USG पर परत 4–5 mm से ज़्यादा मोटी, असमान और ज़्यादा रक्त-प्रवाह वाली दिखती है; पक्की पहचान बायोप्सी से ही होती है।",
+          "pearl": "Any postmenopausal bleeding + endometrial thickness >4 mm (commonly quoted 4–5 mm) = tissue sampling; persistent bleeding needs sampling even if the endometrium is thin.",
+          "refs": [
+            "IETA",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-tamoxifen-endometrium",
+          "name": "Tamoxifen-related endometrial change",
+          "alt_names": "Tamoxifen endometrium; tamoxifen-associated subendometrial cystic change",
+          "hindi_name": "टैमॉक्सिफ़ेन दवा से गर्भाशय की परत में बदलाव",
+          "organ": "Uterus (endometrium)",
+          "tags": [
+            "Iatrogenic",
+            "Acquired",
+            "Chronic"
+          ],
+          "normal": "Postmenopausal endometrium is usually ≤4–5 mm, smooth and uniform.",
+          "abnormal": "Apparent endometrial thickening that is heterogeneous with multiple small cystic spaces, often lying in the subendometrial (inner myometrial) region rather than in the endometrium itself. True pathology is also more common: polyps (often large and cystic), hyperplasia and, less often, carcinoma or sarcoma.",
+          "doppler": "Cystic subendometrial change is usually poorly vascular; a feeding vessel suggests a polyp; multiple irregular vessels raise concern for malignancy.",
+          "advanced": "SIS is very useful: it shows a thin true endometrium over subendometrial cysts, or demonstrates a polyp.",
+          "grading": "",
+          "signs": [
+            "Heterogeneous ‘thickened’ endometrium with multiple small cysts",
+            "Subendometrial cystic change with thin true endometrium on SIS",
+            "Associated large cystic polyps"
+          ],
+          "report": "In this patient on tamoxifen, the endometrial complex measures 12 mm and is heterogeneous with multiple small cystic spaces, largely subendometrial in location. No focal vascular lesion is seen on colour Doppler.",
+          "impression": "Heterogeneous cystic endometrial/subendometrial thickening consistent with tamoxifen-related change; correlate clinically, SIS/hysteroscopy if bleeding.",
+          "ddx": [
+            "Endometrial polyp",
+            "Endometrial hyperplasia",
+            "Endometrial carcinoma",
+            "Adenomyosis"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US shows the expected pattern but cannot exclude polyp, hyperplasia or carcinoma, so findings are read with symptoms.",
+          "limitations": "Endometrial thickness thresholds used for other postmenopausal women perform poorly in tamoxifen users; routine screening of asymptomatic users with TVS is not recommended by most guidelines.",
+          "next_investigations": "Investigate any abnormal bleeding with SIS/hysteroscopy and biopsy; liaise with oncology team.",
+          "hindi_explanation": "स्तन कैंसर में दी जाने वाली दवा टैमॉक्सिफ़ेन गर्भाशय की परत पर हल्का estrogen जैसा असर करती है। USG पर परत मोटी और छोटे-छोटे सिस्ट वाली दिखती है; ज़्यादातर यह परत के नीचे का बदलाव होता है, पर पॉलिप या कैंसर का खतरा भी बढ़ जाता है।",
+          "pearl": "In tamoxifen users, investigate symptoms (bleeding), not numbers – the ‘thick’ endometrium is often subendometrial cysts.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-rpoc",
+          "name": "Retained products of conception (RPOC)",
+          "alt_names": "Retained placental tissue; incomplete miscarriage; retained placenta",
+          "hindi_name": "गर्भ के बचे हुए अंश (RPOC) – गर्भपात/प्रसव के बाद गर्भाशय में बचा ऊतक",
+          "organ": "Uterus (cavity)",
+          "tags": [
+            "Obstetric",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "After miscarriage or delivery the cavity becomes an empty, thin echogenic line, sometimes with a little fluid or avascular clot.",
+          "abnormal": "An echogenic or heterogeneous mass in the endometrial cavity (most sensitive finding), often with thickened endometrial complex; commonly quoted thickness thresholds of about 10 mm are used but vary. Calcification may be present in long-standing retention.",
+          "doppler": "Vascularity within the mass that is continuous with the underlying myometrium strongly supports RPOC; avascular material may be clot or avascular RPOC. Marked high-velocity, low-resistance flow in the adjacent myometrium (enhanced myometrial vascularity) may be seen and can mimic an AVM.",
+          "advanced": "",
+          "grading": "Some authors grade RPOC vascularity semi-quantitatively (from avascular to markedly vascular); no universally accepted US grading.",
+          "signs": [
+            "Echogenic intracavitary mass",
+            "Vascular flow in the mass connected to myometrium",
+            "Thickened heterogeneous endometrial complex"
+          ],
+          "report": "Ten days after vaginal delivery, the endometrial cavity contains a heterogeneous echogenic mass measuring 3.2 × 2.4 cm in the fundal region with internal vascularity continuous with the posterior myometrium on colour Doppler. No free fluid.",
+          "impression": "Vascular echogenic intracavitary mass – consistent with retained products of conception.",
+          "ddx": [
+            "Blood clot (avascular, may move)",
+            "Gestational trophoblastic disease (check β-hCG)",
+            "Uterine AVM / enhanced myometrial vascularity",
+            "Endometritis",
+            "Placenta accreta spectrum remnant"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A vascular echogenic mass is highly suggestive, but avascular RPOC and clot overlap; clinical findings and hCG matter.",
+          "limitations": "Normal postpartum cavity may contain echogenic debris; absence of flow does not exclude RPOC.",
+          "next_investigations": "Serum β-hCG; follow-up scan or evacuation/hysteroscopic removal with histology as clinically indicated; MRI rarely for suspected accreta.",
+          "hindi_explanation": "गर्भपात या प्रसव के बाद अगर नाल (placenta) या गर्भ का कुछ हिस्सा गर्भाशय में रह जाए तो उसे RPOC कहते हैं, जिससे खून आता रहता है या संक्रमण होता है। USG पर गर्भाशय के अंदर चमकीली गाँठ दिखती है, जिसमें डॉप्लर पर रक्त-प्रवाह होता है।",
+          "pearl": "Echogenic mass + vascularity continuous with myometrium = RPOC until proven otherwise; avascular, layering material that moves is usually clot.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-asherman-syndrome",
+          "name": "Asherman syndrome (intrauterine adhesions)",
+          "alt_names": "Intrauterine synechiae; intrauterine adhesions",
+          "hindi_name": "एशरमैन सिंड्रोम – गर्भाशय के अंदर चिपकाव",
+          "organ": "Uterus (cavity)",
+          "tags": [
+            "Acquired",
+            "Iatrogenic",
+            "Chronic"
+          ],
+          "normal": "The endometrium is continuous, of normal phase-appropriate thickness, with an unbroken central midline echo.",
+          "abnormal": "Thin, irregular endometrium with areas where the endometrial echo is interrupted or absent; echogenic bands bridging the cavity; focal hypoechoic or fluid-filled pockets from partial obliteration. Cervical or lower cavity adhesions can cause haematometra above them. Typically after curettage (especially postpartum or post-abortion), uterine surgery or genital tuberculosis.",
+          "doppler": "Not routinely useful.",
+          "advanced": "SIS shows echogenic bands crossing the distended cavity and non-distensible segments; 3D coronal view shows the shape and extent of cavity obliteration.",
+          "grading": "Graded hysteroscopically (e.g. American Fertility Society 1988, European Society classifications), not by US.",
+          "signs": [
+            "Thin discontinuous endometrium",
+            "Echogenic bridging bands across the cavity",
+            "Non-distensible cavity on SIS",
+            "Focal fluid pockets / haematometra above adhesions"
+          ],
+          "report": "Endometrium is thin and irregular (3 mm) in the mid-luteal phase with a segment of interruption in the mid-body. Saline infusion shows echogenic bands traversing the cavity with incomplete distension.",
+          "impression": "Features suggestive of intrauterine adhesions (Asherman syndrome); hysteroscopic correlation advised.",
+          "ddx": [
+            "Normal menstrual-phase thin endometrium",
+            "Postmenopausal atrophic endometrium",
+            "Septate uterus (on SIS)",
+            "Endometrial tuberculosis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US (especially SIS/3D) suggests adhesions, but hysteroscopy is the gold standard for diagnosis and grading.",
+          "limitations": "Conventional 2D TVS is insensitive for mild adhesions; the cycle phase must be known.",
+          "next_investigations": "Hysteroscopy; hysterosalpingography (filling defects) as an alternative; evaluate for genital tuberculosis in endemic areas.",
+          "hindi_explanation": "बार-बार D&C (सफ़ाई) या संक्रमण के बाद गर्भाशय की अंदरूनी दीवारें आपस में चिपक जाती हैं, जिससे माहवारी कम या बंद हो सकती है और बाँझपन हो सकता है। USG पर परत पतली और टूटी-टूटी दिखती है, और सलाइन डालने पर अंदर पट्टियाँ (bands) दिखती हैं।",
+          "pearl": "In India, think of genital tuberculosis as well as post-curettage trauma in a woman with secondary amenorrhoea and a thin, irregular endometrium.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "gyn-haematometra",
+          "name": "Haematometra / haematocolpos",
+          "alt_names": "Haematometrocolpos; cryptomenorrhoea; obstructed uterus/vagina (imperforate hymen, transverse vaginal septum); pyometra (infected collection)",
+          "hindi_name": "हिमेटोमेट्रा / हिमेटोकॉल्पोस – गर्भाशय या योनि में माहवारी का खून रुक जाना",
+          "organ": "Uterus and vagina",
+          "tags": [
+            "Obstructive",
+            "Congenital",
+            "Acquired"
+          ],
+          "normal": "The vagina appears as a collapsed tubular structure with an echogenic central line behind the bladder; the cavity contains no significant fluid.",
+          "abnormal": "Distended fluid-filled vagina (haematocolpos) and/or uterine cavity (haematometra) containing low-level homogeneous echoes or fluid–debris levels from old blood. In adolescents with imperforate hymen or low transverse septum the vagina is massively distended and the uterus sits on top of it; with a high septum or cervical agenesis the uterus distends first, and haematosalpinx may coexist. In older women, acquired cervical stenosis (post-radiation, surgery, cervical or endometrial carcinoma) causes haematometra or pyometra.",
+          "doppler": "No flow within the collection; any vascular soft tissue in the cervix/wall should raise concern for tumour in older women.",
+          "advanced": "Transperineal/translabial scanning measures the distance between the collection and the perineum (thickness of the obstructing septum), which helps surgical planning.",
+          "grading": "",
+          "signs": [
+            "Fluid-distended vagina with low-level echoes",
+            "Uterus perched on top of distended vagina",
+            "Fluid–debris level",
+            "Associated haematosalpinx"
+          ],
+          "report": "In this 14-year-old girl with primary amenorrhoea and cyclical pain, the vagina is markedly distended (9.0 × 6.4 cm) with homogeneous low-level echoes; the uterine cavity is mildly distended with similar contents. No internal vascularity. Both kidneys are normal.",
+          "impression": "Haematometrocolpos – likely due to imperforate hymen/low transverse vaginal septum; clinical correlation advised.",
+          "ddx": [
+            "Pyometra/pyocolpos (infected; fever)",
+            "Hydrocolpos (neonate, mucus)",
+            "Obstructed hemivagina in uterus didelphys (OHVIRA)",
+            "Gartner duct cyst",
+            "Cystic pelvic mass (ovarian)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "TAS/transperineal US directly shows the fluid-filled vagina/uterus; the level of obstruction may need MRI.",
+          "limitations": "The exact level/thickness of septum and cervical status may be unclear on US; TVS is not used in virgin adolescents.",
+          "next_investigations": "Clinical perineal examination (bulging bluish hymen); MRI pelvis for complex Müllerian anomalies; renal US for associated renal agenesis; in older women, biopsy to exclude malignancy.",
+          "hindi_explanation": "जब योनि या गर्भाशय का रास्ता बंद हो (जैसे बिना छेद की झिल्ली – imperforate hymen) तो माहवारी का खून बाहर नहीं निकल पाता और अंदर जमा हो जाता है। USG पर योनि/गर्भाशय एक बड़े थैले जैसा फूला हुआ दिखता है जिसमें धुंधला खून भरा होता है; किशोरियों में माहवारी न आना और हर महीने पेट दर्द इसका लक्षण है।",
+          "pearl": "Primary amenorrhoea + cyclical pelvic pain + midline pelvic cystic mass in a teenager = haematocolpos until proven otherwise.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-iucd",
+          "name": "IUCD – normal position and malposition",
+          "alt_names": "Intrauterine contraceptive device (Copper-T, Cu-IUD); levonorgestrel intrauterine system (LNG-IUS); displaced / embedded / perforated / expelled IUD",
+          "hindi_name": "कॉपर-टी / IUCD – गर्भाशय में गर्भनिरोधक उपकरण की स्थिति",
+          "organ": "Uterus (cavity)",
+          "tags": [
+            "Iatrogenic",
+            "Acquired",
+            "Focal"
+          ],
+          "normal": "A correctly placed IUD lies centrally in the endometrial cavity with the stem along the cavity and the crossbar/arms at the fundus extending toward the cornua. A copper IUD stem is a bright linear echo with posterior shadowing/reverberation; with an LNG-IUS often only the proximal and distal ends are echogenic and the shaft casts an acoustic shadow.",
+          "abnormal": "Malposition includes: low-lying (stem in lower uterine segment or cervix); rotated or with arms not opened; embedded (an arm or stem penetrating the myometrium without breaching the serosa); partial perforation (extending to/through serosa); complete perforation (device outside the uterus, not visible in the cavity); expulsion (no device in uterus). Coexisting intrauterine or ectopic pregnancy may be seen.",
+          "doppler": "Not required.",
+          "advanced": "3D US reconstructed coronal plane shows the entire device including arms and is the best US method to detect embedding and rotation.",
+          "grading": "",
+          "signs": [
+            "Bright linear echo with reverberation/shadowing in the cavity",
+            "Arms seen at fundus on 3D coronal view",
+            "Arm extending into myometrium (embedded)",
+            "Empty cavity with no device (expulsion or perforation)"
+          ],
+          "report": "A Copper-T IUCD is seen in the endometrial cavity; its stem lies in the lower uterine segment with the crossbar 3.1 cm below the fundal endometrium. On 3D coronal reconstruction, the right arm is embedded into the adjacent myometrium. No pregnancy.",
+          "impression": "Low-lying IUCD with embedding of the right arm into myometrium.",
+          "ddx": [
+            "Normal position",
+            "Calcification/ air in cavity mimicking device",
+            "Retained fragment after removal"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US directly localises an IUD within the uterus; extrauterine devices need radiography/CT.",
+          "limitations": "Cannot confirm the location of a device outside the uterus; LNG-IUS can be difficult to see on 2D; arms are poorly seen without 3D.",
+          "next_investigations": "If the device is not seen in the uterus and threads are missing, plain X-ray of abdomen/pelvis to find a perforated device (none = expulsion); CT for exact extrauterine location; β-hCG if pregnancy is possible.",
+          "hindi_explanation": "कॉपर-टी गर्भाशय के अंदर रखा जाने वाला गर्भनिरोधक उपकरण है, जो सही जगह पर गर्भाशय के ऊपरी हिस्से में होना चाहिए। USG पर यह एक चमकीली रेखा जैसा दिखता है; अगर यह नीचे खिसक गया हो, दीवार में धँस गया हो या गर्भाशय से बाहर निकल गया हो तो रिपोर्ट में लिखा जाता है।",
+          "pearl": "‘Missing threads’ with no IUD in the uterus on US → do an abdominal X-ray before concluding it was expelled.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cervix & vagina",
+      "diseases": [
+        {
+          "id": "gyn-nabothian-cyst",
+          "name": "Nabothian cyst",
+          "alt_names": "Nabothian follicle; cervical retention cyst; mucous retention cyst of cervix",
+          "hindi_name": "नैबोथियन सिस्ट – गर्भाशय-ग्रीवा (सर्विक्स) की छोटी पानी की थैली",
+          "organ": "Cervix",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Focal",
+            "Normal-variant"
+          ],
+          "normal": "The cervix has homogeneous stroma with an echogenic endocervical canal (mucosa) in the midline.",
+          "abnormal": "One or more well-defined, round, thin-walled anechoic cysts in the cervical stroma or near the endocervical canal, usually a few millimetres to about 1–2 cm (occasionally larger), with posterior acoustic enhancement. Some contain low-level echoes from thick mucus or blood.",
+          "doppler": "No internal vascularity.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Anechoic round cyst in cervical stroma",
+            "Posterior acoustic enhancement",
+            "No internal flow"
+          ],
+          "report": "Multiple small anechoic cysts, the largest measuring 8 mm, are seen in the cervical stroma, with no solid component or internal vascularity.",
+          "impression": "Nabothian cysts of the cervix (benign finding).",
+          "ddx": [
+            "Gastric-type adenocarcinoma of cervix (formerly adenoma malignum) – multicystic with solid vascular component",
+            "Tunnel clusters",
+            "Cervical ectopic pregnancy (if β-hCG positive)",
+            "Caesarean scar niche"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical simple cervical cysts are diagnostic on US and need no follow-up.",
+          "limitations": "Large or clustered cysts with solid tissue need further assessment; TAS may miss small cysts.",
+          "next_investigations": "None for typical cysts; MRI and cervical sampling if there is a solid enhancing component, watery discharge or extension deep into the stroma.",
+          "hindi_explanation": "सर्विक्स की ग्रंथियों का मुँह बंद हो जाने से उनमें बलगम (mucus) भरकर छोटी-छोटी थैलियाँ बन जाती हैं। USG पर ये सर्विक्स में छोटे, गोल, काले (anechoic) सिस्ट दिखते हैं और ये पूरी तरह साधारण होते हैं।",
+          "pearl": "Nabothian cysts are incidental and benign; only a multicystic cervical lesion WITH solid vascular tissue suggests the rare gastric-type adenocarcinoma.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "gyn-cervical-polyp-fibroid",
+          "name": "Cervical polyp and cervical fibroid",
+          "alt_names": "Endocervical polyp; cervical leiomyoma (FIGO type 8); prolapsed submucosal fibroid / fibroid ‘in expulsion’",
+          "hindi_name": "सर्विक्स का पॉलिप और सर्विक्स का फाइब्रॉइड",
+          "organ": "Cervix",
+          "tags": [
+            "Benign",
+            "Focal",
+            "Neoplastic"
+          ],
+          "normal": "The endocervical canal is a thin echogenic line; the cervical stroma is homogeneous and the cervix is about one-third of total uterine length in adults.",
+          "abnormal": "Endocervical polyp: small echogenic, often elongated lesion within the endocervical canal, sometimes with cystic spaces, best outlined by fluid. Cervical fibroid: well-defined hypoechoic whorled mass with edge shadowing arising from the cervical stroma; it may distort the canal, elevate the uterus, displace the bladder or obstruct labour. A pedunculated submucosal fibroid or endometrial polyp may prolapse through the cervical canal (‘fibroid in expulsion’), with its stalk traced back into the uterine cavity.",
+          "doppler": "Polyp: single feeding vessel from the stalk. Fibroid: peripheral/circumferential flow. A prolapsed lesion shows its pedicle vessel arising from the uterine cavity.",
+          "advanced": "Sonohysterography or gel instillation outlines canal lesions.",
+          "grading": "Cervical fibroids are FIGO type 8 (‘other’).",
+          "signs": [
+            "Echogenic lesion in endocervical canal with feeding vessel",
+            "Shadowing hypoechoic mass arising from cervical stroma",
+            "Stalk traced into the uterine cavity (prolapsed lesion)"
+          ],
+          "report": "A well-defined hypoechoic whorled lesion measuring 3.8 × 3.4 cm is seen arising from the posterior lip of the cervix with edge shadowing and peripheral vascularity, compressing the endocervical canal. Uterine body is otherwise normal.",
+          "impression": "Cervical fibroid (FIGO type 8) measuring 3.8 cm.",
+          "ddx": [
+            "Cervical carcinoma",
+            "Endometrial polyp or submucosal fibroid prolapsing into cervix",
+            "Nabothian cyst (anechoic)",
+            "Products of conception in the canal (miscarriage in progress)",
+            "Cervical ectopic pregnancy"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US suggests polyp or fibroid but clinical speculum examination and histology confirm; cervical carcinoma can look similar.",
+          "limitations": "Small polyps are often seen better clinically than on US; TAS is poor for the cervix.",
+          "next_investigations": "Speculum examination; polypectomy or biopsy with histology; MRI for large cervical fibroids before surgery.",
+          "hindi_explanation": "सर्विक्स की नली में छोटा मस्सा (पॉलिप) या सर्विक्स की मांसपेशी में फाइब्रॉइड हो सकता है, जिससे बीच में या संबंध के बाद खून आ सकता है। USG पर पॉलिप चमकीला उभार और फाइब्रॉइड परछाईं वाली गहरी गाँठ के रूप में दिखता है।",
+          "pearl": "Always trace the stalk: a ‘cervical polyp’ whose pedicle arises from the uterine cavity is a prolapsing endometrial polyp or submucosal fibroid.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-cervical-carcinoma",
+          "name": "Cervical carcinoma",
+          "alt_names": "Carcinoma cervix; squamous cell carcinoma / adenocarcinoma of cervix",
+          "hindi_name": "सर्विक्स (गर्भाशय-ग्रीवा) का कैंसर",
+          "organ": "Cervix",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "The normal cervix has homogeneous stroma, a thin echogenic canal and a smooth outline with clear fat planes to the bladder and rectum.",
+          "abnormal": "Early disease is usually invisible on US. Larger tumours cause a bulky, irregular cervix with a hypoechoic or heterogeneous mass, loss of the canal echo and sometimes obstruction with haematometra/pyometra. Advanced disease shows irregular extension into the parametrium, vaginal fornices, bladder wall or rectum, pelvic lymph nodes and hydronephrosis from ureteric obstruction.",
+          "doppler": "Increased, disorganised vascularity within the cervical mass.",
+          "advanced": "Expert TVS/transrectal US can measure tumour size and parametrial invasion with accuracy approaching MRI in specialist centres; not standard practice.",
+          "grading": "FIGO 2018 staging allows imaging and pathology findings; hydronephrosis/non-functioning kidney from tumour = stage IIIB. Abdominal US is commonly used to look for hydronephrosis.",
+          "signs": [
+            "Bulky hypoechoic vascular cervical mass",
+            "Obstructed cavity – haematometra/pyometra",
+            "Hydronephrosis from ureteric involvement",
+            "Loss of fat plane with bladder/rectum"
+          ],
+          "report": "Cervix is bulky with an ill-defined heterogeneous hypoechoic mass measuring 4.2 × 3.6 cm with increased internal vascularity; the endometrial cavity is distended with echogenic fluid. Right-sided moderate hydroureteronephrosis is seen. Bladder wall appears intact on US.",
+          "impression": "Bulky vascular cervical mass with pyo/haematometra and right hydroureteronephrosis – suggestive of carcinoma cervix; biopsy and MRI staging advised.",
+          "ddx": [
+            "Cervical fibroid",
+            "Endometrial carcinoma extending to cervix",
+            "Cervical lymphoma (rare)",
+            "Cervicitis/infection",
+            "Prolapsed fibroid or polyp"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US has a limited role: it can detect bulky tumours, obstruction and hydronephrosis, but diagnosis is by clinical examination, cytology/colposcopy and biopsy, and local staging by MRI.",
+          "limitations": "Small or early tumours are not seen; TAS cannot assess parametrial invasion reliably; tumour margins are poorly defined.",
+          "next_investigations": "Speculum examination and biopsy; MRI pelvis for local staging; CT or PET-CT for nodal and distant spread.",
+          "hindi_explanation": "सर्विक्स का कैंसर भारत में महिलाओं के सबसे आम कैंसरों में से है और इसकी शुरुआती पहचान पैप स्मीयर/HPV जाँच से होती है, USG से नहीं। बड़ा होने पर USG में सर्विक्स मोटी और गाँठदार दिखती है, और गुर्दों में पेशाब रुकने (hydronephrosis) की जाँच भी USG से की जाती है।",
+          "pearl": "In a woman with cervical cancer, always scan both kidneys – hydronephrosis due to tumour upstages the disease to FIGO IIIB.",
+          "refs": [
+            "CALLEN",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-gartner-duct-cyst",
+          "name": "Gartner duct cyst",
+          "alt_names": "Mesonephric (Wolffian) duct cyst of vagina",
+          "hindi_name": "गार्टनर डक्ट सिस्ट – योनि की दीवार की जन्मजात थैली",
+          "organ": "Vagina",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Focal"
+          ],
+          "normal": "The vaginal walls are thin and collapsed around a central echogenic mucosal line with no cystic lesion.",
+          "abnormal": "Well-defined, thin-walled anechoic or low-level-echo cyst in the anterolateral wall of the upper vagina, usually small (around 1–2 cm) but occasionally larger; may be multiple or tubular along the line of the duct.",
+          "doppler": "No internal flow.",
+          "advanced": "Transperineal/translabial US shows the relationship to the urethra and introitus.",
+          "grading": "",
+          "signs": [
+            "Anechoic cyst in anterolateral upper vaginal wall",
+            "No internal vascularity",
+            "Separate from urethra"
+          ],
+          "report": "A thin-walled anechoic cyst measuring 1.8 × 1.4 cm is seen in the left anterolateral wall of the upper vagina, separate from the urethra and cervix, with no internal vascularity.",
+          "impression": "Cyst in the anterolateral upper vaginal wall – likely Gartner duct cyst.",
+          "ddx": [
+            "Bartholin gland cyst (posterolateral, at the introitus)",
+            "Skene duct cyst (beside external urethral meatus)",
+            "Urethral diverticulum (communicates with urethra, wraps around it)",
+            "Müllerian (paramesonephric) cyst",
+            "Ectopic ureterocele / ectopic ureter",
+            "Obstructed hemivagina"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Location suggests the diagnosis, but differentiation from urethral diverticulum or other vaginal cysts may need MRI.",
+          "limitations": "Small cysts may be missed on TAS; exact relationship to the urethra is better shown by MRI.",
+          "next_investigations": "MRI pelvis if relation to urethra is unclear or a complex anomaly is suspected; renal US because mesonephric remnants may coexist with ipsilateral renal anomalies (e.g. agenesis, ectopic ureter).",
+          "hindi_explanation": "भ्रूण अवस्था की एक नली (mesonephric duct) का बचा हुआ भाग योनि की ऊपरी-आगे की दीवार में पानी की थैली बना सकता है। USG पर यह योनि की दीवार में एक छोटा काला (anechoic) सिस्ट दिखता है और आमतौर पर बिना लक्षण के होता है।",
+          "pearl": "Location is the key: Gartner = anterolateral upper vagina; Bartholin = posterolateral at the introitus; Skene = beside the urethral meatus.",
+          "refs": [
+            "RADIOPAEDIA",
+            "DAHNERT",
+            "CALLEN"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Congenital uterine anomalies",
+      "diseases": [
+        {
+          "id": "gyn-mullerian-anomaly-approach",
+          "name": "Congenital uterine (Müllerian) anomalies – US approach",
+          "alt_names": "Müllerian duct anomalies (MDA); uterine malformations; ASRM MAC2021 and ESHRE/ESGE 2013 classifications",
+          "hindi_name": "गर्भाशय की जन्मजात बनावट की गड़बड़ियाँ – USG से पहचान का तरीका",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Benign"
+          ],
+          "normal": "On a 3D coronal view the normal uterus has a straight or convex external fundal contour and a triangular cavity with a straight or slightly convex fundal endometrium, one cervix and one vagina.",
+          "abnormal": "Anomalies arise from failure of formation (agenesis/hypoplasia, unicornuate), failure of fusion (didelphys, bicornuate) or failure of resorption of the midline septum (septate, arcuate). Clues on 2D US are two endometrial echoes on transverse views, a banana-shaped laterally deviated cavity, two cervices, or an absent uterus (MRKH). The key discriminator between fusion and resorption defects is the EXTERNAL fundal contour.",
+          "doppler": "Not required.",
+          "advanced": "3D TVS with reconstructed coronal plane, ideally in the secretory phase, shows the external fundal contour and cavity simultaneously and has accuracy comparable to MRI; it is the US investigation of choice.",
+          "grading": "ASRM 2016 criteria: septate = internal indentation depth ≥1.5 cm (from the interostial line) with angle <90° and external indentation <1 cm; arcuate = internal indentation <1 cm with angle >90°; bicornuate = external fundal indentation (cleft) >1 cm. ESHRE/ESGE 2013: septate (U2) = internal indentation >50% of uterine wall thickness with normal external contour; bicorporeal (U3) = external indentation >50% of wall thickness. The two systems classify borderline cases differently.",
+          "signs": [
+            "Two endometrial echoes on transverse view",
+            "Fundal external contour: convex/flat (septate) vs cleft (bicornuate/didelphys)",
+            "Banana-shaped deviated cavity (unicornuate)",
+            "Two cervices (didelphys, some bicornuate/septate)"
+          ],
+          "report": "3D coronal reconstruction shows a uterus with a convex external fundal contour and an internal fundal indentation of 2.1 cm (angle <90°) dividing the cavity into two; single cervix. Both kidneys are normal.",
+          "impression": "Congenital uterine anomaly – features of septate (partial) uterus (ASRM 2016 criteria).",
+          "ddx": [
+            "Fibroid distorting the cavity",
+            "Intrauterine adhesions",
+            "Bilateral endometrial echoes from adenomyosis or fibroid",
+            "Normal uterus with minor fundal indentation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "2D US suggests an anomaly; 3D US or MRI is needed to classify it confidently.",
+          "limitations": "2D TAS/TVS cannot reliably assess the external fundal contour; associated vaginal and cervical anomalies are often missed; criteria differ between classification systems.",
+          "next_investigations": "3D TVS or MRI pelvis to classify; renal US for associated renal agenesis/ectopia (especially unicornuate and didelphys with obstructed hemivagina); hysteroscopy/laparoscopy when treatment is planned.",
+          "hindi_explanation": "भ्रूण में दो नलियाँ (Müllerian ducts) मिलकर गर्भाशय बनाती हैं; अगर वे ठीक से न बनें, न जुड़ें या बीच की दीवार न घुले तो गर्भाशय की बनावट अलग हो जाती है। इसे पहचानने के लिए 3D USG का coronal चित्र सबसे उपयोगी है, जिसमें गर्भाशय की बाहरी ऊपरी सतह (fundus) और अंदर की गुहा दोनों एक साथ दिखती हैं।",
+          "pearl": "Look outside first: a smooth or convex external fundus = septate/arcuate (resorption defect); a deep external cleft = bicornuate/didelphys (fusion defect).",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "gyn-septate-uterus",
+          "name": "Septate uterus",
+          "alt_names": "Partial (subseptate) or complete septate uterus; ESHRE U2",
+          "hindi_name": "सेप्टेट यूटेरस – गर्भाशय के अंदर बीच की दीवार (पर्दा)",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Benign"
+          ],
+          "normal": "Normal uterus: convex external fundus and a single triangular cavity on 3D coronal view.",
+          "abnormal": "Normal (convex, flat or minimally indented) external fundal contour with an internal midline septum dividing the cavity; the septum may be partial or complete (reaching the internal os or extending into the cervix and sometimes with a longitudinal vaginal septum). The septum may be fibrous (echogenic) or muscular (myometrial echoes). The two cavities are usually close together and the intercornual distance is not increased.",
+          "doppler": "Vascularity within the septum may be shown but does not reliably separate fibrous from muscular septa.",
+          "advanced": "3D coronal view is the key US method for measuring septal length/depth and the external contour.",
+          "grading": "ASRM 2016: internal indentation depth ≥1.5 cm and angle <90° with external indentation <1 cm. ESHRE/ESGE: internal indentation >50% of uterine wall thickness with external contour indentation <50% of wall thickness (U2a partial, U2b complete).",
+          "signs": [
+            "Convex/flat external fundus with internal septum",
+            "Two closely apposed cavities on transverse view",
+            "Acute (<90°) internal angle on 3D coronal view"
+          ],
+          "report": "3D coronal reconstruction shows a normal convex external fundal contour. A midline septum 2.4 cm long extends from the fundus, dividing the upper cavity into two; single cervix.",
+          "impression": "Partial septate uterus.",
+          "ddx": [
+            "Bicornuate uterus (external fundal cleft)",
+            "Arcuate uterus",
+            "Uterus didelphys"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "3D TVS can classify septate uterus with high accuracy, but 2D US alone is often inconclusive and treatment decisions use 3D US/MRI with hysteroscopy.",
+          "limitations": "2D US commonly confuses septate with bicornuate uterus; cervical/vaginal extension may be missed.",
+          "next_investigations": "3D TVS or MRI pelvis; hysteroscopy (± laparoscopy) for confirmation and resection when indicated.",
+          "hindi_explanation": "इसमें गर्भाशय बाहर से सामान्य दिखता है, पर अंदर बीच में एक पर्दा (septum) होता है जो गुहा को दो हिस्सों में बाँट देता है। यह सबसे आम गर्भाशय-विकृति है और बार-बार गर्भपात से जुड़ी है; 3D USG में बाहरी सतह सपाट और अंदर पर्दा दिखता है।",
+          "pearl": "Distinguishing septate from bicornuate is crucial: a septum can be resected hysteroscopically, whereas a bicornuate uterus is not treated this way.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-bicornuate-uterus",
+          "name": "Bicornuate uterus",
+          "alt_names": "Bicornuate unicollis / bicollis uterus; ESHRE U3 (bicorporeal uterus)",
+          "hindi_name": "बाइकॉर्नुएट यूटेरस – दो सींगों वाला (दिल के आकार का) गर्भाशय",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Benign"
+          ],
+          "normal": "Normal uterus has a single fundus with a convex outer contour.",
+          "abnormal": "Two divergent uterine horns (cornua), each with its own endometrial cavity, separated by a deep EXTERNAL fundal cleft giving a heart-shaped uterus on transverse/coronal view; the horns join lower down at the isthmus/cervix. Usually one cervix (bicornuate unicollis) but sometimes two (bicollis). The intercornual distance is typically widened (commonly quoted >4 cm in older criteria).",
+          "doppler": "Not required.",
+          "advanced": "3D coronal view shows the external cleft and the two cavities.",
+          "grading": "ASRM 2016: external fundal indentation >1 cm. ESHRE/ESGE U3: external indentation >50% of uterine wall thickness (U3a partial, U3b complete, U3c bicorporeal septate with an additional septum).",
+          "signs": [
+            "Heart-shaped uterus with external fundal cleft",
+            "Two widely divergent endometrial cavities",
+            "Increased intercornual distance"
+          ],
+          "report": "3D coronal view shows a deep external fundal cleft (1.8 cm) with two divergent uterine horns, each with its own endometrium, joining at the level of the isthmus; single cervix.",
+          "impression": "Bicornuate unicollis uterus.",
+          "ddx": [
+            "Septate uterus (no external cleft)",
+            "Uterus didelphys (two separate uteri and cervices)",
+            "Fibroid causing fundal indentation",
+            "Arcuate uterus"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "3D US or MRI shows the external cleft well, but 2D US alone often cannot separate bicornuate from septate.",
+          "limitations": "2D US misclassification is common; mild cases overlap with arcuate/septate definitions.",
+          "next_investigations": "3D TVS or MRI pelvis; renal US for associated renal anomalies.",
+          "hindi_explanation": "इसमें गर्भाशय के दोनों आधे भाग ऊपर ठीक से नहीं जुड़ते, इसलिए बाहर से गर्भाशय दिल के आकार का दिखता है और उसमें दो सींग जैसे हिस्से होते हैं। USG पर ऊपर बाहरी सतह में गहरा खाँचा (cleft) और दो अलग-अलग गुहाएँ दिखती हैं।",
+          "pearl": "External fundal cleft = fusion defect (bicornuate/didelphys); this is why the external contour must always be documented.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-uterus-didelphys",
+          "name": "Uterus didelphys",
+          "alt_names": "Double uterus; ESHRE U3b with C2 (double cervix) ± V1 (longitudinal vaginal septum); OHVIRA / Herlyn–Werner–Wunderlich syndrome (with obstructed hemivagina)",
+          "hindi_name": "यूटेरस डिडेल्फ़िस – दोहरा गर्भाशय",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Benign",
+            "Obstructive"
+          ],
+          "normal": "A single uterus with one cervix and vagina.",
+          "abnormal": "Two completely separate, widely divergent uterine bodies, each with its own endometrium and its own cervix, with no communication between the cavities; a longitudinal vaginal septum is frequently present. If one hemivagina is obstructed, a haematocolpos/haematometra develops on that side, usually with ipsilateral renal agenesis (OHVIRA/Herlyn–Werner–Wunderlich syndrome).",
+          "doppler": "Not required.",
+          "advanced": "3D US and MRI show the two separate uteri and cervices.",
+          "grading": "ESHRE/ESGE: U3b (complete bicorporeal) / C2 (double normal cervix) / V1 (longitudinal vaginal septum); ASRM MAC2021 lists it as a separate category.",
+          "signs": [
+            "Two separate uteri with two cervices",
+            "Longitudinal vaginal septum",
+            "Unilateral haematocolpos with absent ipsilateral kidney (OHVIRA)"
+          ],
+          "report": "Two separate, widely divergent uterine bodies are seen, each with its own endometrial cavity and separate cervix. The right hemivagina is distended with low-level echoes (haematocolpos). The right kidney is not visualised in the renal fossa or pelvis.",
+          "impression": "Uterus didelphys with obstructed right hemivagina (haematocolpos) and absent right kidney – features of OHVIRA (Herlyn–Werner–Wunderlich) syndrome.",
+          "ddx": [
+            "Bicornuate bicollis uterus",
+            "Complete septate uterus with cervical duplication",
+            "Pelvic/adnexal mass mimicking a second uterine horn"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US often shows two uteri and associated obstruction/renal agenesis, but full classification of cervix and vagina needs MRI and examination.",
+          "limitations": "Distinguishing two cervices from a septate cervix and assessing the vagina is difficult on US.",
+          "next_investigations": "MRI pelvis; renal US/MRI for renal agenesis; clinical vaginal examination.",
+          "hindi_explanation": "इसमें दोनों Müllerian नलियाँ बिल्कुल नहीं जुड़तीं, इसलिए दो अलग गर्भाशय और दो सर्विक्स बनते हैं, और अक्सर योनि में भी बीच में दीवार होती है। अगर एक तरफ की योनि बंद हो तो उसमें माहवारी का खून जमा होता है और उसी तरफ का गुर्दा अक्सर नहीं होता।",
+          "pearl": "Teenager with a didelphys uterus, worsening dysmenorrhoea despite regular periods and a unilateral pelvic cystic mass → think obstructed hemivagina and check for ipsilateral renal agenesis.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "gyn-unicornuate-uterus",
+          "name": "Unicornuate uterus",
+          "alt_names": "Unicornuate uterus with or without rudimentary horn (communicating / non-communicating, cavitary / non-cavitary); ESHRE U4 (hemi-uterus)",
+          "hindi_name": "यूनिकॉर्नुएट यूटेरस – एक सींग वाला (आधा) गर्भाशय",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Benign"
+          ],
+          "normal": "Normal uterus is midline with a triangular cavity reaching both cornua.",
+          "abnormal": "Small, elongated, ‘banana-shaped’ uterus deviated to one side, with a single tubular endometrial cavity leading to one cornu and one fallopian tube. A rudimentary horn on the opposite side may be seen as a solid myometrial mass beside the uterus, with or without an endometrial cavity; a cavitary non-communicating horn can fill with menstrual blood (haematometra) and cause cyclical pain, or harbour a rudimentary-horn pregnancy.",
+          "doppler": "Not required.",
+          "advanced": "3D coronal view shows the single fusiform cavity with only one cornu; MRI characterises the rudimentary horn.",
+          "grading": "ESHRE/ESGE U4a (with functional/cavitary rudimentary horn) and U4b (without rudimentary cavity).",
+          "signs": [
+            "Banana-shaped, laterally deviated uterus",
+            "Single cornu on 3D coronal view",
+            "Adjacent rudimentary horn ± haematometra",
+            "Renal agenesis on the side of the absent/rudimentary horn"
+          ],
+          "report": "The uterus is small, elongated and deviated to the right, with a single fusiform endometrial cavity ending in one cornu on 3D coronal view. A small solid myometrial structure without endometrial lining is seen on the left side. The left kidney is not visualised.",
+          "impression": "Right unicornuate uterus with probable non-cavitary left rudimentary horn; absent left kidney.",
+          "ddx": [
+            "Uterus didelphys with one uterus missed",
+            "Pedunculated fibroid (for rudimentary horn)",
+            "Adnexal mass",
+            "Normal uterus scanned obliquely"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "3D US suggests the diagnosis, but rudimentary horns are often missed and MRI is commonly needed.",
+          "limitations": "The rudimentary horn is easily mistaken for a fibroid or adnexal mass, or missed; 2D US often reports a normal ‘small’ uterus.",
+          "next_investigations": "MRI pelvis; renal US (renal anomalies, usually on the side of the absent/rudimentary horn, are frequently associated).",
+          "hindi_explanation": "इसमें केवल एक Müllerian नली ठीक से बनती है, इसलिए गर्भाशय आधा, केले जैसा लंबा और एक तरफ झुका होता है। दूसरी तरफ छोटा अविकसित सींग (rudimentary horn) हो सकता है, जिसमें खून भरने या गर्भ ठहरने पर फटने का खतरा होता है।",
+          "pearl": "A pregnancy in a non-communicating rudimentary horn can rupture dangerously in the second trimester – the horn is usually excised.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "gyn-arcuate-uterus",
+          "name": "Arcuate uterus",
+          "alt_names": "Arcuate configuration (considered a normal variant/mildest form of septate uterus in some classifications)",
+          "hindi_name": "आर्कुएट यूटेरस – ऊपर से हल्का दबा हुआ गर्भाशय",
+          "organ": "Uterus",
+          "tags": [
+            "Congenital",
+            "Normal-variant"
+          ],
+          "normal": "The normal cavity has a straight or slightly convex fundal endometrium on 3D coronal view.",
+          "abnormal": "Normal convex external fundal contour with a mild, broad, smooth concave indentation of the fundal endometrium (myometrium) into the cavity; there is no true septum and the two halves of the cavity are not separated.",
+          "doppler": "Not required.",
+          "advanced": "3D coronal view with measurement of indentation depth and angle is needed to classify.",
+          "grading": "ASRM 2016: internal indentation depth <1 cm with angle >90°. ESHRE/ESGE 2013 does not have an arcuate category; most such uteri are classed as normal (U0) or, if the indentation exceeds 50% of wall thickness, septate (U2).",
+          "signs": [
+            "Broad shallow fundal indentation of cavity (obtuse angle)",
+            "Normal external fundal contour"
+          ],
+          "report": "3D coronal reconstruction shows a normal convex external fundal contour with a broad, shallow concave indentation of the fundal endometrium measuring 6 mm in depth with an obtuse angle.",
+          "impression": "Arcuate uterine configuration (ASRM criteria).",
+          "ddx": [
+            "Partial septate uterus",
+            "Normal uterus",
+            "Small fundal intramural fibroid indenting the cavity"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "On 3D coronal US the shallow indentation and normal outer contour can be measured directly.",
+          "limitations": "Classification depends on the system used; 2D US cannot measure the indentation reliably.",
+          "next_investigations": "Usually none; correlate with reproductive history; MRI or hysteroscopy if a septum cannot be excluded.",
+          "hindi_explanation": "इसमें गर्भाशय बाहर से सामान्य होता है, सिर्फ अंदर ऊपर की ओर गुहा थोड़ी सी दबी हुई (कटोरी जैसी) होती है। यह सबसे हल्की बनावट-भिन्नता है और ज़्यादातर इसका कोई महत्व नहीं होता।",
+          "pearl": "Arcuate uterus is generally regarded as clinically insignificant, which is why ESHRE folds it into ‘normal’.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ovary – functional & benign",
+      "diseases": [
+        {
+          "id": "gyn-simple-cyst",
+          "name": "Simple ovarian cyst (functional cyst)",
+          "alt_names": "Simple adnexal cyst; functional ovarian cyst; physiological cyst",
+          "hindi_name": "साधारण ओवेरियन सिस्ट – अंडाशय की पानी भरी थैली",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Functional",
+            "Focal"
+          ],
+          "normal": "Premenopausal ovaries contain several follicles; a dominant follicle up to about 2.5–3 cm and a corpus luteum ≤3 cm are physiological (O-RADS 1).",
+          "abnormal": "A round or oval, unilocular, purely anechoic cyst with a thin smooth wall, no septations, no solid component and posterior acoustic enhancement, arising within the ovary (a rim of ovarian tissue may be seen around it). In premenopausal women most are functional (follicular) cysts that resolve within one to a few cycles; in postmenopausal women small simple cysts are also common and almost always benign (e.g. cystadenoma or inclusion cyst).",
+          "doppler": "No internal flow; only normal peripheral ovarian vascularity.",
+          "advanced": "",
+          "grading": "O-RADS US (v2022): premenopausal simple cyst ≤3 cm = O-RADS 1 (normal follicle); simple cyst >3 cm and <10 cm (any menopausal status) = O-RADS 2 (almost certainly benign, <1% risk); simple cyst ≥10 cm = O-RADS 3. Commonly quoted SRU (2010) consensus: premenopausal ≤5 cm – no follow-up; >5–7 cm – yearly follow-up; >7 cm – MRI or surgical evaluation; postmenopausal ≤1 cm – clinically inconsequential; >1–7 cm – yearly follow-up.",
+          "signs": [
+            "Anechoic unilocular cyst",
+            "Thin imperceptible smooth wall",
+            "Posterior acoustic enhancement",
+            "No solid component, no septa, no internal flow",
+            "Rim of ovarian tissue (claw sign) around cyst"
+          ],
+          "report": "A thin-walled unilocular anechoic cyst measuring 4.2 × 3.8 × 3.6 cm is seen in the right ovary with posterior acoustic enhancement. No septation, solid component or internal vascularity. Left ovary is normal. No free fluid.",
+          "impression": "Simple right ovarian cyst (4.2 cm), O-RADS 2 – almost certainly benign; likely functional.",
+          "ddx": [
+            "Follicle / follicular cyst",
+            "Serous cystadenoma",
+            "Paraovarian cyst (separate from ovary)",
+            "Hydrosalpinx (tubular)",
+            "Peritoneal inclusion cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A strictly simple cyst is characterised confidently by US and its risk of malignancy is extremely low.",
+          "limitations": "Poor technique (TAS only, low gain settings, large body habitus) can hide thin septa or small mural nodules; large cysts may need TAS and TVS combined.",
+          "next_investigations": "Follow-up US (typically in the early follicular phase) for larger cysts as per O-RADS/SRU size thresholds; MRI if features become indeterminate.",
+          "hindi_explanation": "अंडाशय में पतली दीवार वाली, सिर्फ़ पानी से भरी गोल थैली को साधारण (simple) सिस्ट कहते हैं; युवा महिलाओं में यह ज़्यादातर अंडे के फॉलिकल से बनती है और अपने आप ठीक हो जाती है। USG पर यह पूरी तरह काली (anechoic) दिखती है, जिसमें कोई ठोस हिस्सा या रक्त-प्रवाह नहीं होता।",
+          "pearl": "A truly simple cyst is benign at almost any age – but make sure it is truly simple on good-quality TVS before calling it so.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-follicular-cyst",
+          "name": "Follicular cyst",
+          "alt_names": "Follicle cyst; functional cyst; persistent unruptured follicle",
+          "hindi_name": "फॉलिकुलर सिस्ट – न फूटे अंडे की थैली",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Functional",
+            "Focal"
+          ],
+          "normal": "Follicles are anechoic, round, thin-walled structures; the dominant follicle grows about 1–3 mm per day and ruptures at about 2–2.5 cm in diameter at ovulation.",
+          "abnormal": "A unilocular anechoic thin-walled cyst, commonly defined as >3 cm (some texts use >2.5 cm), resulting from failure of a mature follicle to rupture or involute. Usually solitary, may reach several centimetres, and typically resolves spontaneously within one to two menstrual cycles. Haemorrhage into it produces a haemorrhagic cyst; large cysts may predispose to torsion.",
+          "doppler": "No internal flow; thin peripheral rim of vessels may be seen.",
+          "advanced": "",
+          "grading": "O-RADS: ≤3 cm = normal follicle (O-RADS 1); >3 cm and <10 cm simple = O-RADS 2.",
+          "signs": [
+            "Anechoic unilocular cyst >3 cm in a premenopausal ovary",
+            "Resolution on follow-up scan"
+          ],
+          "report": "A thin-walled anechoic unilocular cyst measuring 3.8 cm is seen in the left ovary with no septa, solid areas or internal vascularity, compatible with a follicular cyst.",
+          "impression": "Left ovarian follicular (functional) cyst, O-RADS 2.",
+          "ddx": [
+            "Simple serous cystadenoma (persists/grows)",
+            "Corpus luteum cyst",
+            "Paraovarian cyst",
+            "Endometrioma (internal echoes)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US shows a simple cyst; its functional nature is confirmed by resolution on follow-up.",
+          "limitations": "A single scan cannot separate a follicular cyst from a cystadenoma.",
+          "next_investigations": "Repeat TVS after one to two cycles (early follicular phase) if needed; none for small cysts.",
+          "hindi_explanation": "जब अंडाशय का बड़ा फॉलिकल अंडा छोड़ने के लिए फूटता नहीं और बढ़ता रहता है, तो फॉलिकुलर सिस्ट बनती है। USG पर यह 3 cm से बड़ी काली पानी वाली थैली दिखती है जो आमतौर पर एक-दो महीने में अपने आप चली जाती है।",
+          "pearl": "In a newborn girl, a fetal/neonatal ovarian follicular cyst (from maternal hormones) is a common cause of an abdominal cystic mass and usually regresses.",
+          "refs": [
+            "ORADS",
+            "CALLEN",
+            "RUMACK",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "gyn-corpus-luteum-cyst",
+          "name": "Corpus luteum and corpus luteum cyst",
+          "alt_names": "Corpus luteum (CL); corpus luteal cyst; haemorrhagic corpus luteum",
+          "hindi_name": "कॉर्पस ल्यूटियम सिस्ट – अंडा निकलने के बाद बनी थैली",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Functional",
+            "Focal"
+          ],
+          "normal": "After ovulation the follicle collapses to form a corpus luteum: a small (usually ≤3 cm) solid-appearing or cystic structure with a thick, crenulated (wavy) wall, often with internal echoes; it is physiological (O-RADS 1).",
+          "abnormal": "A corpus luteum cyst is a CL that becomes fluid-filled and enlarges (commonly >3 cm). It has a thick, slightly irregular or crenulated wall, contents that may be anechoic or contain echoes/clot from haemorrhage, and may rupture causing pain and haemoperitoneum. In pregnancy the CL persists and may appear as a cyst in the first trimester, regressing afterwards.",
+          "doppler": "Circumferential peripheral low-resistance flow – the ‘ring of fire’ pattern – with no internal flow in the cyst contents.",
+          "advanced": "",
+          "grading": "O-RADS: CL ≤3 cm = O-RADS 1; larger typical haemorrhagic/CL cyst <10 cm = O-RADS 2.",
+          "signs": [
+            "Ring of fire (circumferential peripheral vascularity)",
+            "Thick crenulated wall",
+            "Internal echoes/clot without internal flow"
+          ],
+          "report": "A 3.4 cm cyst with a thick crenulated wall and fine internal echoes is seen in the right ovary. Colour Doppler shows circumferential peripheral vascularity (ring of fire) with no internal flow. Small amount of free fluid in pouch of Douglas.",
+          "impression": "Right ovarian corpus luteum cyst.",
+          "ddx": [
+            "Tubal ectopic pregnancy (‘tubal ring’, separate from ovary)",
+            "Haemorrhagic cyst",
+            "Endometrioma",
+            "Tubo-ovarian abscess",
+            "Cystic neoplasm with solid component"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical appearance with ring of fire is highly suggestive; follow-up or clinical context (cycle phase, pregnancy) confirms.",
+          "limitations": "‘Ring of fire’ is not specific – it is also seen around a tubal ectopic gestation; the CL can mimic a solid lesion.",
+          "next_investigations": "β-hCG if pregnancy possible; follow-up TVS after menstruation if uncertain.",
+          "hindi_explanation": "ओव्यूलेशन के बाद फूटा हुआ फॉलिकल कॉर्पस ल्यूटियम बनता है, जो गर्भ ठहरने पर ज़रूरी हॉर्मोन बनाता है; कभी-कभी इसमें पानी या खून भरकर सिस्ट बन जाती है। डॉप्लर में इसके चारों ओर आग के घेरे जैसा रक्त-प्रवाह (ring of fire) दिखता है।",
+          "pearl": "Ring of fire inside the ovary = corpus luteum; a ring-like mass separate from the ovary (moves away on probe pressure) with positive hCG = ectopic. Tubal rings are usually more echogenic than the CL wall.",
+          "refs": [
+            "ORADS",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-hemorrhagic-cyst",
+          "name": "Haemorrhagic ovarian cyst",
+          "alt_names": "Haemorrhagic functional cyst; haemorrhagic corpus luteum; haemorrhagic follicular cyst",
+          "hindi_name": "हेमरेजिक सिस्ट – अंडाशय की थैली में खून भर जाना",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Functional",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "Physiological follicles and corpus luteum are thin-walled and anechoic or contain only fine echoes.",
+          "abnormal": "Bleeding into a follicle or corpus luteum produces a cyst with a characteristic evolving pattern: acutely it may be diffusely echogenic; then fine interdigitating thin lines that do not form complete septa (reticular, lace-like or ‘fishnet’ pattern), and/or a retracting clot – an echogenic avascular region with concave, angular or straight margins attached to the wall. Fluid–fluid levels may occur. Rupture causes echogenic free fluid/haemoperitoneum.",
+          "doppler": "No flow in the reticular strands or the clot; peripheral wall flow may be present (often a ring pattern). Internal flow in a ‘nodule’ means it is solid tissue, not clot.",
+          "advanced": "",
+          "grading": "O-RADS: typical haemorrhagic cyst <10 cm = O-RADS 2 (in premenopausal women ≤5 cm needs no follow-up; larger ones commonly follow-up in 8–12 weeks); ≥10 cm = O-RADS 3. A ‘haemorrhagic cyst’ appearance in a postmenopausal woman is unusual and needs further evaluation.",
+          "signs": [
+            "Reticular / lace-like / fishnet internal pattern",
+            "Retracting clot with concave margins",
+            "Absent internal flow on colour Doppler",
+            "Peripheral ring vascularity",
+            "Evolution and resolution on follow-up"
+          ],
+          "report": "A 4.4 cm cyst is seen in the left ovary with a fine reticular (lace-like) internal echo pattern and an avascular retracting clot with concave margins along its dependent wall. No internal vascularity; peripheral wall flow is present. Mild echogenic free fluid in pouch of Douglas.",
+          "impression": "Left haemorrhagic ovarian cyst (O-RADS 2) with mild haemoperitoneum.",
+          "ddx": [
+            "Endometrioma (homogeneous ground-glass)",
+            "Ectopic pregnancy",
+            "Cystic neoplasm with true solid component (has flow)",
+            "Tubo-ovarian abscess",
+            "Dermoid cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical patterns are highly characteristic and usually sufficient clinically, but confirmation is by resolution on follow-up.",
+          "limitations": "A retracting clot can mimic a solid nodule; lack of flow on Doppler does not prove a component is clot if Doppler settings are inadequate.",
+          "next_investigations": "Follow-up TVS in about 6–12 weeks (commonly quoted), ideally early in the cycle, to confirm resolution; β-hCG to exclude ectopic pregnancy when acute; MRI if a solid component persists.",
+          "hindi_explanation": "अंडाशय के फॉलिकल या कॉर्पस ल्यूटियम में खून बह जाने से यह सिस्ट बनती है, जिससे अचानक पेट के निचले हिस्से में दर्द हो सकता है। USG पर अंदर जाली जैसा (lace/fishnet) पैटर्न या सिकुड़ता हुआ थक्का (clot) दिखता है, जिसमें डॉप्लर पर रक्त-प्रवाह नहीं होता, और यह कुछ हफ़्तों में ठीक हो जाती है।",
+          "pearl": "Clot has concave margins and NO flow; a true papillary projection is convex and usually shows flow. When unsure, rescan after the next period.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-pcom",
+          "name": "Polycystic ovarian morphology (PCOM) / polycystic ovaries",
+          "alt_names": "Polycystic ovary (PCO) appearance; PCOM as a Rotterdam criterion of polycystic ovary syndrome (PCOS)",
+          "hindi_name": "पॉलीसिस्टिक ओवरी (PCOM) – अंडाशय में बहुत सारे छोटे फॉलिकल",
+          "organ": "Ovary",
+          "tags": [
+            "Functional",
+            "Chronic",
+            "Metabolic",
+            "Diffuse"
+          ],
+          "normal": "A normal adult ovary is about 3 × 2 × 2 cm (volume usually <10 mL) and contains a modest number of follicles of varying sizes, including a dominant follicle in the late follicular phase.",
+          "abnormal": "Enlarged, rounded ovaries with numerous small follicles of similar size (2–9 mm), often arranged peripherally (‘string of pearls’) around an increased amount of central echogenic stroma. There is no dominant follicle. Findings are usually bilateral, but PCOM may be defined from one ovary. The endometrium may be thickened from anovulation/unopposed oestrogen.",
+          "doppler": "Stromal vascularity may be increased; Doppler is not part of diagnostic criteria.",
+          "advanced": "3D automated follicle counting is used in research and fertility units.",
+          "grading": "Rotterdam 2003: ≥12 follicles measuring 2–9 mm in each ovary and/or ovarian volume >10 mL (in at least one ovary). International PCOS guideline 2023: with transvaginal transducers of bandwidth including ≥8 MHz, follicle number per ovary (FNPO) ≥20 in at least one ovary and/or ovarian volume ≥10 mL; ensure no corpus luteum, cyst or dominant follicle is present (repeat scan if so). Ultrasound should not be used to diagnose PCOM within 8 years of menarche; AMH may be used instead of US in adults. PCOS (Rotterdam) needs 2 of 3: oligo-/anovulation, clinical/biochemical hyperandrogenism, PCOM – after excluding other causes.",
+          "signs": [
+            "Many 2–9 mm follicles in each ovary (FNPO ≥20 on modern TVS)",
+            "Peripheral ‘string of pearls’ arrangement",
+            "Increased central stromal echogenicity",
+            "Ovarian volume ≥10 mL",
+            "Absence of a dominant follicle"
+          ],
+          "report": "Both ovaries are enlarged (right 12.4 mL, left 11.8 mL) with more than 20 peripherally arranged follicles of 2–8 mm in each ovary and increased central stromal echogenicity. No dominant follicle or corpus luteum. Endometrium measures 7 mm.",
+          "impression": "Bilateral polycystic ovarian morphology (PCOM) – please correlate clinically and biochemically for PCOS.",
+          "ddx": [
+            "Multifollicular ovaries (puberty, hypothalamic amenorrhoea, recovery from weight loss – fewer, larger follicles, normal stroma)",
+            "Normal ovaries in adolescents",
+            "Ovarian hyperstimulation (much larger cysts)",
+            "Theca-lutein cysts",
+            "Oral contraceptive-related changes"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US identifies PCOM, which is only one of three criteria; PCOS itself is a clinical-biochemical diagnosis.",
+          "limitations": "Follicle counts depend on transducer frequency, route and operator; TAS underestimates counts (rely on volume when TVS is not possible); PCOM is common in women without PCOS (up to about a fifth to a third of young women in some series) and is normal in adolescents.",
+          "next_investigations": "Clinical assessment for oligo-ovulation and hyperandrogenism; serum androgens; exclude thyroid disease, hyperprolactinaemia and non-classic congenital adrenal hyperplasia; metabolic screening (glucose, lipids) if PCOS is diagnosed.",
+          "hindi_explanation": "PCOM का मतलब है कि अंडाशय बड़े हैं और उनमें किनारे-किनारे बहुत सारे (20 या अधिक) छोटे फॉलिकल मोती की माला की तरह लगे हैं। यह PCOS बीमारी का सिर्फ़ एक लक्षण है – केवल USG पर PCOM दिखने से PCOS नहीं माना जाता; अनियमित माहवारी या ज़्यादा androgen के लक्षण भी होने चाहिए।",
+          "pearl": "PCOM ≠ PCOS: report ‘polycystic ovarian morphology’, not ‘PCOS’, and do not apply US criteria in girls within 8 years of menarche.",
+          "refs": [
+            "PCOS_GUIDE",
+            "CALLEN",
+            "RADIOPAEDIA",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-theca-lutein-cysts",
+          "name": "Theca-lutein cysts",
+          "alt_names": "Hyperreactio luteinalis; luteinised ovarian cysts",
+          "hindi_name": "थीका-ल्यूटिन सिस्ट – hCG हॉर्मोन बढ़ने से बनी कई थैलियाँ",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Functional",
+            "Obstetric",
+            "Diffuse"
+          ],
+          "normal": "In early pregnancy the ovaries are normal in size with a single corpus luteum.",
+          "abnormal": "Bilateral, markedly enlarged ovaries replaced by multiple thin-walled anechoic cysts of varying size, giving a multilocular ‘spoke-wheel’ or ‘soap-bubble’ appearance. They result from very high or prolonged hCG stimulation – gestational trophoblastic disease (molar pregnancy, choriocarcinoma), multiple pregnancy, fetal hydrops, or ovulation induction – and regress as hCG falls. Haemorrhage, rupture or torsion can complicate them.",
+          "doppler": "Septal flow may be seen; no solid vascular component.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Bilateral enlarged multicystic ovaries",
+            "Spoke-wheel / soap-bubble pattern",
+            "Association with very high β-hCG (molar pregnancy, multiple gestation)"
+          ],
+          "report": "Both ovaries are markedly enlarged (right 9.2 cm, left 8.6 cm) and replaced by multiple thin-walled anechoic cysts with a spoke-wheel appearance, without solid components. Uterus shows an enlarged cavity filled with heterogeneous echogenic tissue containing multiple small cystic spaces.",
+          "impression": "Bilateral theca-lutein cysts in association with an intrauterine appearance suggestive of molar pregnancy.",
+          "ddx": [
+            "Ovarian hyperstimulation syndrome",
+            "Bilateral mucinous or serous cystic neoplasms",
+            "Polycystic ovaries (much smaller follicles)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The appearance plus raised hCG is strongly suggestive; regression with falling hCG confirms.",
+          "limitations": "Large cysts can be confused with cystic neoplasms if hCG and clinical context are not known.",
+          "next_investigations": "Serum β-hCG; evaluate uterus for gestational trophoblastic disease; follow-up US to confirm regression.",
+          "hindi_explanation": "जब खून में hCG हॉर्मोन बहुत ज़्यादा हो (जैसे मोलर प्रेग्नेंसी या जुड़वाँ गर्भ), तो दोनों अंडाशय बहुत सारे पानी भरे सिस्ट से भरकर बड़े हो जाते हैं। USG पर ये पहिए की तीलियों (spoke-wheel) जैसे दिखते हैं और hCG घटने पर अपने आप छोटे हो जाते हैं।",
+          "pearl": "Bilateral multicystic ovaries + ‘snowstorm’/vesicular uterine contents + very high hCG = complete mole with theca-lutein cysts.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-ohss",
+          "name": "Ovarian hyperstimulation syndrome (OHSS)",
+          "alt_names": "OHSS; iatrogenic ovarian hyperstimulation",
+          "hindi_name": "ओवेरियन हाइपरस्टिमुलेशन सिंड्रोम – दवाओं से अंडाशय का अत्यधिक फूलना",
+          "organ": "Ovary",
+          "tags": [
+            "Iatrogenic",
+            "Acute",
+            "Emergency",
+            "Functional"
+          ],
+          "normal": "During controlled ovarian stimulation both ovaries contain several growing follicles; after trigger, multiple corpora lutea form.",
+          "abnormal": "Bilaterally enlarged ovaries containing numerous large thin-walled cysts (follicles/corpora lutea), giving a multicystic ‘spoke-wheel’ appearance, together with third-space fluid: ascites in the pelvis and abdomen, and in severe cases pleural and pericardial effusions. Occurs after hCG trigger or with early pregnancy following ovulation induction/IVF; risk is higher in PCOS. Enlarged ovaries may undergo torsion or haemorrhage.",
+          "doppler": "Ovarian stromal flow is usually present; Doppler is used when torsion is suspected (but normal flow does not exclude it).",
+          "advanced": "",
+          "grading": "Commonly quoted RCOG (2016) classification: mild – abdominal bloating/mild pain, ovaries usually <8 cm; moderate – moderate pain, nausea/vomiting, ultrasound evidence of ascites, ovaries usually 8–12 cm; severe – clinical ascites (± hydrothorax), oliguria, haemoconcentration (haematocrit >45%), hypoproteinaemia, ovaries usually >12 cm; critical – tense ascites/large hydrothorax, haematocrit >55%, very high white cell count, oligo-/anuria, thromboembolism or ARDS.",
+          "signs": [
+            "Bilateral enlarged multicystic ovaries after ovulation induction",
+            "Ascites",
+            "Pleural / pericardial effusion in severe disease"
+          ],
+          "report": "Following ovulation induction, both ovaries are enlarged (right 10.2 cm, left 9.6 cm) with multiple thin-walled cysts. Moderate free fluid is seen in the pelvis, both paracolic gutters and Morison's pouch. Small right pleural effusion. Ovarian stromal flow is present bilaterally.",
+          "impression": "Bilateral enlarged multicystic ovaries with ascites and right pleural effusion – consistent with ovarian hyperstimulation syndrome (moderate–severe); clinical and laboratory correlation advised.",
+          "ddx": [
+            "Theca-lutein cysts (gestational trophoblastic disease)",
+            "Bilateral ovarian neoplasms with ascites",
+            "Ovarian torsion of a stimulated ovary",
+            "Haemoperitoneum from cyst rupture or ectopic/heterotopic pregnancy"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US quantifies ovarian enlargement and fluid, but OHSS severity is a clinical and laboratory diagnosis.",
+          "limitations": "Ovarian size correlates only loosely with severity; US cannot measure haemoconcentration or renal function.",
+          "next_investigations": "Haematocrit, electrolytes, renal and liver function, coagulation; serial US for ascites; chest imaging for effusion; US-guided paracentesis if needed; Doppler for torsion; check for heterotopic pregnancy.",
+          "hindi_explanation": "बाँझपन के इलाज (IVF/ओव्यूलेशन इंडक्शन) में दी गई हॉर्मोन दवाओं से कभी-कभी अंडाशय बहुत बड़े हो जाते हैं और पेट व छाती में पानी भर जाता है। USG पर दोनों अंडाशय कई बड़ी थैलियों से भरे दिखते हैं और पेट में पानी (ascites) दिखता है; गंभीर होने पर यह आपातकालीन स्थिति है।",
+          "pearl": "In a stimulated patient with sudden severe unilateral pain, think torsion of the enlarged ovary – and remember heterotopic pregnancy after IVF.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-endometrioma",
+          "name": "Endometrioma",
+          "alt_names": "Ovarian endometriotic cyst; ‘chocolate cyst’",
+          "hindi_name": "एंडोमेट्रियोमा – ‘चॉकलेट सिस्ट’, अंडाशय में एंडोमेट्रियोसिस",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Chronic",
+            "Inflammatory",
+            "Focal"
+          ],
+          "normal": "Normal ovaries are mobile, separate from the uterus and contain anechoic follicles.",
+          "abnormal": "Round, usually unilocular (sometimes multilocular) cyst filled with homogeneous low-level internal echoes – the classic ‘ground-glass’ appearance – with a smooth or slightly thick wall and posterior acoustic enhancement. Small punctate echogenic foci in the wall (non-shadowing) increase specificity. Often bilateral and multiple; ovaries may be adherent to each other behind the uterus (‘kissing ovaries’) or fixed to the uterus/pelvic side wall. Associated deep endometriosis, adenomyosis and hydrosalpinx may be present.",
+          "doppler": "No internal flow; only pericystic vascularity. Any vascular solid component needs explanation (decidualisation in pregnancy or malignant transformation).",
+          "advanced": "Sliding sign on TVS (gentle probe pressure) assesses pouch of Douglas obliteration in deep endometriosis; dedicated deep-endometriosis TVS mapping follows the IDEA consensus.",
+          "grading": "O-RADS: typical endometrioma <10 cm = O-RADS 2 (premenopausal); ≥10 cm = O-RADS 3; atypical features or postmenopausal status need further assessment. Endometriosis is surgically staged (e.g. rASRM), not by US.",
+          "signs": [
+            "Ground-glass homogeneous low-level echoes",
+            "Echogenic wall foci",
+            "Kissing ovaries",
+            "Absent internal vascularity",
+            "Negative sliding sign (associated deep endometriosis)"
+          ],
+          "report": "The left ovary contains a 4.8 × 4.2 cm unilocular cyst with homogeneous low-level ‘ground-glass’ internal echoes and a few punctate echogenic foci in its wall; no solid component or internal vascularity. The left ovary is adherent to the posterior uterine wall. Negative sliding sign in the posterior cul-de-sac.",
+          "impression": "Left ovarian endometrioma (O-RADS 2) with features suggesting posterior cul-de-sac adhesions/deep endometriosis.",
+          "ddx": [
+            "Haemorrhagic cyst (reticular pattern, resolves)",
+            "Dermoid cyst",
+            "Mucinous cystadenoma",
+            "Tubo-ovarian abscess",
+            "Endometrioid / clear cell carcinoma arising in endometrioma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Ground-glass unilocular cyst in a premenopausal woman is highly suggestive and often managed on US features alone, but confirmation is surgical/histological.",
+          "limitations": "Haemorrhagic cysts may look similar (rescan after 6–12 weeks); peritoneal and superficial endometriosis is not seen on US; decidualised endometrioma in pregnancy can mimic malignancy.",
+          "next_investigations": "Follow-up US if uncertain; MRI (T1 fat-sat hyperintense, T2 ‘shading’) for problem-solving or deep disease mapping; CA-125 is non-specific.",
+          "hindi_explanation": "एंडोमेट्रियोसिस में गर्भाशय की परत जैसा ऊतक अंडाशय में पहुँचकर हर माहवारी में खून बहाता है, जिससे गाढ़े पुराने खून से भरी ‘चॉकलेट सिस्ट’ बनती है। USG पर यह धुंधले, एक-समान बारीक echoes (ground-glass) से भरी थैली दिखती है, जिसमें अंदर रक्त-प्रवाह नहीं होता।",
+          "pearl": "Ground-glass content that does not change over 6–12 weeks = endometrioma; a reticular pattern that resolves = haemorrhagic cyst.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-dermoid",
+          "name": "Dermoid cyst (mature cystic teratoma)",
+          "alt_names": "Mature cystic teratoma; ovarian dermoid",
+          "hindi_name": "डर्मॉइड सिस्ट – बाल, चर्बी और दाँत वाली अंडाशय की गाँठ",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal ovaries contain anechoic follicles and no echogenic fat-containing component.",
+          "abnormal": "Cystic adnexal mass with highly echogenic components due to sebum, hair, fat and calcification/teeth. Typical patterns: (1) a densely echogenic mural nodule (Rokitansky nodule / dermoid plug) with posterior acoustic shadowing; (2) diffusely echogenic mass whose posterior part is obscured by shadowing (‘tip of the iceberg’ sign); (3) multiple thin echogenic lines and dots from hair floating in the cyst (‘dermoid mesh’); (4) fat–fluid level with echogenic floating sebum. Bilateral in about 10–15% (commonly quoted). It is the most common ovarian neoplasm in young women.",
+          "doppler": "No internal flow in the echogenic contents or Rokitansky nodule; vascular solid tissue suggests malignant transformation (rare, usually older women) or another lesion.",
+          "advanced": "",
+          "grading": "O-RADS: typical dermoid <10 cm = O-RADS 2; ≥10 cm = O-RADS 3; IOTA: acoustic shadowing is a benign (B3) feature.",
+          "signs": [
+            "Rokitansky nodule (dermoid plug)",
+            "Tip of the iceberg sign",
+            "Dermoid mesh (hair lines and dots)",
+            "Fat–fluid level",
+            "Posterior acoustic shadowing from calcification/teeth"
+          ],
+          "report": "A 6.2 × 5.4 cm cystic lesion in the right ovary contains a 2.4 cm highly echogenic mural nodule with posterior acoustic shadowing and multiple echogenic lines and dots (dermoid mesh). No internal vascularity on colour Doppler.",
+          "impression": "Right ovarian mature cystic teratoma (dermoid cyst), O-RADS 2.",
+          "ddx": [
+            "Haemorrhagic cyst (clot)",
+            "Endometrioma",
+            "Bowel loop with gas/faeces (peristalsis, separate from ovary)",
+            "Pedunculated calcified fibroid",
+            "Immature teratoma / malignant transformation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Classic features are highly specific; CT/MRI demonstration of fat confirms when needed and histology is final.",
+          "limitations": "The ‘tip of the iceberg’ effect hides the true size and deep parts; echogenic dermoids can blend with bowel and be missed (‘disappearing dermoid’).",
+          "next_investigations": "MRI (fat-suppressed sequences) or CT (fat attenuation) when US is equivocal; tumour markers if solid vascular tissue is present.",
+          "hindi_explanation": "डर्मॉइड सिस्ट अंडाशय की एक साधारण गाँठ है जिसमें बाल, चर्बी, त्वचा और कभी-कभी दाँत तक होते हैं। USG पर इसमें बहुत चमकीला गोल हिस्सा (Rokitansky nodule) पीछे परछाईं के साथ, और बालों की वजह से जाली जैसी रेखाएँ (dermoid mesh) दिखती हैं।",
+          "pearl": "Torsion is the most common complication of a dermoid; rupture can cause chemical peritonitis.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-ovarian-torsion",
+          "name": "Ovarian (adnexal) torsion",
+          "alt_names": "Adnexal torsion; adnexal/ovarian torsion with or without tubal torsion",
+          "hindi_name": "ओवेरियन टॉर्शन – अंडाशय का अपनी नस पर मुड़ जाना",
+          "organ": "Ovary",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Vascular"
+          ],
+          "normal": "Normal ovaries are of similar size, with follicles distributed through the cortex, and show arterial and venous stromal flow on Doppler.",
+          "abnormal": "Unilateral enlarged, oedematous ovary (most important sign), often displaced to the midline or above the uterus, with heterogeneous central stroma and multiple small follicles pushed to the periphery (peripheral follicles / ‘string of pearls’). An underlying mass (commonly a dermoid or functional cyst) acts as a lead point. The twisted vascular pedicle may be seen as a round or beaked soft-tissue mass beside the ovary; free fluid is common. Children may torse normal ovaries.",
+          "doppler": "Whirlpool sign: on colour Doppler (and grey-scale), the twisted pedicle shows circular, coiled vessels on tracing it. Venous flow is lost first, then arterial; absent arterial and venous flow supports infarction. Doppler flow may be PRESERVED in a substantial proportion of surgically proven torsion (dual ovarian/uterine supply, partial or intermittent torsion).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Unilateral enlarged oedematous ovary",
+            "Peripherally displaced follicles",
+            "Whirlpool sign of twisted pedicle",
+            "Absent or reduced venous ± arterial flow (may be normal)",
+            "Lead mass (dermoid, cyst)",
+            "Free fluid"
+          ],
+          "report": "The right ovary is enlarged (volume 38 mL vs left 7 mL), oedematous and midline in position, with peripherally displaced follicles and heterogeneous central stroma. A twisted vascular pedicle with a whirlpool appearance is seen adjacent to it. Colour Doppler shows absent venous flow and markedly reduced arterial flow. Mild free fluid.",
+          "impression": "Findings consistent with right ovarian torsion – urgent gynaecological review advised.",
+          "ddx": [
+            "Haemorrhagic or ruptured cyst",
+            "Ectopic pregnancy",
+            "Tubo-ovarian abscess / PID",
+            "Appendicitis",
+            "Massive ovarian oedema",
+            "Isolated fallopian tube torsion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is the first-line test and strongly suggests torsion, but diagnosis is clinical-surgical and preserved Doppler flow cannot exclude it.",
+          "limitations": "Doppler is normal in a significant minority; intermittent torsion may appear normal between episodes; the pedicle is not always seen.",
+          "next_investigations": "Urgent laparoscopy when clinically suspected (do not delay because flow is present); β-hCG to exclude ectopic pregnancy; MRI only in selected stable or pregnant patients.",
+          "hindi_explanation": "अंडाशय अपनी रक्त-नलियों की डंडी पर घूमकर मुड़ जाए तो खून का प्रवाह रुक जाता है और अचानक तेज़ पेट दर्द होता है; यह आपातकालीन स्थिति है। USG पर अंडाशय सूजा हुआ, बड़ा और किनारों पर फॉलिकल वाला दिखता है, मुड़ी हुई डंडी में भँवर (whirlpool) दिखता है, पर डॉप्लर में प्रवाह दिखने पर भी टॉर्शन हो सकता है।",
+          "pearl": "An enlarged ovary is the most consistent finding; ‘flow present’ does NOT exclude torsion – treat the patient, not the Doppler.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA",
+            "MIDDLETON"
+          ]
+        },
+        {
+          "id": "gyn-paraovarian-cyst",
+          "name": "Paraovarian / paratubal cyst",
+          "alt_names": "Paratubal cyst; hydatid of Morgagni (pedunculated paratubal cyst at fimbriae); broad ligament cyst",
+          "hindi_name": "पैराओवेरियन / पैराट्यूबल सिस्ट – अंडाशय के पास की अलग थैली",
+          "organ": "Adnexa (broad ligament / mesosalpinx)",
+          "tags": [
+            "Benign",
+            "Congenital",
+            "Focal"
+          ],
+          "normal": "The ovary is seen separately; no cyst is present in the adnexa outside it.",
+          "abnormal": "A round or oval, thin-walled anechoic cyst in the adnexa that is SEPARATE from an ipsilateral normal ovary. On gentle probe pressure (or with the abdominal hand) the cyst and ovary move independently, and there is no rim of ovarian tissue (‘claw’) around it. Usually simple, rarely contains septa or small papillary projections (paratubal neoplasm, rare). Size ranges from small to very large. It may undergo torsion or haemorrhage.",
+          "doppler": "No internal flow.",
+          "advanced": "",
+          "grading": "O-RADS (v2022): a typical paraovarian cyst (simple cyst separate from the ovary) is a classic benign lesion, O-RADS 2 (no size cut-off is applied, unlike haemorrhagic cyst, dermoid and endometrioma).",
+          "signs": [
+            "Simple cyst separate from ovary",
+            "Independent movement from ovary on probe pressure",
+            "No claw of ovarian tissue around the cyst"
+          ],
+          "report": "A thin-walled anechoic cyst measuring 3.6 cm is seen in the left adnexa, separate from a normal left ovary, moving independently of it on probe pressure; no septa, solid component or internal vascularity.",
+          "impression": "Left paraovarian/paratubal cyst (O-RADS 2).",
+          "ddx": [
+            "Exophytic simple ovarian cyst (claw sign present)",
+            "Hydrosalpinx (tubular, incomplete septa)",
+            "Peritoneal inclusion cyst (conforms to pelvic spaces)",
+            "Ovarian cystadenoma"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Demonstrating a simple cyst separate from the ovary is sufficient for the diagnosis in typical cases.",
+          "limitations": "Large cysts can compress the ovary making separation difficult; postmenopausal ovaries may not be visualised.",
+          "next_investigations": "Usually none; MRI if origin is unclear or atypical features are present.",
+          "hindi_explanation": "यह अंडाशय के पास, उसकी नली (fallopian tube) के पास वाली झिल्ली में बनने वाली पानी की थैली है, जो जन्म से बचे भ्रूणीय अवशेषों से बनती है। USG पर यह साफ़ काली थैली अंडाशय से अलग दिखती है और प्रोब से दबाने पर अंडाशय से अलग हिलती है।",
+          "pearl": "Always look for the ipsilateral ovary: a simple cyst with a normal ovary beside it is paraovarian, not ovarian.",
+          "refs": [
+            "ORADS",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-peritoneal-inclusion-cyst",
+          "name": "Peritoneal inclusion cyst",
+          "alt_names": "Peritoneal pseudocyst; benign encysted fluid; inflammatory cyst of the peritoneum",
+          "hindi_name": "पेरिटोनियल इंक्लूज़न सिस्ट – चिपकाव में फँसा पानी",
+          "organ": "Adnexa / pelvic peritoneum",
+          "tags": [
+            "Benign",
+            "Acquired",
+            "Chronic",
+            "Inflammatory"
+          ],
+          "normal": "The pelvic peritoneal spaces contain at most a small amount of free fluid that moves freely.",
+          "abnormal": "In a premenopausal woman with adhesions (previous surgery, PID, endometriosis, IBD), fluid secreted by the active ovary is trapped by adhesions, forming an irregular cystic collection that takes the shape of the pelvic spaces (no mass effect, conforms around structures). The ovary lies at the edge of, or is entrapped within, the collection, with thin septa radiating towards it (‘spider in web’ appearance). Septa are adhesions, not true cyst walls.",
+          "doppler": "Septa may show some flow (vascularised adhesions); the ovary shows normal flow.",
+          "advanced": "",
+          "grading": "O-RADS: typical peritoneal inclusion cyst = classic benign lesion, O-RADS 2.",
+          "signs": [
+            "Cystic collection conforming to pelvic spaces",
+            "Ovary at the periphery or within the collection (spider in web)",
+            "Thin septa (adhesions) without a solid mass",
+            "History of pelvic surgery/inflammation"
+          ],
+          "report": "An irregularly shaped multiseptated cystic collection measuring 8.4 × 6.0 cm is seen in the right adnexa conforming to adjacent pelvic structures; the right ovary appears entrapped at its margin with septa radiating to it. No solid component. History of previous caesarean section and appendicectomy noted.",
+          "impression": "Features suggestive of a right peritoneal inclusion cyst (O-RADS 2).",
+          "ddx": [
+            "Paraovarian cyst",
+            "Hydrosalpinx",
+            "Cystic ovarian neoplasm (multilocular cystadenoma)",
+            "Lymphocele (post-lymphadenectomy)",
+            "Loculated ascites"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Recognition of an intact ovary within a shape-conforming collection in the right clinical setting is strongly suggestive; MRI helps in doubtful cases.",
+          "limitations": "Septations and size may mimic a multilocular ovarian neoplasm if the ovary is not identified separately.",
+          "next_investigations": "MRI for indeterminate cases; recurrence after drainage or surgery is common, so management is usually conservative or hormonal.",
+          "hindi_explanation": "पेट में पहले हुए ऑपरेशन या संक्रमण के बाद बने चिपकाव (adhesions) में अंडाशय से निकला तरल फँस जाता है और एक अनियमित थैली बन जाती है। USG पर अंडाशय इस पानी के बीच मकड़ी के जाले जैसा (spider in web) दिखता है।",
+          "pearl": "No functioning ovary – no peritoneal inclusion cyst: it is a disease of premenopausal women with adhesions.",
+          "refs": [
+            "ORADS",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ovary – neoplastic (O-RADS / IOTA approach)",
+      "diseases": [
+        {
+          "id": "gyn-ovarian-tumour-orads",
+          "name": "Ovarian / adnexal tumour – benign vs malignant features (O-RADS US and IOTA approach)",
+          "alt_names": "Adnexal mass risk stratification; O-RADS US risk categories; IOTA simple rules; ADNEX model",
+          "hindi_name": "अंडाशय की गाँठ – साधारण या कैंसर? (O-RADS / IOTA से जोखिम आकलन)",
+          "organ": "Ovary / adnexa",
+          "tags": [
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal premenopausal ovaries show follicles ≤3 cm and/or a corpus luteum ≤3 cm (O-RADS 1); postmenopausal ovaries are small and homogeneous.",
+          "abnormal": "Benign-favouring features: unilocular or smooth-walled cyst, thin smooth septa, no solid tissue, acoustic shadowing (dermoid, fibroma), classic benign patterns (haemorrhagic cyst, endometrioma, dermoid, paraovarian cyst, hydrosalpinx, inclusion cyst). Malignant-favouring features: solid component (especially irregular) with internal blood flow, papillary projections (solid tissue ≥3 mm protruding into a cyst), thick or irregular septa, multilocular-solid or irregular solid mass, high colour score, ascites, peritoneal nodules/omental thickening, bilaterality and enlarged nodes.",
+          "doppler": "O-RADS colour score (CS): 1 = no flow, 2 = minimal, 3 = moderate, 4 = very strong flow. Flow within solid tissue matters; spectral indices (RI/PI) overlap between benign and malignant lesions and are not used alone.",
+          "advanced": "IOTA ADNEX model (age, CA-125, centre type, maximal lesion diameter, proportion of solid tissue, >10 locules, number of papillary projections, acoustic shadows, ascites) estimates risk and subtype. Contrast MRI (O-RADS MRI) is used for sonographically indeterminate masses.",
+          "grading": "O-RADS US (v2022): 0 = incomplete evaluation; 1 = normal premenopausal ovary (follicle/CL ≤3 cm); 2 = almost certainly benign (<1%) – e.g. simple cyst <10 cm, unilocular smooth non-simple cyst <10 cm, classic benign lesions; 3 = low risk (1–<10%) – e.g. unilocular cyst ≥10 cm, unilocular cyst with irregular inner wall <3 mm, multilocular cyst <10 cm smooth with CS 1–3, smooth solid lesion with CS 1; 4 = intermediate risk (10–<50%) – e.g. multilocular cyst ≥10 cm or CS 4 or irregular inner wall/septation, unilocular cyst with solid component or 1–3 papillary projections, multilocular cyst with solid component CS 1–2, smooth solid CS 2–3; 5 = high risk (≥50%) – unilocular cyst with ≥4 papillary projections, multilocular cyst with solid component CS 3–4, irregular solid lesion, smooth solid CS 4, or ascites and/or peritoneal nodules. IOTA simple rules: B-features (B1 unilocular; B2 solid components <7 mm; B3 acoustic shadows; B4 smooth multilocular tumour <100 mm; B5 no flow) and M-features (M1 irregular solid tumour; M2 ascites; M3 ≥4 papillary structures; M4 irregular multilocular-solid tumour ≥100 mm; M5 very strong flow); only B = benign, only M = malignant, both/none = inconclusive.",
+          "signs": [
+            "Papillary projections with flow",
+            "Irregular solid component / thick irregular septa",
+            "Colour score 3–4 in solid tissue",
+            "Ascites and peritoneal nodules",
+            "Acoustic shadowing (benign feature)"
+          ],
+          "report": "A 9.2 × 7.8 cm multilocular cystic lesion with a 2.6 cm irregular solid component is seen in the left adnexa, arising from the left ovary. Colour Doppler shows moderate flow within the solid component (colour score 3). Mild ascites; no definite peritoneal nodules seen on US.",
+          "impression": "Left adnexal multilocular-solid lesion with vascular solid component and ascites – O-RADS US 5 (high risk); IOTA M-features present. Gynae-oncology referral advised.",
+          "ddx": [
+            "Epithelial ovarian carcinoma",
+            "Borderline tumour",
+            "Benign cystadenofibroma",
+            "Tubo-ovarian abscess",
+            "Atypical haemorrhagic cyst or endometrioma",
+            "Pedunculated fibroid",
+            "Metastasis"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US is the primary tool to triage adnexal masses into risk categories; diagnosis of malignancy requires histology.",
+          "limitations": "Lexicon use requires good-quality TVS; very large masses exceed the field of view; inflammatory and some benign solid lesions (fibroma, cystadenofibroma) can score high; peritoneal disease is under-detected.",
+          "next_investigations": "O-RADS 3: US follow-up or MRI as per guideline; O-RADS 4: specialist US or contrast MRI (O-RADS MRI) and gynae-oncology input; O-RADS 5: gynae-oncology referral, CA-125, CT chest/abdomen/pelvis for staging.",
+          "hindi_explanation": "अंडाशय की गाँठ साधारण है या कैंसर वाली, इसका अनुमान USG के तय नियमों (O-RADS और IOTA) से लगाया जाता है। पतली दीवार वाली पानी की थैली ज़्यादातर साधारण होती है, जबकि ठोस हिस्सा जिसमें रक्त-प्रवाह हो, मोटे असमान पर्दे, कई उभार (papillary projections) और पेट में पानी कैंसर की ओर इशारा करते हैं।",
+          "pearl": "The single most important feature for malignancy is vascularised solid tissue; a lesion without solid tissue (and no ascites) rarely exceeds O-RADS 3 unless ≥10 cm or with irregular wall/septa.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-serous-cystadenoma",
+          "name": "Serous cystadenoma",
+          "alt_names": "Benign serous cystadenoma; serous cystadenofibroma (with fibrous solid component); serous borderline tumour (papillary variant)",
+          "hindi_name": "सीरस सिस्टएडिनोमा – अंडाशय की साधारण पानी वाली गाँठ",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal ovaries contain follicles that change size through the cycle.",
+          "abnormal": "Thin-walled, usually unilocular (sometimes with a few thin septa) anechoic cyst that persists or enlarges on follow-up, often large (several cm to >10 cm), and may be bilateral. No solid component. Serous cystadenofibromas contain small solid fibrous areas that may shadow. Papillary projections suggest a borderline or malignant serous tumour.",
+          "doppler": "No internal flow; thin septa may show minimal flow. Flow in papillary projections suggests borderline/malignant tumour.",
+          "advanced": "",
+          "grading": "O-RADS: simple cyst <10 cm = O-RADS 2; ≥10 cm = O-RADS 3; smooth multilocular <10 cm (CS 1–3) = O-RADS 3; with solid/papillary component = O-RADS 4–5.",
+          "signs": [
+            "Large thin-walled anechoic unilocular cyst",
+            "Few thin smooth septa",
+            "Persistence on follow-up (unlike functional cysts)"
+          ],
+          "report": "A large thin-walled unilocular anechoic cyst measuring 11.2 × 9.4 cm with a single thin smooth septum is seen arising from the right ovary. No solid component, papillary projection or internal vascularity. No ascites.",
+          "impression": "Large right ovarian unilocular cyst, O-RADS 3 – likely serous cystadenoma; further evaluation/surgical opinion advised.",
+          "ddx": [
+            "Functional (follicular) cyst",
+            "Mucinous cystadenoma",
+            "Paraovarian cyst",
+            "Peritoneal inclusion cyst",
+            "Borderline serous tumour (papillary projections)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US characterises a benign-appearing cyst but cannot give a tissue type; histology is definitive.",
+          "limitations": "Large cysts may hide small mural nodules; TAS may be needed for size but TVS for wall detail.",
+          "next_investigations": "Follow-up US or MRI depending on size/O-RADS; CA-125 in postmenopausal women; surgical removal for large/symptomatic cysts.",
+          "hindi_explanation": "यह अंडाशय की सबसे आम साधारण (benign) गाँठों में से है, जिसमें पतला पानी भरा रहता है। USG पर यह बड़ी, पतली दीवार वाली काली थैली दिखती है जो फंक्शनल सिस्ट की तरह अपने आप गायब नहीं होती।",
+          "pearl": "A ‘simple cyst’ that persists or grows over several cycles is likely a cystadenoma rather than a functional cyst.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-mucinous-cystadenoma",
+          "name": "Mucinous cystadenoma",
+          "alt_names": "Benign mucinous cystadenoma; mucinous borderline tumour",
+          "hindi_name": "म्यूसिनस सिस्टएडिनोमा – अंडाशय की बड़ी, कई खानों वाली गाँठ",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal ovaries are small with simple follicles.",
+          "abnormal": "Typically a large to very large, usually unilateral, multilocular cystic mass with numerous thin septa; locules contain fluid of differing echogenicity (anechoic to low-level echoes) because mucin content varies – a ‘stained-glass’ appearance. Many small locules may cluster in one area. Thick septa or solid areas raise concern for borderline or malignant mucinous tumour.",
+          "doppler": "Thin septa may show flow; vascular solid tissue suggests borderline/malignant change.",
+          "advanced": "",
+          "grading": "O-RADS: smooth multilocular cyst <10 cm CS 1–3 = O-RADS 3; multilocular ≥10 cm or CS 4 = O-RADS 4; with solid components = O-RADS 4–5. IOTA: >10 locules is an ADNEX predictor and B4 applies only if <100 mm.",
+          "signs": [
+            "Large multilocular cyst with many thin septa",
+            "Locules of differing echogenicity (stained-glass)",
+            "Usually unilateral"
+          ],
+          "report": "A large multilocular cystic mass measuring 18 × 14 × 12 cm, arising from the left ovary, contains numerous thin septa and locules of variable echogenicity. No solid component; minimal septal flow (colour score 2). No ascites.",
+          "impression": "Large left ovarian multilocular cystic mass (O-RADS 4 due to size ≥10 cm) – likely mucinous cystadenoma; MRI and gynaecological opinion advised.",
+          "ddx": [
+            "Serous cystadenoma",
+            "Mucinous borderline tumour / carcinoma",
+            "Metastasis from GI tract (often bilateral)",
+            "Granulosa cell tumour",
+            "Theca-lutein cysts (bilateral, hCG high)",
+            "Peritoneal inclusion cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The multilocular stained-glass pattern suggests a mucinous tumour, but benign, borderline and malignant variants overlap and need histology.",
+          "limitations": "Very large masses exceed the field of view, making origin and solid areas hard to assess.",
+          "next_investigations": "MRI pelvis; tumour markers (CA-125, CEA, CA19-9); evaluation of the appendix/GI tract if pseudomyxoma peritonei or bilateral masses; surgical excision with histology.",
+          "hindi_explanation": "इस गाँठ में गाढ़ा चिपचिपा पदार्थ (mucin) भरा होता है और यह बहुत बड़ी होकर पूरे पेट को भर सकती है। USG पर इसमें कई खाने (locules) दिखते हैं जिनका भीतरी पदार्थ अलग-अलग चमक का होता है, जैसे रंगीन काँच (stained-glass)।",
+          "pearl": "Mucinous ovarian tumours are among the largest pelvic masses; bilateral ‘mucinous’ masses should prompt a search for a GI (especially appendiceal/colorectal) primary.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-ovarian-malignancy",
+          "name": "Ovarian carcinoma (epithelial ovarian cancer)",
+          "alt_names": "Epithelial ovarian cancer; high-grade serous carcinoma (most common); endometrioid, clear cell, mucinous, low-grade serous carcinoma; ovarian malignancy",
+          "hindi_name": "ओवेरियन कैंसर – अंडाशय का कैंसर",
+          "organ": "Ovary",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Postmenopausal ovaries are small and homogeneous; premenopausal ovaries contain only follicles/CL.",
+          "abnormal": "Complex adnexal mass, often large and frequently bilateral (especially high-grade serous), with solid components: irregular solid tissue, papillary projections, thick irregular septa, or a predominantly solid irregular mass with necrotic cystic areas. Associated findings: ascites, peritoneal nodules, omental thickening (‘omental cake’), pelvic/para-aortic lymphadenopathy, hydronephrosis and pleural effusion. Liver surface deposits may be visible.",
+          "doppler": "Vascularised solid tissue, typically moderate to very strong flow (colour score 3–4) with irregular, chaotic vessels; low-resistance spectral waveforms are common but overlap with benign lesions.",
+          "advanced": "IOTA ADNEX model gives risk of malignancy and of advanced stage; contrast MRI resolves indeterminate lesions.",
+          "grading": "O-RADS US usually 4–5. Commonly used Risk of Malignancy Index (RMI I) = U × M × serum CA-125, where U = 0 (no US feature), 1 (one) or 3 (two or more) of: multilocular cyst, solid areas, bilateral lesions, ascites, intra-abdominal metastases; M = 1 premenopausal, 3 postmenopausal; RMI >200 commonly triggers specialist referral. Staging is surgical/pathological (FIGO), with CT for imaging staging.",
+          "signs": [
+            "Multilocular-solid or irregular solid adnexal mass",
+            "Papillary projections with flow",
+            "Ascites with peritoneal nodules / omental cake",
+            "Bilateral masses",
+            "Colour score 3–4 in solid tissue"
+          ],
+          "report": "Bilateral complex adnexal masses are seen (right 8.4 × 6.8 cm, left 6.2 × 5.0 cm) with irregular solid components and papillary projections showing moderate to strong internal vascularity (colour score 3–4). Moderate ascites. Omentum is thickened and nodular in the upper abdomen. Mild right hydronephrosis.",
+          "impression": "Bilateral solid-cystic vascular adnexal masses with ascites and omental thickening – O-RADS 5; highly suspicious for ovarian carcinoma with peritoneal spread. Urgent gynae-oncology referral, CA-125 and CT staging advised.",
+          "ddx": [
+            "Borderline ovarian tumour",
+            "Metastases to ovary (Krukenberg, colorectal)",
+            "Tubo-ovarian abscess",
+            "Primary peritoneal carcinoma / tuberculous peritonitis (ascites + omental thickening)",
+            "Granulosa cell tumour",
+            "Lymphoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US strongly suggests malignancy and triages the patient, but diagnosis is histological and staging is by CT and surgery.",
+          "limitations": "Small peritoneal deposits, diaphragmatic and mesenteric disease are poorly seen; US screening of the general population has not been shown to reduce mortality.",
+          "next_investigations": "Serum CA-125 (± CEA, CA19-9, HE4); contrast CT chest/abdomen/pelvis for staging; MRI for indeterminate lesions; tissue diagnosis (surgery or image-guided biopsy).",
+          "hindi_explanation": "अंडाशय का कैंसर अक्सर देर से पता चलता है क्योंकि शुरुआत में लक्षण कम होते हैं (पेट फूलना, भारीपन)। USG पर ठोस और पानी मिश्रित गाँठ, जिसके ठोस हिस्से में ज़्यादा रक्त-प्रवाह हो, अक्सर दोनों तरफ, साथ में पेट में पानी (ascites) और omentum का मोटा होना दिखता है।",
+          "pearl": "Ascites + bilateral solid-cystic adnexal masses + omental cake in a postmenopausal woman = ovarian cancer until proven otherwise (but in India, remember abdominal tuberculosis as a mimic).",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-fibroma-thecoma",
+          "name": "Ovarian fibroma / thecoma (fibrothecoma) and Meigs syndrome",
+          "alt_names": "Fibroma; thecoma; fibrothecoma; sex cord–stromal tumour; Meigs syndrome (fibroma + ascites + pleural effusion)",
+          "hindi_name": "ओवेरियन फाइब्रोमा / थीकोमा – अंडाशय की ठोस साधारण गाँठ (और मेग्स सिंड्रोम)",
+          "organ": "Ovary",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal ovaries contain follicles and are not replaced by solid tissue.",
+          "abnormal": "Well-defined, round or oval, solid, homogeneous hypoechoic adnexal mass with marked posterior acoustic attenuation/shadowing, often with a striped shadowing pattern; larger lesions may contain cystic degeneration, oedema or calcification. Usually in peri-/postmenopausal women. Thecomas produce oestrogen and may be associated with endometrial thickening, hyperplasia or carcinoma. Meigs syndrome: benign ovarian fibroma (or fibroma-like tumour) with ascites and pleural effusion (usually right-sided) that resolve after tumour removal.",
+          "doppler": "Usually minimal to moderate internal flow (low colour score), helping separate it from vascular malignant solid tumours.",
+          "advanced": "MRI shows low T2 signal (fibrous tissue) and helps distinguish from pedunculated fibroids.",
+          "grading": "O-RADS: smooth solid lesion with CS 1 = O-RADS 3; CS 2–3 = O-RADS 4; CS 4 = O-RADS 5. IOTA: acoustic shadowing is a benign (B3) feature.",
+          "signs": [
+            "Solid smooth hypoechoic adnexal mass",
+            "Marked posterior acoustic shadowing (stripy)",
+            "Low colour score",
+            "Ascites + right pleural effusion (Meigs syndrome)",
+            "Thickened endometrium (oestrogen from thecoma)"
+          ],
+          "report": "A well-defined solid hypoechoic mass measuring 7.4 × 6.2 cm with marked posterior acoustic shadowing is seen in the right adnexa, replacing the right ovary; minimal internal vascularity (colour score 2). Moderate ascites; right pleural effusion noted. Uterus is separate; endometrium 9 mm.",
+          "impression": "Solid shadowing right ovarian mass with ascites and right pleural effusion – suggestive of ovarian fibroma/fibrothecoma with Meigs syndrome (O-RADS 4). MRI and gynaecological opinion advised.",
+          "ddx": [
+            "Pedunculated subserosal or broad-ligament fibroid (bridging vessel, ovary seen separately)",
+            "Brenner tumour",
+            "Granulosa cell tumour",
+            "Krukenberg tumour",
+            "Ovarian carcinoma (pseudo-Meigs)",
+            "Dermoid (shadowing)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A shadowing solid ovarian mass with low flow suggests a fibroma-thecoma, but malignancy cannot be excluded on US alone.",
+          "limitations": "Hard to separate from pedunculated fibroids; ascites in Meigs syndrome raises false concern for malignancy; CA-125 may be raised.",
+          "next_investigations": "MRI pelvis (low T2 signal); CA-125; chest X-ray/US for effusion; endometrial assessment if thecoma suspected; surgical excision for histology.",
+          "hindi_explanation": "फाइब्रोमा और थीकोमा अंडाशय की ठोस पर साधारण (benign) गाँठें हैं; थीकोमा estrogen बना सकता है जिससे गर्भाशय की परत मोटी होती है। USG पर ठोस, गहरी गाँठ के पीछे घनी परछाईं दिखती है; अगर साथ में पेट और दाहिनी छाती में पानी हो तो इसे मेग्स सिंड्रोम कहते हैं, जो गाँठ निकालने पर ठीक हो जाता है।",
+          "pearl": "Meigs syndrome looks like advanced cancer (mass + ascites + effusion) but is benign; Pseudo-Meigs refers to the same triad with other pelvic tumours.",
+          "refs": [
+            "ORADS",
+            "IOTA",
+            "CALLEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-granulosa-cell-tumour",
+          "name": "Granulosa cell tumour",
+          "alt_names": "Adult granulosa cell tumour; juvenile granulosa cell tumour; sex cord–stromal tumour",
+          "hindi_name": "ग्रैनुलोसा सेल ट्यूमर – हॉर्मोन बनाने वाली अंडाशय की गाँठ",
+          "organ": "Ovary",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "Normal ovaries; postmenopausal endometrium is thin.",
+          "abnormal": "Variable appearance: often a large, unilateral, multilocular solid-cystic mass with many small locules (sponge-like or ‘Swiss-cheese’ pattern), or a predominantly solid mass, sometimes with haemorrhage. Oestrogen production causes thickened endometrium (hyperplasia, polyps or carcinoma) and an enlarged uterus for age. In girls, the juvenile type causes isosexual precocious puberty with an enlarged, adult-configured uterus. Usually low-grade malignancy with late recurrences; peritoneal spread is less common than in epithelial cancer.",
+          "doppler": "Moderate to marked vascularity in the solid tissue and septa.",
+          "advanced": "",
+          "grading": "O-RADS usually 4–5 (multilocular with solid component). Surgical FIGO staging; most present at stage I.",
+          "signs": [
+            "Large multilocular solid-cystic ‘sponge-like’ mass",
+            "Thickened endometrium due to oestrogen",
+            "Precocious puberty with enlarged uterus (juvenile type)"
+          ],
+          "report": "A 10.4 × 8.6 cm multilocular solid-cystic mass with numerous small locules and vascular solid septa (colour score 3) arises from the left ovary. Endometrium is thickened (14 mm) in this postmenopausal woman. No ascites.",
+          "impression": "Left ovarian multilocular solid mass (O-RADS 5) with thickened endometrium – an oestrogen-secreting tumour such as granulosa cell tumour is a consideration; gynae-oncology referral advised.",
+          "ddx": [
+            "Epithelial ovarian carcinoma",
+            "Mucinous cystadenoma/borderline tumour",
+            "Thecoma",
+            "Metastasis",
+            "Endometrioid carcinoma with synchronous endometrial carcinoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A complex ovarian mass with endometrial thickening is suggestive of a hormonally active tumour, but diagnosis is histological.",
+          "limitations": "Imaging appearance overlaps with epithelial tumours; small tumours may be missed while endocrine effects are evident.",
+          "next_investigations": "Serum inhibin B (and AMH), oestradiol; endometrial sampling; MRI; CT staging; surgical excision.",
+          "hindi_explanation": "यह अंडाशय का एक हॉर्मोन (estrogen) बनाने वाला, धीमी रफ़्तार वाला कैंसर है। USG पर कई छोटे खानों वाली स्पंज जैसी ठोस-तरल गाँठ दिखती है और estrogen के असर से गर्भाशय की परत मोटी हो जाती है; बच्चियों में यह समय से पहले यौवन (precocious puberty) कर सकता है।",
+          "pearl": "Ovarian mass + thick endometrium after menopause (or precocious puberty in a girl) = think granulosa cell tumour; inhibin is the marker.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "gyn-krukenberg-tumour",
+          "name": "Krukenberg tumour (ovarian metastasis)",
+          "alt_names": "Metastatic signet-ring cell carcinoma of ovary; secondary ovarian tumour",
+          "hindi_name": "क्रुकेनबर्ग ट्यूमर – पेट/आँत के कैंसर का अंडाशय में फैलाव",
+          "organ": "Ovary",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "Normal ovaries without solid masses.",
+          "abnormal": "Usually BILATERAL, predominantly solid, oval or kidney-shaped ovarian masses that often keep the ovarian shape, with well-defined lobulated margins and variable cystic or necrotic areas; ascites is common. Strictly, Krukenberg tumours are mucin-producing signet-ring cell metastases, most often from the stomach, followed by colon/appendix and breast. Metastases from colorectal cancer are often more cystic/multilocular and may mimic primary mucinous tumours.",
+          "doppler": "Moderate to marked internal vascularity in the solid tissue.",
+          "advanced": "",
+          "grading": "O-RADS usually 4–5 (solid lesions with flow).",
+          "signs": [
+            "Bilateral solid ovarian masses with preserved ovarian shape",
+            "Vascular solid tissue",
+            "Ascites",
+            "Known or occult gastrointestinal primary"
+          ],
+          "report": "Bilateral predominantly solid ovarian masses (right 7.2 cm, left 6.4 cm) with lobulated margins, small cystic areas and moderate internal vascularity are seen. Moderate ascites. Stomach wall in the epigastrium appears thickened on transabdominal scan.",
+          "impression": "Bilateral solid vascular ovarian masses with ascites and gastric wall thickening – metastatic (Krukenberg) tumours likely; upper GI endoscopy and CT advised.",
+          "ddx": [
+            "Primary epithelial ovarian carcinoma",
+            "Bilateral fibromas/fibrothecomas",
+            "Lymphoma",
+            "Granulosa cell tumour",
+            "Bilateral pedunculated fibroids"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Bilateral solid ovarian masses suggest metastasis, but confirmation requires identifying the primary and histology.",
+          "limitations": "Primary and secondary ovarian tumours overlap on US; the GI primary is often occult on US.",
+          "next_investigations": "Upper and lower GI endoscopy; contrast CT chest/abdomen/pelvis; CEA, CA19-9, CA-125; breast examination/mammography; biopsy.",
+          "hindi_explanation": "जब पेट (stomach), आँत या स्तन का कैंसर दोनों अंडाशयों में फैल जाता है तो उसे क्रुकेनबर्ग ट्यूमर कहते हैं। USG पर दोनों अंडाशयों में ठोस गाँठें, जो अंडाशय का आकार बनाए रखती हैं, और पेट में पानी दिखता है; असली कैंसर की जगह ढूँढने के लिए एंडोस्कोपी करनी पड़ती है।",
+          "pearl": "Bilateral solid ovarian masses in a younger woman → always look for a gastric primary.",
+          "refs": [
+            "CALLEN",
+            "RADIOPAEDIA",
+            "DAHNERT",
+            "GRAINGER"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fallopian tube & pelvic infection",
+      "diseases": [
+        {
+          "id": "gyn-pid",
+          "name": "Pelvic inflammatory disease (PID)",
+          "alt_names": "Acute salpingitis; salpingo-oophoritis; upper genital tract infection; pyosalpinx (pus-filled tube)",
+          "hindi_name": "पेल्विक इन्फ्लेमेटरी डिज़ीज़ (PID) – गर्भाशय, नलियों और अंडाशय का संक्रमण",
+          "organ": "Fallopian tubes / adnexa",
+          "tags": [
+            "Infective",
+            "Inflammatory",
+            "Acute"
+          ],
+          "normal": "Normal fallopian tubes are usually not visible on US unless surrounded by fluid; ovaries are mobile and non-tender.",
+          "abnormal": "Early PID often shows a normal US. With progression: thickened, visible fallopian tubes (wall commonly quoted >5 mm) with thick endosalpingeal folds; fluid-filled tubes containing echogenic fluid or debris (pyosalpinx); ill-defined, enlarged ovaries with periovarian inflammation (oophoritis); free fluid with echoes; loss of tissue planes and increased echogenicity of pelvic fat; endometritis (fluid or thickening in the cavity). Marked tenderness on probe pressure. Progression leads to tubo-ovarian complex/abscess.",
+          "doppler": "Hyperaemia of the tubal wall, ovaries and adjacent tissues on colour/power Doppler; low-resistance flow is non-specific.",
+          "advanced": "",
+          "grading": "Clinical diagnosis (minimum criteria: cervical motion, uterine or adnexal tenderness, per CDC guidance); imaging supports and detects complications (pyosalpinx, tubo-ovarian complex/abscess).",
+          "signs": [
+            "Cogwheel sign – thickened endosalpingeal folds in cross-section of an inflamed tube",
+            "Thick-walled tube with echogenic fluid (pyosalpinx)",
+            "Ill-defined tender adnexa",
+            "Hyperaemia on Doppler",
+            "Echogenic free fluid"
+          ],
+          "report": "Both fallopian tubes are dilated and thick-walled (right wall 6 mm) with echogenic internal contents and a cogwheel appearance in cross-section; both ovaries are bulky with ill-defined margins and are tender on probe pressure. Power Doppler shows increased adnexal vascularity. Small amount of echogenic free fluid in pouch of Douglas.",
+          "impression": "Bilateral thick-walled dilated tubes with echogenic contents and adnexal hyperaemia – suggestive of pelvic inflammatory disease with pyosalpinx; clinical correlation advised.",
+          "ddx": [
+            "Ectopic pregnancy (check β-hCG)",
+            "Appendicitis",
+            "Ovarian torsion",
+            "Haemorrhagic cyst rupture",
+            "Endometriosis",
+            "Diverticulitis (older women)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "PID is a clinical diagnosis; US is often normal early and is mainly used to show complications and exclude other causes.",
+          "limitations": "Low sensitivity in mild disease; findings overlap with endometriosis and other inflammatory processes.",
+          "next_investigations": "β-hCG, cervical swabs (gonorrhoea/chlamydia NAAT), blood counts and CRP; CT or MRI if diagnosis is unclear or an abscess is suspected; laparoscopy in doubtful cases.",
+          "hindi_explanation": "PID गर्भाशय, नलियों (fallopian tubes) और अंडाशय का संक्रमण है, जो अक्सर यौन संक्रमण से ऊपर चढ़कर होता है और बाँझपन व ectopic pregnancy का कारण बन सकता है। शुरुआत में USG सामान्य हो सकता है; बाद में नलियाँ मोटी, मवाद भरी और दाँतेदार पहिए (cogwheel) जैसी दिखती हैं और दबाने पर दर्द होता है।",
+          "pearl": "A normal pelvic US does not exclude PID – treat on clinical criteria; use US to find a tubo-ovarian abscess.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-hydrosalpinx",
+          "name": "Hydrosalpinx",
+          "alt_names": "Fluid-filled obstructed fallopian tube; sactosalpinx",
+          "hindi_name": "हाइड्रोसैल्पिंक्स – पानी से भरी बंद फैलोपियन नली",
+          "organ": "Fallopian tube",
+          "tags": [
+            "Chronic",
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "The normal fallopian tube is thin and usually not seen unless outlined by fluid.",
+          "abnormal": "A tubular, C- or S-shaped, thin-walled, fluid-filled structure in the adnexa, separate from the ovary, that folds on itself. Incomplete septa (the folded tubal wall projecting into the lumen but not crossing it) are characteristic, and the ‘waist sign’ (diametrically opposed indentations of the wall) supports a tubular structure. In chronic hydrosalpinx the flattened endosalpingeal folds appear in cross-section as small hyperechoic mural nodules (‘beads-on-a-string’); in acute salpingitis thick folds give a ‘cogwheel’ appearance. Contents are anechoic; echoes suggest pyosalpinx or haematosalpinx. Causes: previous PID, endometriosis, surgery, tuberculosis.",
+          "doppler": "No internal flow; minimal wall flow in chronic disease; wall hyperaemia in acute infection.",
+          "advanced": "",
+          "grading": "O-RADS: typical hydrosalpinx = classic benign lesion, O-RADS 2.",
+          "signs": [
+            "Tubular C/S-shaped cystic structure separate from ovary",
+            "Incomplete septa",
+            "Waist sign",
+            "Beads-on-a-string (chronic)",
+            "Cogwheel sign (acute inflammation)"
+          ],
+          "report": "A tubular, S-shaped, thin-walled anechoic structure measuring 6.2 × 2.4 cm with incomplete septa and short echogenic mural projections in cross-section (beads-on-a-string) is seen in the left adnexa, separate from a normal left ovary. No solid component or internal vascularity.",
+          "impression": "Left hydrosalpinx (O-RADS 2).",
+          "ddx": [
+            "Multilocular ovarian cyst/cystadenoma (complete septa)",
+            "Paraovarian cyst",
+            "Peritoneal inclusion cyst",
+            "Dilated pelvic veins (flow on Doppler)",
+            "Fluid-filled bowel loop (peristalsis)",
+            "Pyosalpinx / haematosalpinx",
+            "Fallopian tube carcinoma (solid nodules, rare)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Typical tubular shape with incomplete septa is strongly suggestive; tubal patency is assessed by HSG/HyCoSy or laparoscopy.",
+          "limitations": "Hydrosalpinx can be mistaken for a multilocular ovarian cyst if it is not traced in different planes; US does not assess tubal patency without contrast.",
+          "next_investigations": "Hysterosalpingography or hysterosalpingo-contrast/foam sonography (HyCoSy/HyFoSy) for patency in subfertility; laparoscopy; screen for genital TB where relevant.",
+          "hindi_explanation": "पहले हुए संक्रमण या एंडोमेट्रियोसिस से फैलोपियन नली का मुँह बंद हो जाने पर उसमें पानी भर जाता है, जिससे बाँझपन हो सकता है। USG पर अंडाशय से अलग, मुड़ी हुई नली जैसी पानी भरी संरचना दिखती है, जिसमें अधूरे पर्दे (incomplete septa) और मोतियों की माला (beads-on-a-string) जैसे छोटे उभार दिखते हैं।",
+          "pearl": "Incomplete septa = folded tube (hydrosalpinx); complete septa = multilocular cyst. Hydrosalpinx fluid reduces IVF success, so it is relevant in subfertility reports.",
+          "refs": [
+            "ORADS",
+            "CALLEN",
+            "RADIOPAEDIA",
+            "RUMACK"
+          ]
+        },
+        {
+          "id": "gyn-tubo-ovarian-abscess",
+          "name": "Tubo-ovarian abscess (TOA)",
+          "alt_names": "Tubo-ovarian complex (earlier stage); pelvic abscess; complicated PID",
+          "hindi_name": "ट्यूबो-ओवेरियन एब्सेस – नली और अंडाशय में मवाद की गाँठ",
+          "organ": "Adnexa",
+          "tags": [
+            "Infective",
+            "Acute",
+            "Emergency",
+            "Inflammatory"
+          ],
+          "normal": "Normal ovaries and tubes are separately identifiable and mobile.",
+          "abnormal": "A complex, thick-walled, often multilocular adnexal mass with irregular margins containing low-level echoes, debris or fluid–debris levels and occasionally gas (bright foci with dirty shadowing). In a tubo-ovarian COMPLEX the inflamed ovary and tube are still recognisable though adherent; in a tubo-ovarian ABSCESS they are fused and cannot be separated. Often bilateral; surrounding inflamed echogenic fat, echogenic free fluid and marked tenderness are usual.",
+          "doppler": "Hyperaemic thick wall and septa with no flow in the liquefied contents.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Complex thick-walled multilocular adnexal mass",
+            "Fluid–debris levels / gas",
+            "Ovary and tube not separable (abscess) or separable but adherent (complex)",
+            "Wall hyperaemia",
+            "Severe probe tenderness"
+          ],
+          "report": "A thick-walled multiloculated complex collection measuring 7.6 × 5.8 cm with internal debris and fluid–debris levels is seen in the right adnexa; the right ovary and tube cannot be separately identified. Wall and septa are hyperaemic on colour Doppler. Echogenic free fluid in the pouch of Douglas; marked tenderness on probe pressure.",
+          "impression": "Right tubo-ovarian abscess in the setting of PID.",
+          "ddx": [
+            "Endometrioma",
+            "Haemorrhagic cyst",
+            "Ovarian neoplasm (vascular solid tissue)",
+            "Appendiceal or diverticular abscess",
+            "Ectopic pregnancy with haematoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "In a febrile patient with PID, the appearance strongly suggests TOA; atypical cases require CT/MRI.",
+          "limitations": "Can mimic an ovarian neoplasm or endometrioma; the extent and bowel involvement are better shown by CT/MRI.",
+          "next_investigations": "Blood counts, CRP, cultures, β-hCG; contrast CT or MRI if the source is unclear (appendix/bowel); US- or CT-guided drainage when antibiotics fail; follow-up US for resolution.",
+          "hindi_explanation": "PID बढ़ने पर फैलोपियन नली और अंडाशय आपस में चिपककर मवाद से भरी गाँठ बना लेते हैं। USG पर मोटी दीवार वाली, कई खानों वाली गाँठ दिखती है जिसमें गंदा तरल (debris) भरा होता है, दीवार में ज़्यादा रक्त-प्रवाह और दबाने पर तेज़ दर्द होता है।",
+          "pearl": "If a woman has an IUCD, diabetes or immunosuppression with a complex adnexal mass and fever, think TOA; post-menopausal TOA should prompt a search for an underlying malignancy or bowel source.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gyn-ectopic-pregnancy",
+          "name": "Ectopic pregnancy – adnexal findings (gynaecological perspective)",
+          "alt_names": "Extrauterine pregnancy; tubal ectopic; interstitial, cervical, caesarean-scar, ovarian ectopic; heterotopic pregnancy (see Obstetrics chapter for full detail)",
+          "hindi_name": "एक्टोपिक प्रेग्नेंसी – गर्भाशय के बाहर (अक्सर नली में) ठहरा गर्भ",
+          "organ": "Fallopian tube / adnexa",
+          "tags": [
+            "Obstetric",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "With a positive pregnancy test, a normal early pregnancy shows an intrauterine gestational sac (eccentric in the decidua, later with yolk sac) and a corpus luteum in one ovary.",
+          "abnormal": "Uterus empty (or containing a pseudosac – a central fluid collection in the cavity without a yolk sac or double decidual sac) with positive β-hCG. Adnexal findings, separate from the ovary: (1) extrauterine gestational sac with yolk sac and/or embryo ± cardiac activity – definitive; (2) ‘tubal ring’ / ‘bagel’ sign – echogenic ring around a small fluid centre; (3) ‘blob’ sign – an inhomogeneous non-cystic adnexal mass, most common. Echogenic free fluid or clot (haemoperitoneum), especially reaching above the uterine fundus or into Morison's pouch, suggests rupture. Most are tubal, the ampulla being the commonest site; the corpus luteum is usually on the same side.",
+          "doppler": "Peripheral ring of vascularity around the tubal ring (‘ring of fire’) is non-specific and also seen around the corpus luteum.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Extrauterine yolk sac/embryo (definitive)",
+            "Tubal ring / bagel sign separate from ovary",
+            "Blob sign (inhomogeneous adnexal mass)",
+            "Empty uterus or pseudosac with positive β-hCG",
+            "Echogenic free fluid / haemoperitoneum",
+            "Mass moves separately from the ovary on probe pressure"
+          ],
+          "report": "Uterus is empty with endometrial thickness 9 mm; no intrauterine gestational sac. A 2.4 cm echogenic tubal ring with a central anechoic area is seen in the right adnexa, separate from the right ovary (which contains a corpus luteum), with peripheral vascularity. Moderate echogenic free fluid with clot is seen in the pouch of Douglas, extending to the fundus. Urine pregnancy test positive.",
+          "impression": "Right tubal ectopic pregnancy with moderate haemoperitoneum – suspected rupture; urgent gynaecological attention required.",
+          "ddx": [
+            "Corpus luteum cyst (within ovary)",
+            "Early intrauterine pregnancy not yet visible (pregnancy of unknown location)",
+            "Failed intrauterine pregnancy / complete miscarriage",
+            "Haemorrhagic cyst rupture",
+            "Tubo-ovarian abscess"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "An extrauterine yolk sac or embryo is diagnostic; more often US shows an adnexal mass with an empty uterus that is interpreted together with serial β-hCG.",
+          "limitations": "A third or so of ectopics may show no adnexal mass at first scan (commonly quoted); absence of a visible intrauterine sac below the discriminatory β-hCG level is inconclusive; TAS alone is insensitive.",
+          "next_investigations": "TVS combined with serial quantitative β-hCG (pregnancy of unknown location protocol); urgent surgical review if haemodynamically unstable or haemoperitoneum present; FAST for free fluid in the upper abdomen. See Obstetrics chapter (ob-ectopic) for detailed criteria.",
+          "hindi_explanation": "जब गर्भ गर्भाशय के बाहर, अक्सर फैलोपियन नली में ठहर जाता है, तो उसे एक्टोपिक प्रेग्नेंसी कहते हैं; नली फटने पर पेट में खून भर जाता है और यह जानलेवा हो सकता है। USG पर गर्भाशय खाली दिखता है, अंडाशय से अलग अंगूठी जैसी (tubal ring) या ठोस गाँठ दिखती है और पेट में खून (echogenic fluid) दिखता है।",
+          "pearl": "Positive pregnancy test + empty uterus + any adnexal mass separate from the ovary (or echogenic free fluid) = ectopic until proven otherwise.",
+          "refs": [
+            "SRU_EARLYPREG",
+            "CALLEN",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pelvic fluid & other",
+      "diseases": [
+        {
+          "id": "gyn-pelvic-free-fluid",
+          "name": "Pelvic free fluid – physiological vs pathological",
+          "alt_names": "Free fluid in pouch of Douglas (POD) / cul-de-sac; haemoperitoneum; pelvic ascites",
+          "hindi_name": "पेल्विस (पाउच ऑफ़ डगलस) में मुक्त तरल – सामान्य या बीमारी?",
+          "organ": "Pelvic peritoneal cavity",
+          "tags": [
+            "Acquired",
+            "Diffuse"
+          ],
+          "normal": "A small amount of anechoic free fluid confined to the pouch of Douglas is normal in women of reproductive age, especially around and after ovulation (follicular fluid) and during menstruation.",
+          "abnormal": "Pathological fluid is suggested by: larger volume (extending above the uterine fundus, into the paracolic gutters or Morison's pouch); echogenic fluid or clot (blood – ruptured ectopic, ruptured haemorrhagic/corpus luteum cyst, trauma); internal debris/septations with tenderness (pus – PID, appendicitis); or fluid with peritoneal nodules, omental thickening or an adnexal mass (malignant ascites). Fluid in a postmenopausal woman or a premenarchal girl is more likely pathological.",
+          "doppler": "Not helpful for the fluid itself; used to assess the source (adnexal mass, ectopic).",
+          "advanced": "",
+          "grading": "Commonly used semi-quantitative description: small – confined to the POD; moderate – extending up to/around the lower uterus (towards the fundus); large – above the fundus, into the paracolic gutters and upper abdomen (Morison's pouch).",
+          "signs": [
+            "Anechoic triangular fluid in POD (physiological)",
+            "Echogenic fluid with clot (haemoperitoneum)",
+            "Fluid in Morison's pouch (significant volume)",
+            "Septated/debris-laden fluid (infection)",
+            "Fluid with peritoneal nodules (malignancy)"
+          ],
+          "report": "A small amount of anechoic free fluid is seen in the pouch of Douglas in this woman on day 15 of the cycle; no echogenic fluid, clot or adnexal mass. Morison's pouch is clear.",
+          "impression": "Minimal free fluid in pouch of Douglas – likely physiological (mid-cycle).",
+          "ddx": [
+            "Physiological (ovulation, menstruation)",
+            "Ruptured ectopic pregnancy",
+            "Ruptured haemorrhagic/corpus luteum cyst",
+            "PID/pelvic abscess",
+            "Malignant or tuberculous ascites",
+            "OHSS",
+            "Generalised ascites (liver, cardiac, renal disease)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US reliably detects even small volumes of free fluid; determining its cause requires clinical context and associated findings.",
+          "limitations": "Exact nature of fluid (blood vs pus vs exudate) cannot always be determined; volume estimates are approximate.",
+          "next_investigations": "β-hCG in any woman of reproductive age with echogenic fluid; FAST scan of upper abdomen; diagnostic aspiration/paracentesis or culdocentesis if the nature is uncertain; CT for trauma or suspected malignancy.",
+          "hindi_explanation": "प्रजनन उम्र की महिलाओं में गर्भाशय के पीछे (pouch of Douglas) थोड़ा-सा साफ़ पानी, खासकर ओव्यूलेशन के समय, सामान्य होता है। पर अगर पानी ज़्यादा हो, गंदा/चमकीला (खून या मवाद) हो, या लिवर के पास (Morison's pouch) तक पहुँचे, तो यह बीमारी का संकेत है, जैसे फटा हुआ एक्टोपिक गर्भ।",
+          "pearl": "Echogenic free fluid in a woman with a positive pregnancy test is a ruptured ectopic until proven otherwise – check Morison's pouch.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "FAST_ACEP",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "gyn-postmenopausal-changes",
+          "name": "Postmenopausal uterus and ovaries – normal changes",
+          "alt_names": "Atrophic uterus; postmenopausal ovary; senile changes of the pelvis",
+          "hindi_name": "रजोनिवृत्ति (मेनोपॉज़) के बाद गर्भाशय और अंडाशय के सामान्य बदलाव",
+          "organ": "Uterus and ovaries",
+          "tags": [
+            "Normal-variant",
+            "Degenerative",
+            "Chronic"
+          ],
+          "normal": "In reproductive age the uterus is about 7–9 cm long with a corpus:cervix ratio of about 2:1, and the ovaries contain follicles.",
+          "abnormal": "After menopause the uterus progressively shrinks (often about 3.5–6.5 cm long, commonly quoted) and the corpus:cervix ratio approaches 1:1. The endometrium is thin and uniform (usually ≤4–5 mm double layer) and a small amount of fluid in the cavity may be seen from cervical stenosis – benign if the surrounding endometrium is thin and smooth. Arcuate artery calcifications appear as peripheral linear/dotted echogenic foci in the outer myometrium (common in elderly and diabetic women). Fibroids shrink and may calcify. Ovaries become small (volume usually a few mL), homogeneous, with few or no follicles, and may be hard to see. Small simple cysts are common.",
+          "doppler": "Ovarian and endometrial vascularity is low; any new vascular endometrial or adnexal lesion needs evaluation.",
+          "advanced": "",
+          "grading": "Commonly quoted: postmenopausal endometrium ≤4 mm (some guidelines ≤5 mm) in a woman with bleeding is low risk; women on HRT have thicker endometrium (varies with regimen). Simple ovarian cysts ≤1 cm in postmenopausal women are considered clinically inconsequential (SRU 2010); O-RADS classes simple cysts <10 cm as O-RADS 2.",
+          "signs": [
+            "Small uterus with corpus:cervix ratio ~1:1",
+            "Thin uniform endometrium",
+            "Arcuate artery calcification",
+            "Small homogeneous ovaries without follicles",
+            "Small fluid in cavity with thin endometrium (cervical stenosis)"
+          ],
+          "report": "Uterus is small and atrophic (5.2 × 2.4 × 3.0 cm) with peripheral arcuate vessel calcifications. Endometrium is thin (2.5 mm) and uniform. Both ovaries are small and homogeneous (right 1.6 mL, left 1.4 mL) with no focal lesion. No free fluid.",
+          "impression": "Normal postmenopausal uterus and ovaries; thin atrophic endometrium.",
+          "ddx": [
+            "Endometrial pathology if ET >4–5 mm with bleeding",
+            "Haematometra/pyometra from cervical stenosis or malignancy (if large fluid collection)",
+            "Calcified fibroid vs arcuate calcification",
+            "Ovarian neoplasm (if ovary enlarged or complex)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US directly shows expected involutional changes and establishes a normal baseline.",
+          "limitations": "Postmenopausal ovaries are often not visualised (especially on TAS); absence of visualisation does not exclude a small lesion.",
+          "next_investigations": "None for normal findings; endometrial sampling if postmenopausal bleeding with thickened or poorly seen endometrium; O-RADS-based management of any adnexal lesion.",
+          "hindi_explanation": "मेनोपॉज़ के बाद हॉर्मोन कम होने से गर्भाशय छोटा हो जाता है, उसकी अंदरूनी परत पतली (4–5 mm से कम) रहती है और अंडाशय छोटे होकर फॉलिकल रहित हो जाते हैं। गर्भाशय की बाहरी दीवार में नसों की कैल्सिफ़िकेशन (चमकीले बिंदु) भी सामान्य है।",
+          "pearl": "A small amount of fluid in the cavity with a thin, smooth endometrium is usually benign (cervical stenosis); a large collection or irregular endometrium needs evaluation for malignancy.",
+          "refs": [
+            "CALLEN",
+            "RUMACK",
+            "ORADS",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "gyn-pelvic-congestion",
+          "name": "Pelvic congestion syndrome (pelvic venous insufficiency)",
+          "alt_names": "Pelvic venous disorder; ovarian vein incompetence; pelvic varices",
+          "hindi_name": "पेल्विक कंजेशन सिंड्रोम – श्रोणि की नसों का फूल जाना",
+          "organ": "Pelvic veins (ovarian/parauterine)",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Acquired"
+          ],
+          "normal": "Parauterine and ovarian veins are thin, not tortuous, and show normal cephalad flow towards the IVC/left renal vein.",
+          "abnormal": "Dilated, tortuous tubular anechoic structures in the parauterine and periovarian regions (pelvic varices), more obvious on standing or Valsalva; dilated arcuate veins crossing the myometrium may be seen. Ovaries may show multicystic changes. Usually in multiparous premenopausal women with chronic dull pelvic pain worse on standing and after intercourse. Vulvar/thigh varices may coexist. Underlying causes include ovarian vein reflux and left renal vein compression (nutcracker phenomenon).",
+          "doppler": "Colour Doppler confirms that the tubular structures are veins with slow flow; reversed (caudal) flow/reflux in the left ovarian vein, often augmented by Valsalva, supports venous incompetence.",
+          "advanced": "",
+          "grading": "Commonly quoted TVS criteria (vary between authors): tortuous pelvic veins >4–5 mm diameter, slow flow (about ≤3 cm/s), dilated arcuate veins communicating between bilateral pelvic varices; ovarian vein diameter >5–6 mm with reflux on transabdominal scan.",
+          "signs": [
+            "Dilated tortuous parauterine veins >4–5 mm",
+            "Reflux in left ovarian vein on Valsalva",
+            "Dilated arcuate veins crossing myometrium",
+            "Slow venous flow"
+          ],
+          "report": "Multiple dilated, tortuous parauterine veins are seen bilaterally, the largest measuring 7 mm, with slow flow; dilated arcuate veins are seen in the myometrium. The left ovarian vein measures 8 mm with reversed flow on Valsalva.",
+          "impression": "Pelvic varices with left ovarian vein reflux – features consistent with pelvic venous insufficiency; correlate with symptoms of pelvic congestion.",
+          "ddx": [
+            "Hydrosalpinx (no flow)",
+            "Multilocular adnexal cyst",
+            "Pelvic arteriovenous malformation (high-velocity arterial flow)",
+            "Normal pregnancy-related venous dilatation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler US shows pelvic varices and reflux, but diagnosis needs clinical correlation and venography/cross-sectional imaging before treatment.",
+          "limitations": "Supine scanning underestimates venous dilatation; dilated pelvic veins are also seen in asymptomatic multiparous women; ovarian veins are hard to see transabdominally.",
+          "next_investigations": "CT or MR venography; catheter venography (reference standard, with embolisation if indicated); assess left renal vein for nutcracker compression.",
+          "hindi_explanation": "इस स्थिति में अंडाशय और गर्भाशय के पास की नसें वाल्व खराब होने से फूलकर टेढ़ी-मेढ़ी हो जाती हैं (varicose veins की तरह), जिससे लंबे समय तक खड़े रहने पर पेडू में भारीपन और दर्द होता है। USG डॉप्लर में फूली नसें और उनमें उल्टी दिशा का धीमा रक्त-प्रवाह दिखता है।",
+          "pearl": "Always switch on colour Doppler for ‘multicystic’ tubular adnexal structures – pelvic varices fill with colour, hydrosalpinx does not.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA",
+            "HAGEN"
+          ]
+        }
+      ]
+    }
+  ]
+}

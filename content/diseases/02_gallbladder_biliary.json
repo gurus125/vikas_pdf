@@ -1,0 +1,1275 @@
+{
+  "chapter_id": "gallbladder",
+  "chapter_no": 2,
+  "chapter_title": "Gallbladder and Biliary System",
+  "chapter_hindi": "पित्ताशय (गॉलब्लैडर) और पित्त नलिकाएँ",
+  "volume": 2,
+  "intro": "The gallbladder lies in the gallbladder fossa on the inferior surface of the liver, at the plane of the main lobar fissure, which appears as an echogenic line running from the right portal vein to the gallbladder neck – a useful landmark for finding a contracted gallbladder. It has a fundus, body, neck and Hartmann pouch; a fold at the fundus (Phrygian cap) and folds at the neck are normal variants. Bile drains through the right and left hepatic ducts into the common hepatic duct (CHD), which joins the cystic duct to form the common bile duct (CBD); the distal CBD runs behind the duodenum and through the pancreatic head to the ampulla. Patients should fast for 6–8 hours in adults (shorter in infants) so that the gallbladder is distended. A curvilinear 2–5 MHz probe is used, with a higher-frequency probe for the wall and fundus in thin patients and children. Scan in supine and left lateral decubitus positions, and erect or prone if needed, to show mobility of stones and sludge; use subcostal and intercostal windows. The normal fasting gallbladder is anechoic, pear-shaped, up to about 10 cm long and 4 cm in transverse diameter, with a thin echogenic wall commonly ≤3 mm (measured on the anterior wall, perpendicular to the beam). The CBD is measured inner wall to inner wall at the porta hepatis, anterior to the portal vein; a commonly quoted upper limit is 6 mm in adults, slightly larger in the elderly and after cholecystectomy.",
+  "intro_hindi": "पित्ताशय लिवर के नीचे एक छोटी थैली है जिसमें पित्त (बाइल) जमा रहता है। जाँच से पहले 6–8 घंटे खाली पेट रहना ज़रूरी है ताकि पित्ताशय भरा रहे। सामान्य पित्ताशय अंदर से काला (एनीकोइक) होता है और उसकी दीवार 3 मिमी तक पतली होती है। मुख्य पित्त नली (CBD) सामान्यतः 6 मिमी तक मापी जाती है।",
+  "technique_points": [
+    "Confirm fasting status; a contracted post-prandial gallbladder can mimic wall thickening or hide stones.",
+    "Scan the gallbladder in two planes in supine and left lateral decubitus positions (erect or prone if needed) to demonstrate mobility of stones and sludge.",
+    "Measure wall thickness on the anterior (near-field) wall perpendicular to the beam; the commonly quoted normal is ≤3 mm.",
+    "Test the sonographic Murphy sign: maximal tenderness when the probe presses directly over the visualised gallbladder.",
+    "Use harmonic imaging and place the focal zone at the level of a suspected stone to bring out acoustic shadowing; colour Doppler twinkling helps with small stones.",
+    "Measure the CBD inner-to-inner wall at the porta hepatis and follow it as far as possible into the pancreatic head (transverse view of the pancreatic head, left posterior oblique or erect positions help).",
+    "For polyps record size (largest dimension), stalk/base morphology, number, mobility, vascularity and adjacent wall thickening (SRU 2022).",
+    "In jaundice, always document intrahepatic ducts, CHD/CBD calibre, the level of the change in calibre, pancreatic duct and pancreatic head."
+  ],
+  "sections": [
+    {
+      "title": "Gallstones and gallbladder contents",
+      "diseases": [
+        {
+          "id": "gb-cholelithiasis",
+          "name": "Cholelithiasis",
+          "alt_names": "Gallstones; calculous gallbladder disease; gallbladder calculi",
+          "hindi_name": "कोलेलिथियासिस – पित्ताशय की पथरी",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Metabolic"
+          ],
+          "normal": "The fasting gallbladder is anechoic with a thin wall and no intraluminal echoes or shadowing.",
+          "abnormal": "One or more highly echogenic intraluminal foci with clean posterior acoustic shadowing that move to the dependent part of the gallbladder with change of position ('rolling stone'). Stones may be single or multiple, small or large, and may layer as a gravel. Stones impacted in the neck or cystic duct do not move. Some cholesterol stones float (especially if they contain gas). A gallbladder completely packed with stones produces the wall-echo-shadow (WES) complex.",
+          "doppler": "Colour Doppler twinkling artefact behind a stone supports its calcific/crystalline nature, especially for small stones without clear shadowing.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Mobile echogenic focus with clean posterior acoustic shadowing",
+            "Rolling stone sign – movement with change of position",
+            "WES (wall-echo-shadow) complex in a packed gallbladder",
+            "Twinkling artefact on colour Doppler"
+          ],
+          "report": "Gallbladder is well distended with normal wall thickness (2 mm). Multiple mobile echogenic calculi with posterior acoustic shadowing are seen in the lumen, the largest measuring 12 mm. No pericholecystic fluid. Sonographic Murphy sign is negative. CBD measures 4 mm.",
+          "impression": "Cholelithiasis without sonographic evidence of acute cholecystitis.",
+          "ddx": [
+            "Sludge ball / tumefactive sludge (no shadow)",
+            "Gallbladder polyp (fixed, no shadow)",
+            "Folds of Phrygian cap or neck (fixed, shadow at the fold edge)",
+            "Duodenal gas mimicking stones (dirty shadow, outside lumen)",
+            "Porcelain gallbladder or emphysematous cholecystitis (wall origin)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US has very high sensitivity and specificity (commonly quoted above 95%) and is the accepted diagnostic test for gallbladder stones.",
+          "limitations": "Very small stones (a few mm) may not shadow; stones in the neck or a contracted gallbladder can be missed; obesity and bowel gas reduce accuracy. US is less sensitive for CBD stones.",
+          "next_investigations": "Usually none for diagnosis. LFTs and CBD assessment (MRCP/EUS) if jaundice, dilated CBD or deranged LFTs suggest choledocholithiasis; surgical referral for symptomatic stones.",
+          "hindi_explanation": "कोलेलिथियासिस का मतलब है पित्ताशय में पथरी होना। USG में पथरी सफ़ेद चमकीली दिखती है, उसके पीछे काली छाया (शैडो) बनती है और मरीज़ के करवट बदलने पर वह खिसक जाती है। पित्ताशय की पथरी के लिए USG सबसे अच्छी और पक्की जाँच है।",
+          "pearl": "Shadowing depends on stone size, beam frequency and focal zone, not on stone composition – raise frequency and move the focal zone to the stone when the shadow is weak.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "SUTTON"
+          ]
+        },
+        {
+          "id": "gb-sludge",
+          "name": "Gallbladder sludge and tumefactive sludge",
+          "alt_names": "Biliary sludge; microlithiasis; sludge ball; tumefactive sludge; hepatised gallbladder; ceftriaxone-associated pseudolithiasis",
+          "hindi_name": "गॉलब्लैडर स्लज – पित्त का गाढ़ा होकर कीचड़ जैसा जमना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acquired",
+            "Functional",
+            "Benign"
+          ],
+          "normal": "Normal bile is anechoic and shows no dependent echoes or fluid levels.",
+          "abnormal": "Low-level, non-shadowing echoes layering in the dependent part of the gallbladder with a horizontal fluid-sludge level that shifts slowly when the patient changes position. Sludge may fill the lumen so that the gallbladder appears isoechoic to liver ('hepatisation'). Tumefactive sludge (sludge ball) forms a rounded, polypoid or mass-like echogenic aggregate that may mimic a polyp or tumour; it moves slowly with position, has no internal vascularity and does not disturb the wall. Sludge may coexist with stones. Common settings: prolonged fasting, total parenteral nutrition, critical illness, pregnancy, rapid weight loss, octreotide and ceftriaxone therapy (pseudolithiasis, especially in children).",
+          "doppler": "No internal vascularity – the key feature distinguishing tumefactive sludge from a polyp or carcinoma (remember small true polyps may also lack detectable flow).",
+          "advanced": "CEUS shows no enhancement of tumefactive sludge, confirming that it is not a vascularised mass.",
+          "grading": "",
+          "signs": [
+            "Dependent layering low-level echoes with a fluid-sludge level",
+            "Slow movement with position change",
+            "Hepatisation of the gallbladder",
+            "Avascular mass-like sludge ball"
+          ],
+          "report": "Gallbladder is distended and shows dependent layering low-level echoes without acoustic shadowing, shifting with change of position. A 14 mm rounded echogenic aggregate is seen in the fundus, moving slowly on decubitus scanning, with no internal vascularity. Wall is normal (2 mm). No calculi.",
+          "impression": "Gallbladder sludge with tumefactive sludge (sludge ball); no polyp or mass. Follow-up scan after a normal diet may be considered.",
+          "ddx": [
+            "Gallbladder polyp or carcinoma (fixed, vascular)",
+            "Empyema (pus) or haemobilia",
+            "Milk of calcium bile (very echogenic, may shadow)",
+            "Pseudosludge from slice-thickness or side-lobe artefact",
+            "Small stones (gravel)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Layering mobile non-shadowing echoes are characteristic, but tumefactive sludge can mimic a mass and may require repositioning, Doppler, CEUS or follow-up to confirm.",
+          "limitations": "Artefacts can mimic sludge; viscous sludge may move very slowly and appear fixed; small polyps may be hidden within sludge.",
+          "next_investigations": "Repeat US after repositioning or a few weeks of normal diet; CEUS or MRI when a mass cannot be excluded.",
+          "hindi_explanation": "जब पित्त गाढ़ा होकर कीचड़ जैसा हो जाता है तो उसे स्लज कहते हैं, जो लंबे उपवास, गर्भावस्था, गंभीर बीमारी या कुछ दवाओं (जैसे सेफ्ट्रायक्सोन) से होता है। USG में पित्ताशय के निचले हिस्से में हल्की चमक वाली परत दिखती है जिसके पीछे छाया नहीं बनती। कभी यह गेंद जैसी गाँठ बना लेता है जो पॉलिप जैसा लगता है, पर उसमें खून का बहाव नहीं होता।",
+          "pearl": "Move the patient: a 'polyp' that slowly rolls to the dependent wall and has no colour flow is a sludge ball until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-wes-contracted",
+          "name": "WES complex / contracted gallbladder",
+          "alt_names": "Wall-echo-shadow sign; double-arc shadow sign; contracted gallbladder packed with stones; non-visualised gallbladder",
+          "hindi_name": "WES कॉम्प्लेक्स – पथरी से भरा सिकुड़ा पित्ताशय",
+          "organ": "Gallbladder",
+          "tags": [
+            "Chronic",
+            "Acquired"
+          ],
+          "normal": "The fasting gallbladder is an anechoic, fluid-filled sac; after a meal it contracts physiologically and its wall appears thick and layered, which is normal.",
+          "abnormal": "In the gallbladder fossa there is no fluid-filled lumen; instead three layers are seen from superficial to deep: an echogenic gallbladder wall (W), a thin hypoechoic rim of bile, and a bright echogenic arc of stones (E) casting a dense clean acoustic shadow (S). The main lobar fissure leads to this complex. A contracted gallbladder without stones may be due to a recent meal, chronic cholecystitis, hepatitis or a congenitally small gallbladder.",
+          "doppler": "Not required; twinkling artefact may be seen behind the stones.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Wall-echo-shadow (WES) triad",
+            "Double-arc shadow sign",
+            "Clean, dense posterior acoustic shadowing from the gallbladder fossa"
+          ],
+          "report": "Gallbladder is contracted and packed with calculi, seen as a wall-echo-shadow complex in the gallbladder fossa with dense posterior acoustic shadowing. Lumen cannot be assessed. CBD measures 5 mm.",
+          "impression": "Contracted gallbladder packed with calculi (WES complex) – suggestive of chronic calculous cholecystitis.",
+          "ddx": [
+            "Porcelain gallbladder (shadow arises from the wall; no separate wall and stone layers)",
+            "Emphysematous cholecystitis (dirty shadow, reverberation)",
+            "Duodenal or colonic gas in the gallbladder fossa",
+            "Physiologically contracted post-prandial gallbladder",
+            "Agenesis of gallbladder (rare)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A clear WES triad in the gallbladder fossa is accepted as diagnostic of a stone-filled contracted gallbladder.",
+          "limitations": "The lumen and wall behind the shadow cannot be assessed, so coexisting carcinoma or wall pathology may be hidden; bowel gas can mimic the shadow.",
+          "next_investigations": "CT if porcelain gallbladder, carcinoma or emphysematous cholecystitis is suspected; surgical referral if symptomatic.",
+          "hindi_explanation": "जब पित्ताशय पथरियों से पूरा भर जाता है और सिकुड़ जाता है तो USG में तीन परतें दिखती हैं – दीवार, फिर पत्थर की चमकीली रेखा और उसके पीछे घनी काली छाया। इसे WES साइन कहते हैं। यह पुरानी पथरी और सूजन (क्रॉनिक कोलेसिस्टाइटिस) का संकेत है।",
+          "pearl": "WES = Wall, Echo, Shadow: if you cannot see a separate wall in front of the bright arc, think porcelain gallbladder or gas rather than stones.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Acute cholecystitis and its complications",
+      "diseases": [
+        {
+          "id": "gb-acute-cholecystitis",
+          "name": "Acute cholecystitis",
+          "alt_names": "Acute calculous cholecystitis",
+          "hindi_name": "एक्यूट कोलेसिस्टाइटिस – पित्ताशय में अचानक सूजन",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency"
+          ],
+          "normal": "The fasting gallbladder is anechoic and not tender under the probe, with a wall ≤3 mm and no pericholecystic fluid.",
+          "abnormal": "Gallbladder stones (about 90–95% of cases), often impacted in the neck or cystic duct, with a positive sonographic Murphy sign. Supporting features: diffuse wall thickening (>3 mm), often with a hypoechoic or striated (layered) appearance from oedema; gallbladder distension (commonly >4 cm transverse); pericholecystic fluid; sludge. Look for complications: gangrene (asymmetric wall, membranes), gas (emphysematous), perforation (wall defect, pericholecystic abscess) and empyema.",
+          "doppler": "Increased wall vascularity on colour or power Doppler and a visible cystic artery extending along the wall support acute inflammation, but are not specific.",
+          "advanced": "CEUS can show wall discontinuity or non-perfused segments in gangrenous or perforated cholecystitis.",
+          "grading": "Tokyo Guidelines 2018 (TG18): diagnosis combines local signs (Murphy sign, RUQ mass/pain/tenderness), systemic signs (fever, raised CRP or WBC) and characteristic imaging findings; severity grades I (mild), II (moderate) and III (severe, organ dysfunction).",
+          "signs": [
+            "Sonographic Murphy sign",
+            "Impacted stone in gallbladder neck/cystic duct",
+            "Wall thickening >3 mm with striated/oedematous layering",
+            "Pericholecystic fluid",
+            "Gallbladder distension",
+            "Wall hyperaemia on colour Doppler"
+          ],
+          "report": "Gallbladder is distended (5.2 cm transverse) with diffuse oedematous wall thickening (6 mm). A 16 mm calculus is impacted in the gallbladder neck and does not move with change of position. Sonographic Murphy sign is positive. Minimal pericholecystic fluid. CBD measures 5 mm.",
+          "impression": "Features consistent with acute calculous cholecystitis with impacted neck calculus.",
+          "ddx": [
+            "Non-biliary gallbladder wall thickening (hepatitis, CHF, hypoalbuminaemia, dengue)",
+            "Acalculous cholecystitis",
+            "Chronic cholecystitis with biliary colic",
+            "Gallbladder carcinoma",
+            "Acute pancreatitis, peptic ulcer, right pyelonephritis, right lower lobe pneumonia"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is the first-line imaging test and the combination of stones with a positive sonographic Murphy sign has a high positive predictive value (commonly quoted above 90%), but the diagnosis is made with clinical and laboratory criteria (TG18).",
+          "limitations": "Murphy sign is unreliable after analgesia, in diabetics, the elderly and in gangrenous cholecystitis; wall thickening and pericholecystic fluid are non-specific.",
+          "next_investigations": "CBC, CRP, LFTs; hepatobiliary scintigraphy (HIDA) if US is equivocal; CECT if complications or alternative diagnoses are suspected; surgical referral.",
+          "hindi_explanation": "एक्यूट कोलेसिस्टाइटिस में ज़्यादातर पथरी पित्ताशय के मुँह में फँस जाती है जिससे पित्ताशय में सूजन आ जाती है। USG में पथरी, मोटी और सूजी हुई दीवार, आस-पास पानी और प्रोब से दबाने पर ठीक पित्ताशय के ऊपर तेज़ दर्द (सोनोग्राफिक मर्फी साइन) मिलता है।",
+          "pearl": "Wall thickening alone is not cholecystitis – the most useful combination is stones plus a positive sonographic Murphy sign.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-acalculous-cholecystitis",
+          "name": "Acalculous cholecystitis",
+          "alt_names": "Acute acalculous cholecystitis (AAC)",
+          "hindi_name": "एकैलकुलस कोलेसिस्टाइटिस – बिना पथरी के पित्ताशय में सूजन",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency"
+          ],
+          "normal": "In a fasting critically ill patient the gallbladder may be distended and contain sludge without being inflamed; the wall remains thin and there is no pericholecystic fluid.",
+          "abnormal": "Acute inflammation of the gallbladder without stones (about 5–10% of acute cholecystitis), typically in critically ill patients: ICU stay, trauma, burns, major surgery, sepsis, mechanical ventilation, total parenteral nutrition; also in children, diabetics, HIV infection and some systemic infections (e.g. typhoid, dengue). US: distended gallbladder, wall thickening (commonly >3–3.5 mm), sludge, pericholecystic fluid or subserosal oedema, and no stones. Advanced cases show intraluminal membranes, intramural gas or perforation.",
+          "doppler": "Wall hyperaemia may be seen; absent wall flow may suggest gangrene. Doppler findings are non-specific in ICU patients.",
+          "advanced": "CEUS may demonstrate wall discontinuity or non-perfused areas in gangrenous change.",
+          "grading": "",
+          "signs": [
+            "Distended, thick-walled gallbladder without stones",
+            "Sludge and pericholecystic fluid",
+            "Intraluminal membranes or wall gas in advanced cases"
+          ],
+          "report": "Gallbladder is distended (5 cm transverse) with diffuse wall thickening (5 mm) and echogenic sludge. No calculi. Minimal pericholecystic fluid. Murphy sign could not be assessed (sedated patient).",
+          "impression": "Distended thick-walled sludge-filled gallbladder without calculi in an ICU patient – features may represent acalculous cholecystitis; clinical correlation advised.",
+          "ddx": [
+            "Wall thickening from hypoalbuminaemia, fluid overload, CHF or hepatitis",
+            "Fasting-related gallbladder distension with sludge",
+            "Calculous cholecystitis with a missed neck stone",
+            "Gallbladder carcinoma"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Findings overlap heavily with those seen in critically ill patients without cholecystitis, so US only supports a clinical diagnosis.",
+          "limitations": "Many false positives in ICU patients; Murphy sign cannot be tested in sedated patients; bedside scanning is technically difficult.",
+          "next_investigations": "Serial US, HIDA scan (non-visualisation of the gallbladder) or CECT; image-guided percutaneous cholecystostomy may be both diagnostic and therapeutic (decision by treating team).",
+          "hindi_explanation": "जब पथरी के बिना पित्ताशय में सूजन होती है तो उसे एकैलकुलस कोलेसिस्टाइटिस कहते हैं, जो ज़्यादातर ICU में भर्ती गंभीर रोगियों में होता है। USG में पित्ताशय फूला हुआ, दीवार मोटी और अंदर स्लज दिखता है, पर पथरी नहीं मिलती। इसकी पहचान मुश्किल है और ख़तरा ज़्यादा होता है।",
+          "pearl": "Acalculous cholecystitis has a higher rate of gangrene and perforation than calculous cholecystitis – suspect it in any unexplained sepsis in an ICU patient.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-gangrenous-cholecystitis",
+          "name": "Gangrenous cholecystitis",
+          "alt_names": "Necrotising cholecystitis; complicated acute cholecystitis",
+          "hindi_name": "गैंग्रीनस कोलेसिस्टाइटिस – पित्ताशय की दीवार का सड़ना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency"
+          ],
+          "normal": "In uncomplicated acute cholecystitis the wall is thickened but continuous and evenly layered, and the lumen contains no membranes.",
+          "abnormal": "A severe form of acute cholecystitis with wall necrosis, more common in elderly men, diabetics and with delayed presentation. US: asymmetric, irregular or markedly striated wall thickening; intraluminal echogenic linear membranes (sloughed mucosa) or non-shadowing debris; focal wall defects; pericholecystic fluid or abscess. The sonographic Murphy sign is frequently negative because of denervation of the necrotic wall.",
+          "doppler": "Reduced or absent flow in parts of the wall may be seen, but Doppler is not reliable for excluding gangrene.",
+          "advanced": "CEUS may show non-enhancing (non-perfused) wall segments and wall discontinuity.",
+          "grading": "Classified as moderate (grade II) acute cholecystitis in the Tokyo Guidelines 2018.",
+          "signs": [
+            "Intraluminal sloughed membranes",
+            "Asymmetric irregular wall thickening",
+            "Focal wall defect",
+            "Negative Murphy sign despite severe illness"
+          ],
+          "report": "Gallbladder is distended with irregular asymmetric wall thickening (up to 9 mm) and intraluminal linear echogenic membranes and debris. A focal discontinuity of the fundal wall is suspected with pericholecystic fluid. Calculi are seen in the neck. Sonographic Murphy sign is negative.",
+          "impression": "Acute calculous cholecystitis with features suggestive of gangrenous change and possible impending perforation – urgent surgical review and CECT advised.",
+          "ddx": [
+            "Empyema of gallbladder",
+            "Haemorrhagic cholecystitis",
+            "Gallbladder carcinoma",
+            "Tumefactive sludge (for intraluminal echoes)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Membranes and wall irregularity strongly suggest gangrene, but sensitivity is limited and CECT or surgery confirms.",
+          "limitations": "Early gangrene may look like ordinary acute cholecystitis; the negative Murphy sign can falsely reassure.",
+          "next_investigations": "CECT (absent wall enhancement, intraluminal membranes, gas); urgent surgical referral.",
+          "hindi_explanation": "गैंग्रीनस कोलेसिस्टाइटिस में सूजन इतनी बढ़ जाती है कि पित्ताशय की दीवार का हिस्सा मरने (सड़ने) लगता है। USG में दीवार असमान और मोटी, अंदर झिल्ली जैसी टुकड़े तैरते दिखते हैं, और कई बार दबाने पर दर्द भी कम होता है। यह आपात स्थिति है क्योंकि पित्ताशय फट सकता है।",
+          "pearl": "A sick patient with a thick, irregular gallbladder and floating membranes but a negative Murphy sign should worry you more, not less.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-emphysematous-cholecystitis",
+          "name": "Emphysematous cholecystitis",
+          "alt_names": "Gas-forming cholecystitis",
+          "hindi_name": "एम्फ़ाइसिमेटस कोलेसिस्टाइटिस – पित्ताशय की दीवार में गैस वाला संक्रमण",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Infective",
+            "Emergency"
+          ],
+          "normal": "The gallbladder wall is a thin echogenic line without reverberation; gas is not seen in the wall or lumen.",
+          "abnormal": "Gas in the gallbladder wall and/or lumen due to gas-forming organisms (e.g. Clostridium, E. coli), typically in elderly diabetic men; stones are absent in a substantial proportion. US: bright echogenic curvilinear line(s) in the wall or non-dependent lumen with dirty shadowing and reverberation or ring-down artefact. Small rising gas bubbles in the lumen produce the 'effervescent' or 'champagne' sign. Gas may spread to pericholecystic tissues or bile ducts (pneumobilia).",
+          "doppler": "Not helpful; gas produces artefacts.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic wall line with dirty shadowing and reverberation",
+            "Champagne / effervescent gallbladder sign",
+            "Ring-down artefact from the gallbladder fossa"
+          ],
+          "report": "Echogenic curvilinear foci with dirty posterior shadowing and reverberation artefacts are seen in the anterior wall of the gallbladder, with tiny mobile echogenic foci rising within the lumen. Pericholecystic fluid is present. Lumen is otherwise poorly assessed.",
+          "impression": "Intramural and intraluminal gas in the gallbladder – suggestive of emphysematous cholecystitis; urgent CT and surgical referral.",
+          "ddx": [
+            "Porcelain gallbladder (clean shadow)",
+            "WES complex (clean shadow from stones)",
+            "Adjacent bowel gas or cholecystoenteric fistula",
+            "Adenomyomatosis with comet-tail artefacts (short, from small foci)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US raises the suspicion, but gas can be confused with stones, calcification or bowel; CT is the most sensitive confirmatory test.",
+          "limitations": "Gas shadows hide the gallbladder lumen and deeper structures; findings may be dismissed as bowel gas.",
+          "next_investigations": "Non-contrast or contrast CT abdomen (most sensitive for gas); plain X-ray may show gas outlining the gallbladder; urgent surgical referral.",
+          "hindi_explanation": "इस बीमारी में गैस बनाने वाले बैक्टीरिया के कारण पित्ताशय की दीवार और अंदर गैस भर जाती है, ज़्यादातर बुज़ुर्ग डायबिटीज़ के मरीज़ों में। USG में दीवार पर चमकीली रेखा और उसके पीछे गंदी छाया व गूँज (रिवर्बरेशन) दिखती है, और अंदर बुलबुले उठते दिखते हैं (शैम्पेन साइन)। इसमें पित्ताशय फटने का ख़तरा बहुत ज़्यादा होता है।",
+          "pearl": "Emphysematous cholecystitis carries a much higher risk of gangrene and perforation than ordinary cholecystitis – think of it in a diabetic with a 'non-visualised' gallbladder full of gas.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-empyema",
+          "name": "Empyema of gallbladder",
+          "alt_names": "Suppurative cholecystitis; pyocele of gallbladder",
+          "hindi_name": "गॉलब्लैडर एम्पाइमा – पित्ताशय में मवाद भरना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Infective",
+            "Emergency"
+          ],
+          "normal": "Bile is anechoic; sludge, when present in a fasting patient, layers smoothly without other signs of inflammation.",
+          "abnormal": "The gallbladder is distended and filled with pus, seen as echogenic, non-shadowing intraluminal material that may layer, form fluid-debris levels or fill the lumen. Wall thickening and pericholecystic fluid are usually present, often with an impacted neck stone. It is a complication of acute cholecystitis (obstructed infected gallbladder) and carries a high risk of gangrene and perforation. Clinically the patient is toxic with high fever.",
+          "doppler": "No flow in the contents; wall hyperaemia may be seen.",
+          "advanced": "CEUS confirms non-enhancement of contents and may show wall defects.",
+          "grading": "",
+          "signs": [
+            "Distended gallbladder with echogenic non-shadowing contents",
+            "Fluid-debris level",
+            "Impacted neck stone with wall thickening"
+          ],
+          "report": "Gallbladder is markedly distended (6 cm transverse) and filled with echogenic non-shadowing contents with a fluid-debris level. Wall is thickened (6 mm) with pericholecystic fluid. An impacted calculus is seen in the neck. Sonographic Murphy sign is positive.",
+          "impression": "Acute calculous cholecystitis with echogenic contents – suggestive of gallbladder empyema; urgent surgical referral.",
+          "ddx": [
+            "Simple sludge in a fasting patient",
+            "Haemobilia or haemorrhagic cholecystitis",
+            "Tumefactive sludge",
+            "Gallbladder carcinoma filling the lumen",
+            "Mucocele (clear contents, thin wall)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Echogenic contents in an inflamed gallbladder suggest empyema, but pus cannot be reliably distinguished from sludge or blood on US.",
+          "limitations": "Overlap with sludge and haemorrhage; viscous pus may mimic a mass.",
+          "next_investigations": "Blood counts and cultures; CECT for complications; urgent surgical or interventional (cholecystostomy) referral.",
+          "hindi_explanation": "एम्पाइमा में पित्ताशय में संक्रमण के कारण मवाद भर जाता है। USG में पित्ताशय फूला हुआ, अंदर सफ़ेद-भूरे गाढ़े पदार्थ से भरा और दीवार मोटी दिखती है, अक्सर गर्दन में पथरी फँसी होती है। मरीज़ को तेज़ बुखार होता है और तुरंत इलाज ज़रूरी है।",
+          "pearl": "Sludge in a well patient is common; 'sludge' in a toxic febrile patient with a tender distended gallbladder is pus until proven otherwise.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SUTTON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-perforation",
+          "name": "Gallbladder perforation",
+          "alt_names": "Perforated cholecystitis; pericholecystic abscess; cholecystoenteric fistula",
+          "hindi_name": "गॉलब्लैडर परफोरेशन – पित्ताशय का फटना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency"
+          ],
+          "normal": "The gallbladder wall is continuous; there is no pericholecystic collection or free fluid.",
+          "abnormal": "A focal defect in the gallbladder wall ('hole sign'), most often at the fundus (poorest blood supply), with a pericholecystic fluid collection or abscess, extraluminal stones, a partially collapsed gallbladder and free fluid. Usually follows gangrenous cholecystitis. The Niemeier classification describes type I – acute free perforation with generalised biliary peritonitis; type II – subacute, localised pericholecystic abscess (most common); type III – chronic, with cholecystoenteric fistula.",
+          "doppler": "Hyperaemia around an abscess; no flow in the collection.",
+          "advanced": "CEUS shows wall discontinuity and a non-enhancing collection.",
+          "grading": "Niemeier classification: type I (acute, free), type II (subacute, localised abscess), type III (chronic, fistula).",
+          "signs": [
+            "Hole sign – focal wall defect",
+            "Pericholecystic abscess",
+            "Extraluminal gallstone",
+            "Collapsed gallbladder with free fluid"
+          ],
+          "report": "Gallbladder is partially collapsed with thickened wall and a focal defect in the fundal wall communicating with a 4.5 × 3.2 cm complex pericholecystic collection containing a calculus. Free fluid in Morison's pouch.",
+          "impression": "Gallbladder perforation (fundal) with pericholecystic abscess and extraluminal calculus (Niemeier type II); urgent CECT and surgical referral.",
+          "ddx": [
+            "Gangrenous cholecystitis without perforation",
+            "Gallbladder carcinoma invading liver",
+            "Xanthogranulomatous cholecystitis",
+            "Liver abscess adjacent to gallbladder",
+            "Duodenal perforation"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US may show the hole sign and collection, but the wall defect is often not seen; CECT is more sensitive.",
+          "limitations": "Wall defects are small and easily missed; gas and pain limit scanning; fistulas are rarely shown on US.",
+          "next_investigations": "CECT abdomen; urgent surgical referral; percutaneous drainage of abscess as decided by the treating team.",
+          "hindi_explanation": "गंभीर सूजन के बाद पित्ताशय की दीवार फट सकती है, जिससे पित्त और मवाद बाहर पेट में या आस-पास जमा हो जाता है। USG में दीवार में छेद (होल साइन), पित्ताशय के पास मवाद की थैली और बाहर गिरी पथरी दिख सकती है। यह आपात स्थिति है।",
+          "pearl": "Perforation is commonest at the fundus because it is the part of the gallbladder furthest from the cystic artery.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-mucocele",
+          "name": "Mucocele of gallbladder",
+          "alt_names": "Hydrops of gallbladder; white bile",
+          "hindi_name": "गॉलब्लैडर म्यूकोसील – पित्ताशय का बलगम से फूल जाना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Obstructive",
+            "Chronic"
+          ],
+          "normal": "The fasting gallbladder is pear-shaped and commonly up to about 10 cm long and 4 cm in transverse diameter.",
+          "abnormal": "Chronic obstruction of the cystic duct or gallbladder neck, usually by an impacted stone, without infection: bile pigment is absorbed and the gallbladder fills with clear mucus ('white bile'). US shows a markedly distended, tense, rounded gallbladder (commonly >4–5 cm transverse and >10 cm long) with anechoic or slightly echogenic contents, a thin or normal wall, an impacted stone in the neck or cystic duct, and no pericholecystic fluid or inflammation. In children, acute hydrops of the gallbladder occurs with Kawasaki disease and some infections, usually without stones.",
+          "doppler": "No wall hyperaemia; Doppler helps exclude a vascular mass at the neck.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Markedly distended tense gallbladder with convex fundus",
+            "Impacted neck/cystic duct stone",
+            "Thin wall without pericholecystic fluid"
+          ],
+          "report": "Gallbladder is markedly distended (11.5 × 5.2 cm) with anechoic contents and a thin wall (2 mm). A 14 mm calculus is impacted in the neck. No pericholecystic fluid. Sonographic Murphy sign is negative. CBD is not dilated (4 mm).",
+          "impression": "Distended thin-walled gallbladder with impacted neck calculus – suggestive of mucocele.",
+          "ddx": [
+            "Courvoisier gallbladder from distal CBD obstruction (CBD dilated, painless jaundice)",
+            "Acute cholecystitis (tender, thick wall)",
+            "Empyema (echogenic contents, toxic)",
+            "Fasting distension in ICU or diabetic patients",
+            "Choledochal cyst or other RUQ cyst"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The combination of a distended non-inflamed gallbladder and impacted neck stone is suggestive; the nature of contents is confirmed only at surgery.",
+          "limitations": "Overlap with early acute cholecystitis and empyema; the impacted stone may be hidden by duodenal gas.",
+          "next_investigations": "LFTs; MRCP if CBD obstruction or Mirizzi syndrome is suspected; surgical referral.",
+          "hindi_explanation": "जब पथरी पित्ताशय की गर्दन को लंबे समय तक बंद कर देती है और संक्रमण नहीं होता, तो पित्ताशय साफ़ बलगम से भरकर बहुत बड़ा फूल जाता है। USG में बड़ा, तना हुआ, पतली दीवार वाला पित्ताशय और गर्दन में फँसी पथरी दिखती है। इसमें आगे चलकर संक्रमण (एम्पाइमा) हो सकता है।",
+          "pearl": "Mucocele: big gallbladder, normal CBD, stone at the neck. Courvoisier gallbladder: big gallbladder, dilated CBD, think pancreatic head or periampullary tumour.",
+          "refs": [
+            "RUMACK",
+            "SUTTON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chronic gallbladder disease and wall thickening",
+      "diseases": [
+        {
+          "id": "gb-chronic-cholecystitis",
+          "name": "Chronic cholecystitis",
+          "alt_names": "Chronic calculous cholecystitis; xanthogranulomatous cholecystitis (variant)",
+          "hindi_name": "क्रॉनिक कोलेसिस्टाइटिस – पित्ताशय की पुरानी सूजन",
+          "organ": "Gallbladder",
+          "tags": [
+            "Chronic",
+            "Inflammatory"
+          ],
+          "normal": "A fasting gallbladder is distended with a smooth thin wall (≤3 mm) and anechoic bile.",
+          "abnormal": "Gallbladder stones (almost always) with smooth, diffuse, mild wall thickening, often a small or contracted gallbladder that does not distend well on fasting, and absence of acute features (Murphy sign negative, no pericholecystic fluid, no hyperaemia). In advanced cases the lumen is obliterated by stones (WES complex). Xanthogranulomatous cholecystitis, a variant, causes marked wall thickening with intramural hypoechoic nodules and may infiltrate the liver, closely mimicking carcinoma.",
+          "doppler": "No significant wall hyperaemia.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Stones with smooth diffuse wall thickening",
+            "Small contracted gallbladder despite fasting",
+            "WES complex in advanced disease",
+            "Intramural hypoechoic nodules (xanthogranulomatous variant)"
+          ],
+          "report": "Gallbladder is contracted despite adequate fasting, with smooth diffuse wall thickening (5 mm) and multiple calculi in the lumen. No pericholecystic fluid. Sonographic Murphy sign is negative. CBD measures 4 mm.",
+          "impression": "Cholelithiasis with features of chronic cholecystitis.",
+          "ddx": [
+            "Physiological post-prandial contraction",
+            "Gallbladder carcinoma (focal irregular thickening, liver invasion)",
+            "Adenomyomatosis",
+            "Non-biliary wall thickening (hepatitis, hypoalbuminaemia)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Chronic cholecystitis is a histological diagnosis; US shows stones and non-specific wall changes that support it.",
+          "limitations": "Wall thickening is non-specific and depends on fasting state; early carcinoma may be hidden by stones or mimicked by xanthogranulomatous change.",
+          "next_investigations": "Surgical referral for symptomatic disease; CECT/MRI if wall thickening is focal, asymmetric or associated with liver infiltration (to exclude carcinoma); histopathology of the specimen.",
+          "hindi_explanation": "बार-बार पथरी से होने वाली हल्की सूजन से पित्ताशय की दीवार मोटी और पित्ताशय छोटा-सिकुड़ा हो जाता है। USG में पथरी, एक-समान मोटी दीवार और खाली पेट पर भी छोटा पित्ताशय दिखता है, पर एक्यूट सूजन के लक्षण नहीं होते।",
+          "pearl": "In North India, where gallbladder cancer is common, any focal or asymmetric wall thickening in a 'chronic cholecystitis' should be reported and investigated, not dismissed.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SUTTON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-porcelain",
+          "name": "Porcelain gallbladder",
+          "alt_names": "Calcified gallbladder wall; calcifying cholecystitis",
+          "hindi_name": "पोर्सिलेन गॉलब्लैडर – पित्ताशय की दीवार में चूना जमना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Chronic",
+            "Degenerative",
+            "Premalignant"
+          ],
+          "normal": "The gallbladder wall is a thin soft-tissue line without shadowing.",
+          "abnormal": "Calcification of the gallbladder wall, associated with chronic cholecystitis and gallstones. US patterns: (1) a curved hyperechoic line along the near wall with dense posterior acoustic shadowing (extensive calcification), which can mimic a stone-filled gallbladder; (2) a biconvex curvilinear echogenic wall with variable shadowing, allowing partial view of the lumen; (3) irregular clumps or segments of echogenic wall with shadowing (patchy, mucosal calcification). The calcification is part of the wall rather than within the lumen and does not move.",
+          "doppler": "Twinkling artefact may be seen.",
+          "advanced": "",
+          "grading": "Calcification may be complete (diffuse intramural) or incomplete/selective mucosal; selective mucosal calcification is reported to carry a higher association with carcinoma.",
+          "signs": [
+            "Curvilinear echogenic wall with posterior shadowing",
+            "Absence of separate wall and stone layers (unlike WES)",
+            "Patchy echogenic wall segments that do not move"
+          ],
+          "report": "The anterior wall of the gallbladder is seen as a curvilinear echogenic line with dense posterior acoustic shadowing, obscuring the lumen. No separate wall layer is seen anterior to the echogenic arc.",
+          "impression": "Calcified gallbladder wall – suggestive of porcelain gallbladder; CT recommended for confirmation and to assess for any associated mass.",
+          "ddx": [
+            "WES complex (stone-packed contracted gallbladder)",
+            "Emphysematous cholecystitis (gas, dirty shadow)",
+            "Large solitary gallstone",
+            "Calcified gallbladder carcinoma",
+            "Milk of calcium bile"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US suggests wall calcification but may confuse it with WES or gas; CT confirms its distribution.",
+          "limitations": "Shadowing hides the lumen and posterior wall, so an associated carcinoma cannot be excluded on US.",
+          "next_investigations": "Non-contrast/contrast CT (or plain X-ray, which may show a calcified gallbladder outline); surgical referral for discussion of cholecystectomy.",
+          "hindi_explanation": "पोर्सिलेन गॉलब्लैडर में लंबी सूजन के कारण पित्ताशय की दीवार में कैल्शियम जमा होकर वह चीनी-मिट्टी के बर्तन जैसी सख़्त हो जाती है। USG में दीवार की एक चमकीली मुड़ी रेखा और उसके पीछे घनी काली छाया दिखती है। पहले इसे कैंसर का बड़ा ख़तरा माना जाता था, पर नए अध्ययनों में यह ख़तरा कम पाया गया है।",
+          "pearl": "The historically quoted very high cancer risk with porcelain gallbladder is now considered overestimated; recent series show a much lower risk, higher with incomplete (selective mucosal) calcification.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-adenomyomatosis",
+          "name": "Adenomyomatosis of gallbladder",
+          "alt_names": "Gallbladder adenomyomatosis; adenomyomatous hyperplasia; adenomyoma (focal form); hyperplastic cholecystosis",
+          "hindi_name": "एडेनोमायोमैटोसिस – पित्ताशय की दीवार का सौम्य मोटापन",
+          "organ": "Gallbladder",
+          "tags": [
+            "Benign",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "Normal gallbladder wall is thin and smooth without intramural cysts or echogenic foci.",
+          "abnormal": "A hyperplastic cholecystosis with mucosal overgrowth, muscular thickening and intramural diverticula (Rokitansky-Aschoff sinuses, RAS). US: wall thickening containing small anechoic intramural spaces (fluid-filled RAS) and/or tiny echogenic foci from which comet-tail (V-shaped) reverberation artefacts arise (cholesterol crystals or concretions in RAS). Distribution: focal/fundal (adenomyoma, a smooth sessile thickening at the fundus), segmental/annular (circumferential narrowing of the body producing an hourglass gallbladder) or diffuse. Stones often coexist, especially in the fundal compartment of an hourglass gallbladder.",
+          "doppler": "Colour Doppler twinkling artefact at the echogenic foci; the thickened wall shows no abnormal mass vascularity.",
+          "advanced": "CEUS shows avascular intramural spaces within an enhancing wall with preserved layering; MRI/MRCP shows the 'pearl necklace' sign (an MRI sign, not a US sign).",
+          "grading": "Types: focal (fundal), segmental (annular), diffuse.",
+          "signs": [
+            "Comet-tail artefacts arising from the gallbladder wall",
+            "Intramural anechoic spaces (Rokitansky-Aschoff sinuses)",
+            "Hourglass gallbladder (segmental type)",
+            "Twinkling artefact on colour Doppler",
+            "Pearl necklace sign on MRI (not US)"
+          ],
+          "report": "Focal smooth wall thickening (8 mm) is seen at the gallbladder fundus with tiny intramural anechoic spaces and echogenic foci producing comet-tail artefacts. No mass or internal vascularity. Rest of the wall is normal.",
+          "impression": "Fundal adenomyomatosis (adenomyoma) of the gallbladder.",
+          "ddx": [
+            "Gallbladder carcinoma (focal irregular thickening, no comet tails)",
+            "Chronic cholecystitis",
+            "Xanthogranulomatous cholecystitis",
+            "Polyp at the fundus",
+            "Emphysematous cholecystitis (larger gas artefacts)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Intramural cysts with comet-tail artefacts are highly specific and usually sufficient; atypical focal thickening without these features needs MRI to exclude carcinoma.",
+          "limitations": "When comet-tail artefacts or RAS are not visible, the thickening cannot be distinguished from carcinoma; coexisting cancer cannot be excluded in a thickened segment.",
+          "next_investigations": "None if typical; MRI/MRCP or CEUS if atypical or if carcinoma cannot be excluded.",
+          "hindi_explanation": "एडेनोमायोमैटोसिस में पित्ताशय की दीवार मोटी हो जाती है और उसमें छोटी-छोटी थैलियाँ (रोकिटांस्की-एशॉफ़ साइनस) बन जाती हैं। USG में दीवार से निकलती धूमकेतु की पूँछ जैसी चमकीली लकीरें (कॉमेट-टेल) दिखती हैं, जो इसकी पहचान है। यह आमतौर पर कैंसर नहीं बनती।",
+          "pearl": "Comet-tail artefacts from the gallbladder wall = adenomyomatosis until proven otherwise; this is one of the most specific signs in gallbladder sonography.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-cholesterolosis",
+          "name": "Cholesterolosis (hyperplastic cholecystosis)",
+          "alt_names": "Strawberry gallbladder (pathological term); cholesterol polyps; lipoidosis of gallbladder",
+          "hindi_name": "कोलेस्टेरोलोसिस – पित्ताशय की दीवार में कोलेस्ट्रॉल जमा होना",
+          "organ": "Gallbladder",
+          "tags": [
+            "Benign",
+            "Metabolic",
+            "Chronic"
+          ],
+          "normal": "The gallbladder mucosa is smooth and invisible as a separate layer; no projections are seen in the lumen.",
+          "abnormal": "Deposition of cholesterol-laden macrophages in the lamina propria. The diffuse (planar) form, which gives the gross 'strawberry gallbladder', is usually invisible on US or causes slight mucosal irregularity. The polypoid form produces cholesterol polyps – the commonest type of gallbladder polyp: small (usually <10 mm, often <5 mm), often multiple, echogenic or granular, attached to the wall by a thin stalk or narrow base ('ball-on-the-wall'), non-shadowing and non-mobile. Some show tiny comet-tail artefacts.",
+          "doppler": "Usually no detectable internal flow in small cholesterol polyps; a thin stalk vessel may occasionally be seen.",
+          "advanced": "",
+          "grading": "Polyps are managed by the SRU 2022 gallbladder polyp risk approach (see gallbladder polyp).",
+          "signs": [
+            "Small, multiple echogenic non-shadowing non-mobile polyps",
+            "Ball-on-the-wall configuration",
+            "Granular mulberry-like echogenicity"
+          ],
+          "report": "Multiple tiny echogenic non-shadowing, non-mobile polypoid lesions are seen arising from the gallbladder wall, the largest measuring 4 mm, pedunculated with a ball-on-the-wall configuration. No wall thickening. No calculi.",
+          "impression": "Multiple small gallbladder polyps, likely cholesterol polyps (cholesterolosis); no follow-up required as per SRU 2022 criteria.",
+          "ddx": [
+            "Adenomatous polyp",
+            "Small adherent stones",
+            "Adenomyomatosis",
+            "Tumefactive sludge",
+            "Inflammatory polyp"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Small multiple echogenic pedunculated polyps are very likely cholesterol polyps, but histology alone confirms the type.",
+          "limitations": "US cannot reliably distinguish cholesterol polyps from adenomas; the diffuse form is generally not visible.",
+          "next_investigations": "Follow-up according to SRU polyp size and morphology; no other test needed for small typical polyps.",
+          "hindi_explanation": "कोलेस्टेरोलोसिस में पित्ताशय की अंदरूनी परत में कोलेस्ट्रॉल जमा हो जाता है और छोटे-छोटे पॉलिप बन जाते हैं। USG में ये दीवार से चिपके छोटे चमकीले दाने दिखते हैं जो करवट बदलने पर नहीं हिलते और जिनके पीछे छाया नहीं बनती। ये लगभग हमेशा सौम्य होते हैं।",
+          "pearl": "Cholesterol polyps are the most common gallbladder polyps; adenomyomatosis and cholesterolosis together make up the hyperplastic cholecystoses.",
+          "refs": [
+            "RUMACK",
+            "SRU_GBPOLYP",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-wall-thickening-nonbiliary",
+          "name": "Diffuse gallbladder wall thickening due to non-biliary causes",
+          "alt_names": "Secondary gallbladder wall oedema; reactive gallbladder wall thickening",
+          "hindi_name": "पित्ताशय की दीवार का मोटा होना – पित्ताशय के बाहर के कारणों से",
+          "organ": "Gallbladder",
+          "tags": [
+            "Diffuse",
+            "Acquired"
+          ],
+          "normal": "A fasting gallbladder wall is commonly ≤3 mm; after a meal the contracted gallbladder normally appears thick-walled and layered.",
+          "abnormal": "Diffuse, usually symmetric wall thickening, often markedly layered or striated ('onion-skin' or honeycomb appearance) with hypoechoic oedema, frequently with a non-distended or contracted lumen, no stones necessary, no focal mass and a negative sonographic Murphy sign. Causes: acute viral hepatitis; congestive heart failure and fluid overload; hypoalbuminaemia (cirrhosis, nephrotic syndrome); portal hypertension (including wall varices); renal failure; ascites; dengue fever (plasma leakage); pancreatitis and other adjacent inflammation; HIV/AIDS cholangiopathy; and the post-prandial state.",
+          "doppler": "No significant hyperaemia in oedematous thickening; tortuous venous channels in the wall suggest gallbladder varices in portal hypertension.",
+          "advanced": "",
+          "grading": "In dengue, gallbladder wall thickening (commonly >3 mm, with greater thickness reported in severe disease) is a recognised marker of plasma leakage.",
+          "signs": [
+            "Symmetric striated / layered wall with contracted lumen",
+            "Honeycomb pattern of wall oedema (dengue)",
+            "Negative sonographic Murphy sign",
+            "Associated ascites, pleural effusion or hepatomegaly"
+          ],
+          "report": "Gallbladder is partially distended with diffuse, symmetric, layered wall thickening (8 mm). No calculi. Sonographic Murphy sign is negative. Mild ascites and bilateral pleural effusion. Liver is mildly enlarged.",
+          "impression": "Diffuse gallbladder wall oedema with ascites and pleural effusions – in the setting of fever and thrombocytopenia, consistent with plasma leakage (dengue); not suggestive of cholecystitis.",
+          "ddx": [
+            "Acute calculous or acalculous cholecystitis",
+            "Chronic cholecystitis",
+            "Adenomyomatosis (diffuse)",
+            "Gallbladder carcinoma (diffuse infiltrative type – asymmetric, irregular)",
+            "Post-prandial contraction"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Wall thickening is a non-specific sign; US supports the clinical diagnosis of the underlying systemic cause.",
+          "limitations": "Overlaps with cholecystitis; fasting status must be known; Murphy sign may be unreliable.",
+          "next_investigations": "Clinical correlation with LFTs, serum albumin, renal function, cardiac evaluation, dengue NS1/IgM and platelet count as appropriate; follow-up scan after recovery.",
+          "hindi_explanation": "पित्ताशय की दीवार कई बार पित्ताशय की बीमारी के बिना भी मोटी हो जाती है, जैसे हेपेटाइटिस, दिल की कमज़ोरी, शरीर में प्रोटीन (एल्ब्यूमिन) की कमी, किडनी फेल होने या डेंगू में। USG में दीवार चारों ओर से बराबर मोटी, परतदार दिखती है, पथरी ज़रूरी नहीं होती और दबाने पर दर्द नहीं होता।",
+          "pearl": "In monsoon-season fever with thrombocytopenia, gallbladder wall oedema with ascites or pleural effusion is an early US clue to dengue plasma leakage – it is not an indication for cholecystectomy.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "WHO_MANUAL",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gallbladder polyps and neoplasms",
+      "diseases": [
+        {
+          "id": "gb-polyp",
+          "name": "Gallbladder polyp",
+          "alt_names": "Polypoid lesion of gallbladder; cholesterol polyp; adenomatous polyp; inflammatory polyp",
+          "hindi_name": "गॉलब्लैडर पॉलिप – पित्ताशय की दीवार से निकला छोटा उभार",
+          "organ": "Gallbladder",
+          "tags": [
+            "Focal",
+            "Benign",
+            "Premalignant"
+          ],
+          "normal": "The gallbladder wall is smooth and uniformly thin with no projections into the lumen.",
+          "abnormal": "A fixed, non-shadowing echogenic or isoechoic projection from the wall into the lumen that does not move with change of position (unlike stones and sludge). Most are cholesterol polyps; others are inflammatory polyps, adenomas and, rarely, early carcinoma. Describe size (largest dimension), shape (pedunculated 'ball-on-the-wall', thin stalk, sessile or broad-based), number, vascularity and any adjacent focal wall thickening.",
+          "doppler": "Internal vascularity (especially a vascular stalk) supports a true polyp rather than sludge; absent flow does not exclude a polyp.",
+          "advanced": "CEUS can confirm vascularity and assess wall integrity in larger or indeterminate lesions.",
+          "grading": "SRU 2022 consensus (asymptomatic adults without PSC or polyposis syndromes): Extremely low risk (pedunculated ball-on-the-wall or thin stalk): ≤9 mm – no follow-up; 10–14 mm – optional follow-up US at 6, 12 and 24 months; 15–21 mm – follow-up at 6, 12 and 24 months or surgical consultation; ≥22 mm – surgical consultation. Low risk (sessile or broad/thick stalk): ≤6 mm – no follow-up; 7–9 mm – follow-up at 12 months; 10–14 mm – follow-up at 6, 12 and 24 months or surgical consultation; ≥15 mm – surgical consultation. Indeterminate risk (adjacent focal wall thickening ≥4 mm): surgical consultation. Growth of ≥4 mm within 12 months, or reaching the surgical threshold, prompts surgical consultation; follow-up may stop if stable at 24 months or if the polyp shrinks by ≥4 mm.",
+          "signs": [
+            "Fixed, non-shadowing intraluminal projection",
+            "Ball-on-the-wall configuration (low risk)",
+            "Sessile broad base or adjacent wall thickening (higher risk)",
+            "Vascular stalk on colour Doppler"
+          ],
+          "report": "A non-mobile, non-shadowing, sessile echogenic polyp measuring 8 mm is seen arising from the anterior wall of the gallbladder body with no adjacent wall thickening and no internal vascularity. No calculi.",
+          "impression": "Solitary 8 mm sessile gallbladder polyp – SRU 2022 low-risk category; follow-up ultrasound at 12 months recommended.",
+          "ddx": [
+            "Tumefactive sludge / sludge ball (mobile, avascular)",
+            "Adherent or impacted stone (shadowing)",
+            "Adenomyomatosis (focal fundal)",
+            "Mucosal fold (Phrygian cap)",
+            "Early gallbladder carcinoma"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US detects polyps and stratifies their risk by size and morphology to decide follow-up or surgical referral; it cannot give the histological type.",
+          "limitations": "US cannot reliably distinguish cholesterol polyps from adenomas or early carcinoma; measurement variability of 1–2 mm can change category; polyps may be hidden by sludge or stones.",
+          "next_investigations": "Follow-up US per SRU 2022 (or local/ESGAR guidelines); CEUS, EUS or MRI for indeterminate or large lesions; surgical referral when thresholds are met.",
+          "hindi_explanation": "पॉलिप पित्ताशय की अंदरूनी दीवार से निकला छोटा उभार है, जो ज़्यादातर कोलेस्ट्रॉल से बना और सौम्य होता है। USG में यह दीवार से चिपका रहता है, करवट बदलने पर नहीं हिलता और इसके पीछे छाया नहीं बनती। आकार और आकृति (डंठल वाला या चौड़े आधार वाला) देखकर तय किया जाता है कि दोबारा जाँच करनी है या सर्जन को दिखाना है।",
+          "pearl": "Risk factors for malignancy include sessile morphology, larger size, growth, age over 50, PSC and Indian ethnicity – Indian patients may warrant a lower threshold for surgical referral under some (e.g. European) guidelines.",
+          "refs": [
+            "SRU_GBPOLYP",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "gb-carcinoma",
+          "name": "Gallbladder carcinoma",
+          "alt_names": "Carcinoma gallbladder; GB cancer; adenocarcinoma of gallbladder",
+          "hindi_name": "गॉलब्लैडर कार्सिनोमा – पित्ताशय का कैंसर",
+          "organ": "Gallbladder",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "The gallbladder wall is thin and smooth with a clear interface against the liver (segments IV and V).",
+          "abnormal": "Three main patterns: (1) a mass replacing or filling the gallbladder lumen, often heterogeneous and with engulfed stones (most common presentation in advanced disease); (2) focal or diffuse, irregular, asymmetric wall thickening; (3) an intraluminal polypoid mass (usually >1 cm, broad-based, vascular). Look for loss of the interface with the liver and direct invasion of segments IV/V, hilar biliary obstruction, portal vein involvement, lymph nodes (cystic, pericholedochal, hepatic artery, coeliac, aortocaval), liver metastases, peritoneal deposits and ascites. Gallstones coexist in most cases.",
+          "doppler": "Internal vascularity with arterial flow, sometimes high-velocity, within the mass or thickened wall; helps distinguish it from avascular sludge.",
+          "advanced": "CEUS shows arterial enhancement with early washout and disruption of the wall layers, helping separate carcinoma from benign wall thickening, though overlap exists (e.g. xanthogranulomatous cholecystitis).",
+          "grading": "Staging is by TNM on CT/MRI (and surgery); US gives the initial assessment of local spread.",
+          "signs": [
+            "Mass replacing the gallbladder with engulfed stone",
+            "Focal irregular asymmetric wall thickening",
+            "Broad-based vascular polypoid mass >1 cm",
+            "Loss of interface with liver / hepatic invasion",
+            "Hilar biliary dilatation"
+          ],
+          "report": "A heterogeneous hypoechoic soft-tissue mass measuring 5.4 × 4.6 cm replaces the gallbladder fossa and engulfs calculi, with internal vascularity. The interface with segments IV/V is lost with direct liver infiltration. Bilateral IHBR dilatation with non-union of hepatic ducts at the hilum. Enlarged nodes in the porta hepatis (largest 18 mm short axis).",
+          "impression": "Gallbladder mass with liver infiltration, hilar biliary obstruction and periportal lymphadenopathy – highly suspicious of carcinoma gallbladder; CECT/MRI staging and tissue diagnosis advised.",
+          "ddx": [
+            "Xanthogranulomatous cholecystitis",
+            "Acute or chronic cholecystitis with marked wall thickening",
+            "Adenomyomatosis",
+            "Tumefactive sludge",
+            "Hilar cholangiocarcinoma or liver mass invading the gallbladder",
+            "Metastasis or lymphoma to gallbladder"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US often first detects the mass and spread, but early cancer is hard to detect and staging and diagnosis require CECT/MRI and histology.",
+          "limitations": "Early carcinoma resembles chronic cholecystitis or polyps; stones and a contracted gallbladder hide the wall; nodal and peritoneal spread are underestimated.",
+          "next_investigations": "Multiphase CECT or MRI with MRCP for staging; CA 19-9 and CEA; image- or EUS-guided biopsy when unresectable; hepatobiliary surgical oncology referral.",
+          "hindi_explanation": "पित्ताशय का कैंसर उत्तर भारत (गंगा के मैदान) में, ख़ासकर महिलाओं और पुरानी पथरी वाले मरीज़ों में, ज़्यादा पाया जाता है। USG में पित्ताशय की जगह एक गाँठ, दीवार का असमान मोटापन या बड़ा पॉलिप दिखता है, जो अक्सर लिवर में फैल जाता है। फैलाव जानने के लिए CT/MRI और पुष्टि के लिए बायोप्सी की जाती है।",
+          "pearl": "Gallbladder cancer has a striking geographic distribution with very high incidence in northern India; long-standing large gallstones are the main risk factor.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SUTTON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bile ducts – dilatation, obstruction and its causes",
+      "diseases": [
+        {
+          "id": "bil-cbd-dilatation",
+          "name": "CBD dilatation",
+          "alt_names": "Dilated common bile duct; extrahepatic biliary dilatation",
+          "hindi_name": "CBD डाइलेटेशन – मुख्य पित्त नली का फैलना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "The CBD is a thin tubular structure anterior to the portal vein at the porta hepatis; a commonly quoted upper limit is 6 mm in adults (measured inner-to-inner wall). It is slightly larger in the elderly (often quoted as about 1 mm per decade after 60) and after cholecystectomy (up to about 8–10 mm). Commonly quoted paediatric limits: about 1 mm in neonates, 2 mm in infants, 4 mm in older children and 7 mm in adolescents.",
+          "abnormal": "CBD calibre above the age-appropriate limit, appearing as a second tubular channel anterior to the portal vein with the right hepatic artery between them. Follow the duct distally to the pancreatic head to find the level where calibre changes and the cause (stone, mass, stricture, worm). Combined dilatation of the CBD and pancreatic duct ('double duct') suggests a pancreatic head or periampullary lesion. Mild dilatation without intrahepatic dilatation, normal LFTs and no cause may be non-obstructive (age, post-cholecystectomy, previous obstruction).",
+          "doppler": "Colour Doppler separates the CBD (no flow) from the portal vein and hepatic artery; an aberrant or tortuous hepatic artery can mimic the duct.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Double-barrel / parallel channel sign at the porta hepatis",
+            "Double duct sign – CBD and pancreatic duct dilated (originally a cholangiographic sign; also seen on US/CT)",
+            "Abrupt cut-off vs gradual tapering of distal CBD",
+            "Courvoisier gallbladder (distended, non-tender) with distal obstruction (clinical correlate)"
+          ],
+          "report": "CBD is dilated, measuring 11 mm at the porta hepatis, and tapers abruptly in the intrapancreatic portion where a 2.1 cm hypoechoic mass is seen in the pancreatic head. Main pancreatic duct is dilated (5 mm). Bilateral IHBR dilatation. Gallbladder is distended without calculi.",
+          "impression": "Double duct dilatation with a pancreatic head mass – suspicious of periampullary/pancreatic head malignancy; CECT pancreas protocol and CA 19-9 advised.",
+          "ddx": [
+            "Post-cholecystectomy or age-related non-obstructive dilatation",
+            "Choledochal cyst (type I)",
+            "Hepatic artery or portal vein mimicking the duct",
+            "Duodenal diverticulum near the ampulla"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US reliably measures CBD calibre and detects dilatation; the cause of dilatation frequently needs MRCP, EUS or CT.",
+          "limitations": "The distal CBD is often hidden by duodenal gas; dilatation may be absent in early or intermittent obstruction; calibre varies with age and previous surgery.",
+          "next_investigations": "LFTs; MRCP for the level and cause; EUS for distal CBD and ampullary lesions; CECT for suspected malignancy; ERCP for therapy.",
+          "hindi_explanation": "मुख्य पित्त नली (CBD) सामान्यतः 6 मिमी तक चौड़ी होती है; इससे ज़्यादा होने पर उसे फैला हुआ माना जाता है। USG में पोर्टल वेन के आगे एक और चौड़ी नली दिखती है। इसके कारण पथरी, गाँठ या सिकुड़न हो सकते हैं, जिन्हें नली के निचले सिरे तक देखकर खोजा जाता है।",
+          "pearl": "Always state where the duct stops being dilated – the level of calibre change narrows the differential more than the diameter itself.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "SUTTON"
+          ]
+        },
+        {
+          "id": "bil-obstruction-approach",
+          "name": "Biliary obstruction (level and cause approach)",
+          "alt_names": "Obstructive jaundice; surgical jaundice; extrahepatic cholestasis",
+          "hindi_name": "पित्त मार्ग में रुकावट – स्तर और कारण ढूँढने का तरीका",
+          "organ": "Bile ducts",
+          "tags": [
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "Intrahepatic ducts are barely visible, right and left hepatic ducts join at the hilum, and the CHD/CBD are within normal calibre down to the ampulla.",
+          "abnormal": "Step 1 – Is there obstruction? Look for intrahepatic duct and CBD dilatation. Step 2 – Level: (a) intrahepatic ducts dilated with non-union of right and left ducts and normal/collapsed CBD and gallbladder = hilar level (hilar cholangiocarcinoma, gallbladder carcinoma, nodal mass, Mirizzi syndrome, benign stricture); (b) CHD/proximal CBD dilated with normal distal duct = suprapancreatic level (nodes, cholangiocarcinoma, stone); (c) whole CBD dilated to the pancreas = intrapancreatic/ampullary level (choledocholithiasis, pancreatic head carcinoma, periampullary or ampullary tumour, chronic pancreatitis, distal cholangiocarcinoma); pancreatic duct also dilated suggests a pancreatic head/ampullary lesion. Step 3 – Cause: echogenic shadowing focus (stone), soft-tissue mass, abrupt shouldered cut-off (malignancy) versus smooth tapering (benign stricture, pancreatitis), mobile linear tube (worm), extrinsic compression. Step 4 – Secondary findings: liver metastases, nodes, vascular encasement, ascites, gallbladder status (distended with distal obstruction; collapsed with hilar obstruction).",
+          "doppler": "Assess portal vein and hepatic artery involvement by a hilar or pancreatic mass; confirm that dilated channels have no flow.",
+          "advanced": "CEUS may help characterise a hilar or intrahepatic mass.",
+          "grading": "",
+          "signs": [
+            "Non-union of right and left hepatic ducts (hilar obstruction)",
+            "Double duct sign (pancreatic head/ampullary lesion)",
+            "Abrupt shouldered cut-off (malignant) vs smooth tapering (benign)",
+            "Distended gallbladder with distal obstruction; collapsed gallbladder with hilar obstruction"
+          ],
+          "report": "Bilateral IHBR dilatation with dilated CHD (10 mm) and CBD (12 mm) up to the intrapancreatic portion, where an 8 mm echogenic shadowing calculus is seen. Main pancreatic duct is not dilated. Gallbladder contains multiple calculi. No focal liver lesion.",
+          "impression": "Biliary obstruction at the level of the distal CBD due to choledocholithiasis.",
+          "ddx": [
+            "Non-obstructive duct prominence (age, post-cholecystectomy)",
+            "Intrahepatic cholestasis (hepatitis, drugs) – ducts not dilated",
+            "Primary sclerosing cholangitis",
+            "Choledochal cyst"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US is the first-line test that reliably separates obstructive from non-obstructive jaundice and usually indicates the level; the cause is identified less consistently.",
+          "limitations": "Distal CBD and small hilar tumours are frequently not visualised; obstruction may be present without dilatation early or in a cirrhotic liver; obesity and gas limit the study.",
+          "next_investigations": "MRCP for level and cause; CECT (pancreas/biliary protocol) for suspected malignancy and staging; EUS for distal CBD stones and periampullary lesions; ERCP or PTBD for drainage or tissue.",
+          "hindi_explanation": "पीलिया में USG से पहले यह देखा जाता है कि पित्त नलियाँ फैली हैं या नहीं – फैली हों तो पीलिया रुकावट वाला है। फिर यह देखा जाता है कि रुकावट कहाँ है (लिवर के मुँह पर, बीच में या पैंक्रियास के पास) और उसका कारण क्या है – पथरी, गाँठ, सिकुड़न या कीड़ा।",
+          "pearl": "Collapsed gallbladder + dilated intrahepatic ducts + normal CBD = think hilar lesion; distended gallbladder + dilated CBD = think distal lesion.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SUTTON",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "bil-choledocholithiasis",
+          "name": "Choledocholithiasis",
+          "alt_names": "CBD stones; common bile duct calculi; bile duct stones",
+          "hindi_name": "कोलेडोकोलिथियासिस – मुख्य पित्त नली में पथरी",
+          "organ": "Bile ducts",
+          "tags": [
+            "Obstructive",
+            "Acquired",
+            "Acute"
+          ],
+          "normal": "The CBD is of normal calibre and anechoic throughout its visible course, without intraluminal echoes.",
+          "abnormal": "Rounded echogenic focus within the CBD lumen, outlined by bile, with or without posterior acoustic shadowing (shadowing is less consistent than for gallbladder stones). The proximal duct is usually dilated, but a significant minority of CBD stones occur in non-dilated ducts. Stones are most often in the distal (intrapancreatic) CBD, where duodenal gas commonly obscures them. Associated gallstones are usual. Look for cholangitis (wall thickening, echogenic bile) and pancreatitis.",
+          "doppler": "Twinkling artefact may help confirm a stone; colour Doppler excludes a vessel mimicking an echogenic focus.",
+          "advanced": "",
+          "grading": "ASGE 2019 risk stratification for suspected choledocholithiasis: high risk – CBD stone seen on US/imaging, or clinical ascending cholangitis, or bilirubin >4 mg/dL with dilated CBD → ERCP; intermediate risk – abnormal LFTs, age >55 years, or dilated CBD on US → EUS or MRCP; low risk – none of these → cholecystectomy without further CBD imaging.",
+          "signs": [
+            "Echogenic intraductal focus surrounded by bile (meniscus)",
+            "Dilated CBD proximal to the stone",
+            "Twinkling artefact"
+          ],
+          "report": "CBD is dilated (10 mm) with a 9 mm echogenic calculus with posterior acoustic shadowing in its distal intrapancreatic portion. Mild IHBR dilatation. Gallbladder contains multiple small calculi. Pancreas appears normal.",
+          "impression": "Choledocholithiasis with mild biliary dilatation and cholelithiasis.",
+          "ddx": [
+            "Sludge or pus in the CBD",
+            "Pneumobilia (non-dependent, ring-down)",
+            "Ampullary or distal CBD tumour",
+            "Blood clot (haemobilia)",
+            "Ascaris (linear tubular)",
+            "Duodenal gas or pancreatic calcification mimicking a stone"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "A visualised CBD stone is reliable, but US sensitivity for CBD stones is only moderate (widely variable, commonly quoted around 50–75%), especially for distal stones; MRCP/EUS are used to exclude them.",
+          "limitations": "Distal CBD often obscured by gas; non-shadowing and small stones are missed; non-dilated ducts reduce conspicuity.",
+          "next_investigations": "LFTs; MRCP or EUS in intermediate-risk patients; ERCP (diagnostic and therapeutic) in high-risk patients or cholangitis.",
+          "hindi_explanation": "जब पथरी पित्ताशय से निकलकर मुख्य पित्त नली (CBD) में फँस जाती है तो इसे कोलेडोकोलिथियासिस कहते हैं, जिससे पीलिया, दर्द या संक्रमण हो सकता है। USG में फैली हुई CBD के अंदर चमकीली पथरी दिखती है, पर नीचे का हिस्सा आँत की गैस से छिप सकता है। पक्की जाँच के लिए MRCP या EUS किया जाता है।",
+          "pearl": "A normal-calibre CBD does not exclude CBD stones – risk-stratify with LFTs and clinical features, and use MRCP/EUS when risk is intermediate.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-mirizzi-syndrome",
+          "name": "Mirizzi syndrome",
+          "alt_names": "Extrinsic compression of common hepatic duct by impacted cystic duct/Hartmann pouch stone; cholecystobiliary fistula",
+          "hindi_name": "मिरिज़ी सिंड्रोम – पित्ताशय की गर्दन की पथरी से मुख्य पित्त नली दबना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Obstructive",
+            "Inflammatory",
+            "Rare"
+          ],
+          "normal": "The cystic duct joins the CHD below the porta; the CHD and CBD are of uniform normal calibre.",
+          "abnormal": "A large stone impacted in the gallbladder neck (Hartmann pouch) or cystic duct compresses the adjacent CHD, often with inflammation. US triad: dilated intrahepatic ducts and CHD down to the level of the impacted stone; a stone at the gallbladder neck/cystic duct close to the CHD; and a normal-calibre CBD below the stone. The gallbladder is often contracted with chronic cholecystitis. In later stages the stone erodes into the CHD (cholecystobiliary fistula) and may appear to lie within the duct.",
+          "doppler": "No specific findings; helps exclude a vascular hilar mass.",
+          "advanced": "",
+          "grading": "Csendes classification: type I – external compression without fistula; type II – cholecystobiliary fistula involving <1/3 of duct circumference; type III – fistula involving up to 2/3; type IV – fistula involving the entire circumference; type V – any type with a cholecystoenteric fistula (Va without, Vb with gallstone ileus).",
+          "signs": [
+            "Impacted stone at gallbladder neck adjacent to the CHD",
+            "Dilated CHD and IHBRs above, normal CBD below the stone",
+            "Contracted gallbladder"
+          ],
+          "report": "Gallbladder is contracted with a 2.2 cm calculus impacted in the neck, closely abutting the common hepatic duct. Intrahepatic ducts and CHD are dilated (9 mm) down to this level, while the distal CBD is normal (4 mm). No hilar mass is seen.",
+          "impression": "Findings suggestive of Mirizzi syndrome; MRCP recommended to confirm and to look for a cholecystobiliary fistula before surgery.",
+          "ddx": [
+            "Hilar or proximal cholangiocarcinoma",
+            "Gallbladder carcinoma invading the CHD",
+            "CHD stone (choledocholithiasis)",
+            "Porta hepatis lymph nodes",
+            "Benign post-inflammatory stricture"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The US triad suggests the diagnosis, but confirmation and fistula detection need MRCP, ERCP or surgery.",
+          "limitations": "The level of obstruction and relationship of stone to duct are often difficult to define; malignancy may coexist or mimic it.",
+          "next_investigations": "MRCP; CECT if malignancy is suspected; ERCP for drainage; hepatobiliary surgical referral (important because of risk of bile duct injury at cholecystectomy).",
+          "hindi_explanation": "मिरिज़ी सिंड्रोम में पित्ताशय की गर्दन में फँसी बड़ी पथरी पास की मुख्य पित्त नली (CHD) को बाहर से दबा देती है, जिससे पीलिया हो जाता है। USG में पथरी के ऊपर की नलियाँ फैली और नीचे की CBD सामान्य दिखती है। सर्जरी से पहले इसे पहचानना ज़रूरी है ताकि पित्त नली को चोट न लगे।",
+          "pearl": "Recognising Mirizzi syndrome preoperatively matters because the inflamed, fused Calot triangle greatly increases the risk of bile duct injury during cholecystectomy.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-cholangiocarcinoma",
+          "name": "Cholangiocarcinoma",
+          "alt_names": "Bile duct carcinoma; hilar (perihilar) cholangiocarcinoma – Klatskin tumour; distal cholangiocarcinoma; intrahepatic (mass-forming) cholangiocarcinoma",
+          "hindi_name": "कोलेंजियोकार्सिनोमा – पित्त नली का कैंसर",
+          "organ": "Bile ducts",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Obstructive"
+          ],
+          "normal": "Right and left hepatic ducts join at the hilum to form a thin CHD; duct walls are thin and smooth; no soft tissue is seen at the hilum.",
+          "abnormal": "Perihilar (Klatskin) – the most common type: dilated intrahepatic ducts with non-union of the right and left ducts at the hilum, a normal or collapsed extrahepatic duct and gallbladder. The tumour itself is often subtle: iso- or slightly hypo-/hyperechoic soft tissue or periductal thickening at the confluence. Lobar atrophy with crowded dilated ducts (atrophy-hypertrophy complex) and portal vein encasement suggest advanced disease. Distal – dilated CBD (and intrahepatic ducts, distended gallbladder) ending abruptly at an intraluminal polypoid mass or focal irregular wall thickening above the ampulla; the pancreatic duct is usually normal. Intrahepatic mass-forming – a hypoechoic or heterogeneous ill-defined mass with peripheral duct dilatation and capsular retraction. Growth patterns are mass-forming, periductal-infiltrating and intraductal.",
+          "doppler": "Assess portal vein and hepatic artery encasement or occlusion (important for resectability); tumour vascularity is variable.",
+          "advanced": "CEUS of intrahepatic cholangiocarcinoma typically shows rim or heterogeneous arterial enhancement with early (<60 s) and marked washout (CEUS LI-RADS LR-M in cirrhotic patients).",
+          "grading": "Bismuth-Corlette classification of perihilar tumours: type I – below the confluence; type II – involves the confluence; type IIIa – extends into right secondary ducts; type IIIb – into left secondary ducts; type IV – both sides or multifocal. Staging is by TNM on CT/MRI.",
+          "signs": [
+            "Non-union of right and left hepatic ducts",
+            "Abrupt shouldered cut-off of dilated duct",
+            "Periductal wall thickening",
+            "Lobar atrophy with crowded dilated ducts",
+            "Capsular retraction (intrahepatic mass-forming type)"
+          ],
+          "report": "Bilateral IHBR dilatation with non-union of the right and left hepatic ducts at the hilum. An ill-defined isoechoic soft-tissue thickening measuring approximately 1.8 cm is seen at the confluence extending into the left secondary ducts. Left lobe shows atrophy. CBD is normal (4 mm). Gallbladder is collapsed. Main portal vein is patent; left portal vein is narrowed.",
+          "impression": "Hilar biliary obstruction with soft tissue at the confluence – suspicious of hilar cholangiocarcinoma (Klatskin tumour), probable Bismuth IIIb; MRI/MRCP and CECT for staging advised.",
+          "ddx": [
+            "Gallbladder carcinoma invading the hilum",
+            "Mirizzi syndrome",
+            "Benign/IgG4-related or post-surgical stricture",
+            "Primary sclerosing cholangitis (dominant stricture)",
+            "Hilar lymph node metastases",
+            "HCC with bile duct invasion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US detects the level of obstruction and sometimes the tumour, but the mass is often invisible and diagnosis, extent and resectability require MRI/MRCP, CT and histology.",
+          "limitations": "Infiltrating hilar tumours are frequently isoechoic and not seen; ductal extent is underestimated; distal tumours are obscured by duodenal gas.",
+          "next_investigations": "MRI with MRCP for ductal extent; multiphase CECT for vascular involvement and staging; CA 19-9; ERCP brushings or EUS-guided sampling; hepatobiliary surgical referral before stenting where possible.",
+          "hindi_explanation": "कोलेंजियोकार्सिनोमा पित्त नलियों का कैंसर है, जो सबसे ज़्यादा लिवर के मुँह (हाइलम) पर दाईं और बाईं नलियों के मिलने की जगह होता है – इसे क्लैट्सकिन ट्यूमर कहते हैं। USG में लिवर के अंदर की नलियाँ फैली दिखती हैं पर दोनों नलियाँ आपस में जुड़ती नहीं दिखतीं, जबकि नीचे की CBD और पित्ताशय छोटे रहते हैं। गाँठ अक्सर साफ़ नहीं दिखती, इसलिए MRI/MRCP किया जाता है।",
+          "pearl": "Report the Bismuth-Corlette level when possible and request MRCP before stent placement – stents cause wall thickening and artefacts that make staging harder.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-acute-cholangitis",
+          "name": "Acute (ascending) cholangitis",
+          "alt_names": "Acute bacterial cholangitis; suppurative cholangitis",
+          "hindi_name": "एक्यूट कोलेंजाइटिस – पित्त नलियों में संक्रमण",
+          "organ": "Bile ducts",
+          "tags": [
+            "Acute",
+            "Infective",
+            "Obstructive",
+            "Emergency"
+          ],
+          "normal": "Bile ducts are of normal calibre with thin walls and anechoic bile.",
+          "abnormal": "Infection of an obstructed biliary tree. US shows biliary dilatation and often the cause (CBD stones, stricture, tumour, blocked stent, worm). Supporting features: smooth circumferential bile duct wall thickening, echogenic sludge or pus within ducts, periportal hypoechoic oedema and, in severe cases, multiple small cholangitic liver abscesses clustered along the ducts. US may be normal in early or non-obstructive cholangitis.",
+          "doppler": "Not diagnostic; hyperaemia of thickened duct walls may be seen.",
+          "advanced": "",
+          "grading": "Tokyo Guidelines 2018 (TG18): diagnosis uses systemic inflammation (fever, raised inflammatory markers), cholestasis (jaundice, abnormal LFTs) and imaging (biliary dilatation or evidence of the cause); severity grade I (mild), II (moderate), III (severe with organ dysfunction). Clinical Charcot triad: fever, jaundice, RUQ pain; Reynolds pentad adds hypotension and confusion.",
+          "signs": [
+            "Dilated ducts with echogenic content (pus/sludge)",
+            "Circumferential bile duct wall thickening",
+            "Obstructing CBD stone",
+            "Small cholangitic abscesses along ducts"
+          ],
+          "report": "CBD is dilated (12 mm) with diffuse wall thickening (2.5 mm) and echogenic intraluminal sludge, with a 10 mm calculus in the distal CBD. Moderate IHBR dilatation with echogenic content in some ducts. No liver abscess.",
+          "impression": "Obstructive biliary dilatation with CBD calculus, duct wall thickening and echogenic intraductal content – findings support acute cholangitis in the clinical setting; urgent biliary drainage (ERCP) to be considered by the treating team.",
+          "ddx": [
+            "Uncomplicated choledocholithiasis",
+            "Primary sclerosing cholangitis or IgG4-related cholangitis (wall thickening)",
+            "Recurrent pyogenic cholangitis (hepatolithiasis)",
+            "Cholangiocarcinoma (periductal type)",
+            "Haemobilia"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Cholangitis is a clinical-laboratory diagnosis; US supports it by showing obstruction and its cause.",
+          "limitations": "Ducts may not be dilated early; intraductal pus and wall thickening are subtle; the distal cause may be hidden by gas.",
+          "next_investigations": "Blood cultures, LFTs, CRP; MRCP when the cause is unclear; ERCP or PTBD for drainage; CECT for abscesses and complications.",
+          "hindi_explanation": "पित्त नली में रुकावट (अक्सर पथरी) के बाद जब उसमें संक्रमण हो जाता है तो उसे कोलेंजाइटिस कहते हैं – इसमें बुखार, पीलिया और पेट दर्द होता है। USG में फैली नलियाँ, उनकी मोटी दीवार, अंदर गाढ़ा मवाद या स्लज और रुकावट का कारण दिख सकता है। यह आपात स्थिति है जिसमें जल्दी पित्त निकालना पड़ता है।",
+          "pearl": "In a jaundiced febrile patient with dilated ducts, the job of US is to confirm obstruction quickly so that urgent drainage is not delayed – do not wait for the perfect picture of the cause.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-primary-sclerosing-cholangitis",
+          "name": "Primary sclerosing cholangitis",
+          "alt_names": "PSC",
+          "hindi_name": "प्राइमरी स्क्लेरोज़िंग कोलेंजाइटिस – पित्त नलियों का पुराना सिकुड़ना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Chronic",
+            "Inflammatory",
+            "Rare"
+          ],
+          "normal": "Bile duct walls are thin and imperceptible; ducts are smooth and of normal calibre.",
+          "abnormal": "Chronic idiopathic inflammation and fibrosis of intra- and extrahepatic ducts, commonly in young to middle-aged men with ulcerative colitis. US is often normal or non-specific: smooth or irregular thickening of the CBD and larger duct walls, echogenic periportal tissue, segmental and irregular (non-uniform) intrahepatic duct dilatation with skip areas, and intraductal sludge or stones. Gallbladder wall thickening, gallbladder enlargement and polyps may occur. Late stages show cirrhosis, caudate hypertrophy with peripheral atrophy, and portal hypertension. Watch for a dominant stricture or mass suggesting cholangiocarcinoma.",
+          "doppler": "Not specific; assess portal hypertension in advanced disease.",
+          "advanced": "Elastography helps stage fibrosis and follow progression.",
+          "grading": "",
+          "signs": [
+            "Bile duct wall thickening",
+            "Segmental irregular intrahepatic duct dilatation",
+            "Beaded duct appearance (an MRCP/ERCP sign, rarely seen on US)",
+            "Gallbladder polyps or wall thickening"
+          ],
+          "report": "CBD shows smooth wall thickening (2 mm) with normal calibre. Mild segmental, irregular dilatation of intrahepatic ducts in the right lobe. Liver echotexture is coarse. Gallbladder shows a 6 mm sessile polyp.",
+          "impression": "Bile duct wall thickening with segmental intrahepatic duct dilatation in a patient with ulcerative colitis – features may be seen in primary sclerosing cholangitis; MRCP advised.",
+          "ddx": [
+            "Secondary sclerosing cholangitis (ischaemic, post-surgical, recurrent pyogenic)",
+            "IgG4-related sclerosing cholangitis",
+            "Acute bacterial cholangitis",
+            "Cholangiocarcinoma",
+            "HIV/AIDS cholangiopathy"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US findings are subtle and non-specific; MRCP is the first-line diagnostic test.",
+          "limitations": "US may be normal; strictures and beading are poorly shown; early cholangiocarcinoma is very difficult to detect.",
+          "next_investigations": "MRCP; LFTs (cholestatic pattern), autoantibodies, IgG4; colonoscopy; surveillance for cholangiocarcinoma and gallbladder lesions (gallbladder polyps in PSC are managed more aggressively and are excluded from SRU 2022 thresholds).",
+          "hindi_explanation": "PSC में पित्त नलियों में लंबे समय तक सूजन और रेशे बनने से वे कहीं-कहीं सिकुड़ जाती और कहीं फैल जाती हैं। यह अक्सर अल्सरेटिव कोलाइटिस वाले युवाओं में होता है। USG में नलियों की दीवार मोटी और कहीं-कहीं फैली नलियाँ दिखती हैं, पर पक्की पहचान MRCP से होती है।",
+          "pearl": "Any gallbladder polyp in a patient with PSC carries a much higher malignancy risk – do not apply routine polyp follow-up rules to PSC patients.",
+          "refs": [
+            "RUMACK",
+            "SRU_GBPOLYP",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-biliary-ascariasis",
+          "name": "Biliary ascariasis",
+          "alt_names": "Hepatobiliary ascariasis; roundworm in bile duct",
+          "hindi_name": "बिलियरी एस्केरिएसिस – पित्त नली में केंचुए जैसा कीड़ा",
+          "organ": "Bile ducts",
+          "tags": [
+            "Infective",
+            "Obstructive",
+            "Acute"
+          ],
+          "normal": "The CBD is anechoic with no tubular intraluminal structures.",
+          "abnormal": "Ascaris lumbricoides worms migrate from the duodenum through the ampulla into the CBD, hepatic ducts, gallbladder or pancreatic duct. US: a long, linear or curved, echogenic non-shadowing tubular structure within the duct, often with a central anechoic line (the worm's alimentary canal) – 'inner tube' or 'tube-within-a-tube'; coiled or multiple worms give a 'spaghetti' pattern; transverse section shows a target/bull's-eye. Real-time scanning may show characteristic writhing movement of a live worm. The duct may be dilated. Complications: cholangitis, acute pancreatitis, liver abscess, and stone formation around dead worm fragments.",
+          "doppler": "No flow in the worm, distinguishing it from vessels.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Strip sign – echogenic non-shadowing linear band in duct",
+            "Inner tube / tube-within-a-tube sign",
+            "Spaghetti sign – multiple coiled worms",
+            "Bull's-eye on transverse section",
+            "Writhing movement on real-time scanning"
+          ],
+          "report": "CBD is dilated (9 mm) and contains a long linear echogenic non-shadowing tubular structure with a central anechoic line, extending into the common hepatic duct and showing writhing movements on real-time scanning. Gallbladder is normal.",
+          "impression": "Live ascaris worm in the CBD with mild biliary dilatation (biliary ascariasis).",
+          "ddx": [
+            "Biliary stent or drainage catheter (history; parallel echogenic walls)",
+            "Blood clot or sludge cast",
+            "Biliary sludge/pus",
+            "Hydatid membranes in the CBD",
+            "Fasciola or other flukes (smaller)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A tubular structure with the inner-tube sign and visible movement in the bile duct is characteristic and accepted as diagnostic.",
+          "limitations": "Dead or fragmented worms lose their typical appearance; worms in the distal CBD or pancreatic duct may be obscured by gas; a worm may leave the duct between scans.",
+          "next_investigations": "Stool examination for ova; serial US to see if the worm exits the duct; ERCP extraction if persistent or complicated.",
+          "hindi_explanation": "एस्केरिस (गोल कृमि/केंचुए जैसा कीड़ा) आँत से निकलकर पित्त नली या पित्ताशय में घुस सकता है, जिससे तेज़ दर्द, पीलिया या पैंक्रियाटाइटिस हो सकता है। USG में नली के अंदर एक लंबी सफ़ेद नली जैसी रचना दिखती है जिसके बीच में काली रेखा होती है और जो हिलती-डुलती दिखाई दे सकती है। यह भारत (ख़ासकर कश्मीर) जैसे क्षेत्रों में आम है।",
+          "pearl": "Biliary ascariasis is well described from endemic regions of India, notably Kashmir; watch the duct for a minute – seeing the worm move clinches the diagnosis.",
+          "refs": [
+            "WHO_MANUAL",
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Congenital and paediatric biliary disorders",
+      "diseases": [
+        {
+          "id": "bil-choledochal-cyst",
+          "name": "Choledochal cyst",
+          "alt_names": "Congenital biliary dilatation; bile duct cyst; Todani types I–V; choledochocele (type III)",
+          "hindi_name": "कोलेडोकल सिस्ट – जन्मजात पित्त नली का फूलना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Congenital",
+            "Paediatric",
+            "Benign"
+          ],
+          "normal": "The extrahepatic bile duct is a thin tube of uniform age-appropriate calibre that tapers into the pancreatic head; no cyst is seen at the porta hepatis apart from the gallbladder.",
+          "abnormal": "A cystic or fusiform anechoic structure in the porta hepatis or along the course of the CBD, separate from the gallbladder, which can be shown to communicate with the bile ducts (key feature). Mild intrahepatic duct dilatation may be present, typically confined to central ducts in type I and with intrahepatic cysts in type IVa. Sludge or stones may lie within the cyst. Associated anomalous pancreaticobiliary junction (long common channel) predisposes to pancreatitis and malignancy. It may be detected antenatally as a right upper quadrant fetal cyst. More common in females and in East Asian populations; presents in childhood (pain, jaundice, mass – the classic triad is seen in a minority) or adulthood.",
+          "doppler": "No flow in the cyst; confirms it is not a vascular structure (e.g. portal vein aneurysm).",
+          "advanced": "",
+          "grading": "Todani classification: type I – cystic (Ia), focal segmental (Ib) or fusiform (Ic) dilatation of the extrahepatic duct (most common, majority of cases); type II – diverticulum of the extrahepatic duct; type III – choledochocele (dilatation of the intraduodenal distal CBD); type IVa – multiple intra- and extrahepatic cysts; type IVb – multiple extrahepatic cysts only; type V – intrahepatic cysts only (Caroli disease).",
+          "signs": [
+            "Cyst at porta hepatis separate from gallbladder",
+            "Demonstrable communication with the bile duct",
+            "Central (not peripheral) intrahepatic duct dilatation in type I"
+          ],
+          "report": "A well-defined fusiform anechoic cystic dilatation of the extrahepatic bile duct measuring 4.2 × 2.8 cm is seen at the porta hepatis, separate from the gallbladder and in continuity with the common hepatic duct. Mild central IHBR dilatation. Small echogenic sludge within the cyst. Gallbladder and pancreas are normal.",
+          "impression": "Cystic dilatation of the extrahepatic bile duct – suggestive of choledochal cyst (Todani type I); MRCP advised for classification and pancreaticobiliary junction.",
+          "ddx": [
+            "Cystic biliary atresia (neonate; atretic distal duct)",
+            "Duodenal duplication cyst",
+            "Pancreatic pseudocyst",
+            "Hepatic cyst near the porta",
+            "Biliary obstruction with dilated CBD (acquired)",
+            "Portal vein aneurysm (shows flow)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US detects the cyst and suggests the diagnosis by showing communication with ducts, but MRCP defines the type and anomalous junction before surgery.",
+          "limitations": "Communication with the duct may not be visible; distal anatomy, the pancreaticobiliary junction and type III lesions are poorly seen.",
+          "next_investigations": "MRCP; LFTs and amylase; HIDA scan in infants if doubt with biliary atresia; paediatric/hepatobiliary surgical referral (excision because of cancer risk).",
+          "hindi_explanation": "कोलेडोकल सिस्ट जन्म से होने वाली बीमारी है जिसमें पित्त नली (CBD) गुब्बारे की तरह फूल जाती है। USG में लिवर के मुँह के पास पित्ताशय से अलग एक पानी भरी थैली दिखती है जो पित्त नली से जुड़ी होती है। इसमें आगे चलकर पथरी, संक्रमण और कैंसर का ख़तरा होता है, इसलिए इसे सर्जरी से निकाला जाता है।",
+          "pearl": "The key to calling a porta hepatis cyst a choledochal cyst is showing that it connects with the bile duct; in a jaundiced neonate, a small cyst may instead be cystic biliary atresia.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-caroli-disease",
+          "name": "Caroli disease",
+          "alt_names": "Congenital cystic dilatation of intrahepatic bile ducts; Caroli syndrome (with congenital hepatic fibrosis); Todani type V",
+          "hindi_name": "कैरोली रोग – लिवर के अंदर पित्त नलियों का जन्मजात फूलना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Congenital",
+            "Rare",
+            "Chronic"
+          ],
+          "normal": "Intrahepatic ducts are barely visible and taper smoothly towards the periphery.",
+          "abnormal": "Multiple saccular or fusiform cystic dilatations of the intrahepatic bile ducts, diffuse or segmental/lobar, which communicate with the biliary tree and with each other. Echogenic fibrovascular bundles containing portal radicles may be seen bridging or protruding into dilated ducts – the 'central dot sign'. Intraductal stones and sludge are common; complications include recurrent cholangitis, liver abscess and cholangiocarcinoma. Caroli syndrome adds congenital hepatic fibrosis with portal hypertension (splenomegaly, collaterals). Associated with autosomal recessive polycystic kidney disease and medullary sponge kidney – examine the kidneys.",
+          "doppler": "Colour Doppler shows flow within the central dot (portal vein radicle) inside the dilated duct – helpful to confirm the sign.",
+          "advanced": "",
+          "grading": "Pure Caroli disease vs Caroli syndrome (with congenital hepatic fibrosis).",
+          "signs": [
+            "Central dot sign – portal radicle within a dilated duct with colour flow",
+            "Saccular intrahepatic cysts communicating with ducts",
+            "Intraductal calculi"
+          ],
+          "report": "Multiple saccular cystic dilatations of the intrahepatic ducts are seen in both lobes, communicating with each other, with several showing a central echogenic dot with colour flow. Small intraductal calculi are noted. Spleen is enlarged (14 cm). Both kidneys show increased echogenicity with small cysts.",
+          "impression": "Saccular intrahepatic duct dilatation with central dot sign – suggestive of Caroli disease (likely Caroli syndrome given splenomegaly and renal changes); MRCP advised.",
+          "ddx": [
+            "Polycystic liver disease (cysts do not communicate with ducts)",
+            "Obstructive intrahepatic duct dilatation",
+            "Primary sclerosing cholangitis",
+            "Recurrent pyogenic cholangitis",
+            "Multiple liver abscesses"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The central dot sign with communicating cysts is highly suggestive, but MRCP is needed to confirm communication with the biliary tree.",
+          "limitations": "Communication between cysts and ducts is hard to prove on US; complications such as early cholangiocarcinoma are difficult to detect.",
+          "next_investigations": "MRCP; LFTs; renal assessment; hepatology/hepatobiliary surgical referral.",
+          "hindi_explanation": "कैरोली रोग जन्मजात बीमारी है जिसमें लिवर के अंदर की पित्त नलियाँ जगह-जगह थैलियों की तरह फूल जाती हैं। USG में लिवर में कई पानी भरी थैलियाँ दिखती हैं जो आपस में जुड़ी होती हैं और उनके बीच में एक छोटा सफ़ेद बिंदु (सेंट्रल डॉट – पोर्टल नस की शाखा) दिखता है। इसमें बार-बार पित्त नली में संक्रमण और पथरी होती है।",
+          "pearl": "Central dot sign = portal vein radicle surrounded by a dilated duct; confirm it with colour Doppler and always scan the kidneys for associated ARPKD or medullary sponge kidney.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "bil-biliary-atresia",
+          "name": "Biliary atresia",
+          "alt_names": "Extrahepatic biliary atresia; biliary atresia splenic malformation (BASM) syndrome; cystic biliary atresia",
+          "hindi_name": "बिलियरी एट्रेसिया – नवजात में पित्त नली का बंद होना",
+          "organ": "Bile ducts",
+          "tags": [
+            "Congenital",
+            "Paediatric",
+            "Obstructive",
+            "Emergency"
+          ],
+          "normal": "In a neonate fasted for about 3–4 hours the gallbladder is normally seen (commonly ≥1.5–2 cm long) with a smooth, complete echogenic mucosal lining and contracts after a feed; no echogenic triangle is seen anterior to the portal vein bifurcation; the CBD may be visible but is tiny.",
+          "abnormal": "Progressive fibro-obliterative destruction of the extrahepatic bile ducts in infancy presenting with persistent conjugated jaundice and pale stools. US features: triangular cord sign – an echogenic triangular or tubular fibrous remnant anterior to the portal vein bifurcation (thickness commonly quoted ≥4 mm, some use >3 mm); absent, small or abnormal gallbladder – the 'gallbladder ghost triad' (length <1.9 cm, absent or incomplete echogenic mucosal lining with an indistinct wall, irregular or lobulated contour); no gallbladder contraction after feeding; non-visualised CBD. Intrahepatic ducts are not dilated. A small cyst at the porta suggests cystic biliary atresia. Look for polysplenia, situs anomalies, preduodenal portal vein, interrupted IVC and absent IVC (BASM syndrome).",
+          "doppler": "Enlarged hepatic artery (diameter commonly quoted >1.5 mm, or increased hepatic artery-to-portal vein ratio) and hepatic subcapsular flow – arterial branches extending to the liver surface on colour Doppler – support the diagnosis.",
+          "advanced": "Liver elastography shows increased stiffness and is being studied as an adjunct.",
+          "grading": "",
+          "signs": [
+            "Triangular cord sign (≥4 mm commonly quoted)",
+            "Gallbladder ghost triad",
+            "No gallbladder contraction after feed",
+            "Enlarged hepatic artery and subcapsular flow on colour Doppler",
+            "Polysplenia / situs anomalies (BASM)"
+          ],
+          "report": "Study done after a 4-hour fast. Gallbladder is small (1.2 cm) with irregular contour and absent echogenic mucosal lining. An echogenic triangular cord measuring 4.5 mm is seen anterior to the portal vein bifurcation. CBD is not visualised. Intrahepatic ducts are not dilated. Hepatic artery is enlarged (2.1 mm) with subcapsular flow on colour Doppler. Spleen is single and normally sited.",
+          "impression": "Triangular cord sign with abnormal (ghost) gallbladder and hepatic artery enlargement – findings highly suggestive of biliary atresia; urgent paediatric surgical/hepatology referral.",
+          "ddx": [
+            "Neonatal hepatitis and other causes of neonatal cholestasis (Alagille syndrome, alpha-1 antitrypsin deficiency, TPN cholestasis)",
+            "Choledochal cyst (vs cystic biliary atresia)",
+            "Inspissated bile syndrome",
+            "Non-fasted contracted normal gallbladder"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Triangular cord and gallbladder ghost triad are highly specific but not sensitive enough to exclude the disease; confirmation needs scintigraphy, biopsy and intraoperative cholangiography.",
+          "limitations": "A normal-appearing gallbladder does not exclude biliary atresia; triangular cord measurement is operator dependent; inadequate fasting causes false positives.",
+          "next_investigations": "Fractionated bilirubin, GGT; hepatobiliary scintigraphy (no excretion into bowel at 24 hours); liver biopsy; intraoperative cholangiogram – urgently, because outcome of the Kasai portoenterostomy is better when performed early (ideally before about 60 days of age).",
+          "hindi_explanation": "बिलियरी एट्रेसिया में नवजात शिशु की पित्त नलियाँ धीरे-धीरे बंद होकर रेशेदार हो जाती हैं, जिससे लगातार पीलिया और सफ़ेद (मिट्टी जैसे) मल होता है। USG में पोर्टल वेन के आगे सफ़ेद तिकोना ठोस हिस्सा (ट्रायंगुलर कॉर्ड), छोटा और टेढ़ा-मेढ़ा पित्ताशय और बड़ी हेपेटिक आर्टरी दिखती है। जल्दी पहचान ज़रूरी है ताकि 2 महीने की उम्र से पहले कसाई ऑपरेशन हो सके।",
+          "pearl": "Any infant with jaundice beyond 2 weeks and pale stools needs fractionated bilirubin and an urgent fasting US – biliary atresia is a time-critical diagnosis.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

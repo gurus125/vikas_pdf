@@ -1,0 +1,937 @@
+{
+  "chapter_id": "pancreas",
+  "chapter_no": 3,
+  "chapter_title": "Pancreas",
+  "chapter_hindi": "अग्न्याशय (पैन्क्रियास)",
+  "volume": 2,
+  "intro": "The pancreas is a retroperitoneal organ lying in the anterior pararenal space, running obliquely across the upper abdomen at about the L1–L2 level. The head lies within the C-loop of the duodenum, to the right of the superior mesenteric vein (SMV); the uncinate process extends behind the SMV; the neck lies anterior to the SMV–portal confluence; the body crosses anterior to the superior mesenteric artery (SMA) and aorta; and the tail extends towards the splenic hilum. The splenic vein, running along the posterior surface of the body and tail, is the key landmark. The gastroduodenal artery marks the anterolateral head and the distal common bile duct (CBD) the posterolateral head. Patients should fast for 6–8 hours to reduce bowel gas; drinking water (about 300–500 ml) to use the stomach as an acoustic window, and scanning erect or in decubitus positions, improves visualisation. A curvilinear 2–5 MHz probe is used, with higher-frequency or linear probes in thin adults and children. Transverse and sagittal epigastric planes are standard; the tail may also be seen through the spleen or left kidney. The normal adult pancreas is homogeneous and isoechoic or hyperechoic to normal liver, becoming more echogenic and smaller with age; in children it is relatively bulky and may be less echogenic. Commonly quoted upper limits of anteroposterior thickness are about 3 cm for the head and 2.5 cm for the body and tail (values vary between sources). The main pancreatic duct (MPD) is commonly quoted as up to 3 mm in the head and about 2 mm in the body/tail. Bowel gas obscures part of the gland in a significant proportion of patients, so CT, MRI/MRCP and endoscopic ultrasound (EUS) frequently complement transabdominal USG.",
+  "intro_hindi": "अग्न्याशय (pancreas) पेट के ऊपरी हिस्से में पीछे की ओर (retroperitoneum में) स्थित होता है और splenic vein इसे पहचानने का सबसे महत्वपूर्ण निशान है। जाँच से पहले 6–8 घंटे खाली पेट रहना चाहिए; पानी पिलाकर पेट (stomach) को खिड़की की तरह इस्तेमाल किया जा सकता है। सामान्य अग्न्याशय समान बनावट वाला और लिवर जितना या उससे थोड़ा अधिक चमकीला दिखता है, और उसकी मुख्य नली (duct) 3 mm से पतली होती है। आँतों की गैस के कारण कई बार पूरा अग्न्याशय नहीं दिखता, इसलिए CT, MRCP या EUS की ज़रूरत पड़ सकती है।",
+  "technique_points": [
+    "Fast 6–8 hours; scan early in the day; use a water-filled stomach as an acoustic window and change position (erect, right/left decubitus) to displace gas.",
+    "Identify landmarks in transverse plane: splenic vein, SMV/portal confluence, SMA, aorta, IVC, gastroduodenal artery and distal CBD.",
+    "Measure anteroposterior thickness of head, body and tail perpendicular to the long axis; measure the main pancreatic duct inner wall to inner wall, preferably in the body.",
+    "Describe size, contour, echogenicity (compared with liver), echotexture, focal lesions, calcification and duct calibre.",
+    "Always evaluate gallbladder and CBD (stones, dilatation), liver (metastases), peripancreatic fluid, ascites and lymph nodes.",
+    "Use colour Doppler on the splenic, portal and superior mesenteric vessels and on any cystic structure near the pancreas before aspiration (to exclude pseudoaneurysm).",
+    "State clearly which parts of the gland were obscured by bowel gas and recommend CECT (pancreatic protocol), MRI/MRCP or EUS where appropriate."
+  ],
+  "sections": [
+    {
+      "title": "Pancreatitis and its collections",
+      "diseases": [
+        {
+          "id": "pan-acute-pancreatitis",
+          "name": "Acute pancreatitis",
+          "alt_names": "Acute interstitial oedematous pancreatitis; acute necrotising pancreatitis; gallstone (biliary) pancreatitis; alcoholic pancreatitis",
+          "hindi_name": "एक्यूट पैन्क्रियाटाइटिस – अग्न्याशय की अचानक सूजन",
+          "organ": "Pancreas",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency",
+            "Diffuse"
+          ],
+          "normal": "Normal pancreas is of normal thickness, homogeneous, isoechoic or hyperechoic to liver, with sharp margins, a non-dilated duct and no peripancreatic fluid.",
+          "abnormal": "In mild disease the pancreas often looks normal. When abnormal, the gland is diffusely (or focally) enlarged and hypoechoic due to oedema, with ill-defined margins and blurring of the peripancreatic fat. Peripancreatic fluid may be seen in the anterior pararenal space, lesser sac, around the splenic vein, in the left perirenal/pararenal region and as ascites or left pleural effusion. Under the Revised Atlanta classification (2012), collections in the first 4 weeks are an acute peripancreatic fluid collection (APFC, in interstitial oedematous pancreatitis: homogeneous fluid, no wall, adjacent to the pancreas) or an acute necrotic collection (ANC, in necrotising pancreatitis). Gallstones, sludge or CBD stones/dilatation indicate a biliary cause.",
+          "doppler": "Colour Doppler to check patency of splenic, portal and superior mesenteric veins and to look for a pseudoaneurysm in any cystic structure. Necrosis (non-perfused parenchyma) cannot be reliably assessed with colour Doppler.",
+          "advanced": "CEUS can show non-enhancing (necrotic) areas and has been used where CT contrast is contraindicated, but CECT remains the standard for detecting necrosis.",
+          "grading": "Clinical diagnosis requires 2 of 3: typical abdominal pain, serum lipase/amylase ≥3 times upper limit of normal, and characteristic imaging findings. Revised Atlanta morphological types: interstitial oedematous vs necrotising pancreatitis; severity: mild (no organ failure or complications), moderately severe (transient organ failure <48 h and/or local/systemic complications), severe (persistent organ failure >48 h). CT Severity Index (Balthazar grade + necrosis) is a CT system, not a USG grading.",
+          "signs": [
+            "Bulky hypoechoic pancreas with indistinct margins",
+            "Peripancreatic fluid in anterior pararenal space / lesser sac",
+            "Gallstones or CBD stone indicating biliary pancreatitis",
+            "Thickened oedematous peripancreatic fat (echogenic, ill-defined)",
+            "Note: sentinel loop and colon cut-off sign are plain-radiograph signs, not USG signs"
+          ],
+          "report": "Pancreas is bulky (head 3.4 cm, body 2.8 cm) and diffusely hypoechoic with ill-defined margins. Thin peripancreatic fluid is seen anterior to the body and in the lesser sac; no organised collection. Gallbladder shows multiple calculi; CBD measures 5 mm. Splenic and portal veins are patent on colour Doppler.",
+          "impression": "Sonographic features consistent with acute (interstitial oedematous) pancreatitis with acute peripancreatic fluid; cholelithiasis – likely biliary aetiology. Correlate with serum lipase; CECT if clinically severe or not improving.",
+          "ddx": [
+            "Perforated peptic ulcer",
+            "Acute cholecystitis",
+            "Acute exacerbation of chronic pancreatitis",
+            "Pancreatic carcinoma with obstructive pancreatitis",
+            "Autoimmune pancreatitis",
+            "Normal bulky pancreas in children/young adults"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Diagnosis is clinical and biochemical; USG findings support it and, most importantly, identify gallstones, but a normal-looking pancreas does not exclude pancreatitis.",
+          "limitations": "Bowel gas from ileus obscures the gland in many patients. USG cannot reliably detect or quantify necrosis and underestimates retroperitoneal extension.",
+          "next_investigations": "CECT (ideally 72–96 hours after onset, or earlier if diagnosis is uncertain) to detect necrosis and complications; MRCP or EUS for suspected CBD stones or idiopathic cases.",
+          "hindi_explanation": "इसमें अग्न्याशय में अचानक सूजन आ जाती है, जिससे पेट के ऊपरी हिस्से में तेज़ दर्द होता है जो पीठ तक जाता है। USG में अग्न्याशय सूजा हुआ और कम चमकीला (hypoechoic) दिख सकता है और आसपास पानी जमा हो सकता है। USG का सबसे ज़रूरी काम पित्ताशय की पथरी (gallstones) ढूँढना है।",
+          "pearl": "Gallstones and alcohol are the two commonest causes; the most valuable USG contribution in acute pancreatitis is detecting gallstones, not grading the pancreas.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-acute-necrotic-collection",
+          "name": "Acute necrotic collection (ANC)",
+          "alt_names": "Acute post-necrotic collection; early necrotising pancreatitis collection (Revised Atlanta 2012 term)",
+          "hindi_name": "एक्यूट नेक्रोटिक कलेक्शन – अग्न्याशय के मरे हुए ऊतक व तरल का शुरुआती जमाव",
+          "organ": "Pancreas",
+          "tags": [
+            "Acute",
+            "Inflammatory",
+            "Emergency",
+            "Focal"
+          ],
+          "normal": "Pancreatic parenchyma and peripancreatic fat are uniform with no collections.",
+          "abnormal": "Occurs within the first 4 weeks of necrotising pancreatitis. It is a collection containing variable amounts of fluid and necrotic tissue, involving the pancreatic parenchyma and/or peripancreatic tissues, without a well-defined wall. On USG it appears as an ill-defined heterogeneous area with mixed hypoechoic fluid and echogenic non-liquefied debris, sometimes replacing part of the gland. Early on it may be difficult to distinguish from an acute peripancreatic fluid collection.",
+          "doppler": "Necrotic areas show no flow, but colour Doppler is not reliable for parenchymal perfusion. Check splenic and portal veins for thrombosis.",
+          "advanced": "CEUS shows non-enhancing necrotic parenchyma and can help when CECT is contraindicated.",
+          "grading": "Revised Atlanta 2012: <4 weeks – APFC (interstitial) or ANC (necrotising); >4 weeks – pseudocyst or walled-off necrosis. Each may be sterile or infected.",
+          "signs": [
+            "Heterogeneous collection with solid/semisolid echogenic debris",
+            "No well-defined enhancing wall (immature)",
+            "Loss of normal pancreatic parenchyma in the affected region",
+            "Echogenic foci with dirty shadowing suggest gas (possible infection)"
+          ],
+          "report": "An ill-defined heterogeneous collection measuring approx. 8.2 x 5.6 cm is seen in the pancreatic body and peripancreatic region with internal echogenic debris; no definable wall. Normal pancreatic parenchyma is not visualised in the body region. No echogenic gas foci.",
+          "impression": "Heterogeneous peripancreatic/pancreatic collection in the setting of acute pancreatitis – likely acute necrotic collection. CECT recommended for confirmation and extent of necrosis.",
+          "ddx": [
+            "Acute peripancreatic fluid collection",
+            "Infected necrosis",
+            "Haematoma / haemorrhagic pancreatitis",
+            "Phlegmonous bowel loops"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG can show a heterogeneous collection but cannot reliably establish parenchymal necrosis, which requires contrast-enhanced imaging.",
+          "limitations": "Ileus and patient pain limit scanning; necrosis is not well appreciated on B-mode; gas from bowel may mimic infected collection.",
+          "next_investigations": "CECT (ideally after 72 hours) to confirm necrosis and extent; MRI is better than CT for showing non-liquefied debris; FNA/drainage only if infection is suspected.",
+          "hindi_explanation": "जब पैन्क्रियाटाइटिस में अग्न्याशय का कुछ हिस्सा मर जाता है (necrosis), तो पहले 4 हफ़्तों में बना तरल और मृत ऊतक का जमाव ANC कहलाता है। USG में यह बिना दीवार वाला, मिश्रित (heterogeneous) जमाव दिखता है।",
+          "pearl": "The word 'acute' plus 'necrotic' means <4 weeks and necrotising pancreatitis; after 4 weeks, when a wall matures, the same process is called walled-off necrosis.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-pseudocyst",
+          "name": "Pancreatic pseudocyst",
+          "alt_names": "Pseudocyst of pancreas; encapsulated peripancreatic fluid collection",
+          "hindi_name": "पैन्क्रियाटिक स्यूडोसिस्ट – अग्न्याशय के पास दीवार से घिरा तरल का थैला",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Inflammatory",
+            "Chronic",
+            "Focal"
+          ],
+          "normal": "No cystic lesion in or around the pancreas; lesser sac is not distended.",
+          "abnormal": "A round or oval, well-defined collection with a perceptible wall, usually anechoic with posterior acoustic enhancement, most commonly in the lesser sac or adjacent to the pancreas, but may extend to the mediastinum, mesentery, pelvis, spleen or liver. By Revised Atlanta definition it develops more than 4 weeks after interstitial oedematous pancreatitis and contains fluid only (no solid necrotic material). Low-level echoes or a fluid–debris level suggest haemorrhage or infection. Pseudocysts also occur in chronic pancreatitis and after trauma and may communicate with the pancreatic duct.",
+          "doppler": "No internal flow. Always apply colour Doppler: swirling internal flow indicates a pseudoaneurysm or a pseudocyst with pseudoaneurysm. Check for splenic vein thrombosis.",
+          "advanced": "CEUS shows a non-enhancing lumen with an enhancing wall; EUS can assess duct communication and guide drainage.",
+          "grading": "Revised Atlanta 2012: encapsulated fluid collection with well-defined wall, >4 weeks after onset, minimal or no non-liquid component. Distinguish from walled-off necrosis (contains necrotic debris).",
+          "signs": [
+            "Well-defined anechoic cyst with posterior acoustic enhancement",
+            "Lesser sac location displacing the stomach anteriorly",
+            "Fluid–debris level (haemorrhage/infection)",
+            "Associated features of chronic pancreatitis (calcification, dilated duct)"
+          ],
+          "report": "A well-defined thin-walled anechoic cystic lesion measuring 7.5 x 6.2 x 5.8 cm (volume approx. 140 ml) is seen in the lesser sac, abutting the body of pancreas and indenting the posterior wall of stomach. No internal debris, septation or solid component. No internal vascularity on colour Doppler.",
+          "impression": "Well-defined lesser-sac cystic collection in a patient with pancreatitis 6 weeks ago – consistent with pancreatic pseudocyst.",
+          "ddx": [
+            "Walled-off necrosis",
+            "Mucinous cystic neoplasm",
+            "Serous cystadenoma (oligocystic)",
+            "Branch-duct IPMN",
+            "Pseudoaneurysm",
+            "Fluid-filled stomach or duodenum"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "With a clear history of pancreatitis the appearance is highly suggestive, but distinction from walled-off necrosis and cystic neoplasms may need MRI/EUS.",
+          "limitations": "Small debris may be missed; septations and mural nodules of cystic neoplasm may be indistinguishable; deep or gas-obscured collections may be missed.",
+          "next_investigations": "CECT/MRI to show relation to duct, debris and complications; EUS with cyst-fluid analysis (amylase high, CEA low in pseudocyst) when a cystic neoplasm is suspected. Serial USG to follow size.",
+          "hindi_explanation": "पैन्क्रियाटाइटिस के 4 हफ़्ते बाद अग्न्याशय के पास जो तरल एक दीवार से घिर जाता है, उसे स्यूडोसिस्ट कहते हैं; इसकी दीवार में असली परत (epithelium) नहीं होती। USG में यह साफ़ किनारों वाली काली (anechoic) थैली की तरह दिखता है।",
+          "pearl": "A pseudocyst has no epithelial lining; a pancreatic cyst without any history of pancreatitis should not be assumed to be a pseudocyst – consider a cystic neoplasm.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-walled-off-necrosis",
+          "name": "Walled-off necrosis (WON)",
+          "alt_names": "Walled-off pancreatic necrosis (WOPN); organised necrosis (older term); encapsulated necrotic collection",
+          "hindi_name": "वॉल्ड-ऑफ नेक्रोसिस – दीवार से घिरा अग्न्याशय का मृत ऊतक",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Inflammatory",
+            "Focal"
+          ],
+          "normal": "No collection; pancreatic parenchyma is continuous and uniform.",
+          "abnormal": "A mature, encapsulated collection of pancreatic and/or peripancreatic necrosis with a well-defined wall, developing usually more than 4 weeks after necrotising pancreatitis. On USG it is heterogeneous: anechoic fluid with echogenic non-liquefied debris, fat globules or necrotic tissue fragments, sometimes layering dependently or floating. It may be intrapancreatic or extrapancreatic and may replace a large part of the gland.",
+          "doppler": "No flow within the debris; colour Doppler is used to exclude pseudoaneurysm and to check splenic/portal vein patency.",
+          "advanced": "CEUS confirms absence of enhancement of the internal debris. EUS is used to assess content and guide endoscopic drainage.",
+          "grading": "Revised Atlanta 2012: >4 weeks, necrotising pancreatitis, encapsulated, heterogeneous with non-liquid density; sterile or infected.",
+          "signs": [
+            "Thick-walled collection with internal echogenic debris",
+            "Floating or dependent necrotic fragments",
+            "Absent pancreatic parenchyma in the region of the collection",
+            "Gas foci (echogenic with dirty shadowing) raise suspicion of infection"
+          ],
+          "report": "A large thick-walled collection measuring 11 x 8 x 7 cm is seen in the pancreatic bed with heterogeneous internal contents including echogenic debris and floating fragments. Pancreatic body is not separately visualised. No internal vascularity; splenic vein is patent.",
+          "impression": "Encapsulated heterogeneous collection 6 weeks after necrotising pancreatitis – suggestive of walled-off necrosis. MRI/EUS advised for content assessment before any drainage.",
+          "ddx": [
+            "Pseudocyst",
+            "Infected WON",
+            "Haematoma",
+            "Cystic neoplasm with debris (e.g. mucinous)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG (like MRI) is better than CT at showing solid debris, but full assessment of extent and relation to vessels needs cross-sectional imaging.",
+          "limitations": "Large collections may extend beyond the field of view; gas from bowel or infection limits evaluation; distinction of infected vs sterile requires clinical/microbiological data.",
+          "next_investigations": "MRI (best for debris) or CECT for extent and complications; EUS/FNA or image-guided aspiration if infection is suspected.",
+          "hindi_explanation": "नेक्रोटाइज़िंग पैन्क्रियाटाइटिस के लगभग 4 हफ़्ते बाद मृत ऊतक और तरल का जमाव एक मोटी दीवार से घिर जाता है, इसे WON कहते हैं। USG में इसके अंदर तैरते या नीचे बैठे ठोस टुकड़े (debris) दिखते हैं, जो इसे सादे स्यूडोसिस्ट से अलग करते हैं।",
+          "pearl": "Many collections previously labelled 'pseudocyst' after necrotising pancreatitis are WON; the presence of solid debris matters because it affects drainage technique.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-infected-necrosis",
+          "name": "Pancreatic abscess / infected necrosis",
+          "alt_names": "Infected pancreatic necrosis; infected ANC or infected WON; 'pancreatic abscess' (older term, abandoned in Revised Atlanta 2012)",
+          "hindi_name": "संक्रमित पैन्क्रियाटिक नेक्रोसिस / पैन्क्रियाटिक एब्सेस – अग्न्याशय में मवाद",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Infective",
+            "Emergency",
+            "Focal"
+          ],
+          "normal": "No peripancreatic collection or gas.",
+          "abnormal": "A collection (ANC or WON) in a patient with necrotising pancreatitis who develops fever, rising inflammatory markers or clinical deterioration, typically from the second week onwards. On USG it appears as a complex heterogeneous collection with thick irregular walls, internal echoes, debris and septations. Gas within the collection appears as bright echogenic foci with dirty (ring-down/reverberation) shadowing and is a strong indicator of infection, though it may also follow fistula to bowel or prior intervention.",
+          "doppler": "Peripheral wall hyperaemia may be seen; no internal flow. Exclude pseudoaneurysm before needle aspiration.",
+          "advanced": "CEUS shows non-enhancing contents with an enhancing rim but cannot prove infection.",
+          "grading": "Revised Atlanta 2012: any ANC or WON may be sterile or infected. The older term 'pancreatic abscess' is no longer recommended.",
+          "signs": [
+            "Complex collection with echogenic gas foci and dirty shadowing",
+            "Thick irregular wall with internal debris",
+            "Clinical sepsis in necrotising pancreatitis",
+            "Extraluminal gas in a collection is classically a CT sign of infection"
+          ],
+          "report": "A thick-walled heterogeneous collection measuring 9 x 7 cm is seen in the pancreatic body/tail region with internal debris and multiple bright echogenic foci showing dirty posterior shadowing, likely gas. No internal vascularity.",
+          "impression": "Complex peripancreatic collection with probable gas foci in a febrile patient with necrotising pancreatitis – suspicious for infected necrosis. Urgent CECT recommended; image-guided aspiration may be considered.",
+          "ddx": [
+            "Sterile walled-off necrosis",
+            "Collection communicating with bowel (fistula)",
+            "Gas-containing bowel loop",
+            "Post-procedural gas"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG shows a complex collection and sometimes gas, but infection is confirmed by CT findings, clinical course or aspirate culture.",
+          "limitations": "Gas in adjacent bowel is easily confused with intracollection gas; ileus limits views; absence of gas does not exclude infection.",
+          "next_investigations": "CECT to demonstrate extraluminal gas and extent; image-guided (USG or CT) or EUS-guided fine-needle aspiration for Gram stain/culture when diagnosis is uncertain; referral for drainage.",
+          "hindi_explanation": "जब अग्न्याशय के मृत ऊतक वाले जमाव में बैक्टीरिया का संक्रमण हो जाता है, तो उसे infected necrosis (पहले pancreatic abscess) कहते हैं। USG में मोटी दीवार वाला जमाव, अंदर कचरा (debris) और कभी-कभी गैस की चमकीली बिंदियाँ दिखती हैं।",
+          "pearl": "Revised Atlanta replaced 'pancreatic abscess' with 'infected ANC/WON'; gas within a collection is the classic imaging clue, best confirmed on CT.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-chronic-pancreatitis",
+          "name": "Chronic pancreatitis",
+          "alt_names": "Chronic calcific pancreatitis; tropical (fibrocalculous) pancreatitis; alcoholic chronic pancreatitis; fibrocalculous pancreatic diabetes (FCPD)",
+          "hindi_name": "क्रॉनिक पैन्क्रियाटाइटिस – अग्न्याशय की लंबे समय से चली आ रही सूजन",
+          "organ": "Pancreas",
+          "tags": [
+            "Chronic",
+            "Inflammatory",
+            "Degenerative",
+            "Diffuse"
+          ],
+          "normal": "Normal pancreas has smooth contour, homogeneous echotexture, a duct ≤3 mm and no calcification.",
+          "abnormal": "The gland is usually atrophic with an irregular, lobulated contour and heterogeneous, often increased echogenicity due to fibrosis. The main pancreatic duct is dilated and irregular (alternating dilatation and stricture), with dilated side branches in advanced disease. Intraductal calculi and parenchymal calcifications appear as echogenic foci with posterior acoustic shadowing. Associated findings include pseudocysts, focal enlargement of the head (mass-forming chronic pancreatitis), CBD stricture with biliary dilatation, and splenic vein thrombosis.",
+          "doppler": "Assess splenic vein (thrombosis with left-sided portal hypertension, gastric varices, splenomegaly) and any cystic lesion for pseudoaneurysm.",
+          "advanced": "EUS is more sensitive for early disease (Rosemont criteria); EUS/shear-wave elastography may show increased stiffness, but this is not yet routine.",
+          "grading": "Cambridge classification (originally ERCP, with corresponding US/CT and MRCP criteria): normal, equivocal, mild, moderate, marked. Marked changes include a large cavity (>10 mm), intraductal calculi or filling defects, duct obstruction/stricture or severe irregularity, gross gland enlargement or contiguous organ involvement.",
+          "signs": [
+            "Dilated, irregular ('beaded') main pancreatic duct",
+            "Intraductal calculi and parenchymal calcifications with shadowing",
+            "Atrophic, heterogeneous gland with irregular contour",
+            "Associated pseudocyst",
+            "'Chain of lakes' is an ERCP/MRCP description of the duct, not a USG sign"
+          ],
+          "report": "Pancreas is atrophic with irregular lobulated outline and coarse heterogeneous echotexture. Main pancreatic duct is dilated (7 mm) and irregular with multiple intraductal calculi, the largest 9 mm in the head. Multiple parenchymal calcific foci are seen. A 2.8 cm pseudocyst is noted near the tail. Splenic vein is patent.",
+          "impression": "Features of chronic calcific pancreatitis with ductal calculi and a small pseudocyst near the tail.",
+          "ddx": [
+            "Pancreatic ductal adenocarcinoma (for focal mass-forming disease)",
+            "Autoimmune pancreatitis",
+            "Main-duct IPMN",
+            "Age-related atrophy and fatty change",
+            "Splenic artery calcification mimicking pancreatic calcification"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Advanced disease with ductal calculi and dilated duct is readily suggested on USG, but early disease is often not detectable and focal mass-forming disease needs CT/MRI/EUS to exclude cancer.",
+          "limitations": "USG is insensitive for early chronic pancreatitis and for side-branch changes; gas often obscures the tail; distinguishing inflammatory mass from carcinoma is unreliable.",
+          "next_investigations": "CECT for calcification and complications; MRCP (with secretin where available) for duct anatomy; EUS for early disease and EUS-FNA for a focal mass.",
+          "hindi_explanation": "लंबे समय तक बार-बार सूजन होने से अग्न्याशय सिकुड़ जाता है, उसमें फाइब्रोसिस, पथरी (calcification) और नली (duct) का फैलाव हो जाता है। USG में छोटा, ऊबड़-खाबड़ अग्न्याशय, चौड़ी टेढ़ी-मेढ़ी नली और छाया डालती पथरियाँ दिखती हैं।",
+          "pearl": "In India, tropical (fibrocalculous) pancreatitis typically affects young non-alcoholic patients and shows large dense intraductal calculi, often with diabetes (FCPD).",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vascular complications and key imaging findings",
+      "diseases": [
+        {
+          "id": "pan-splenic-vein-thrombosis",
+          "name": "Splenic vein thrombosis (complication of pancreatitis)",
+          "alt_names": "Splenic vein occlusion; left-sided (sinistral) portal hypertension; segmental portal hypertension",
+          "hindi_name": "स्प्लीनिक वेन थ्रॉम्बोसिस – तिल्ली की नस में खून का थक्का",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Vascular",
+            "Inflammatory"
+          ],
+          "normal": "The splenic vein runs along the posterior surface of the pancreatic body/tail, is anechoic and shows continuous hepatopetal (towards the liver) flow on colour Doppler.",
+          "abnormal": "Echogenic or hypoechoic thrombus fills and may expand the splenic vein, or the vein cannot be identified in its normal position behind the pancreas. Chronic occlusion leads to splenomegaly and collateral veins at the splenic hilum and around the stomach (short gastric and gastroepiploic collaterals). The liver and portal vein are typically normal, which distinguishes this left-sided (sinistral) portal hypertension from cirrhotic portal hypertension.",
+          "doppler": "Colour/spectral Doppler shows absent flow in the occluded segment, or partial flow around a non-occlusive thrombus. Tortuous collaterals with venous flow are seen at the splenic hilum and gastric fundus. The main portal vein usually has normal hepatopetal flow.",
+          "advanced": "CEUS can confirm a non-enhancing bland thrombus.",
+          "grading": "",
+          "signs": [
+            "Non-visualised or thrombus-filled splenic vein",
+            "Absent colour flow in the splenic vein",
+            "Splenomegaly with perisplenic/perigastric collaterals",
+            "Isolated gastric fundal varices with normal liver (endoscopic correlate)"
+          ],
+          "report": "Splenic vein is distended with echogenic intraluminal thrombus along the pancreatic body and tail with absent flow on colour Doppler. Multiple collaterals are seen at the splenic hilum. Spleen measures 15.2 cm. Portal vein is patent with hepatopetal flow; liver echotexture is normal.",
+          "impression": "Splenic vein thrombosis with splenic hilar collaterals and splenomegaly – likely sequel of pancreatitis (left-sided portal hypertension).",
+          "ddx": [
+            "Tumour thrombus/encasement from pancreatic carcinoma",
+            "Cirrhotic portal hypertension",
+            "Extrahepatic portal vein obstruction",
+            "Slow flow artefact (technical)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler USG often demonstrates the thrombus and collaterals, but the vein may be obscured by gas and confirmation is usually by CECT/CT venography.",
+          "limitations": "The splenic vein behind the pancreatic tail is often hidden by gas; low-velocity flow may be missed with incorrect Doppler settings, mimicking occlusion.",
+          "next_investigations": "CECT (portal venous phase) to confirm thrombosis and look for an underlying cause, especially pancreatic carcinoma; endoscopy to assess gastric varices.",
+          "hindi_explanation": "पैन्क्रियाटाइटिस या अग्न्याशय के कैंसर में तिल्ली (spleen) की नस में थक्का जम सकता है। Doppler USG में इस नस में खून का बहाव नहीं दिखता, तिल्ली बड़ी हो जाती है और उसके पास नई टेढ़ी-मेढ़ी नसें (collaterals) बन जाती हैं।",
+          "pearl": "Isolated gastric fundal varices with splenomegaly and a normal liver should prompt a search for splenic vein thrombosis and its pancreatic cause.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-pseudoaneurysm",
+          "name": "Pseudoaneurysm complicating pancreatitis",
+          "alt_names": "Peripancreatic pseudoaneurysm; splenic artery pseudoaneurysm; gastroduodenal / pancreaticoduodenal artery pseudoaneurysm",
+          "hindi_name": "स्यूडोएन्यूरिज़्म – पैन्क्रियाटाइटिस से धमनी की दीवार फटकर बना खून का थैला",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Vascular",
+            "Emergency",
+            "Focal"
+          ],
+          "normal": "Peripancreatic arteries (splenic, gastroduodenal, pancreaticoduodenal) are of normal calibre with laminar flow and no adjacent vascular sac.",
+          "abnormal": "Pancreatic enzymes erode an adjacent artery, producing a contained rupture. On B-mode it appears as an anechoic or hypoechoic round 'cystic' lesion near the pancreas, sometimes with layered mural thrombus, and it may lie within or next to a pseudocyst. The splenic artery is most commonly involved, followed by the gastroduodenal and pancreaticoduodenal arteries. Rupture causes haemorrhage into a pseudocyst, the retroperitoneum, peritoneum or bowel (including haemosuccus pancreaticus via the pancreatic duct).",
+          "doppler": "Colour Doppler shows swirling bidirectional flow within the sac (yin-yang sign). Spectral Doppler at the neck shows a to-and-fro waveform (forward flow in systole, reverse flow in diastole). Thrombosed pseudoaneurysms may show no flow.",
+          "advanced": "CEUS shows arterial-phase filling of the sac and can help when Doppler is equivocal.",
+          "grading": "",
+          "signs": [
+            "Yin-yang (swirling) colour Doppler flow in a 'cyst'",
+            "To-and-fro spectral waveform at the neck",
+            "Cystic lesion adjacent to splenic or gastroduodenal artery",
+            "Sudden enlargement or new echoes in a known pseudocyst (bleeding)"
+          ],
+          "report": "A 3.2 cm round anechoic lesion is seen adjacent to the pancreatic body along the course of the splenic artery. Colour Doppler shows swirling bidirectional flow within it, and spectral Doppler at its neck shows a to-and-fro waveform.",
+          "impression": "Splenic artery pseudoaneurysm complicating pancreatitis. Urgent CT angiography and interventional radiology referral recommended.",
+          "ddx": [
+            "Pseudocyst (no internal flow)",
+            "True splenic artery aneurysm",
+            "Varix or collateral vein",
+            "Hypervascular tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler USG can strongly suggest a pseudoaneurysm, but CT angiography/catheter angiography is needed to define the parent artery and plan treatment.",
+          "limitations": "Small, deep or gas-obscured lesions may be missed; a thrombosed pseudoaneurysm may mimic a pseudocyst; B-mode alone cannot differentiate.",
+          "next_investigations": "CT angiography to confirm and map the feeding artery; catheter angiography with embolisation is managed by interventional radiology.",
+          "hindi_explanation": "पैन्क्रियाटाइटिस के एंज़ाइम पास की धमनी (जैसे splenic artery) की दीवार को गला देते हैं, जिससे खून से भरा एक नकली थैला (pseudoaneurysm) बन जाता है। सादे USG में यह सिस्ट जैसा लगता है, पर colour Doppler में अंदर खून का घूमता हुआ बहाव (yin-yang) दिखता है।",
+          "pearl": "Always apply colour Doppler to any 'cyst' near the pancreas before aspiration or drainage – a pseudoaneurysm can bleed catastrophically.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-calcification",
+          "name": "Pancreatic calcification",
+          "alt_names": "Pancreatic calculi; pancreatolithiasis; calcific pancreatitis",
+          "hindi_name": "अग्न्याशय में कैल्सिफिकेशन – अग्न्याशय में पथरी/चूना जमना",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "Normal pancreas shows no echogenic foci or posterior acoustic shadowing.",
+          "abnormal": "Bright echogenic foci with posterior acoustic shadowing within the parenchyma and/or the main pancreatic duct. Diffuse, coarse ductal calculi with a dilated duct indicate chronic pancreatitis (alcoholic, tropical/fibrocalculous, hereditary). Calcification within a mass suggests specific tumours: central (stellate scar) calcification in serous cystadenoma, peripheral curvilinear calcification in mucinous cystic neoplasm or solid pseudopapillary neoplasm, and calcification in neuroendocrine tumours. Ductal adenocarcinoma itself rarely calcifies. Other causes include hyperparathyroidism, cystic fibrosis and calcified pseudocyst wall.",
+          "doppler": "Colour Doppler helps separate tubular splenic artery wall calcification (with arterial flow) from pancreatic calcification. Twinkling artefact may be seen behind calculi.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic foci with posterior acoustic shadowing",
+            "Intraductal calculi with upstream duct dilatation",
+            "Central stellate calcification in a microcystic mass (serous cystadenoma)",
+            "Stippled calcification across L1–L2 on abdominal X-ray (radiograph sign)"
+          ],
+          "report": "Multiple echogenic foci with posterior acoustic shadowing are seen in the pancreatic head and body, many within a dilated (6 mm) main pancreatic duct. Gland is atrophic.",
+          "impression": "Pancreatic ductal and parenchymal calcifications – consistent with chronic calcific pancreatitis.",
+          "ddx": [
+            "Splenic artery wall calcification",
+            "Gas in duodenum/stomach",
+            "Distal CBD stone in intrapancreatic CBD",
+            "Calcified lymph nodes",
+            "Calcified neoplasm (serous cystadenoma, SPN, NET, MCN)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects larger calcifications, but small or tail calcifications are often missed and CT is the most sensitive test.",
+          "limitations": "Bowel gas and tail position limit detection; small calcifications may not shadow; vascular calcification and gas mimic pancreatic calcification.",
+          "next_investigations": "Non-contrast/contrast CT to confirm and map calcification and look for an associated mass; serum calcium if hyperparathyroidism is suspected.",
+          "hindi_explanation": "अग्न्याशय में कैल्शियम जमने या नली में पथरी बनने को pancreatic calcification कहते हैं, जो सबसे अधिक क्रॉनिक पैन्क्रियाटाइटिस में होता है। USG में ये चमकीले बिंदु दिखते हैं जिनके पीछे काली छाया (shadow) बनती है।",
+          "pearl": "Pancreatic ductal calculi = chronic pancreatitis until proven otherwise; ductal adenocarcinoma rarely calcifies, so a calcified mass suggests a different tumour or a cancer arising in chronic pancreatitis.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-duct-dilatation",
+          "name": "Pancreatic duct dilatation",
+          "alt_names": "Dilated main pancreatic duct (MPD); dilated duct of Wirsung; pancreatic ductal ectasia",
+          "hindi_name": "पैन्क्रियाटिक डक्ट का फैलाव – अग्न्याशय की मुख्य नली का चौड़ा होना",
+          "organ": "Pancreas",
+          "tags": [
+            "Acquired",
+            "Obstructive",
+            "Chronic"
+          ],
+          "normal": "The main pancreatic duct is a thin tubular structure with echogenic walls running in the centre of the gland, commonly quoted as up to 3 mm in the head and about 2 mm in the body/tail; it may be slightly wider in the elderly.",
+          "abnormal": "The duct exceeds normal calibre and is surrounded by pancreatic parenchyma on both sides. Smooth uniform dilatation suggests distal obstruction (ampullary or pancreatic head tumour, stone, stricture); look for an abrupt cut-off with a mass and upstream parenchymal atrophy. Irregular 'beaded' dilatation with calculi suggests chronic pancreatitis. Diffuse dilatation of 5 mm or more without an obstructing cause, with mucin and a patulous papilla, raises the possibility of main-duct IPMN. Combined CBD and pancreatic duct dilatation forms the double-duct sign.",
+          "doppler": "Colour Doppler distinguishes the duct (no flow) from the splenic vein and artery, which can mimic a dilated duct.",
+          "advanced": "",
+          "grading": "For IPMN (international/Fukuoka consensus 2017): MPD 5–9 mm is a worrisome feature; MPD ≥10 mm is a high-risk stigma.",
+          "signs": [
+            "Tubular anechoic structure within the gland with parenchyma on both sides",
+            "Abrupt duct cut-off at a hypoechoic mass",
+            "Beaded duct with calculi (chronic pancreatitis)",
+            "Double-duct sign when CBD is also dilated"
+          ],
+          "report": "Main pancreatic duct is dilated, measuring 6 mm in the body, with smooth contour and abrupt cut-off in the region of the head. Upstream parenchyma is thinned. No intraductal calculi. CBD is also dilated (11 mm).",
+          "impression": "Smooth dilatation of the main pancreatic duct with abrupt cut-off in the head and associated CBD dilatation (double-duct sign) – periampullary/pancreatic head obstruction suspected. CECT pancreatic protocol / MRCP advised.",
+          "ddx": [
+            "Pancreatic head carcinoma",
+            "Ampullary carcinoma / distal cholangiocarcinoma",
+            "Chronic pancreatitis with stricture or calculus",
+            "Main-duct IPMN",
+            "Splenic vein or artery mimicking the duct",
+            "Age-related mild duct prominence"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG reliably shows duct dilatation when the gland is visible, but the cause usually needs MRCP, CECT or EUS.",
+          "limitations": "The head and tail are frequently obscured; small obstructing lesions are often not visible; measurement varies with angle and respiration.",
+          "next_investigations": "MRCP to show duct anatomy and level of obstruction; CECT pancreatic protocol for mass; EUS for small lesions and tissue sampling.",
+          "hindi_explanation": "अग्न्याशय की मुख्य नली सामान्य से अधिक चौड़ी हो जाए तो इसे duct dilatation कहते हैं; यह रुकावट (जैसे कैंसर या पथरी) या क्रॉनिक पैन्क्रियाटाइटिस से होता है। USG में अग्न्याशय के बीच एक काली नली जैसी संरचना दिखती है।",
+          "pearl": "The true duct has pancreatic tissue on both sides; a tubular structure with tissue on only one side is usually the splenic vein or the potential space behind the stomach.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pancreatic masses and neoplasms",
+      "diseases": [
+        {
+          "id": "pan-mass-approach",
+          "name": "Pancreatic mass (approach)",
+          "alt_names": "Focal pancreatic lesion; pancreatic space-occupying lesion; solid or cystic pancreatic lesion",
+          "hindi_name": "अग्न्याशय में गाँठ – जाँच का तरीका",
+          "organ": "Pancreas",
+          "tags": [
+            "Focal",
+            "Neoplastic",
+            "Acquired"
+          ],
+          "normal": "Normal pancreas has a uniform echotexture, smooth contour and a non-dilated duct without focal lesions.",
+          "abnormal": "First decide if the lesion is truly pancreatic (versus duodenum, nodes, vessels, adrenal, accessory spleen) and whether it is solid, cystic or mixed. Solid, ill-defined, hypoechoic and hypovascular with duct cut-off and upstream atrophy suggests ductal adenocarcinoma. A well-defined hypervascular solid lesion suggests a neuroendocrine tumour or a hypervascular metastasis (e.g. renal cell carcinoma). A large homogeneous hypoechoic mass without significant duct dilatation or vascular occlusion suggests lymphoma. Cystic lesions: pseudocyst (pancreatitis history), microcystic honeycomb (serous cystadenoma), macrocystic body/tail lesion in a woman (mucinous cystic neoplasm), cyst communicating with the duct (IPMN), and large mixed solid-cystic haemorrhagic mass in a young woman (solid pseudopapillary neoplasm).",
+          "doppler": "Assess internal vascularity (hypo- vs hypervascular) and relation to SMA, SMV, portal vein, coeliac axis and splenic vessels. Doppler is essential to exclude an aneurysm/pseudoaneurysm before biopsy.",
+          "advanced": "CEUS (especially with EUS) helps: adenocarcinoma is typically hypoenhancing, neuroendocrine tumours hyperenhancing, and pseudocysts/necrosis non-enhancing; mural nodules in cysts enhance whereas debris does not.",
+          "grading": "",
+          "signs": [
+            "Hypoechoic hypovascular mass with duct cut-off – adenocarcinoma pattern",
+            "Hypervascular well-defined nodule – neuroendocrine tumour pattern",
+            "Focal fatty sparing of posterior head/uncinate – pseudolesion",
+            "Age/sex clues: SPN 'daughter', MCN 'mother', serous cystadenoma 'grandmother', IPMN 'grandfather'"
+          ],
+          "report": "A 2.6 x 2.2 cm ill-defined hypoechoic solid lesion is seen in the pancreatic head with minimal internal vascularity. Upstream main pancreatic duct is dilated (5 mm). Lesion abuts the SMV; SMA fat plane appears preserved. Liver shows no focal lesion.",
+          "impression": "Solid hypoechoic pancreatic head mass with upstream duct dilatation – suspicious for neoplasm (ductal adenocarcinoma likely). CECT pancreatic protocol and EUS-guided tissue sampling recommended.",
+          "ddx": [
+            "Ductal adenocarcinoma",
+            "Neuroendocrine tumour",
+            "Mass-forming chronic pancreatitis",
+            "Autoimmune pancreatitis (focal)",
+            "Lymphoma",
+            "Metastasis (renal cell carcinoma, lung, breast, melanoma)",
+            "Focal fatty sparing",
+            "Intrapancreatic accessory spleen",
+            "Duodenal diverticulum / peripancreatic node"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can detect and broadly categorise many pancreatic masses, but characterisation, staging and tissue diagnosis need CT/MRI and EUS-guided sampling.",
+          "limitations": "Small (<2 cm) lesions, uncinate and tail lesions and isoechoic tumours are often missed; benign and malignant appearances overlap.",
+          "next_investigations": "Pancreatic-protocol CECT (or MRI with MRCP) for characterisation and staging; EUS with FNA/FNB for tissue; tumour markers (CA 19-9) and hormonal tests as indicated.",
+          "hindi_explanation": "अग्न्याशय में गाँठ मिलने पर पहले देखा जाता है कि वह ठोस है या सिस्ट वाली, उसमें खून का बहाव कितना है और नली फैली है या नहीं। USG शुरुआती सुराग देता है, पर पक्की पहचान के लिए CT/MRI और EUS से biopsy की ज़रूरत होती है।",
+          "pearl": "Patient age and sex are powerful clues for pancreatic cystic tumours; and a 'mass' in the posterior head with normal duct may simply be focal fatty sparing.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-carcinoma",
+          "name": "Pancreatic carcinoma (ductal adenocarcinoma)",
+          "alt_names": "Pancreatic ductal adenocarcinoma (PDAC); carcinoma head of pancreas; periampullary carcinoma (when near ampulla)",
+          "hindi_name": "अग्न्याशय का कैंसर – पैन्क्रियाटिक डक्टल एडेनोकार्सिनोमा",
+          "organ": "Pancreas",
+          "tags": [
+            "Malignant",
+            "Neoplastic",
+            "Focal",
+            "Obstructive"
+          ],
+          "normal": "Normal pancreas shows uniform echotexture, smooth margins, a non-dilated duct and clear fat planes around the SMA, SMV and coeliac axis.",
+          "abnormal": "Ductal adenocarcinoma accounts for the large majority (about 85–90%) of pancreatic malignancies and most occur in the head. It typically appears as an ill-defined, hypoechoic, solid mass with irregular margins, sometimes causing focal contour bulge. Indirect signs are often more conspicuous than the mass: dilated main pancreatic duct with abrupt cut-off, upstream parenchymal atrophy, dilated CBD and intrahepatic ducts and a distended gallbladder (head tumours). Look for liver metastases, peripancreatic and coeliac nodes, ascites and peritoneal deposits. Tumours of the body and tail present late and do not cause jaundice.",
+          "doppler": "The mass is usually hypovascular. Colour Doppler assesses encasement, narrowing or occlusion of the SMV/portal vein and splenic vein, and involvement of the SMA, coeliac axis and common hepatic artery; tumour thrombus may be seen.",
+          "advanced": "CEUS shows hypoenhancement relative to parenchyma; EUS is the most sensitive test for small tumours and provides FNA/FNB. Elastography (EUS) shows a stiff lesion but overlaps with chronic pancreatitis.",
+          "grading": "Resectability is assessed on pancreatic-protocol CECT (e.g. NCCN categories: resectable, borderline resectable, locally advanced/unresectable) based on tumour contact with SMA, coeliac axis, common hepatic artery and SMV/portal vein; contact ≤180° is abutment and >180° is encasement. TNM staging is not done on USG.",
+          "signs": [
+            "Ill-defined hypoechoic hypovascular mass",
+            "Double-duct sign: dilated CBD and main pancreatic duct (also a CT, MRCP and ERCP sign; originally described at ERCP)",
+            "Abrupt duct cut-off with upstream atrophy",
+            "Courvoisier gallbladder – distended non-tender gallbladder with painless jaundice (clinical sign; USG shows distended gallbladder)",
+            "Vascular encasement of SMA/SMV"
+          ],
+          "report": "A 3.1 x 2.7 cm ill-defined hypoechoic solid mass is seen in the head of pancreas with minimal vascularity. Upstream MPD is dilated (6 mm) with atrophy of body and tail. CBD is dilated (13 mm) with IHBR dilatation and a distended gallbladder. Mass abuts the SMV for less than half its circumference; SMA fat plane is preserved. No focal liver lesion or ascites.",
+          "impression": "Pancreatic head mass with double-duct sign and biliary obstruction – highly suspicious for pancreatic carcinoma. Recommend pancreatic-protocol CECT for staging and EUS-guided biopsy; CA 19-9 correlation.",
+          "ddx": [
+            "Mass-forming chronic pancreatitis",
+            "Autoimmune pancreatitis",
+            "Ampullary carcinoma / distal cholangiocarcinoma",
+            "Neuroendocrine tumour",
+            "Lymphoma",
+            "Metastasis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG can suggest carcinoma and its obstructive effects, but small tumours are often invisible and staging/resectability and histology require CT and EUS.",
+          "limitations": "Tumours <2 cm, isoechoic tumours, uncinate and tail lesions and early vascular involvement are frequently missed; gas limits views; peritoneal disease is underestimated.",
+          "next_investigations": "Pancreatic-protocol multiphasic CECT for detection and resectability; MRI for indeterminate liver lesions; EUS-FNA/FNB for tissue; CA 19-9; PET-CT in selected cases.",
+          "hindi_explanation": "अग्न्याशय की नली की परत से बनने वाला यह सबसे आम और गंभीर कैंसर है, जो सिर (head) वाले हिस्से में होने पर बिना दर्द वाला पीलिया करता है। USG में धुंधले किनारों वाली कम चमकीली गाँठ, फैली हुई पित्त नली (CBD) और pancreatic duct (double-duct sign) दिखते हैं।",
+          "pearl": "The double-duct sign is not specific to pancreatic cancer (also ampullary tumours, distal cholangiocarcinoma, chronic pancreatitis, stones); painless progressive jaundice with a palpable gallbladder points to malignancy.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "SUTTON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-neuroendocrine-tumour",
+          "name": "Pancreatic neuroendocrine tumour (PanNET)",
+          "alt_names": "Islet cell tumour; insulinoma; gastrinoma; non-functioning neuroendocrine tumour; pancreatic NET",
+          "hindi_name": "पैन्क्रियाटिक न्यूरोएंडोक्राइन ट्यूमर – हार्मोन बनाने वाली कोशिकाओं की गाँठ",
+          "organ": "Pancreas",
+          "tags": [
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "Uniform pancreatic parenchyma without focal hypoechoic nodules.",
+          "abnormal": "Small functioning tumours (e.g. insulinoma, the commonest functioning type, usually small, solitary and benign) appear as well-defined, round, homogeneous hypoechoic nodules, often with a thin echogenic rim. Non-functioning tumours present later and are larger, with heterogeneous echotexture, cystic/necrotic change and calcification; they may metastasise to liver (often echogenic or target lesions) and nodes. Duct dilatation is less common than with adenocarcinoma for a given size. Gastrinomas often lie in the 'gastrinoma triangle' and many arise in the duodenal wall.",
+          "doppler": "Typically hypervascular with internal colour flow, helping distinguish from the hypovascular adenocarcinoma; vascular invasion is less frequent.",
+          "advanced": "CEUS shows arterial-phase hyperenhancement in most. EUS is highly sensitive for small tumours and intraoperative ultrasound is used for localisation of insulinomas.",
+          "grading": "Histological WHO grade (G1–G3, by Ki-67 and mitotic rate); not a USG grading.",
+          "signs": [
+            "Well-defined round hypoechoic nodule",
+            "Hypervascular on colour Doppler/CEUS",
+            "Calcification and cystic change in larger tumours",
+            "Hypervascular liver metastases"
+          ],
+          "report": "A well-defined round hypoechoic solid lesion measuring 1.6 x 1.4 cm is seen in the pancreatic body with a thin echogenic rim and prominent internal vascularity on colour Doppler. Main pancreatic duct is not dilated. Liver shows no focal lesion.",
+          "impression": "Small well-defined hypervascular pancreatic body lesion – neuroendocrine tumour is a strong consideration; correlate with hormonal profile and CECT/MRI; EUS for confirmation.",
+          "ddx": [
+            "Ductal adenocarcinoma",
+            "Intrapancreatic accessory spleen",
+            "Metastasis from renal cell carcinoma",
+            "Solid pseudopapillary neoplasm",
+            "Solid serous cystadenoma",
+            "Peripancreatic lymph node"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Transabdominal USG has limited sensitivity for small functioning tumours; when seen, appearances are suggestive but confirmation needs multiphasic CT/MRI, functional imaging and EUS-FNA.",
+          "limitations": "Many insulinomas are too small to be seen transabdominally; isoechoic tumours may be missed; findings overlap with other solid lesions.",
+          "next_investigations": "Multiphasic CECT or MRI (arterial phase); somatostatin-receptor imaging (Ga-68 DOTATATE PET-CT); EUS with FNA; biochemical tests (fasting glucose/insulin, gastrin, chromogranin A).",
+          "hindi_explanation": "यह अग्न्याशय की हार्मोन बनाने वाली कोशिकाओं (islet cells) से बनी गाँठ है, जैसे insulinoma जिससे बार-बार शुगर कम हो जाती है। USG में यह साफ़ किनारों वाली कम चमकीली गोल गाँठ दिखती है जिसमें Doppler पर अच्छा खून का बहाव होता है।",
+          "pearl": "Hypervascular solid pancreatic lesion = think NET (or RCC metastasis, or intrapancreatic accessory spleen in the tail); adenocarcinoma is characteristically hypovascular.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-serous-cystadenoma",
+          "name": "Serous cystadenoma",
+          "alt_names": "Serous cystic neoplasm (SCN); microcystic adenoma; glycogen-rich cystadenoma",
+          "hindi_name": "सीरस सिस्टएडिनोमा – अग्न्याशय की छोटी-छोटी सिस्टों वाली सौम्य गाँठ",
+          "organ": "Pancreas",
+          "tags": [
+            "Benign",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "No cystic lesion; duct normal.",
+          "abnormal": "A benign neoplasm, typically in older women, that can occur anywhere in the gland. The classic microcystic form is a well-defined, lobulated mass composed of numerous tiny cysts (individually usually <2 cm) separated by thin septa, giving a honeycomb or sponge appearance. When the cysts are very small the lesion may look solid and echogenic or hypoechoic, but shows posterior acoustic enhancement. A central fibrous scar, sometimes calcified, is characteristic but seen in only a minority. Oligocystic/macrocystic variants have fewer, larger cysts and mimic mucinous lesions. There is no communication with the pancreatic duct.",
+          "doppler": "Septa may show vascularity on colour/power Doppler; the lesion is relatively vascular.",
+          "advanced": "CEUS shows enhancing septa ('honeycomb' enhancement) and no enhancing solid nodules; EUS demonstrates the microcysts well.",
+          "grading": "",
+          "signs": [
+            "Honeycomb / sponge-like microcystic mass",
+            "Central stellate scar with calcification (sunburst calcification on CT)",
+            "'Solid-looking' lesion with posterior acoustic enhancement",
+            "No communication with main pancreatic duct"
+          ],
+          "report": "A well-defined lobulated lesion measuring 4.2 x 3.6 cm is seen in the pancreatic head composed of multiple tiny cysts separated by thin septa, with a central echogenic focus casting shadow. Main pancreatic duct is not dilated. Septal vascularity is seen on colour Doppler.",
+          "impression": "Microcystic pancreatic head lesion with central calcified scar – most consistent with serous cystadenoma. MRI/MRCP recommended for confirmation.",
+          "ddx": [
+            "Mucinous cystic neoplasm (for oligocystic type)",
+            "Branch-duct IPMN",
+            "Pseudocyst",
+            "Neuroendocrine tumour (for solid-looking type)",
+            "Lymphangioma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The microcystic honeycomb pattern is suggestive, but MRI/EUS is used to confirm and exclude mucinous lesions.",
+          "limitations": "Oligocystic variants and solid-appearing types cannot be confidently separated from other neoplasms on USG.",
+          "next_investigations": "MRI with MRCP (shows microcysts and absent duct communication); EUS with cyst-fluid analysis (low CEA, low amylase) when uncertain.",
+          "hindi_explanation": "यह अग्न्याशय की एक सौम्य (non-cancerous) गाँठ है, जो अधिकतर बड़ी उम्र की महिलाओं में होती है और बहुत-सी छोटी सिस्टों से बनी होती है। USG में यह मधुमक्खी के छत्ते (honeycomb) या स्पंज जैसी दिखती है, बीच में कभी-कभी चूने वाला निशान (scar) होता है।",
+          "pearl": "Serous cystadenoma is the 'grandmother' lesion: elderly woman, microcystic, central calcified scar, essentially no malignant potential; associated with von Hippel–Lindau disease.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-mucinous-cystic-neoplasm",
+          "name": "Mucinous cystic neoplasm (MCN)",
+          "alt_names": "Mucinous cystadenoma / cystadenocarcinoma of pancreas; macrocystic adenoma",
+          "hindi_name": "म्यूसिनस सिस्टिक नियोप्लाज़्म – अग्न्याशय की बड़ी सिस्ट वाली गाँठ जो कैंसर बन सकती है",
+          "organ": "Pancreas",
+          "tags": [
+            "Premalignant",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "No cystic lesion in the body/tail; duct normal.",
+          "abnormal": "Occurs almost exclusively in middle-aged women and typically in the body or tail. It is a unilocular or multilocular macrocystic lesion (individual cysts usually >2 cm) with a well-defined, often thick wall and few thin septa. Peripheral (eggshell) wall calcification may be present. It usually does not communicate with the pancreatic duct. Features suggesting invasive carcinoma are thick irregular wall or septa, mural nodules or solid components, and large size. Internal echoes may represent mucin or haemorrhage.",
+          "doppler": "Vascularity in septa or a mural nodule supports a true solid component rather than mucin/debris.",
+          "advanced": "CEUS/EUS-CEUS distinguishes enhancing mural nodules (concerning) from non-enhancing mucin clots or debris.",
+          "grading": "",
+          "signs": [
+            "Large uni/multilocular cyst in body/tail of a woman",
+            "Thick wall and septa; peripheral eggshell calcification",
+            "No duct communication (vs IPMN)",
+            "Enhancing mural nodule – worrying for malignancy"
+          ],
+          "report": "A well-defined multiloculated cystic lesion measuring 6.4 x 5.1 cm is seen in the pancreatic tail with a thick wall, few thin septa and a 6 mm focus of peripheral wall calcification. No solid component or vascular mural nodule. Main pancreatic duct is not dilated.",
+          "impression": "Macrocystic septated lesion in the pancreatic tail of a middle-aged woman – mucinous cystic neoplasm is a strong consideration. MRI/MRCP and EUS evaluation advised.",
+          "ddx": [
+            "Pseudocyst",
+            "Oligocystic serous cystadenoma",
+            "Branch-duct IPMN",
+            "Solid pseudopapillary neoplasm with cystic change",
+            "Cystic neuroendocrine tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG detects the cyst and may suggest MCN by morphology, but characterisation and risk assessment need MRI and EUS with fluid analysis.",
+          "limitations": "Tail lesions are frequently obscured; mural nodules and thin septa may be missed; overlaps with pseudocyst and other cystic neoplasms.",
+          "next_investigations": "MRI with MRCP (septa, nodules, duct communication); EUS with FNA – mucinous fluid with high CEA and low amylase supports a mucinous lesion; surgical referral.",
+          "hindi_explanation": "यह अधेड़ उम्र की महिलाओं में अग्न्याशय के पिछले हिस्से (body/tail) में होने वाली बड़ी सिस्ट वाली गाँठ है जिसमें चिपचिपा पदार्थ (mucin) होता है और जो आगे चलकर कैंसर बन सकती है। USG में मोटी दीवार और कुछ पर्दों (septa) वाली बड़ी सिस्ट दिखती है।",
+          "pearl": "MCN is the 'mother' lesion: middle-aged woman, body/tail, macrocystic, ovarian-type stroma on histology, no duct communication, malignant potential.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-ipmn",
+          "name": "Intraductal papillary mucinous neoplasm (IPMN)",
+          "alt_names": "Main-duct IPMN; branch-duct (side-branch) IPMN; mixed-type IPMN; mucinous ductal ectasia",
+          "hindi_name": "IPMN – अग्न्याशय की नली के अंदर म्यूसिन बनाने वाली गाँठ",
+          "organ": "Pancreas",
+          "tags": [
+            "Premalignant",
+            "Neoplastic",
+            "Chronic"
+          ],
+          "normal": "Main pancreatic duct is not dilated; no cystic lesion communicating with it.",
+          "abnormal": "A mucin-producing neoplasm of the ductal epithelium, most often in elderly men, commonly in the head/uncinate process. Branch-duct IPMN appears as a unilocular or lobulated ('cluster of grapes') cystic lesion that communicates with the main duct; lesions may be multiple. Main-duct IPMN causes segmental or diffuse dilatation of the main pancreatic duct (≥5 mm) without an obstructing lesion, sometimes with atrophy of the gland. Mixed type has both. Mural nodules or solid components raise concern for high-grade dysplasia or invasive carcinoma.",
+          "doppler": "Vascularity in a mural nodule supports true tissue rather than mucin.",
+          "advanced": "CEUS/EUS-CEUS helps separate enhancing mural nodules from non-enhancing mucin plugs.",
+          "grading": "International (Fukuoka) consensus 2017 – High-risk stigmata: obstructive jaundice with cystic lesion of head, enhancing mural nodule ≥5 mm, MPD ≥10 mm. Worrisome features: cyst ≥3 cm, enhancing mural nodule <5 mm, thickened/enhancing cyst wall, MPD 5–9 mm, abrupt change in MPD calibre with distal atrophy, lymphadenopathy, raised CA 19-9, cyst growth ≥5 mm in 2 years, pancreatitis.",
+          "signs": [
+            "Cystic lesion communicating with main pancreatic duct (best shown on MRCP)",
+            "'Cluster of grapes' lobulated cyst (branch-duct type)",
+            "Diffuse MPD dilatation without obstruction (main-duct type)",
+            "Fish-mouth papilla extruding mucin – an endoscopic (not USG) sign"
+          ],
+          "report": "A lobulated multicystic lesion measuring 2.4 x 1.8 cm is seen in the uncinate process, appearing to communicate with a mildly dilated main pancreatic duct (4 mm). No solid component or vascular mural nodule.",
+          "impression": "Lobulated cystic lesion of uncinate process apparently communicating with the main duct – branch-duct IPMN likely. MRI/MRCP recommended for confirmation and risk assessment.",
+          "ddx": [
+            "Chronic pancreatitis with duct dilatation",
+            "Mucinous cystic neoplasm",
+            "Serous cystadenoma",
+            "Pseudocyst communicating with duct",
+            "Obstructing ampullary/pancreatic tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Duct communication and nodules are difficult to show transabdominally; MRCP and EUS are the main tools for diagnosis and surveillance.",
+          "limitations": "Small cysts and duct communication are frequently not demonstrable; mural nodules may be missed or confused with mucin.",
+          "next_investigations": "MRI with MRCP (key test to show duct communication and for surveillance); EUS with FNA if worrisome features; surgical referral if high-risk stigmata.",
+          "hindi_explanation": "IPMN अग्न्याशय की नली की अंदरूनी परत से बनी गाँठ है जो चिपचिपा mucin बनाती है और नली या उसकी शाखाओं को फुला देती है; यह धीरे-धीरे कैंसर में बदल सकती है। USG में नली से जुड़ी अंगूर के गुच्छे जैसी सिस्ट या पूरी चौड़ी नली दिखती है।",
+          "pearl": "IPMN is the 'grandfather' lesion; the key distinguishing feature from MCN is communication with the pancreatic duct, best shown on MRCP.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-solid-pseudopapillary-neoplasm",
+          "name": "Solid pseudopapillary neoplasm (SPN)",
+          "alt_names": "Solid pseudopapillary tumour; Frantz tumour; solid and papillary epithelial neoplasm; Hamoudi tumour",
+          "hindi_name": "सॉलिड स्यूडोपैपिलरी नियोप्लाज़्म – युवा महिलाओं में अग्न्याशय की ठोस-सिस्टिक गाँठ",
+          "organ": "Pancreas",
+          "tags": [
+            "Neoplastic",
+            "Focal",
+            "Rare"
+          ],
+          "normal": "No focal mass; pancreatic contour smooth.",
+          "abnormal": "A rare low-grade malignant tumour occurring typically in young women (second to third decades), more often reported in the body/tail. It is usually large at presentation, well-encapsulated and round, with mixed solid and cystic components due to haemorrhage and degeneration; smaller tumours may be predominantly solid. Peripheral or coarse calcification may be present. Duct dilatation and vascular invasion are uncommon despite large size.",
+          "doppler": "Solid peripheral components show some vascularity; haemorrhagic cystic areas show none.",
+          "advanced": "CEUS shows enhancing capsule and solid portions with non-enhancing haemorrhagic/cystic areas.",
+          "grading": "",
+          "signs": [
+            "Large well-encapsulated mixed solid–cystic mass in a young woman",
+            "Internal haemorrhage (fluid–debris levels)",
+            "Peripheral calcification",
+            "Lack of duct dilatation for size"
+          ],
+          "report": "A large well-encapsulated mixed solid–cystic mass measuring 8.6 x 7.4 cm is seen arising from the pancreatic tail with heterogeneous solid areas, cystic spaces containing low-level echoes and a few peripheral calcific foci. Solid component shows mild vascularity. MPD is not dilated. No liver lesion.",
+          "impression": "Large encapsulated solid–cystic mass of pancreatic tail in a young female – solid pseudopapillary neoplasm favoured. CECT/MRI recommended.",
+          "ddx": [
+            "Neuroendocrine tumour with cystic change",
+            "Mucinous cystic neoplasm",
+            "Pseudocyst with haemorrhage",
+            "Pancreatoblastoma (children)",
+            "Ductal adenocarcinoma with necrosis (older patients)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Appearance in a young woman is suggestive, but cross-sectional imaging and histology are needed.",
+          "limitations": "Large size may obscure organ of origin; haemorrhagic areas may mimic a complicated pseudocyst.",
+          "next_investigations": "CECT or MRI (MRI shows haemorrhage well); tissue diagnosis/surgical referral, as prognosis after resection is excellent.",
+          "hindi_explanation": "यह एक दुर्लभ, कम आक्रामक कैंसर वाली गाँठ है जो ज़्यादातर युवा महिलाओं में होती है। USG में साफ़ कैप्सूल वाली बड़ी गाँठ दिखती है जिसमें ठोस हिस्से और खून से भरे सिस्टिक हिस्से दोनों होते हैं।",
+          "pearl": "SPN is the 'daughter' lesion: a large encapsulated haemorrhagic solid–cystic pancreatic mass in a young woman, with excellent prognosis after resection.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trauma, fatty change and congenital anomalies",
+      "diseases": [
+        {
+          "id": "pan-trauma",
+          "name": "Pancreatic trauma",
+          "alt_names": "Pancreatic injury; pancreatic laceration / transection; pancreatic contusion; traumatic pancreatitis",
+          "hindi_name": "अग्न्याशय में चोट – पैन्क्रियाटिक ट्रॉमा",
+          "organ": "Pancreas",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "Intact pancreas with uniform echotexture, no peripancreatic fluid and a continuous duct.",
+          "abnormal": "Pancreatic injury is uncommon and usually follows blunt trauma compressing the gland against the vertebral column, most often at the neck/body junction; in children typical mechanisms are bicycle handlebar injury and non-accidental injury. USG is often normal early. Findings may include a focal hypoechoic area or linear cleft (contusion/laceration), focal or diffuse enlargement, peripancreatic or lesser-sac fluid, fluid between the pancreas and splenic vein, and haematoma. Later sequelae include traumatic pancreatitis, pseudocyst and fistula. Associated injuries (duodenum, liver, spleen, kidney) are common.",
+          "doppler": "Assess splenic and portal veins and adjacent arteries for injury or pseudoaneurysm.",
+          "advanced": "CEUS can improve detection of parenchymal lacerations in stable patients (particularly children), but does not assess the duct.",
+          "grading": "AAST pancreatic injury scale (CT/surgical): I – minor contusion or superficial laceration without duct injury; II – major contusion or laceration without duct injury or tissue loss; III – distal transection or parenchymal injury with duct injury; IV – proximal transection or injury involving the ampulla; V – massive disruption of the pancreatic head. Main duct integrity is the key determinant.",
+          "signs": [
+            "Linear hypoechoic cleft across the neck/body",
+            "Fluid in lesser sac / around pancreas",
+            "Fluid separating pancreas from splenic vein (described mainly on CT)",
+            "Delayed pseudocyst formation on follow-up"
+          ],
+          "report": "A linear hypoechoic cleft is seen across the neck of pancreas with adjacent heterogeneous peripancreatic collection and fluid in the lesser sac. Splenic vein is patent. Small free fluid in Morison pouch.",
+          "impression": "Findings suspicious for pancreatic laceration at the neck with peripancreatic haematoma/fluid. Urgent CECT recommended; MRCP to assess ductal integrity.",
+          "ddx": [
+            "Acute pancreatitis (non-traumatic)",
+            "Duodenal haematoma/perforation",
+            "Peripancreatic haematoma from other organ injury",
+            "Normal cleft-like fat plane"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG and FAST are insensitive for pancreatic injury; findings only support suspicion, and CECT/MRCP are required.",
+          "limitations": "FAST does not evaluate the pancreas; early USG and even CT can be normal; duct injury cannot be assessed; ileus and dressings limit access.",
+          "next_investigations": "CECT abdomen (repeat if initially normal and suspicion persists); MRCP or ERCP for main duct integrity; serial serum amylase/lipase.",
+          "hindi_explanation": "पेट पर ज़ोरदार चोट (जैसे साइकिल का हैंडल लगना) से अग्न्याशय रीढ़ की हड्डी से दबकर फट सकता है। USG में कभी-कभी दरार जैसी कम चमकीली रेखा या आसपास तरल दिखता है, पर शुरुआत में USG सामान्य भी हो सकता है, इसलिए CT ज़रूरी है।",
+          "pearl": "In a child with epigastric injury from a bicycle handlebar, think pancreatic and duodenal injury; a normal FAST does not exclude it.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "DAHNERT",
+            "RADIOPAEDIA",
+            "FAST_ACEP"
+          ]
+        },
+        {
+          "id": "pan-fatty-pancreas",
+          "name": "Fatty pancreas / pancreatic lipomatosis",
+          "alt_names": "Pancreatic steatosis; fatty infiltration / fatty replacement of pancreas; non-alcoholic fatty pancreas disease; lipomatous pseudohypertrophy (when enlarged)",
+          "hindi_name": "फैटी पैन्क्रियास – अग्न्याशय में चर्बी जमा होना",
+          "organ": "Pancreas",
+          "tags": [
+            "Diffuse",
+            "Metabolic",
+            "Degenerative",
+            "Benign"
+          ],
+          "normal": "Normal adult pancreas is isoechoic to or slightly more echogenic than normal liver; echogenicity increases with age.",
+          "abnormal": "The pancreas is diffusely hyperechoic, often approaching the echogenicity of retroperitoneal fat, so that its margins become hard to separate from surrounding fat. Size is usually normal or reduced (atrophy) but may be enlarged in lipomatous pseudohypertrophy. Duct is normal and there is no calcification. Fatty infiltration is often uneven: the posterior head and uncinate process (derived from the ventral bud) commonly contain less fat and appear relatively hypoechoic (focal fatty sparing), which may mimic a mass. Causes include ageing, obesity, metabolic syndrome/diabetes, steroids, cystic fibrosis (often complete fatty replacement) and Shwachman–Diamond syndrome.",
+          "doppler": "Not routinely required; no mass effect on vessels and normal vascularity in any 'pseudolesion'.",
+          "advanced": "",
+          "grading": "No universally accepted USG grading; echogenicity is often compared with liver, kidney or retroperitoneal fat. MRI proton-density fat fraction allows quantification.",
+          "signs": [
+            "Pancreas brighter than liver/kidney, approaching retroperitoneal fat",
+            "Poorly defined gland margins",
+            "Hypoechoic posterior head/uncinate (focal fatty sparing) mimicking a mass",
+            "No duct dilatation or calcification"
+          ],
+          "report": "Pancreas is normal in size with diffusely increased echogenicity, appearing more echogenic than the liver, with smooth outline. Main pancreatic duct is not dilated. No focal lesion or calcification.",
+          "impression": "Diffusely echogenic pancreas – likely fatty infiltration (pancreatic lipomatosis).",
+          "ddx": [
+            "Chronic pancreatitis (fibrosis, usually with irregular duct/calcification)",
+            "Normal age-related change",
+            "Cystic fibrosis",
+            "Focal fatty sparing vs true head mass"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "USG suggests fatty change by increased echogenicity, but assessment is subjective and confirmation/quantification needs CT or MRI.",
+          "limitations": "Comparison with liver is unreliable when the liver itself is fatty; obesity limits visualisation; focal sparing may be mistaken for a mass.",
+          "next_investigations": "Usually none; CT or MRI (chemical-shift or fat-fraction) if a focal pseudolesion needs confirmation or quantification is required.",
+          "hindi_explanation": "उम्र, मोटापे या डायबिटीज़ में अग्न्याशय में चर्बी जमा हो जाती है, इसे फैटी पैन्क्रियास कहते हैं। USG में अग्न्याशय लिवर से अधिक सफ़ेद (echogenic) दिखता है; सिर का पिछला हिस्सा कम चर्बी के कारण गाँठ जैसा दिख सकता है।",
+          "pearl": "A hypoechoic posterior head/uncinate process with a normal duct and no mass effect is usually focal fatty sparing, not tumour.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "pan-annular-pancreas",
+          "name": "Annular pancreas",
+          "alt_names": "Pancreas annulare; ring pancreas",
+          "hindi_name": "एन्युलर पैन्क्रियास – ग्रहणी (duodenum) के चारों ओर अग्न्याशय का छल्ला",
+          "organ": "Pancreas",
+          "tags": [
+            "Congenital",
+            "Obstructive",
+            "Paediatric",
+            "Rare"
+          ],
+          "normal": "Pancreatic head lies medial to the second part of the duodenum without encircling it.",
+          "abnormal": "A congenital ring of pancreatic tissue completely or partially encircles the second part of the duodenum, due to abnormal migration of the ventral pancreatic bud. Neonates present with duodenal obstruction; antenatally this may produce a double-bubble appearance with polyhydramnios, indistinguishable from duodenal atresia or stenosis. Adults may present with vomiting, peptic ulceration or pancreatitis. Transabdominal USG occasionally shows pancreatic tissue around a narrowed duodenum, but the ring is usually not seen and USG mainly shows proximal obstruction (distended stomach and duodenal bulb).",
+          "doppler": "Not routinely required.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Double bubble (antenatal/neonatal USG and abdominal X-ray; non-specific)",
+            "Pancreatic tissue encircling the second part of duodenum (rarely shown on USG)",
+            "Annular duct encircling the duodenum – an MRCP/ERCP sign"
+          ],
+          "report": "Stomach and proximal duodenum are distended with fluid; distal bowel contains little fluid. A rim of tissue isoechoic to pancreas appears to surround the second part of duodenum.",
+          "impression": "Proximal duodenal obstruction; possibility of annular pancreas – correlate with upper GI contrast study / MRCP.",
+          "ddx": [
+            "Duodenal atresia or stenosis",
+            "Duodenal web",
+            "Malrotation with midgut volvulus (urgent)",
+            "Preduodenal portal vein"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "USG shows duodenal obstruction but rarely demonstrates the pancreatic ring itself; diagnosis is by contrast study, CT/MRCP or surgery.",
+          "limitations": "The ring is small and usually not resolved; fluid- and gas-filled duodenum limits evaluation; cannot be distinguished antenatally from duodenal atresia.",
+          "next_investigations": "Upper GI contrast study in neonates (and urgent exclusion of malrotation/volvulus); CT or MRCP in adults to show the encircling tissue and annular duct.",
+          "hindi_explanation": "यह जन्मजात दोष है जिसमें अग्न्याशय का एक हिस्सा छल्ले की तरह ग्रहणी (duodenum) के चारों ओर लिपट जाता है और उसे संकरा कर देता है। USG में आम तौर पर केवल फूला हुआ पेट और ग्रहणी (double bubble) दिखता है, छल्ला खुद बहुत कम दिखता है।",
+          "pearl": "Annular pancreas is associated with Down syndrome and duodenal atresia; in a vomiting neonate, malrotation with volvulus must be excluded first.",
+          "refs": [
+            "RUMACK",
+            "DAHNERT",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}

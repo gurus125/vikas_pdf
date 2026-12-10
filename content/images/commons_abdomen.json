@@ -1,0 +1,16 @@
+[
+  {
+    "target_id": "gb-acute-cholecystitis",
+    "file": "content/images/commons/gb-acute-cholecystitis.jpg",
+    "commons_title": "File:Ultrasonography of cholecystitis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_cholecystitis.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "commons_description": "Abdominal ultrasound of a 72 year old man with 1-day history of severe abdominal pain. It shows gallstones, a thickened gallbladder wall, and pericholecystic fluid (dark strand) between the gallbladder and liver. These are typical findings of cholecystitis.",
+    "caption": "Acute calculous cholecystitis: distended gallbladder with a thickened, layered wall, echogenic gallstones in the dependent lumen and a thin rim of pericholecystic fluid.",
+    "view": "longitudinal",
+    "kind": "abnormal",
+    "modality": "B-mode"
+  }
+]

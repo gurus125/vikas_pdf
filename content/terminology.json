@@ -1,0 +1,2036 @@
+{
+ "groups": [
+  {
+   "title": "Basic physics & instrumentation",
+   "terms": [
+    {
+     "term": "Ultrasound",
+     "definition": "Mechanical sound waves with a frequency above the upper limit of human hearing (>20 kHz). Diagnostic ultrasound commonly uses about 2–15 MHz (higher for very superficial work). Images are made by the pulse–echo principle: the transducer (piezoelectric crystals) sends short pulses and listens for returning echoes.",
+     "hindi": "अल्ट्रासाउंड वे ध्वनि तरंगें हैं जिनकी आवृत्ति इंसान के सुनने की सीमा (20 kHz) से ऊपर होती है; शरीर से लौटने वाली गूँज (echo) से अंदर की तस्वीर बनती है।",
+     "appearance": "Real-time grey-scale image: strong reflectors (bone, stones, gas, fat interfaces) appear bright; fluid appears black; soft tissues show shades of grey.",
+     "diseases": [],
+     "report_example": "Real-time B-mode ultrasonography of the whole abdomen was performed using a 3.5 MHz curvilinear transducer.",
+     "note": "No ionising radiation; safe in pregnancy and children when used according to the ALARA principle (as low as reasonably achievable)."
+    },
+    {
+     "term": "Frequency (MHz)",
+     "definition": "Number of wave cycles per second; 1 MHz = 1 million cycles per second. Higher frequency gives better resolution but less penetration; lower frequency penetrates deeper with poorer resolution.",
+     "hindi": "आवृत्ति यानी एक सेकंड में तरंग के चक्र; ज़्यादा MHz से तस्वीर साफ़ पर कम गहराई तक, कम MHz से गहराई ज़्यादा पर बारीकी कम।",
+     "appearance": "High-frequency probes (commonly 7–15 MHz) give sharp detail of superficial structures; low-frequency probes (commonly 2–5 MHz) show deep abdominal and pelvic organs with coarser detail.",
+     "diseases": [],
+     "report_example": "Thyroid was evaluated with a 7–12 MHz high-frequency linear transducer.",
+     "note": "Choose the highest frequency that still reaches the depth of interest."
+    },
+    {
+     "term": "Wavelength",
+     "definition": "Distance travelled by one cycle of the wave: wavelength = propagation speed ÷ frequency. In soft tissue (average speed 1540 m/s) a 5 MHz beam has a wavelength of about 0.3 mm.",
+     "hindi": "तरंगदैर्ध्य यानी एक चक्र की लंबाई; आवृत्ति बढ़ाने पर यह छोटी होती है और तस्वीर की बारीकी बढ़ती है।",
+     "appearance": "Not seen directly; shorter wavelength (higher frequency) produces finer axial detail.",
+     "diseases": [],
+     "report_example": "",
+     "note": "Axial resolution is limited by the spatial pulse length, which depends on wavelength."
+    },
+    {
+     "term": "Attenuation",
+     "definition": "Progressive loss of beam intensity with depth due to absorption (conversion to heat), reflection and scattering. In soft tissue it is commonly quoted as about 0.5 dB/cm/MHz, so it increases with frequency and depth.",
+     "hindi": "क्षीणन यानी गहराई में जाते-जाते ध्वनि की ताक़त कम होना; हड्डी, हवा और चर्बी इसे बढ़ाते हैं।",
+     "appearance": "Deeper tissues appear progressively darker unless compensated by TGC. Highly attenuating tissue causes posterior shadowing; fatty liver shows increased posterior beam attenuation with poor visualisation of the diaphragm.",
+     "diseases": [
+      "Fatty liver (posterior beam attenuation)",
+      "Gallstones and calculi",
+      "Calcified plaques",
+      "Scirrhous (fibrotic) breast carcinoma"
+     ],
+     "report_example": "Liver shows diffusely increased echogenicity with increased posterior beam attenuation; the diaphragm is poorly visualised.",
+     "note": "Bone and gas attenuate most; fluid attenuates least (hence posterior enhancement behind cysts)."
+    },
+    {
+     "term": "Acoustic impedance",
+     "definition": "Resistance of a tissue to sound transmission: impedance (Z) = tissue density × speed of sound (unit: rayl). The amount of sound reflected at an interface depends on the impedance difference between the two tissues.",
+     "hindi": "ध्वनिक प्रतिबाधा यानी ऊतक का ध्वनि को रोकने का गुण; दो ऊतकों में जितना ज़्यादा अंतर, उतनी तेज़ गूँज लौटती है।",
+     "appearance": "Large mismatch (soft tissue–air, soft tissue–bone) gives a very bright interface with little transmission (shadow beyond). Small mismatch between soft tissues gives the grey texture of organs.",
+     "diseases": [],
+     "report_example": "",
+     "note": "Coupling gel removes the air layer between probe and skin; without gel almost all sound is reflected at the skin."
+    },
+    {
+     "term": "Gain",
+     "definition": "Overall electronic amplification of the returning echoes, applied equally at all depths. It changes image brightness but not the transmitted power (output power is a separate control).",
+     "hindi": "गेन यानी लौटती गूँज को बढ़ाना; ज़्यादा गेन से तस्वीर सफ़ेद, कम गेन से काली दिखती है।",
+     "appearance": "Excessive gain fills cysts and vessels with false echoes and may mimic sludge or thrombus; too little gain can hide subtle isoechoic or hypoechoic lesions.",
+     "diseases": [],
+     "report_example": "",
+     "note": "Adjust gain so that simple fluid (bladder, gallbladder) is anechoic before calling internal echoes."
+    },
+    {
+     "term": "Time-gain compensation (TGC)",
+     "definition": "Depth-dependent amplification that compensates for attenuation, so that similar tissues appear equally bright at all depths. Adjusted with slide controls corresponding to different depths.",
+     "hindi": "TGC से अलग-अलग गहराई पर गेन अलग से बढ़ाया-घटाया जाता है ताकि पूरा अंग एक-सा चमकदार दिखे।",
+     "appearance": "Correct TGC gives uniform echogenicity of the liver from front to back. Wrong slider settings create horizontal bright or dark bands.",
+     "diseases": [],
+     "report_example": "",
+     "note": "A badly set TGC can mimic fatty liver (bright near field) or posterior attenuation; recheck sliders before grading steatosis."
+    },
+    {
+     "term": "Depth",
+     "definition": "Setting that determines how deep the displayed field of view extends. It should be adjusted so that the organ of interest fills most of the screen.",
+     "hindi": "डेप्थ यानी स्क्रीन पर कितनी गहराई तक दिखाना है; अंग स्क्रीन के ज़्यादातर हिस्से में दिखे, ऐसा सेट करें।",
+     "appearance": "Too much depth makes the organ small; too little cuts off deep structures (e.g. the posterior liver or a deep pelvic mass).",
+     "diseases": [],
+     "report_example": "",
+     "note": "Greater depth lowers the frame rate and the maximum Doppler PRF."
+    },
+    {
+     "term": "Focus (focal zone)",
+     "definition": "The region where the ultrasound beam is narrowest, giving the best lateral resolution. It is shown as a marker on the side of the image and should be placed at or just below the structure of interest.",
+     "hindi": "फोकस वह गहराई है जहाँ बीम सबसे पतली होती है और तस्वीर सबसे साफ़; इसे जाँचे जाने वाले हिस्से के स्तर पर रखें।",
+     "appearance": "Structures at the focal zone appear sharpest; outside it small lesions and fine calcifications may blur.",
+     "diseases": [],
+     "report_example": "",
+     "note": "Multiple focal zones improve uniformity but reduce frame rate."
+    },
+    {
+     "term": "Axial resolution",
+     "definition": "Ability to distinguish two structures lying one behind the other along the beam axis. It equals about half the spatial pulse length and improves with higher frequency (shorter pulses).",
+     "hindi": "अक्षीय विभेदन यानी बीम की दिशा में आगे-पीछे पड़ी दो चीज़ों को अलग पहचानने की क्षमता; ज़्यादा MHz पर बेहतर।",
+     "appearance": "Good axial resolution shows thin layers separately, e.g. the layers of bowel wall or intima–media of the carotid.",
+     "diseases": [],
+     "report_example": "",
+     "note": "Axial resolution is usually better than lateral resolution."
+    },
+    {
+     "term": "Lateral resolution",
+     "definition": "Ability to distinguish two structures lying side by side, perpendicular to the beam. It depends on beam width and is best at the focal zone.",
+     "hindi": "पार्श्व विभेदन यानी अगल-बगल पड़ी दो चीज़ों को अलग पहचानना; यह बीम की चौड़ाई पर निर्भर है और फोकस पर सबसे अच्छा होता है।",
+     "appearance": "Poor lateral resolution smears small adjacent dots into one and makes edges blurred.",
+     "diseases": [],
+     "report_example": "",
+     "note": "A third dimension, elevational (slice-thickness) resolution, explains slice-thickness artefact."
+    },
+    {
+     "term": "Harmonic imaging (tissue harmonic imaging)",
+     "definition": "Technique in which the machine transmits at one frequency and receives echoes at twice that frequency (the second harmonic), which is generated by non-linear propagation of sound in tissue.",
+     "hindi": "हार्मोनिक इमेजिंग में मशीन भेजी गई आवृत्ति की दुगनी आवृत्ति की गूँज पकड़ती है; इससे तस्वीर साफ़ और नकली गूँज (artefact) कम होती है।",
+     "appearance": "Cleaner image with less reverberation and side-lobe noise; cysts look more anechoic and shadows from small stones become more conspicuous; helpful in obese patients.",
+     "diseases": [
+      "Obese patients",
+      "Small gallstones (better shadowing)",
+      "Cyst characterisation"
+     ],
+     "report_example": "Tissue harmonic imaging was used to confirm the cystic nature of the lesion.",
+     "note": "Penetration may be reduced at large depths."
+    },
+    {
+     "term": "B-mode (brightness mode)",
+     "definition": "Standard two-dimensional grey-scale imaging in which the amplitude of each returning echo is displayed as the brightness of a dot.",
+     "hindi": "B-mode साधारण काली-सफ़ेद (grey-scale) 2D तस्वीर है; गूँज जितनी तेज़, बिंदु उतना चमकीला।",
+     "appearance": "Real-time cross-sectional grey-scale anatomical image.",
+     "diseases": [],
+     "report_example": "Grey-scale (B-mode) and colour Doppler evaluation of both kidneys was performed.",
+     "note": "Doppler and elastography information is usually overlaid on the B-mode image."
+    },
+    {
+     "term": "M-mode (motion mode)",
+     "definition": "Display of motion along a single scan line over time (depth on the vertical axis, time on the horizontal axis).",
+     "hindi": "M-mode में एक ही रेखा पर समय के साथ होने वाली हलचल दिखती है; भ्रूण की धड़कन और फेफड़े की जाँच में उपयोगी।",
+     "appearance": "Moving structures produce wavy lines; stationary ones produce straight horizontal lines.",
+     "diseases": [
+      "Early pregnancy cardiac activity (fetal heart rate)",
+      "Pneumothorax (barcode sign)",
+      "Pericardial effusion and valve motion (echocardiography)"
+     ],
+     "report_example": "Cardiac activity is present; fetal heart rate measured on M-mode is 156 beats per minute.",
+     "note": "M-mode is preferred to spectral Doppler for documenting embryonic heart rate in the first trimester because of lower energy deposition (ALARA)."
+    }
+   ]
+  },
+  {
+   "title": "Planes, orientation & probe",
+   "terms": [
+    {
+     "term": "Linear array transducer",
+     "definition": "Probe with crystals arranged in a straight line producing a rectangular image; high frequency (commonly about 7–15 MHz) for superficial structures.",
+     "hindi": "लीनियर प्रोब सीधी पट्टी जैसा होता है; ऊँची आवृत्ति से त्वचा के पास के अंग (थायरॉइड, स्तन, अंडकोष, नसें) साफ़ दिखते हैं।",
+     "appearance": "Rectangular field of view with excellent near-field detail and limited depth.",
+     "diseases": [
+      "Thyroid and neck",
+      "Breast",
+      "Scrotum",
+      "Musculoskeletal",
+      "Peripheral vessels and DVT",
+      "Paediatric appendix and bowel",
+      "Pleura and lung"
+     ],
+     "report_example": "Scrotum was examined with a high-frequency linear transducer.",
+     "note": ""
+    },
+    {
+     "term": "Curvilinear (convex) transducer",
+     "definition": "Probe with crystals on a curved surface producing a fan-shaped image with a wide deep field of view; low frequency (commonly about 2–5 MHz).",
+     "hindi": "कर्वीलीनियर (convex) प्रोब घुमावदार होता है; कम आवृत्ति से पेट, श्रोणि और गर्भ के गहरे अंग दिखते हैं।",
+     "appearance": "Sector-like image, narrow near the skin and wide in depth.",
+     "diseases": [
+      "Abdominal organs",
+      "Pelvis",
+      "Obstetric scans",
+      "FAST examination"
+     ],
+     "report_example": "Whole abdomen was examined with a 2–5 MHz curvilinear transducer.",
+     "note": ""
+    },
+    {
+     "term": "Phased-array transducer",
+     "definition": "Small-footprint probe in which the beam is steered electronically, producing a sector image from a narrow point; low frequency (commonly about 1–5 MHz).",
+     "hindi": "फेज़्ड-ऐरे प्रोब छोटा होता है और पसलियों के बीच से दिल व गहरे अंग देखने के काम आता है।",
+     "appearance": "Triangular (pie-shaped) image originating from a narrow apex.",
+     "diseases": [
+      "Echocardiography",
+      "Intercostal views in FAST/eFAST",
+      "IVC assessment",
+      "Transcranial Doppler"
+     ],
+     "report_example": "",
+     "note": "Cardiology convention places the screen orientation marker on the right, unlike the usual radiology convention."
+    },
+    {
+     "term": "Endocavitary transducer",
+     "definition": "Probe designed for insertion into a body cavity (transvaginal or transrectal), with high frequency (commonly about 5–9 MHz) because the target is close to the probe.",
+     "hindi": "एंडोकैविटरी प्रोब योनि या मलाशय के अंदर डालकर पास के अंगों (गर्भाशय, अंडाशय, प्रोस्टेट) की साफ़ तस्वीर लेता है।",
+     "appearance": "Wide-angle, high-resolution image of nearby pelvic organs.",
+     "diseases": [
+      "Early pregnancy",
+      "Ectopic pregnancy",
+      "Endometrial and ovarian pathology",
+      "Prostate"
+     ],
+     "report_example": "Transvaginal scan was performed with an endocavitary probe after informed consent with a female chaperone present.",
+     "note": "Use a probe cover and high-level disinfection between patients."
+    },
+    {
+     "term": "Longitudinal / sagittal plane",
+     "definition": "Scan plane parallel to the long axis of the body (or of an organ). Sagittal strictly means the midline front-to-back vertical plane; parasagittal planes are parallel to it.",
+     "hindi": "लंबवत (sagittal) तल शरीर की लंबाई के साथ होता है; स्क्रीन पर बाईं ओर सिर (cranial) की दिशा दिखती है।",
+     "appearance": "By convention the patient's head (cranial) is on the left of the screen and feet on the right; anterior is at the top.",
+     "diseases": [],
+     "report_example": "Longitudinal section of the right kidney measures 10.2 cm.",
+     "note": ""
+    },
+    {
+     "term": "Transverse / axial plane",
+     "definition": "Scan plane perpendicular to the long axis of the body, like a CT slice.",
+     "hindi": "अनुप्रस्थ (transverse) तल शरीर को आड़ा काटता है, जैसे CT का स्लाइस; स्क्रीन पर बाईं ओर मरीज़ का दायाँ हिस्सा होता है।",
+     "appearance": "By convention the patient's right is displayed on the left of the screen (viewed from the feet), anterior at the top.",
+     "diseases": [],
+     "report_example": "On transverse section the pancreatic head measures 2.1 cm.",
+     "note": ""
+    },
+    {
+     "term": "Coronal plane",
+     "definition": "Vertical plane dividing the body into front and back halves; in ultrasound usually obtained from the flank or mid-axillary line.",
+     "hindi": "कोरोनल तल शरीर को आगे और पीछे के हिस्सों में बाँटता है; बगल (flank) से किडनी और तिल्ली देखने में काम आता है।",
+     "appearance": "Cranial on the left of the screen; the kidney appears in its long axis between liver (or spleen) and psoas.",
+     "diseases": [
+      "Kidney length measurement",
+      "FAST right and left upper quadrant views",
+      "Pleural effusion"
+     ],
+     "report_example": "Coronal view through the right flank shows no free fluid in Morison's pouch.",
+     "note": ""
+    },
+    {
+     "term": "Oblique plane",
+     "definition": "Any scan plane angled between standard sagittal, transverse and coronal planes, usually to follow the long axis of an obliquely lying structure.",
+     "hindi": "तिरछा (oblique) तल उन अंगों के लिए जो सीधे नहीं पड़े होते, जैसे CBD या यकृत की नसें।",
+     "appearance": "Displays oblique structures (CBD, portal vein, hepatic veins, ureter) along their length.",
+     "diseases": [],
+     "report_example": "On right subcostal oblique view the CBD measures 4 mm.",
+     "note": ""
+    },
+    {
+     "term": "Intercostal approach",
+     "definition": "Scanning with the probe placed in an intercostal space, aligned with the ribs, to avoid rib shadowing.",
+     "hindi": "इंटरकॉस्टल तरीका यानी प्रोब को दो पसलियों के बीच रखकर देखना ताकि पसली की छाया न आए।",
+     "appearance": "Window to liver, spleen, right kidney, pleura and lung; rib shadows flank the image.",
+     "diseases": [
+      "Liver dome lesions",
+      "Spleen",
+      "Pleural effusion",
+      "Liver elastography"
+     ],
+     "report_example": "",
+     "note": "Shear-wave elastography of the liver is performed through a right intercostal window."
+    },
+    {
+     "term": "Subcostal approach",
+     "definition": "Scanning with the probe just below the costal margin, angled upward (cranially) under the ribs.",
+     "hindi": "सबकोस्टल तरीका यानी पसलियों के ठीक नीचे से प्रोब ऊपर की ओर झुका कर देखना।",
+     "appearance": "Shows the liver, hepatic vein confluence, gallbladder and, in the subxiphoid view, the heart and pericardium.",
+     "diseases": [
+      "Hepatic veins (Budd–Chiari)",
+      "Pericardial effusion (subxiphoid FAST view)",
+      "Gallbladder"
+     ],
+     "report_example": "",
+     "note": "Deep inspiration brings the liver below the costal margin and improves the subcostal view."
+    },
+    {
+     "term": "Probe marker / orientation convention",
+     "definition": "Raised notch, groove or light on one side of the probe that corresponds to an orientation marker on the screen (usually top-left in radiology convention).",
+     "hindi": "प्रोब मार्कर प्रोब पर एक निशान है जो स्क्रीन के निशान से मेल खाता है; इससे पता चलता है कि तस्वीर का कौन-सा हिस्सा शरीर के किस तरफ़ है।",
+     "appearance": "Sagittal: marker toward the patient's head (head on screen-left). Transverse: marker toward the patient's right (right on screen-left).",
+     "diseases": [],
+     "report_example": "",
+     "note": "Cardiac (echocardiography) convention places the marker on screen-right; always confirm orientation before labelling sides."
+    },
+    {
+     "term": "Transabdominal scan (TAS)",
+     "definition": "Ultrasound performed through the anterior abdominal wall. For pelvic organs a full urinary bladder is used as an acoustic window and to push bowel out of the way.",
+     "hindi": "ट्रांसएब्डॉमिनल स्कैन पेट के ऊपर से किया जाता है; श्रोणि देखने के लिए मूत्राशय भरा होना चाहिए।",
+     "appearance": "Wide overview of abdomen and pelvis with moderate resolution of pelvic organs.",
+     "diseases": [
+      "Pelvic masses",
+      "Obstetric scans after first trimester",
+      "Bladder and prostate"
+     ],
+     "report_example": "Transabdominal scan was done with adequately distended urinary bladder.",
+     "note": ""
+    },
+    {
+     "term": "Transvaginal scan (TVS)",
+     "definition": "Ultrasound with an endocavitary probe in the vagina, done with an empty bladder; gives higher-resolution images of the uterus, ovaries and early pregnancy.",
+     "hindi": "ट्रांसवेजाइनल स्कैन (TVS) योनि में प्रोब डालकर खाली मूत्राशय के साथ होता है; शुरुआती गर्भ और अंडाशय बहुत साफ़ दिखते हैं।",
+     "appearance": "Close, high-resolution views of the endometrium, ovaries, adnexa and gestational sac.",
+     "diseases": [
+      "Early pregnancy and ectopic pregnancy",
+      "Endometrial thickness",
+      "Ovarian cysts and masses",
+      "Cervical length"
+     ],
+     "report_example": "On transvaginal scan an intrauterine gestational sac with yolk sac is seen; MSD 12 mm.",
+     "note": "Needs informed consent and a chaperone; generally avoided in women who have not been sexually active (transabdominal, transrectal or transperineal routes are alternatives)."
+    },
+    {
+     "term": "Transrectal scan (TRUS)",
+     "definition": "Ultrasound with an endocavitary probe in the rectum, mainly for the prostate and seminal vesicles, and for guided biopsy.",
+     "hindi": "ट्रांसरेक्टल स्कैन (TRUS) मलाशय में प्रोब डालकर प्रोस्टेट और वीर्य-थैली की जाँच के लिए होता है।",
+     "appearance": "Detailed zonal anatomy of the prostate and seminal vesicles.",
+     "diseases": [
+      "Benign prostatic hyperplasia (volume)",
+      "Prostate carcinoma (biopsy guidance)",
+      "Prostatic abscess",
+      "Male infertility (ejaculatory duct obstruction)"
+     ],
+     "report_example": "On TRUS the prostate measures 4.8 × 4.2 × 3.9 cm (volume about 41 mL).",
+     "note": "Prostate volume = length × width × height × 0.52 (ellipsoid formula)."
+    }
+   ]
+  },
+  {
+   "title": "Echogenicity & echotexture",
+   "terms": [
+    {
+     "term": "Anechoic",
+     "definition": "Producing no internal echoes; the structure appears completely black. Typical of clear (simple) fluid.",
+     "hindi": "एनेकोइक यानी बिल्कुल काला, अंदर कोई गूँज नहीं; आमतौर पर साफ़ पानी जैसा तरल।",
+     "appearance": "Black area, usually with a thin bright wall and posterior acoustic enhancement.",
+     "diseases": [
+      "Simple cysts (renal, hepatic, ovarian)",
+      "Normal urinary bladder and gallbladder",
+      "Ascites",
+      "Hydrocele",
+      "Pleural effusion (transudate)"
+     ],
+     "report_example": "A well-defined anechoic cyst measuring 2.4 × 2.1 cm with imperceptible wall and posterior acoustic enhancement is seen at the upper pole of the left kidney – simple cortical cyst.",
+     "note": "Some solid lesions (lymphoma, some nodes, myxoid tumours) can look almost anechoic; check for posterior enhancement and internal colour flow before calling a cyst."
+    },
+    {
+     "term": "Hypoechoic",
+     "definition": "Producing fewer (weaker) echoes than a reference tissue, usually the surrounding normal parenchyma; appears darker grey.",
+     "hindi": "हाइपोइकोइक यानी आसपास के ऊतक से कम गूँज, इसलिए गहरा स्लेटी (dark grey) दिखना।",
+     "appearance": "Darker than the surrounding tissue but not completely black.",
+     "diseases": [
+      "Most malignant tumours (e.g. papillary thyroid carcinoma, breast carcinoma)",
+      "Liver metastases and small HCC",
+      "Lymphoma",
+      "Lymph nodes",
+      "Acute inflammation / oedema",
+      "Focal fat sparing",
+      "Fibroids (variable)"
+     ],
+     "report_example": "A 1.2 cm solid hypoechoic nodule with irregular margins is seen in the right lobe of thyroid.",
+     "note": "Always name the reference tissue. In thyroid (ACR TI-RADS) 'very/markedly hypoechoic' means darker than the strap muscles."
+    },
+    {
+     "term": "Hyperechoic",
+     "definition": "Producing more (stronger) echoes than the reference tissue; appears brighter.",
+     "hindi": "हाइपरइकोइक यानी आसपास से ज़्यादा गूँज, इसलिए ज़्यादा चमकीला (सफ़ेद) दिखना।",
+     "appearance": "Brighter than the surrounding tissue; very bright foci may shadow.",
+     "diseases": [
+      "Hepatic haemangioma",
+      "Renal angiomyolipoma",
+      "Fatty liver (diffuse)",
+      "Calcifications and calculi",
+      "Lipoma (variable)",
+      "Fibrosis"
+     ],
+     "report_example": "A well-defined homogeneous hyperechoic lesion measuring 1.5 cm is seen in segment VI of the liver, likely haemangioma.",
+     "note": "A hyperechoic renal mass is not always angiomyolipoma; small RCC can be hyperechoic – CT/MRI for fat confirmation is usually advised."
+    },
+    {
+     "term": "Isoechoic",
+     "definition": "Having the same echogenicity as the reference (surrounding) tissue.",
+     "hindi": "आइसोइकोइक यानी आसपास के ऊतक जितना ही चमकीला; इसलिए अक्सर पहचानना मुश्किल।",
+     "appearance": "Lesion blends with surroundings; detected only by a halo, capsule, contour bulge, displacement of vessels or a change in texture.",
+     "diseases": [
+      "Thyroid follicular nodules (often with hypoechoic halo)",
+      "Some HCCs and metastases",
+      "Focal nodular hyperplasia",
+      "Some renal tumours (detected by contour bulge)"
+     ],
+     "report_example": "An isoechoic nodule measuring 1.8 cm with a thin regular hypoechoic halo is seen in the left lobe of thyroid.",
+     "note": "An isoechoic lesion is easily missed; use Doppler, elastography or CEUS if a contour bulge or mass effect is seen."
+    },
+    {
+     "term": "Echogenic",
+     "definition": "Capable of producing echoes; in routine reporting it is used to mean bright (hyperechoic).",
+     "hindi": "इकोजेनिक यानी गूँज पैदा करने वाला; रिपोर्ट में इसका मतलब अक्सर 'चमकीला' होता है।",
+     "appearance": "Bright structure or material.",
+     "diseases": [
+      "Gallstones",
+      "Renal calculi",
+      "Echogenic fat",
+      "Echogenic bowel (fetus)",
+      "Echogenic kidneys (medical renal disease)"
+     ],
+     "report_example": "Echogenic material is seen in the dependent part of the gallbladder.",
+     "note": ""
+    },
+    {
+     "term": "Echo-poor",
+     "definition": "Older (mainly British) synonym for hypoechoic: containing few echoes.",
+     "hindi": "इको-पूअर यानी कम गूँज वाला; हाइपोइकोइक का पुराना शब्द।",
+     "appearance": "Dark grey area.",
+     "diseases": [
+      "Same as hypoechoic"
+     ],
+     "report_example": "An echo-poor area is seen around the lesion.",
+     "note": ""
+    },
+    {
+     "term": "Echo-free",
+     "definition": "Older synonym for anechoic: containing no echoes.",
+     "hindi": "इको-फ्री यानी बिल्कुल गूँज रहित; एनेकोइक का पर्याय।",
+     "appearance": "Black area.",
+     "diseases": [
+      "Same as anechoic"
+     ],
+     "report_example": "An echo-free collection is seen in the pouch of Douglas.",
+     "note": "Echo-free does not always mean fluid (see anechoic)."
+    },
+    {
+     "term": "Homogeneous echotexture",
+     "definition": "Uniform, evenly distributed fine echoes throughout an organ or lesion.",
+     "hindi": "होमोजीनियस यानी पूरे अंग में एक-सी बारीक गूँज; सामान्य अंग ऐसे ही दिखते हैं।",
+     "appearance": "Smooth, uniform grey pattern.",
+     "diseases": [
+      "Normal liver, spleen, thyroid, testis, myometrium",
+      "Fatty liver (homogeneously bright)",
+      "Lipoma"
+     ],
+     "report_example": "Liver is normal in size and shows homogeneous echotexture.",
+     "note": ""
+    },
+    {
+     "term": "Heterogeneous echotexture",
+     "definition": "Non-uniform echo pattern with mixed areas of different echogenicity within an organ or lesion.",
+     "hindi": "हेटेरोजीनियस यानी अंग या गाँठ में असमान, मिली-जुली गूँज; कहीं ज़्यादा, कहीं कम।",
+     "appearance": "Patchy, mottled or mixed bright and dark areas.",
+     "diseases": [
+      "Cirrhosis",
+      "Hashimoto thyroiditis",
+      "Multinodular goitre",
+      "Necrotic or haemorrhagic tumours",
+      "Adenomyosis",
+      "Haematoma"
+     ],
+     "report_example": "Thyroid gland is enlarged with diffusely heterogeneous echotexture and increased vascularity.",
+     "note": ""
+    },
+    {
+     "term": "Increased echogenicity",
+     "definition": "An organ or area that is brighter than normal compared with its usual reference organ.",
+     "hindi": "बढ़ी हुई इकोजेनिसिटी यानी अंग का सामान्य से ज़्यादा चमकीला होना।",
+     "appearance": "Organ appears whiter; compared with a reference (liver vs right renal cortex; renal cortex vs liver/spleen).",
+     "diseases": [
+      "Fatty liver",
+      "Medical renal disease / CKD",
+      "Chronic pancreatitis and fatty pancreas",
+      "Fibrosis",
+      "Hepatitis B/C chronic disease"
+     ],
+     "report_example": "Liver shows diffusely increased echogenicity compared with the right renal cortex – grade I fatty liver.",
+     "note": "The pancreas normally becomes more echogenic with age (fatty replacement)."
+    },
+    {
+     "term": "Decreased echogenicity",
+     "definition": "An organ or area that is darker than normal compared with its reference tissue, often due to oedema or cellular infiltration.",
+     "hindi": "घटी हुई इकोजेनिसिटी यानी अंग का सामान्य से गहरा (काला-सा) दिखना; अक्सर सूजन या पानी भरने से।",
+     "appearance": "Organ appears darker than usual.",
+     "diseases": [
+      "Acute pancreatitis (oedema)",
+      "Hashimoto thyroiditis",
+      "Subacute thyroiditis (patchy)",
+      "Orchitis",
+      "Acute pyelonephritis (focal)",
+      "Lymphomatous infiltration",
+      "Acute hepatitis (sometimes)"
+     ],
+     "report_example": "Pancreas is bulky with diffusely decreased echogenicity and peripancreatic fluid, suggestive of acute pancreatitis.",
+     "note": ""
+    },
+    {
+     "term": "Echogenic focus",
+     "definition": "A small, discrete bright dot or spot, with or without posterior shadowing or artefact.",
+     "hindi": "इकोजेनिक फोकस यानी एक छोटा चमकीला बिंदु; पथरी, कैल्शियम या हवा का बुलबुला हो सकता है।",
+     "appearance": "Bright dot; may show clean shadow (calcium), dirty shadow/ring-down (gas), comet-tail (colloid/cholesterol) or no artefact.",
+     "diseases": [
+      "Punctate microcalcification in papillary thyroid carcinoma",
+      "Small renal calculus",
+      "Echogenic intracardiac focus (fetus)",
+      "Granuloma",
+      "Comet-tail colloid in thyroid"
+     ],
+     "report_example": "Multiple punctate echogenic foci without comet-tail artefact are seen within the nodule.",
+     "note": "In ACR TI-RADS punctate echogenic foci score 3 points, but large comet-tail artefacts (colloid) score 0."
+    },
+    {
+     "term": "Echogenic line",
+     "definition": "A thin, bright linear echo, usually representing an interface or a thin strong reflector.",
+     "hindi": "इकोजेनिक रेखा यानी पतली चमकीली लकीर; दो ऊतकों की सीमा, सुई, IUCD या हवा से बनती है।",
+     "appearance": "Thin bright stripe.",
+     "diseases": [
+      "Pleural line (lung)",
+      "Endometrial midline echo",
+      "IUCD (bright linear echoes in the cavity)",
+      "Needle or foreign body",
+      "Free intraperitoneal air (enhanced peritoneal stripe)"
+     ],
+     "report_example": "A linear echogenic IUCD is seen in the endometrial cavity with its tip at the fundus.",
+     "note": ""
+    },
+    {
+     "term": "Bright / coarse echotexture",
+     "definition": "'Bright' describes increased overall echogenicity; 'coarse' describes an irregular pattern of larger, uneven echoes instead of the normal fine texture.",
+     "hindi": "ब्राइट यानी ज़्यादा चमकीला; कोर्स (coarse) यानी दानेदार, ऊबड़-खाबड़ बनावट—अक्सर पुरानी बीमारी या फाइब्रोसिस में।",
+     "appearance": "Bright: whiter organ. Coarse: grainy, uneven, sometimes nodular texture.",
+     "diseases": [
+      "Fatty liver (bright)",
+      "Cirrhosis and chronic hepatitis (coarse)",
+      "Periportal fibrosis (schistosomiasis)",
+      "Chronic thyroiditis"
+     ],
+     "report_example": "Liver is normal in size with coarse echotexture and irregular nodular surface, suggestive of chronic liver disease.",
+     "note": "Coarse texture is subjective; correlate with surface nodularity, spleen size, portal Doppler and elastography."
+    },
+    {
+     "term": "Internal echoes",
+     "definition": "Echoes seen within a structure that is expected to be fluid-filled.",
+     "hindi": "इंटरनल इकोज़ यानी तरल से भरी जगह के अंदर दिखने वाली गूँज; मवाद, खून या प्रोटीन का संकेत।",
+     "appearance": "Fine or coarse echoes, sometimes moving or layering, within a cyst or collection.",
+     "diseases": [
+      "Abscess",
+      "Haemorrhagic cyst",
+      "Endometrioma (ground-glass echoes)",
+      "Pyonephrosis",
+      "Empyema",
+      "Infected or haemorrhagic ascites"
+     ],
+     "report_example": "The cyst shows fine low-level internal echoes, suggestive of haemorrhagic or proteinaceous content.",
+     "note": "Exclude artefacts (high gain, side-lobe, slice-thickness) by changing gain, plane and patient position."
+    },
+    {
+     "term": "Calcification",
+     "definition": "Deposition of calcium salts in tissue, seen as an echogenic focus or area, often with posterior acoustic shadowing.",
+     "hindi": "कैल्सीफिकेशन यानी ऊतक में कैल्शियम जमा होना; चमकीला धब्बा जिसके पीछे काली छाया होती है।",
+     "appearance": "Bright foci or rims with clean posterior shadowing (very small foci may not shadow). Patterns: punctate (micro), coarse (macro), rim/eggshell, curvilinear.",
+     "diseases": [
+      "Papillary thyroid carcinoma (microcalcifications)",
+      "Calcified granuloma",
+      "Degenerated fibroid",
+      "Atherosclerotic plaque",
+      "Chronic pancreatitis",
+      "Medullary nephrocalcinosis",
+      "Calcified hydatid (CE5)",
+      "Teratoma"
+     ],
+     "report_example": "Coarse calcification with posterior acoustic shadowing is seen within the fibroid.",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "Lesion description",
+   "terms": [
+    {
+     "term": "Solid lesion",
+     "definition": "A lesion composed of tissue rather than fluid.",
+     "hindi": "सॉलिड घाव यानी ठोस गाँठ, जिसमें तरल नहीं बल्कि ऊतक होता है।",
+     "appearance": "Internal echoes that do not move or layer, internal colour flow on Doppler, and usually no posterior enhancement.",
+     "diseases": [
+      "Tumours (benign and malignant)",
+      "Fibroadenoma",
+      "Fibroid",
+      "Lymph nodes",
+      "Haemangioma"
+     ],
+     "report_example": "A 3.2 × 2.8 cm solid heterogeneous mass with internal vascularity is seen in the right ovary.",
+     "note": "Demonstrating internal vascularity confirms solid tissue; absent flow does not exclude it."
+    },
+    {
+     "term": "Cystic lesion",
+     "definition": "A lesion filled with fluid.",
+     "hindi": "सिस्टिक घाव यानी तरल से भरी थैली (गाँठ)।",
+     "appearance": "Anechoic (or with mobile internal echoes), thin wall, posterior acoustic enhancement, no internal flow.",
+     "diseases": [
+      "Simple cysts",
+      "Hydatid cyst",
+      "Ovarian follicular cyst",
+      "Pseudocyst",
+      "Choledochal cyst"
+     ],
+     "report_example": "A thin-walled anechoic cystic lesion measuring 4 × 3.5 cm is seen in the left ovary.",
+     "note": ""
+    },
+    {
+     "term": "Complex cyst",
+     "definition": "A cystic lesion with features beyond a simple cyst: thick or irregular wall, septations, internal echoes, calcification or solid/nodular components.",
+     "hindi": "कॉम्प्लेक्स सिस्ट यानी ऐसी सिस्ट जिसमें मोटी दीवार, परदे (septa), अंदर गूँज या ठोस हिस्सा हो; इसकी और जाँच ज़रूरी।",
+     "appearance": "Cyst with septa, debris, thick wall, nodules or calcification; solid components with flow raise malignancy concern.",
+     "diseases": [
+      "Haemorrhagic or infected cyst",
+      "Endometrioma",
+      "Cystic ovarian neoplasm",
+      "Cystic RCC",
+      "Hydatid cyst",
+      "Breast complicated or complex cystic mass"
+     ],
+     "report_example": "A complex cystic lesion with thick septations and a vascular mural nodule is seen in the left adnexa (O-RADS US 4).",
+     "note": "Organ-specific systems are used: O-RADS/IOTA (ovary), BI-RADS (breast: 'complicated cyst' vs 'complex cystic and solid mass'), Bosniak (kidney; based on CT/MRI)."
+    },
+    {
+     "term": "Focal lesion",
+     "definition": "A localised abnormality occupying part of an organ; often reported as a space-occupying lesion (SOL).",
+     "hindi": "फोकल घाव यानी अंग के किसी एक हिस्से में सीमित गाँठ या बदलाव (SOL)।",
+     "appearance": "Discrete area differing in echogenicity or texture from the surrounding organ.",
+     "diseases": [
+      "Liver abscess",
+      "Haemangioma",
+      "Metastasis",
+      "HCC",
+      "Renal mass",
+      "Splenic infarct"
+     ],
+     "report_example": "A focal hypoechoic lesion measuring 3.5 × 3 cm is seen in segment VII of the liver.",
+     "note": "Describe location (segment), size in three planes, margins, echogenicity, vascularity and effect on surroundings."
+    },
+    {
+     "term": "Diffuse disease",
+     "definition": "A process affecting the whole organ more or less uniformly rather than a single area.",
+     "hindi": "डिफ्यूज़ रोग यानी पूरे अंग में फैला बदलाव, किसी एक गाँठ तक सीमित नहीं।",
+     "appearance": "Global change in organ size, echogenicity or texture.",
+     "diseases": [
+      "Fatty liver",
+      "Cirrhosis",
+      "Hashimoto thyroiditis",
+      "Medical renal disease",
+      "Diffuse adenomyosis",
+      "Acute pancreatitis"
+     ],
+     "report_example": "Liver shows diffusely increased echogenicity without any focal lesion.",
+     "note": "Diffuse infiltrative tumours (e.g. infiltrative HCC, lymphoma) can mimic diffuse disease."
+    },
+    {
+     "term": "Mass effect",
+     "definition": "Displacement, compression or distortion of adjacent structures by a lesion.",
+     "hindi": "मास इफ़ेक्ट यानी गाँठ का आसपास की नली, नस या अंग को दबाना या खिसकाना।",
+     "appearance": "Bowing of vessels, compression of ducts with upstream dilatation, contour bulge, displacement of neighbouring organs.",
+     "diseases": [
+      "Large tumours",
+      "Haematomas",
+      "Large cysts",
+      "Retroperitoneal masses",
+      "Enlarged lymph nodes at porta"
+     ],
+     "report_example": "The mass is causing mass effect on the IVC, which is compressed and displaced anteriorly.",
+     "note": "Mass effect may be the only clue to an isoechoic lesion."
+    },
+    {
+     "term": "Well-defined / ill-defined margin",
+     "definition": "Well-defined (circumscribed): the boundary between lesion and surrounding tissue is sharp and clearly seen. Ill-defined: the boundary is blurred or indistinct.",
+     "hindi": "वेल-डिफ़ाइंड यानी साफ़ किनारे वाली गाँठ; इल-डिफ़ाइंड यानी धुंधले किनारे—जो फैलाव या सूजन का संकेत हो सकता है।",
+     "appearance": "Sharp clear interface versus hazy transition zone.",
+     "diseases": [
+      "Well-defined: simple cyst, fibroadenoma, haemangioma",
+      "Ill-defined: infiltrative carcinoma, inflammation, early abscess, phlegmon"
+     ],
+     "report_example": "An ill-defined hypoechoic area is seen in the upper outer quadrant of the right breast.",
+     "note": "Some cancers are circumscribed (e.g. medullary, mucinous and triple-negative breast cancers), so a sharp margin alone does not prove benignity."
+    },
+    {
+     "term": "Lobulated margin",
+     "definition": "Margin with a few large smooth undulations (macrolobulation).",
+     "hindi": "लोब्युलेटेड यानी किनारे पर कुछ बड़े, चिकने उभार।",
+     "appearance": "Gently undulating outline with a few broad lobes.",
+     "diseases": [
+      "Fibroadenoma (2–3 gentle lobulations)",
+      "Lipoma",
+      "Some lymph nodes",
+      "Haemangioma"
+     ],
+     "report_example": "A well-circumscribed, gently lobulated, oval hypoechoic mass parallel to the skin is seen – likely fibroadenoma (BI-RADS 3).",
+     "note": ""
+    },
+    {
+     "term": "Microlobulated margin",
+     "definition": "Margin with many small (short-cycle) undulations, like a scalloped edge.",
+     "hindi": "माइक्रोलोब्युलेटेड यानी किनारे पर बहुत सारे छोटे-छोटे उभार; यह कैंसर का संदिग्ध लक्षण है।",
+     "appearance": "Multiple tiny scallops along the margin.",
+     "diseases": [
+      "Breast carcinoma",
+      "Papillary thyroid carcinoma"
+     ],
+     "report_example": "The mass shows microlobulated margins and is not parallel to the skin (BI-RADS 4C).",
+     "note": "In BI-RADS, microlobulated is one of the 'not circumscribed' (suspicious) margins."
+    },
+    {
+     "term": "Spiculated margin",
+     "definition": "Margin with sharp lines radiating outward from the lesion.",
+     "hindi": "स्पिक्युलेटेड यानी गाँठ से बाहर की ओर निकलती नुकीली रेखाएँ; कैंसर का मज़बूत संकेत।",
+     "appearance": "Thin hypoechoic or echogenic lines radiating from the mass, often with an echogenic halo.",
+     "diseases": [
+      "Invasive breast carcinoma",
+      "Thyroid carcinoma (irregular/infiltrative margin)",
+      "Post-surgical scar (mimic)"
+     ],
+     "report_example": "An irregular hypoechoic mass with spiculated margins and posterior shadowing is seen (BI-RADS 5).",
+     "note": "Radial scar and fat necrosis can also look spiculated; biopsy is needed."
+    },
+    {
+     "term": "Taller-than-wide",
+     "definition": "A lesion whose anteroposterior dimension is greater than its transverse (horizontal) dimension; in the breast this is called 'not parallel' orientation.",
+     "hindi": "टॉलर-दैन-वाइड यानी गाँठ की ऊँचाई उसकी चौड़ाई से ज़्यादा; थायरॉइड और स्तन में कैंसर का संदिग्ध लक्षण।",
+     "appearance": "Lesion appears vertically oriented, growing across tissue planes.",
+     "diseases": [
+      "Papillary thyroid carcinoma",
+      "Breast carcinoma"
+     ],
+     "report_example": "The nodule is solid, markedly hypoechoic and taller-than-wide on transverse section (ACR TI-RADS 5).",
+     "note": "In ACR TI-RADS it is assessed on the transverse image and scores 3 points."
+    },
+    {
+     "term": "Exophytic",
+     "definition": "Growing outward beyond the normal contour of the organ of origin.",
+     "hindi": "एक्सोफाइटिक यानी अंग की सतह से बाहर की ओर निकलती गाँठ।",
+     "appearance": "Mass bulging from the organ surface; a claw (beak) of organ tissue around its base shows the organ of origin.",
+     "diseases": [
+      "Renal cell carcinoma",
+      "Angiomyolipoma",
+      "Exophytic hepatic haemangioma or HCC",
+      "Subserosal or pedunculated fibroid",
+      "GIST"
+     ],
+     "report_example": "An exophytic solid mass measuring 4 cm arises from the lower pole of the right kidney.",
+     "note": "Exophytic masses may be mistaken for adjacent organ or bowel masses; look for the claw sign."
+    },
+    {
+     "term": "Capsule",
+     "definition": "A true fibrous layer surrounding an organ or lesion.",
+     "hindi": "कैप्सूल यानी अंग या गाँठ के चारों ओर की रेशेदार परत।",
+     "appearance": "Thin echogenic or hypoechoic rim around the lesion/organ.",
+     "diseases": [
+      "HCC (tumour capsule)",
+      "Thyroid capsule (extrathyroidal extension)",
+      "Renal capsule (subcapsular collection)",
+      "Lymph node capsule (extranodal spread)"
+     ],
+     "report_example": "The nodule abuts and breaches the anterior thyroid capsule, suggesting extrathyroidal extension.",
+     "note": ""
+    },
+    {
+     "term": "Pseudocapsule",
+     "definition": "A rim around a lesion formed by compressed surrounding tissue (and fibrosis) rather than a true capsule.",
+     "hindi": "स्यूडोकैप्सूल यानी असली कैप्सूल नहीं, बल्कि गाँठ के दबाव से आसपास के ऊतक की बनी परत।",
+     "appearance": "Thin hypoechoic or echogenic rim around an expanding lesion.",
+     "diseases": [
+      "Uterine fibroid",
+      "Renal cell carcinoma",
+      "HCC",
+      "Soft-tissue sarcoma"
+     ],
+     "report_example": "A well-defined intramural fibroid with a thin pseudocapsule and circumferential vascularity is seen.",
+     "note": "Circumferential (peripheral) flow around a fibroid reflects pseudocapsular vessels."
+    },
+    {
+     "term": "Hypoechoic halo",
+     "definition": "A dark rim surrounding a lesion.",
+     "hindi": "हाइपोइकोइक हेलो यानी गाँठ के चारों ओर काला घेरा।",
+     "appearance": "Dark ring around a nodule or mass; thin and regular or thick and irregular.",
+     "diseases": [
+      "Liver metastases (target / bull's-eye)",
+      "HCC",
+      "Thyroid nodules (thin regular halo – often benign/follicular)",
+      "Hepatic candidiasis"
+     ],
+     "report_example": "Multiple hypoechoic-rimmed (target) lesions are seen in both lobes of the liver, suggestive of metastases.",
+     "note": "In the thyroid, a thick, irregular or incomplete halo is more suspicious than a thin, complete one."
+    },
+    {
+     "term": "Echogenic halo",
+     "definition": "A bright, ill-defined rim around a mass, representing infiltrated or reactive surrounding tissue.",
+     "hindi": "इकोजेनिक हेलो यानी गाँठ के चारों ओर सफ़ेद धुंधला घेरा; स्तन में कैंसर का संकेत।",
+     "appearance": "Thick bright rim blending with the margin of a hypoechoic mass.",
+     "diseases": [
+      "Invasive breast carcinoma",
+      "Breast abscess (inflamed fat)"
+     ],
+     "report_example": "An irregular hypoechoic mass with an echogenic halo and posterior shadowing is seen.",
+     "note": "There is no standard sonographic term 'isoechoic halo'; halos are described as hypoechoic or echogenic."
+    },
+    {
+     "term": "Septation",
+     "definition": "A thin membrane or wall dividing a fluid-filled space into compartments (loculi).",
+     "hindi": "सेप्टेशन यानी तरल से भरी थैली के अंदर पतला पर्दा जो उसे खानों में बाँटता है।",
+     "appearance": "Thin echogenic lines crossing a cyst or collection.",
+     "diseases": [
+      "Ovarian cystadenoma",
+      "Hydatid cyst",
+      "Loculated pleural effusion / empyema",
+      "Tuberculous ascites",
+      "Bosniak II renal cyst (few thin septa)"
+     ],
+     "report_example": "A multilocular cyst with thin smooth septations and no solid component is seen in the right ovary.",
+     "note": "Fine lace-like fibrin strands in a haemorrhagic cyst are not true septa – they are thin, incomplete and avascular."
+    },
+    {
+     "term": "Thick septa",
+     "definition": "Septations that are thickened, irregular or nodular; cut-offs vary by organ and classification system.",
+     "hindi": "मोटे सेप्टा यानी सिस्ट के अंदर मोटे या ऊबड़-खाबड़ परदे; यह गाँठ के कैंसर होने का ख़तरा बढ़ाते हैं।",
+     "appearance": "Thick or irregular septa, sometimes with colour flow.",
+     "diseases": [
+      "Cystic neoplasms (ovarian, renal)",
+      "Complex abscess",
+      "Hydatid cyst",
+      "Empyema"
+     ],
+     "report_example": "The cyst contains thick irregular septa with internal vascularity – suspicious; MRI is advised.",
+     "note": "Example cut-offs: Bosniak 2019 (CT/MRI) – thin ≤2 mm, minimally thickened 3 mm, thick ≥4 mm. Vascular septa indicate solid tissue."
+    },
+    {
+     "term": "Mural nodule",
+     "definition": "A solid nodule arising from the wall of a cyst or hollow organ.",
+     "hindi": "म्यूरल नोड्यूल यानी सिस्ट की दीवार से निकलती ठोस गाँठ; ख़ून का प्रवाह हो तो संदिग्ध।",
+     "appearance": "Focal solid projection from the wall; internal colour flow confirms tissue.",
+     "diseases": [
+      "Cystic ovarian neoplasm",
+      "Cystic renal cell carcinoma",
+      "Pancreatic IPMN / mucinous cystic neoplasm",
+      "Cystic papillary thyroid carcinoma"
+     ],
+     "report_example": "A vascular mural nodule of 8 mm is seen along the posterior wall of the cyst.",
+     "note": "Adherent clot or debris mimics a mural nodule but has no flow and may change on repositioning."
+    },
+    {
+     "term": "Papillary projection",
+     "definition": "In IOTA terminology, a solid projection into a cyst cavity from the cyst wall with height ≥3 mm.",
+     "hindi": "पैपिलरी प्रोजेक्शन यानी सिस्ट की दीवार से अंदर की ओर निकला ठोस उभार (≥3 mm); बॉर्डरलाइन या कैंसर ट्यूमर का संकेत।",
+     "appearance": "Finger-like or rounded solid excrescence from the cyst wall, may show flow.",
+     "diseases": [
+      "Borderline ovarian tumour",
+      "Serous cystadenofibroma",
+      "Ovarian carcinoma"
+     ],
+     "report_example": "A unilocular-solid cyst with three papillary projections (largest 9 mm) showing flow is seen in the left ovary.",
+     "note": "IOTA simple rules: ≥4 papillary structures is an M-feature (malignant)."
+    },
+    {
+     "term": "Wall thickening",
+     "definition": "Thickening of the wall of a hollow organ beyond normal; normal values depend on organ and distension.",
+     "hindi": "वॉल थिकनिंग यानी पित्ताशय, आँत या मूत्राशय की दीवार का सामान्य से मोटा होना।",
+     "appearance": "Thick, sometimes layered (striated) or hypoechoic wall.",
+     "diseases": [
+      "Gallbladder: acute/chronic cholecystitis, hepatitis, ascites, CHF, hypoalbuminaemia, adenomyomatosis, carcinoma",
+      "Bowel: Crohn's disease, TB, colitis, appendicitis, carcinoma",
+      "Bladder: cystitis, outlet obstruction, tumour"
+     ],
+     "report_example": "Gallbladder wall is diffusely thickened (6 mm) with pericholecystic fluid.",
+     "note": "Commonly quoted upper limits: GB wall 3 mm (fasting, distended); bowel wall about 3 mm; distended bladder wall about 3 mm. GB wall thickening is non-specific – a contracted post-prandial GB looks thick."
+    },
+    {
+     "term": "Perilesional oedema",
+     "definition": "Inflammatory swelling of tissue around a lesion.",
+     "hindi": "पेरिलीज़नल ओडीमा यानी गाँठ या संक्रमण के चारों ओर ऊतक में सूजन।",
+     "appearance": "Inflamed fat around a lesion appears hyperechoic and non-compressible; oedematous soft tissue shows hypoechoic strands; increased colour flow (hyperaemia) is common.",
+     "diseases": [
+      "Acute appendicitis (echogenic periappendiceal fat)",
+      "Abscess",
+      "Diverticulitis",
+      "Breast abscess / mastitis",
+      "Cellulitis"
+     ],
+     "report_example": "The inflamed appendix is surrounded by echogenic non-compressible fat and a small amount of free fluid.",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "Fluid & collections",
+   "terms": [
+    {
+     "term": "Free fluid",
+     "definition": "Fluid lying freely in a body cavity (usually the peritoneal cavity), not contained within a wall, so it collects in dependent recesses and shifts with position.",
+     "hindi": "फ्री फ्लूइड यानी पेट की गुहा में खुला पड़ा तरल, जो लेटने की स्थिति के अनुसार नीचे वाले हिस्सों में जमा होता है।",
+     "appearance": "Anechoic (or echogenic if blood/pus) fluid with angular margins outlining organs, in Morison's pouch, paracolic gutters, perisplenic space and pouch of Douglas.",
+     "diseases": [
+      "Ascites",
+      "Haemoperitoneum (trauma, ruptured ectopic)",
+      "Ruptured ovarian cyst",
+      "Perforation peritonitis",
+      "Physiological small pelvic fluid"
+     ],
+     "report_example": "Minimal free fluid is seen in the pouch of Douglas.",
+     "note": "A small amount of anechoic fluid in the pouch of Douglas can be physiological in women of reproductive age, especially after ovulation."
+    },
+    {
+     "term": "Ascites",
+     "definition": "Pathological accumulation of fluid in the peritoneal cavity.",
+     "hindi": "एसाइटिस यानी पेट की गुहा में असामान्य रूप से पानी भर जाना।",
+     "appearance": "Simple ascites: anechoic fluid with bowel loops floating centrally. Complex ascites: internal echoes, septations, thickened peritoneum or matted bowel (exudate, blood, malignancy, tuberculosis).",
+     "diseases": [
+      "Cirrhosis / portal hypertension",
+      "Congestive heart failure",
+      "Nephrotic syndrome",
+      "Peritoneal carcinomatosis",
+      "Abdominal tuberculosis",
+      "Hypoalbuminaemia"
+     ],
+     "report_example": "Moderate free fluid (ascites) is seen in the peritoneal cavity with fine internal echoes and thin septations.",
+     "note": "USG detects small volumes (commonly quoted as about 100 mL, less with dependent views); grading as minimal/mild/moderate/gross is subjective."
+    },
+    {
+     "term": "Effusion",
+     "definition": "Fluid within a normally potential or small space such as the pleural cavity, pericardial sac or a joint.",
+     "hindi": "इफ़्यूज़न यानी फेफड़े की झिल्ली, दिल की थैली या जोड़ जैसी बंद जगह में तरल भर जाना।",
+     "appearance": "Anechoic or echogenic fluid separating the layers of the space: above the diaphragm (pleural), around the heart (pericardial), distending a joint recess (joint).",
+     "diseases": [
+      "Pleural effusion",
+      "Pericardial effusion / tamponade",
+      "Knee or hip joint effusion",
+      "Hydrocele (tunica vaginalis fluid)"
+     ],
+     "report_example": "Moderate right pleural effusion is seen with underlying passive collapse of the lung.",
+     "note": "Echogenic, septated or loculated effusions suggest exudate, empyema or haemorrhage; anechoic effusions may be transudate or exudate."
+    },
+    {
+     "term": "Collection",
+     "definition": "A localised accumulation of fluid in an abnormal location, which may be sterile or infected.",
+     "hindi": "कलेक्शन यानी किसी एक जगह पर इकट्ठा हुआ तरल (ख़ून, मवाद, पित्त, पेशाब या लसीका)।",
+     "appearance": "Anechoic or complex fluid area with or without a wall; volume estimated as length × width × height × 0.52.",
+     "diseases": [
+      "Seroma",
+      "Haematoma",
+      "Abscess",
+      "Biloma",
+      "Urinoma",
+      "Lymphocele",
+      "Pseudocyst"
+     ],
+     "report_example": "A collection measuring 6.2 × 4.1 × 3.5 cm (volume about 46 mL) with internal echoes is seen in the right subhepatic space.",
+     "note": "Ultrasound cannot reliably tell sterile from infected fluid; aspiration is diagnostic."
+    },
+    {
+     "term": "Loculated collection",
+     "definition": "A collection walled off by adhesions or septa so that it does not move freely with change in position.",
+     "hindi": "लोक्युलेटेड कलेक्शन यानी झिल्लियों से घिरा, अलग-अलग खानों में बंटा तरल जो करवट बदलने पर नहीं खिसकता।",
+     "appearance": "Fluid with septa and convex or fixed margins that does not shift on repositioning.",
+     "diseases": [
+      "Empyema",
+      "Tubercular ascites or effusion",
+      "Post-operative collection",
+      "Pelvic abscess / tubo-ovarian abscess"
+     ],
+     "report_example": "A loculated pleural collection with multiple septations is seen in the right posterior costophrenic region – likely empyema.",
+     "note": "Septated pleural fluid often needs image-guided drainage rather than simple aspiration."
+    },
+    {
+     "term": "Haematoma",
+     "definition": "A localised collection of blood, changing in appearance with age.",
+     "hindi": "हीमेटोमा यानी एक जगह जमा हुआ ख़ून (रक्त का थक्का)।",
+     "appearance": "Acute: echogenic or isoechoic, may mimic solid tissue. Subacute (days): mixed, hypoechoic with septa or fluid–fluid levels. Chronic (weeks): anechoic with thin septa. No internal vascularity.",
+     "diseases": [
+      "Trauma (subcapsular liver/spleen/kidney)",
+      "Rectus sheath haematoma",
+      "Post-procedure (e.g. femoral puncture)",
+      "Muscle tear",
+      "Haemorrhagic ovarian cyst"
+     ],
+     "report_example": "A subcapsular crescentic heterogeneous collection measuring 1.2 cm in thickness along the lateral surface of the spleen, suggestive of subcapsular haematoma.",
+     "note": "Lack of colour flow helps distinguish an acute echogenic haematoma from a tumour."
+    },
+    {
+     "term": "Abscess",
+     "definition": "A localised collection of pus, usually with a wall of inflamed tissue.",
+     "hindi": "फोड़ा (abscess) यानी मवाद का एक जगह जमा होना, जिसकी दीवार में सूजन होती है।",
+     "appearance": "Hypoechoic or complex lesion with thick irregular wall, internal debris (may move), posterior enhancement, sometimes gas (bright foci with dirty shadowing/ring-down); peripheral hyperaemia but no central flow.",
+     "diseases": [
+      "Amoebic and pyogenic liver abscess",
+      "Breast abscess",
+      "Tubo-ovarian abscess",
+      "Psoas abscess",
+      "Appendicular abscess",
+      "Soft-tissue abscess"
+     ],
+     "report_example": "A 6.5 × 5.8 cm thick-walled hypoechoic lesion with internal debris and no internal vascularity is seen in segment VII of the liver – suggestive of liver abscess.",
+     "note": "Early (phlegmonous) abscess can appear solid; follow-up or CEUS shows the non-enhancing liquefied centre."
+    },
+    {
+     "term": "Debris",
+     "definition": "Particulate material suspended in or settled within fluid (cells, pus, blood clot, fibrin, crystals).",
+     "hindi": "डेब्रिस यानी तरल में तैरते या नीचे बैठे कण (मवाद, ख़ून के कण, कोशिकाएँ)।",
+     "appearance": "Echogenic particles that move or swirl, and settle in the dependent part forming a level.",
+     "diseases": [
+      "Cystitis (bladder debris)",
+      "Pyonephrosis",
+      "Abscess",
+      "Haemorrhagic cyst",
+      "Infected ascites"
+     ],
+     "report_example": "The urinary bladder shows mobile internal echoes/debris with mild wall thickening, suggestive of cystitis.",
+     "note": "Correlate with urine examination; side-lobe and slice-thickness artefacts can mimic debris."
+    },
+    {
+     "term": "Sludge",
+     "definition": "Biliary sludge: a mixture of particulate matter (cholesterol crystals, calcium bilirubinate granules) and mucus in bile.",
+     "hindi": "स्लज यानी पित्ताशय में गाढ़ा, कीचड़ जैसा पित्त; लंबे उपवास या गर्भावस्था में आम।",
+     "appearance": "Low-level, non-shadowing echoes layering in the dependent gallbladder, moving slowly with position change.",
+     "diseases": [
+      "Prolonged fasting / total parenteral nutrition",
+      "Pregnancy",
+      "Critical illness",
+      "Ceftriaxone therapy",
+      "Biliary stasis"
+     ],
+     "report_example": "Echogenic non-shadowing sludge is seen in the dependent part of the gallbladder; no calculus.",
+     "note": "Pseudo-sludge from side-lobe or slice-thickness artefact disappears when the plane or position is changed."
+    },
+    {
+     "term": "Sludge ball (tumefactive sludge)",
+     "definition": "Sludge aggregated into a rounded, mass-like (tumefactive) clump in the gallbladder.",
+     "hindi": "स्लज बॉल यानी पित्त का गाढ़ा कीचड़ जो गोले या गाँठ की तरह दिखता है; यह ट्यूमर जैसा लग सकता है।",
+     "appearance": "Rounded echogenic non-shadowing mass, no internal colour flow, slowly moves or changes shape with position.",
+     "diseases": [
+      "Biliary stasis",
+      "Fasting",
+      "Pregnancy"
+     ],
+     "report_example": "A non-shadowing echogenic mass-like aggregate without internal vascularity is seen in the GB fundus, shifting on decubitus position – tumefactive sludge.",
+     "note": "Mimics gallbladder polyp or carcinoma; follow-up scan shows change."
+    },
+    {
+     "term": "Fluid–fluid level",
+     "definition": "A horizontal interface between two fluids of different echogenicity within a space, with the denser component in the dependent part.",
+     "hindi": "फ्लूइड-फ्लूइड लेवल यानी एक ही थैली में दो अलग तरलों के बीच सीधी आड़ी रेखा, जैसे ख़ून की कोशिकाएँ नीचे बैठना।",
+     "appearance": "Straight horizontal line; lower layer more echogenic; shifts with position.",
+     "diseases": [
+      "Haemorrhage (haematocrit effect)",
+      "Haemorrhagic cyst",
+      "Abscess with layering pus",
+      "Aneurysmal bone cyst (more typical on MRI/CT)"
+     ],
+     "report_example": "The cyst shows a fluid–fluid level with dependent echogenic component, suggestive of haemorrhage.",
+     "note": ""
+    },
+    {
+     "term": "Fat–fluid level",
+     "definition": "Layering of fat (which floats) on top of watery fluid.",
+     "hindi": "फैट-फ्लूइड लेवल यानी चर्बी ऊपर तैरती है और पानी नीचे, बीच में आड़ी रेखा बनती है।",
+     "appearance": "Echogenic fat layer floating non-dependently above anechoic or hypoechoic fluid.",
+     "diseases": [
+      "Mature cystic teratoma (dermoid)",
+      "Lipohaemarthrosis (intra-articular fracture)"
+     ],
+     "report_example": "A cystic adnexal lesion with an echogenic fat–fluid level and a hyperechoic nodule with shadowing is seen – suggestive of dermoid.",
+     "note": "In the knee, a fat–fluid level in the suprapatellar recess indicates lipohaemarthrosis; X-ray shows the corresponding fat–blood interface."
+    },
+    {
+     "term": "Layering",
+     "definition": "Settling of echogenic material in the dependent part of a fluid-filled structure under gravity.",
+     "hindi": "लेयरिंग यानी तरल के अंदर भारी कणों का नीचे की ओर परत बनाकर बैठ जाना।",
+     "appearance": "Echogenic dependent layer with a flat upper surface that shifts when the patient changes position.",
+     "diseases": [
+      "Gallbladder sludge or small stones",
+      "Pus in abscess or pyonephrosis",
+      "Blood in haemorrhagic cyst",
+      "Debris in bladder"
+     ],
+     "report_example": "Layering echogenic debris is seen in the dependent part of the dilated pelvicalyceal system – pyonephrosis likely.",
+     "note": "Re-scanning in decubitus or erect position proves that material layers and moves."
+    },
+    {
+     "term": "Mobile echogenic focus",
+     "definition": "A bright focus that moves to the dependent part with change in the patient's position.",
+     "hindi": "गतिशील इकोजेनिक फोकस यानी चमकीला बिंदु जो करवट बदलने पर नीचे की ओर खिसक जाए; यह पथरी का पक्का संकेत है।",
+     "appearance": "Bright focus with or without posterior shadowing that 'rolls' to the new dependent position.",
+     "diseases": [
+      "Gallstones",
+      "Bladder calculus",
+      "Fungal ball",
+      "Blood clot"
+     ],
+     "report_example": "Multiple mobile echogenic foci with posterior acoustic shadowing are seen in the gallbladder lumen – cholelithiasis.",
+     "note": "Mobility separates a stone from a polyp (fixed); a stone impacted in the GB neck is non-mobile."
+    },
+    {
+     "term": "Non-shadowing echogenic focus",
+     "definition": "An echogenic focus without posterior acoustic shadowing.",
+     "hindi": "नॉन-शैडोइंग इकोजेनिक फोकस यानी ऐसा चमकीला बिंदु जिसके पीछे काली छाया न हो।",
+     "appearance": "Bright focus without shadow; may or may not move.",
+     "diseases": [
+      "Gallbladder polyp (fixed)",
+      "Very small stones (<3 mm)",
+      "Sludge",
+      "Echogenic intracardiac focus",
+      "Tiny renal calculi"
+     ],
+     "report_example": "A 4 mm non-shadowing, non-mobile echogenic focus attached to the GB wall – likely polyp.",
+     "note": "Small stones may only shadow when placed in the focal zone with a higher-frequency probe; harmonic imaging and twinkling artefact help."
+    },
+    {
+     "term": "Morison's pouch",
+     "definition": "The hepatorenal recess between the posterior surface of the right lobe of liver and the right kidney; the most dependent part of the upper abdominal peritoneal cavity in the supine patient.",
+     "hindi": "मॉरिसन पाउच यानी यकृत और दाईं किडनी के बीच की जगह; लेटे मरीज़ में पेट के ऊपरी हिस्से का तरल सबसे पहले यहाँ जमा होता है।",
+     "appearance": "Normally the liver and kidney surfaces are in contact; fluid appears as an anechoic or echogenic stripe between them.",
+     "diseases": [
+      "Haemoperitoneum in trauma (FAST)",
+      "Ascites",
+      "Ruptured ectopic pregnancy (large bleed)",
+      "Perforation"
+     ],
+     "report_example": "Free fluid is seen in Morison's pouch and pelvis (FAST positive).",
+     "note": "The RUQ (hepatorenal) view is the most sensitive single FAST window."
+    },
+    {
+     "term": "Pouch of Douglas",
+     "definition": "The rectouterine pouch: peritoneal recess between the uterus and rectum, the most dependent part of the peritoneal cavity in females. In males the equivalent is the rectovesical pouch.",
+     "hindi": "पाउच ऑफ़ डगलस यानी गर्भाशय और मलाशय के बीच की जगह; महिलाओं में पेट का सबसे निचला हिस्सा जहाँ तरल सबसे पहले जमा होता है।",
+     "appearance": "Fluid seen behind the uterus/posterior fornix on TAS or TVS.",
+     "diseases": [
+      "Ruptured ectopic pregnancy (echogenic fluid/clot)",
+      "Ruptured haemorrhagic cyst",
+      "Pelvic inflammatory disease",
+      "Ascites",
+      "Endometriosis (obliteration)"
+     ],
+     "report_example": "Moderate echogenic free fluid with clots is seen in the pouch of Douglas, suggestive of haemoperitoneum.",
+     "note": "Echogenic fluid in the POD in a woman with positive pregnancy test and no intrauterine pregnancy is highly suspicious of ectopic pregnancy."
+    }
+   ]
+  },
+  {
+   "title": "Artefacts",
+   "terms": [
+    {
+     "term": "Acoustic shadowing",
+     "definition": "Absence (or marked reduction) of echoes deep to a structure that strongly reflects or absorbs sound.",
+     "hindi": "एकॉस्टिक शैडो यानी किसी कड़ी चीज़ (पथरी, हड्डी, हवा) के पीछे की काली छाया, क्योंकि ध्वनि आगे नहीं जा पाती।",
+     "appearance": "Dark band extending deep to the structure.",
+     "diseases": [
+      "Gallstones and renal calculi",
+      "Calcification",
+      "Bone",
+      "Bowel gas",
+      "Fibrotic tumours (scirrhous breast carcinoma)",
+      "Fibroid (venetian-blind shadowing)"
+     ],
+     "report_example": "A 12 mm echogenic calculus with posterior acoustic shadowing is seen in the lower calyx of the left kidney.",
+     "note": "Shadowing helps confirm stones but hides structures behind them."
+    },
+    {
+     "term": "Clean vs dirty shadowing",
+     "definition": "Clean shadowing: sharp, uniformly anechoic shadow behind stones, calcium or bone (mainly absorption). Dirty shadowing: grey, hazy shadow containing reverberation echoes behind gas (mainly reflection).",
+     "hindi": "क्लीन शैडो (साफ़ काली छाया) पथरी या हड्डी के पीछे; डर्टी शैडो (धुंधली, स्लेटी छाया) हवा/गैस के पीछे।",
+     "appearance": "Clean: black, well-defined band. Dirty: grey band with internal streaks.",
+     "diseases": [
+      "Clean: gallstones, renal stones, bone",
+      "Dirty: bowel gas, emphysematous cholecystitis/pyelonephritis, gas-containing abscess, pneumobilia"
+     ],
+     "report_example": "Echogenic foci with dirty posterior shadowing are seen in the gallbladder wall, suggesting intramural gas (emphysematous cholecystitis).",
+     "note": "The distinction is not absolute; it helps separate a gas-filled bowel loop from a stone."
+    },
+    {
+     "term": "Posterior acoustic enhancement",
+     "definition": "Increased brightness of tissue deep to a structure that attenuates sound less than surrounding tissue (also called increased through-transmission).",
+     "hindi": "पोस्टीरियर एन्हांसमेंट यानी तरल (सिस्ट) के पीछे ज़्यादा चमकीला हिस्सा, क्योंकि तरल ध्वनि को कम रोकता है।",
+     "appearance": "Bright band deep to a fluid-filled or low-attenuation structure.",
+     "diseases": [
+      "Simple cysts",
+      "Gallbladder and bladder",
+      "Abscess",
+      "Some solid lesions: lymphoma, fibroadenoma, some cancers (medullary, mucinous breast carcinoma)"
+     ],
+     "report_example": "The lesion is anechoic with posterior acoustic enhancement, consistent with a cyst.",
+     "note": "Enhancement supports but does not prove a cyst; some solid lesions enhance and small cysts may not."
+    },
+    {
+     "term": "Distal acoustic enhancement",
+     "definition": "Exactly the same phenomenon as posterior acoustic enhancement: 'distal' (farther from the probe) and 'posterior' (deep to the lesion in a supine scan) are used interchangeably.",
+     "hindi": "डिस्टल एन्हांसमेंट और पोस्टीरियर एन्हांसमेंट एक ही चीज़ है—सिस्ट/तरल के पीछे की चमक।",
+     "appearance": "Bright band deep to fluid.",
+     "diseases": [
+      "Same as posterior acoustic enhancement"
+     ],
+     "report_example": "Distal acoustic enhancement is noted behind the lesion.",
+     "note": "Term 'distal' is often preferred because 'posterior' may not be anatomically posterior when scanning from the back or side."
+    },
+    {
+     "term": "Reverberation artefact",
+     "definition": "Multiple equally spaced false echoes produced when sound bounces back and forth between two strong parallel reflectors (e.g. probe face and a strong interface).",
+     "hindi": "रिवर्बरेशन यानी ध्वनि का दो सतहों के बीच बार-बार टकराना, जिससे बराबर दूरी पर कई नकली रेखाएँ बनती हैं।",
+     "appearance": "Repeating parallel lines at equal intervals, fading with depth; may fill the near part of bladder, gallbladder or cysts with false echoes.",
+     "diseases": [
+      "Lung A-lines (normal aerated lung)",
+      "Pseudo-echoes in anterior bladder/GB",
+      "Needles and metallic foreign bodies"
+     ],
+     "report_example": "Reverberation artefacts are noted in the anterior part of the urinary bladder; no true intravesical lesion.",
+     "note": "Reduce by changing angle, using harmonic imaging or a different window."
+    },
+    {
+     "term": "Comet-tail artefact",
+     "definition": "A form of reverberation from very closely spaced reflectors producing a short, tapering, bright trail of echoes deep to a small strong reflector.",
+     "hindi": "कॉमेट-टेल यानी किसी छोटे चमकीले बिंदु के पीछे पूँछ जैसी घटती हुई चमकीली लकीर।",
+     "appearance": "Short bright tapering tail (like a comet) behind an echogenic focus.",
+     "diseases": [
+      "Gallbladder adenomyomatosis (cholesterol crystals in Rokitansky–Aschoff sinuses)",
+      "Colloid in benign thyroid nodules",
+      "Surgical clips and metal",
+      "Calcifications"
+     ],
+     "report_example": "Multiple echogenic foci with comet-tail artefacts are seen in the thickened GB fundal wall – adenomyomatosis.",
+     "note": "In thyroid, large comet-tail artefacts in a cystic nodule indicate colloid (benign); do not confuse with punctate microcalcifications."
+    },
+    {
+     "term": "Ring-down artefact",
+     "definition": "A continuous long streak of echoes deep to gas, believed to arise from resonance of fluid trapped between small gas bubbles.",
+     "hindi": "रिंग-डाउन यानी गैस के बुलबुलों के पीछे दूर तक जाती लगातार चमकीली लकीर।",
+     "appearance": "Long, non-tapering bright line extending deep from a gas focus.",
+     "diseases": [
+      "Bowel gas",
+      "Pneumobilia",
+      "Emphysematous cholecystitis",
+      "Gas in abscess",
+      "Portal venous gas"
+     ],
+     "report_example": "Echogenic foci with ring-down artefact are seen in the non-dependent intrahepatic ducts, suggestive of pneumobilia.",
+     "note": "Pneumobilia lies in ducts and is non-dependent and central; portal venous gas is peripheral and moves with blood flow."
+    },
+    {
+     "term": "Mirror-image artefact",
+     "definition": "Duplication of a structure on the far side of a strong, smooth reflector (classically the diaphragm–lung interface).",
+     "hindi": "मिरर इमेज यानी डायाफ्राम जैसे चिकने चमकीले परदे के उस पार अंग की नकली परछाईं।",
+     "appearance": "Liver tissue or a liver lesion appears above the diaphragm; colour Doppler mirror of the subclavian artery.",
+     "diseases": [
+      "Normal finding above the diaphragm"
+     ],
+     "report_example": "Normal mirror-image artefact of the liver is seen above the right hemidiaphragm; no pleural effusion.",
+     "note": "Loss of the mirror image and an anechoic space above the diaphragm indicate pleural effusion."
+    },
+    {
+     "term": "Side-lobe artefact",
+     "definition": "False echoes produced by weaker secondary beams directed away from the main beam axis, displayed as if they came from the main beam.",
+     "hindi": "साइड-लोब आर्टिफ़ैक्ट यानी मुख्य बीम के बगल की कमज़ोर बीम से बनी नकली गूँज, जो तरल में कचरा (debris) जैसी लगती है।",
+     "appearance": "Low-level echoes in anechoic structures (bladder, GB, cysts) near strong reflectors, mimicking sludge or debris.",
+     "diseases": [
+      "Pseudo-sludge in GB",
+      "Pseudo-debris in bladder"
+     ],
+     "report_example": "Low-level echoes in the bladder disappear on changing probe angle (side-lobe artefact); no true debris.",
+     "note": "Changes or disappears when the probe angle or position is altered; true debris layers and moves."
+    },
+    {
+     "term": "Refraction / edge shadowing",
+     "definition": "Bending of the beam at an interface between tissues with different sound speeds. At curved edges this causes thin shadows (edge or critical-angle shadowing); refraction can also produce duplicated images.",
+     "hindi": "रिफ़्रैक्शन यानी ध्वनि का मुड़ जाना; गोल चीज़ों के किनारों के पीछे पतली काली छाया और कभी-कभी दोहरी तस्वीर बनती है।",
+     "appearance": "Thin shadows from both lateral edges of round fluid-filled structures; duplication of deep structures (e.g. aorta, gestational sac) through the rectus muscles.",
+     "diseases": [
+      "Cysts",
+      "Gallbladder neck",
+      "Testis",
+      "Fetal skull",
+      "Duplicated gestational sac (rectus refraction)"
+     ],
+     "report_example": "Edge (refraction) shadowing is noted at the gallbladder neck; no calculus is seen.",
+     "note": "Edge shadows must not be mistaken for stones; duplication artefact can mimic twin or ectopic pregnancy."
+    },
+    {
+     "term": "Anisotropy",
+     "definition": "Dependence of echogenicity on the angle of insonation; tendons, ligaments and nerves appear bright only when the beam is perpendicular to their fibres.",
+     "hindi": "एनाइसोट्रॉपी यानी कोण बदलने पर टेंडन/लिगामेंट का काला दिख जाना; प्रोब सीधा करने पर फिर चमकीला।",
+     "appearance": "Normally bright fibrillar tendon becomes hypoechoic when the beam is oblique.",
+     "diseases": [
+      "Rotator cuff and biceps tendons",
+      "Achilles tendon",
+      "Ligaments",
+      "Peripheral nerves"
+     ],
+     "report_example": "Focal hypoechogenicity of the supraspinatus tendon resolves on probe angulation (anisotropy); no tear is seen.",
+     "note": "May mimic tendinopathy or tear; heel–toe the probe to keep the beam perpendicular. It can also help separate tendon from surrounding fat/nerve."
+    },
+    {
+     "term": "Twinkling artefact",
+     "definition": "Rapidly changing mixed-colour (mosaic) signal seen on colour Doppler deep to a rough, strongly reflecting surface.",
+     "hindi": "ट्विंकलिंग आर्टिफ़ैक्ट यानी कलर डॉप्लर में पथरी के पीछे टिमटिमाते रंग; छोटी पथरी पहचानने में मददगार।",
+     "appearance": "Colour 'comet' of alternating red and blue behind a calculus or calcification, with noise on spectral Doppler.",
+     "diseases": [
+      "Renal and ureteric calculi",
+      "Bladder stones",
+      "Calcifications",
+      "Encrusted stents"
+     ],
+     "report_example": "A 4 mm echogenic focus showing twinkling artefact is seen at the right vesicoureteric junction – likely calculus.",
+     "note": "Machine- and setting-dependent; useful when shadowing is absent but not perfectly specific."
+    },
+    {
+     "term": "Slice-thickness (partial-volume) artefact",
+     "definition": "False echoes caused by the finite thickness of the beam in the elevational plane: echoes from tissue just outside the plane are averaged into the image.",
+     "hindi": "स्लाइस-थिकनेस आर्टिफ़ैक्ट यानी बीम की मोटाई के कारण पास के ऊतक की गूँज तरल के अंदर दिख जाना।",
+     "appearance": "Low-level echoes in anechoic structures (pseudo-sludge in GB, pseudo-debris in bladder or cysts), especially near curved walls; apparent wall thickening.",
+     "diseases": [
+      "Pseudo-sludge",
+      "Pseudo-debris in cysts"
+     ],
+     "report_example": "Apparent echoes in the gallbladder lumen disappear on changing the scan plane (artefactual); no sludge.",
+     "note": "Disappears when scanning in a different plane or with the area in the focal zone; true sludge layers dependently."
+    },
+    {
+     "term": "Speed-displacement (propagation-speed) artefact",
+     "definition": "Mis-positioning of echoes because the machine assumes a sound speed of 1540 m/s. In slower tissue such as fat (about 1450 m/s) echoes return late and deeper structures are displayed too deep.",
+     "hindi": "स्पीड-डिस्प्लेसमेंट यानी चर्बी में ध्वनि धीमी चलने से पीछे की चीज़ (जैसे डायाफ्राम) टूटी या खिसकी हुई दिखना।",
+     "appearance": "Apparent step or break in the diaphragm or a deep interface behind a fatty lesion; a needle may appear bent.",
+     "diseases": [
+      "Hepatic lipoma or angiomyolipoma",
+      "Focal fatty infiltration",
+      "Thick subcutaneous fat"
+     ],
+     "report_example": "A hyperechoic liver lesion with apparent discontinuity of the diaphragm behind it (speed-displacement artefact) is seen, suggesting fat content.",
+     "note": "A 'broken' diaphragm behind a hyperechoic liver lesion suggests that the lesion contains fat."
+    }
+   ]
+  },
+  {
+   "title": "Doppler",
+   "terms": [
+    {
+     "term": "Colour Doppler",
+     "definition": "Doppler mode that displays the mean velocity and direction of flow as colours superimposed on the B-mode image within a colour box.",
+     "hindi": "कलर डॉप्लर यानी B-mode तस्वीर पर रंगों से ख़ून के बहाव की दिशा और गति दिखाना।",
+     "appearance": "By the usual map, flow toward the probe is red and away is blue (BART: Blue Away, Red Towards); brighter shades mean higher velocity.",
+     "diseases": [
+      "DVT",
+      "Torsion",
+      "Vascular tumours",
+      "Portal hypertension",
+      "Carotid stenosis"
+     ],
+     "report_example": "On colour Doppler the main portal vein shows normal hepatopetal flow.",
+     "note": "Red/blue indicates direction relative to the probe, not artery versus vein."
+    },
+    {
+     "term": "Power Doppler",
+     "definition": "Doppler mode that displays the amplitude (strength/power) of the Doppler signal rather than velocity and direction.",
+     "hindi": "पावर डॉप्लर धीमे और कम बहाव को भी ज़्यादा संवेदनशीलता से दिखाता है, पर दिशा नहीं बताता।",
+     "appearance": "Single-hue (usually orange) map of flow; more sensitive for slow, low-volume flow; little angle dependence; no aliasing.",
+     "diseases": [
+      "Testicular torsion vs orchitis",
+      "Ovarian torsion",
+      "Synovitis (rheumatoid arthritis)",
+      "Thyroid nodule vascularity",
+      "Lymph node hilum"
+     ],
+     "report_example": "Power Doppler shows absent intratesticular flow on the right with normal flow on the left.",
+     "note": "Very sensitive to motion (flash) artefact; conventional power Doppler gives no direction information."
+    },
+    {
+     "term": "Spectral Doppler",
+     "definition": "Display of the range of velocities within a sample volume against time as a waveform (spectrum), allowing measurement of velocities and indices.",
+     "hindi": "स्पेक्ट्रल डॉप्लर में किसी एक नस/धमनी के अंदर बहाव की गति का ग्राफ़ (waveform) बनता है, जिससे PSV, EDV, RI नापे जाते हैं।",
+     "appearance": "Waveform with time on the horizontal axis and velocity on the vertical axis; flow toward the probe above the baseline.",
+     "diseases": [
+      "Carotid stenosis",
+      "Renal artery stenosis",
+      "Fetal growth restriction (umbilical artery)",
+      "Portal hypertension"
+     ],
+     "report_example": "Spectral Doppler of the right ICA shows PSV 260 cm/s and EDV 110 cm/s.",
+     "note": "When combined with B-mode it is called duplex; with colour it is triplex."
+    },
+    {
+     "term": "Pulsed-wave vs continuous-wave Doppler",
+     "definition": "Pulsed-wave (PW): one crystal group alternately transmits and receives, sampling flow at a chosen depth (range-gated) but limited by aliasing. Continuous-wave (CW): separate crystals transmit and receive continuously, measuring very high velocities without aliasing but without depth localisation.",
+     "hindi": "PW डॉप्लर एक तय गहराई पर बहाव नापता है पर तेज़ गति पर गड़बड़ (aliasing) होती है; CW बहुत तेज़ गति नाप सकता है पर गहराई नहीं बताता।",
+     "appearance": "PW: waveform from a small sample gate on a vessel. CW: waveform of all flow along the beam line.",
+     "diseases": [
+      "PW: routine vascular and obstetric Doppler",
+      "CW: severe valvular stenosis/regurgitation jets (echocardiography)"
+     ],
+     "report_example": "Pulsed-wave spectral Doppler of the umbilical artery was obtained from a free loop of cord.",
+     "note": "Most general radiology Doppler is PW; CW is mainly used in echocardiography and pencil probes."
+    },
+    {
+     "term": "Doppler shift",
+     "definition": "Change in frequency of sound reflected from moving blood: Δf = 2 f₀ v cos θ / c, where f₀ is transmitted frequency, v velocity, θ angle of insonation and c speed of sound.",
+     "hindi": "डॉप्लर शिफ़्ट यानी चलते ख़ून से टकराकर लौटी ध्वनि की आवृत्ति में बदलाव; इसी से गति मापी जाती है।",
+     "appearance": "Not seen directly; converted into colour, waveform and audible sound.",
+     "diseases": [],
+     "report_example": "",
+     "note": "The shift is maximal when flow is parallel to the beam and zero when perpendicular (cos 90° = 0)."
+    },
+    {
+     "term": "Angle of insonation",
+     "definition": "The angle between the ultrasound beam and the direction of blood flow.",
+     "hindi": "एंगल ऑफ़ इन्सोनेशन यानी अल्ट्रासाउंड बीम और ख़ून के बहाव के बीच का कोण; गति नापते समय यह 60° या कम होना चाहिए।",
+     "appearance": "Angle-correction cursor is aligned parallel to the vessel wall or flow jet.",
+     "diseases": [],
+     "report_example": "Velocities were measured with angle correction ≤60°.",
+     "note": "At 90° no Doppler shift is detected (vessel may falsely appear to have no flow). Above 60° small angle errors cause large velocity errors."
+    },
+    {
+     "term": "PRF / scale",
+     "definition": "Pulse repetition frequency: number of pulses sent per second in Doppler mode; it sets the velocity scale. The highest frequency shift measurable without aliasing (Nyquist limit) is PRF/2.",
+     "hindi": "PRF/स्केल से तय होता है कि मशीन कितनी गति तक सही नाप सकती है; धीमे बहाव के लिए कम और तेज़ बहाव के लिए ज़्यादा स्केल रखें।",
+     "appearance": "Low scale shows slow flow but aliases easily; high scale avoids aliasing but may miss slow flow.",
+     "diseases": [
+      "Low scale: venous flow, testis, ovary, thyroid",
+      "High scale: stenotic jets"
+     ],
+     "report_example": "Colour Doppler was optimised with low PRF (scale) to assess intratesticular flow.",
+     "note": "A falsely 'absent flow' in torsion assessment may be due to a scale set too high."
+    },
+    {
+     "term": "Aliasing",
+     "definition": "Misrepresentation of velocity when the Doppler shift exceeds the Nyquist limit (PRF/2).",
+     "hindi": "एलियासिंग यानी बहाव मशीन की नापने की सीमा से तेज़ होने पर रंग या ग्राफ़ का उल्टा दिखना।",
+     "appearance": "Spectral: peaks are cut off and wrap around below the baseline. Colour: colour wraps from bright red/yellow directly to bright blue/cyan without a black band; focal aliasing marks a high-velocity jet.",
+     "diseases": [
+      "Arterial stenosis (focal aliasing)",
+      "AV fistula",
+      "Pseudoaneurysm neck"
+     ],
+     "report_example": "Focal colour aliasing is seen at the origin of the left renal artery with PSV 290 cm/s, suggestive of significant stenosis.",
+     "note": "Correct by raising PRF/scale, lowering the baseline, using a lower-frequency probe, increasing the angle (within 60°) or using CW."
+    },
+    {
+     "term": "Peak systolic velocity (PSV)",
+     "definition": "The highest flow velocity measured during systole on a spectral waveform.",
+     "hindi": "PSV यानी हृदय के सिकुड़ने (systole) के समय ख़ून की सबसे ज़्यादा गति; सँकरी धमनी में यह बढ़ जाती है।",
+     "appearance": "Highest point of the systolic peak.",
+     "diseases": [
+      "Carotid stenosis",
+      "Renal artery stenosis",
+      "Peripheral arterial disease",
+      "Fetal anaemia (MCA PSV)"
+     ],
+     "report_example": "Left ICA PSV is 140 cm/s, consistent with 50–69% stenosis (SRU criteria).",
+     "note": "SRU 2003 ICA criteria: PSV <125 cm/s (<50% stenosis), 125–230 cm/s (50–69%), >230 cm/s (≥70%). MCA PSV >1.5 MoM suggests fetal anaemia."
+    },
+    {
+     "term": "End-diastolic velocity (EDV)",
+     "definition": "Flow velocity at the end of diastole, just before the next systolic upstroke; reflects downstream (peripheral) resistance.",
+     "hindi": "EDV यानी डायस्टोल के अंत में ख़ून की गति; यह आगे की नलियों के प्रतिरोध को दर्शाती है।",
+     "appearance": "Lowest point of the waveform just before the next systolic rise.",
+     "diseases": [
+      "Severe carotid stenosis (raised EDV)",
+      "Fetal growth restriction (absent or reversed umbilical artery EDF)",
+      "Renal parenchymal disease (reduced EDV)"
+     ],
+     "report_example": "Umbilical artery shows absent end-diastolic flow.",
+     "note": "In SRU carotid criteria, ICA EDV >100 cm/s supports ≥70% stenosis."
+    },
+    {
+     "term": "Resistive index (RI)",
+     "definition": "RI = (PSV − EDV) / PSV. A measure of resistance to flow in the vascular bed distal to the point of measurement.",
+     "hindi": "RI यानी रेज़िस्टिव इंडेक्स; यह बताता है कि आगे की नलियों में ख़ून बहने में कितनी रुकावट है। किडनी में सामान्य RI 0.70 से कम।",
+     "appearance": "Calculated automatically from the spectral waveform.",
+     "diseases": [
+      "Raised renal RI: acute obstruction, medical renal disease, acute tubular necrosis, transplant rejection",
+      "Low RI: downstream of stenosis (tardus-parvus), AV fistula",
+      "Ovarian/tumour vessels (low RI, non-specific)"
+     ],
+     "report_example": "Intrarenal arterial RI measures 0.62 on the right and 0.78 on the left.",
+     "note": "Normal adult intrarenal RI is commonly quoted as <0.70. RI is normally higher in young children and is affected by heart rate, age and vascular compliance, so it is non-specific."
+    },
+    {
+     "term": "Pulsatility index (PI)",
+     "definition": "PI = (PSV − EDV) / mean velocity (time-averaged maximum velocity). Used mainly in obstetric and transcranial Doppler.",
+     "hindi": "PI यानी पल्सैटिलिटी इंडेक्स; गर्भ में नाल (umbilical artery), दिमाग़ की धमनी (MCA) और गर्भाशय धमनी की जाँच में उपयोग।",
+     "appearance": "Calculated from the traced spectral waveform.",
+     "diseases": [
+      "Fetal growth restriction (raised umbilical artery PI, low MCA PI)",
+      "Pre-eclampsia risk (raised uterine artery PI)"
+     ],
+     "report_example": "Umbilical artery PI is above the 95th centile for gestational age; MCA PI is below the 5th centile.",
+     "note": "Cerebroplacental ratio (CPR) = MCA PI ÷ UA PI; a low CPR suggests fetal brain-sparing."
+    },
+    {
+     "term": "S/D ratio",
+     "definition": "Systolic/diastolic ratio = PSV ÷ EDV, classically used for the umbilical artery.",
+     "hindi": "S/D अनुपात यानी सिस्टोलिक और डायस्टोलिक गति का अनुपात; नाल की धमनी में गर्भ बढ़ने के साथ घटता है।",
+     "appearance": "Calculated from the umbilical artery waveform.",
+     "diseases": [
+      "Placental insufficiency / fetal growth restriction"
+     ],
+     "report_example": "Umbilical artery S/D ratio is 2.4, within normal limits for gestational age.",
+     "note": "Normally decreases with advancing gestation; a value >3 after about 30 weeks is commonly quoted as abnormal. It becomes infinite when diastolic flow is absent, so PI is now preferred."
+    },
+    {
+     "term": "Tardus-parvus waveform",
+     "definition": "'Tardus' = slow (prolonged systolic acceleration time); 'parvus' = small (low, rounded systolic peak). Seen downstream of a significant proximal stenosis.",
+     "hindi": "टार्डस-पार्वस यानी धीमी और छोटी तरंग; आगे कहीं धमनी के सँकरे होने के बाद ऐसा बहाव दिखता है।",
+     "appearance": "Slow, sloping systolic upstroke with delayed, rounded, low peak.",
+     "diseases": [
+      "Renal artery stenosis (intrarenal arteries)",
+      "Transplant renal or hepatic artery stenosis",
+      "Severe aortic valve stenosis (bilateral carotid)",
+      "Proximal peripheral arterial occlusion"
+     ],
+     "report_example": "Intrarenal arteries on the left show tardus-parvus waveforms with acceleration time 0.11 s, suggesting proximal renal artery stenosis.",
+     "note": "Acceleration time >0.07 s is a commonly quoted abnormal cut-off (values vary)."
+    },
+    {
+     "term": "Spectral broadening",
+     "definition": "Filling-in of the normally clear 'spectral window' under the systolic peak due to a wider range of velocities (disturbed or turbulent flow).",
+     "hindi": "स्पेक्ट्रल ब्रॉडनिंग यानी ग्राफ़ में चोटी के नीचे की खाली जगह भर जाना; सँकरी धमनी में अशांत बहाव का संकेत।",
+     "appearance": "Spectral window below the systolic peak is filled with signal.",
+     "diseases": [
+      "Arterial stenosis",
+      "Post-stenotic turbulence",
+      "Tortuous vessels"
+     ],
+     "report_example": "Marked spectral broadening is seen distal to the stenosis.",
+     "note": "Can be artefactual from high Doppler gain, a large sample volume or placing the gate near the vessel wall."
+    },
+    {
+     "term": "Triphasic / biphasic / monophasic waveform",
+     "definition": "Descriptions of arterial (and hepatic venous) waveform shape. Triphasic: forward systolic flow, brief reversal in early diastole, then small forward late-diastolic flow. Biphasic: forward then reverse (loss of the third component). Monophasic: flow in one direction only.",
+     "hindi": "ट्राइफेज़िक (तीन हिस्सों वाली) तरंग सामान्य हाथ-पैर की धमनी में; मोनोफेज़िक तरंग रुकावट के बाद या कम प्रतिरोध वाले अंग में दिखती है।",
+     "appearance": "Triphasic: sharp peak with a dip below baseline. Monophasic: single rounded forward wave (dampened distal to obstruction) or continuous forward flow with high diastolic flow (low-resistance beds).",
+     "diseases": [
+      "Monophasic peripheral arterial waveform distal to significant stenosis/occlusion (PAD)",
+      "Monophasic hepatic vein waveform in cirrhosis, fatty liver, Budd–Chiari"
+     ],
+     "report_example": "Triphasic waveforms are seen in the right common femoral, popliteal and posterior tibial arteries; monophasic dampened waveforms are seen in the left popliteal artery.",
+     "note": "Monophasic low-resistance flow is normal in the ICA, renal and hepatic arteries and in hyperaemic limbs (after exercise or with infection). Normal hepatic veins are triphasic/pulsatile."
+    },
+    {
+     "term": "Hepatopetal / hepatofugal flow",
+     "definition": "Hepatopetal: portal venous flow toward the liver (normal). Hepatofugal: flow away from the liver (reversed).",
+     "hindi": "हेपेटोपीटल यानी पोर्टल नस में ख़ून का यकृत की ओर बहना (सामान्य); हेपेटोफ्यूगल यानी उल्टा, यकृत से दूर बहना।",
+     "appearance": "Normal portal vein: continuous, mildly phasic flow toward the liver. Hepatofugal: flow coded opposite to the hepatic artery.",
+     "diseases": [
+      "Advanced portal hypertension / cirrhosis (hepatofugal)",
+      "Portosystemic shunts",
+      "Arterioportal fistula"
+     ],
+     "report_example": "The main portal vein is dilated (14 mm) and shows hepatofugal flow, consistent with portal hypertension.",
+     "note": "Normal main portal vein velocity is commonly quoted as about 15–40 cm/s; values vary between sources."
+    },
+    {
+     "term": "Phasicity",
+     "definition": "Normal variation of venous flow with respiration (lower-limb veins) and with the cardiac cycle (central veins).",
+     "hindi": "फेज़िसिटी यानी साँस लेने-छोड़ने के साथ नस में बहाव का घटना-बढ़ना; यह न दिखे तो ऊपर कहीं रुकावट हो सकती है।",
+     "appearance": "Common femoral vein flow decreases with inspiration and increases with expiration.",
+     "diseases": [
+      "Loss of phasicity: proximal iliac vein/IVC thrombosis or compression (e.g. pelvic mass)",
+      "Pulsatile femoral venous flow: right heart failure, tricuspid regurgitation, fluid overload"
+     ],
+     "report_example": "Common femoral vein flow on the left is continuous and non-phasic, raising the possibility of proximal iliac venous obstruction.",
+     "note": "Compare both sides; bilateral loss can be due to raised intra-abdominal pressure."
+    },
+    {
+     "term": "Augmentation",
+     "definition": "Increase in venous flow velocity when the limb is squeezed distal to the probe.",
+     "hindi": "ऑग्मेंटेशन यानी पैर दबाने पर नस में बहाव का बढ़ना; न बढ़े तो बीच में थक्का हो सकता है।",
+     "appearance": "Brisk flow surge on spectral or colour Doppler after distal compression.",
+     "diseases": [
+      "Absent/blunted in venous obstruction between the probe and the compression site (DVT)"
+     ],
+     "report_example": "Normal augmentation is seen in the popliteal vein on calf compression.",
+     "note": "Primary DVT criterion is non-compressibility of the vein on B-mode; augmentation is supportive."
+    },
+    {
+     "term": "Reflux",
+     "definition": "Retrograde (reversed) venous flow lasting longer than normal after release of distal compression or during Valsalva, due to valvular incompetence.",
+     "hindi": "रिफ़्लक्स यानी नस के वाल्व ख़राब होने से ख़ून का उल्टी दिशा में बहना।",
+     "appearance": "Flow reverses below the baseline after augmentation release or Valsalva.",
+     "diseases": [
+      "Varicose veins / chronic venous insufficiency",
+      "Varicocele (reflux on Valsalva)",
+      "Post-thrombotic syndrome"
+     ],
+     "report_example": "Reflux of 2.1 s is seen at the left saphenofemoral junction and along the great saphenous vein.",
+     "note": "Commonly quoted thresholds: >0.5 s in superficial veins, >1 s in femoral and popliteal veins, >0.5 s (or 0.35 s in some guidelines) in perforators."
+    },
+    {
+     "term": "Vascularity",
+     "definition": "The presence, amount and pattern of blood flow within tissue or a lesion on colour/power Doppler.",
+     "hindi": "वैस्कुलैरिटी यानी गाँठ या ऊतक के अंदर ख़ून की नलियों का होना और बहाव का पैटर्न।",
+     "appearance": "Graded as absent, minimal, moderate or marked; patterns: peripheral, central (internal), hilar, chaotic, mixed.",
+     "diseases": [
+      "Lymph nodes (hilar = usually benign; peripheral/chaotic = suspicious)",
+      "Thyroid nodules",
+      "Adnexal masses (IOTA colour score 1–4)",
+      "Inflammation"
+     ],
+     "report_example": "The node shows preserved fatty hilum with hilar vascularity, suggestive of a reactive node.",
+     "note": ""
+    },
+    {
+     "term": "Hypervascularity (hyperaemia)",
+     "definition": "Increased blood flow compared with normal or with the opposite side.",
+     "hindi": "हाइपरवैस्कुलैरिटी यानी सामान्य से ज़्यादा ख़ून का बहाव; सूजन या कुछ ट्यूमर में।",
+     "appearance": "Abundant colour signal within or around tissue.",
+     "diseases": [
+      "Epididymo-orchitis",
+      "Graves' disease (thyroid inferno)",
+      "Synovitis",
+      "Acute appendicitis wall",
+      "HCC, RCC, neuroendocrine tumours",
+      "Corpus luteum"
+     ],
+     "report_example": "The left epididymis is enlarged and hypoechoic with markedly increased vascularity – acute epididymitis.",
+     "note": "Always compare with the contralateral side using identical settings."
+    },
+    {
+     "term": "Hypovascularity / avascularity",
+     "definition": "Reduced (hypovascular) or absent (avascular) flow within tissue or a lesion.",
+     "hindi": "हाइपोवैस्कुलैरिटी यानी कम बहाव; एवैस्कुलर यानी बिल्कुल बहाव नहीं (जैसे मरोड़, इन्फार्क्ट)।",
+     "appearance": "Little or no colour signal despite optimised settings.",
+     "diseases": [
+      "Testicular or ovarian torsion",
+      "Splenic or renal infarct",
+      "Necrotic tumour centre",
+      "Abscess cavity",
+      "Cysts",
+      "Hypovascular metastases"
+     ],
+     "report_example": "No intratesticular flow is detected on colour and power Doppler on the right side, with normal flow on the left – suggestive of torsion.",
+     "note": "Call absent flow only after optimising (low PRF, higher gain, power Doppler) and comparing with normal tissue."
+    },
+    {
+     "term": "Colour flow",
+     "definition": "Presence of colour-coded flow signal within a vessel or tissue; complete colour 'filling' of a vessel lumen indicates patency.",
+     "hindi": "कलर फ़्लो यानी कलर डॉप्लर में नली के अंदर रंग भरना; पूरा भरा तो नली खुली है, खाली हिस्सा थक्का हो सकता है।",
+     "appearance": "Lumen filled wall-to-wall with colour; a filling defect suggests thrombus or plaque.",
+     "diseases": [
+      "DVT and portal vein thrombosis (filling defect)",
+      "Arterial occlusion (no flow)",
+      "Vascular malformations"
+     ],
+     "report_example": "Colour flow fills the lumen of the common femoral and popliteal veins; no filling defect.",
+     "note": "Colour 'blooming' (bleeding over the wall) at high gain can hide small thrombi; motion causes 'flash' artefact."
+    },
+    {
+     "term": "Vascular invasion",
+     "definition": "Extension of tumour into the lumen of a vessel (tumour thrombus).",
+     "hindi": "वैस्कुलर इन्वेज़न यानी ट्यूमर का नस के अंदर घुस जाना (ट्यूमर थ्रोम्बस)।",
+     "appearance": "Expanded vein filled with echogenic material that shows internal arterial (pulsatile) flow on colour/spectral Doppler and continuity with the tumour; bland thrombus is avascular.",
+     "diseases": [
+      "HCC (portal vein)",
+      "Renal cell carcinoma (renal vein/IVC)",
+      "Wilms tumour",
+      "Adrenocortical carcinoma",
+      "Pancreatic carcinoma (SMV/portal vein)"
+     ],
+     "report_example": "The main portal vein is expanded and filled with echogenic thrombus showing internal arterial flow on spectral Doppler, suggestive of tumour thrombus.",
+     "note": "Tumour thrombus changes staging and management; confirm with multiphase CT/MRI or CEUS (enhancing thrombus)."
+    }
+   ]
+  },
+  {
+   "title": "Elastography & CEUS",
+   "terms": [
+    {
+     "term": "Strain elastography",
+     "definition": "Elastography in which tissue is deformed by manual compression or physiological motion and the relative deformation (strain) is displayed; soft tissue deforms more than hard tissue.",
+     "hindi": "स्ट्रेन इलास्टोग्राफी में दबाव डालकर देखा जाता है कि गाँठ कितनी नरम या सख़्त है; सख़्त गाँठ कम दबती है।",
+     "appearance": "Colour-coded strain map over the B-mode image; qualitative scores (e.g. 5-point elasticity score in breast) or semi-quantitative strain ratio (lesion vs reference tissue).",
+     "diseases": [
+      "Breast masses",
+      "Thyroid nodules",
+      "Lymph nodes"
+     ],
+     "report_example": "On strain elastography the lesion is predominantly stiff (elasticity score 4) with a strain ratio of 4.2.",
+     "note": "Gives relative, not absolute, stiffness and is operator-dependent."
+    },
+    {
+     "term": "Shear-wave elastography (SWE)",
+     "definition": "Elastography in which an acoustic radiation force pulse generates shear waves in tissue; their speed is measured (m/s) and can be converted to stiffness (Young's modulus, kPa).",
+     "hindi": "शियर-वेव इलास्टोग्राफी में ऊतक के अंदर तरंग की गति नापकर उसकी सख़्ती kPa या m/s में बताई जाती है; लिवर फाइब्रोसिस में बहुत उपयोगी।",
+     "appearance": "Quantitative colour map or single measurement box; results in m/s or kPa (stiffer tissue = faster shear waves).",
+     "diseases": [
+      "Liver fibrosis / cirrhosis",
+      "Breast and thyroid nodules",
+      "Lymph nodes",
+      "Musculoskeletal (tendons)"
+     ],
+     "report_example": "Median liver stiffness on 2D-SWE is 11.8 kPa (IQR/median 18%), suggestive of compensated advanced chronic liver disease; clinical correlation advised.",
+     "note": "Liver: measure through a right intercostal window, 1.5–2 cm below the capsule, neutral breath-hold, after fasting; IQR/median ≤30% (kPa) for reliability. SRU 'rule of four' (commonly quoted, for ARFI methods): ≤5 kPa high probability normal; <9 kPa rules out cACLD without other signs; >13 kPa highly suggestive of cACLD; >17 kPa suggests clinically significant portal hypertension. Vendor-specific."
+    },
+    {
+     "term": "Stiffness",
+     "definition": "Resistance of tissue to deformation; increased by fibrosis, malignancy and also by inflammation, congestion and cholestasis.",
+     "hindi": "स्टिफ़नेस यानी ऊतक की सख़्ती; फाइब्रोसिस और कैंसर में बढ़ जाती है।",
+     "appearance": "Shown as a colour map (stiff often red or blue depending on vendor) or as kPa/m/s values.",
+     "diseases": [
+      "Liver fibrosis and cirrhosis",
+      "Malignant breast or thyroid nodules",
+      "Malignant lymph nodes"
+     ],
+     "report_example": "Liver stiffness is within normal limits (4.6 kPa).",
+     "note": "Liver stiffness is falsely raised by acute hepatitis, congestive heart failure, extrahepatic cholestasis and a recent meal."
+    },
+    {
+     "term": "Contrast-enhanced ultrasound (CEUS)",
+     "definition": "Ultrasound after intravenous injection of microbubble contrast agents (e.g. sulphur hexafluoride microbubbles), which stay within the blood vessels, imaged with a low mechanical index technique.",
+     "hindi": "CEUS में नस में सूक्ष्म बुलबुलों वाली कॉन्ट्रास्ट दवा देकर गाँठ में ख़ून का आना-जाना असली समय में देखा जाता है।",
+     "appearance": "Real-time enhancement in liver phases: arterial (about 10–45 s), portal venous (about 30/45–120 s) and late (>120 s until bubble clearance).",
+     "diseases": [
+      "Liver lesion characterisation (HCC, haemangioma, FNH, metastasis)",
+      "Complex renal cysts",
+      "Trauma (solid-organ injury)",
+      "Vesicoureteric reflux (contrast voiding urosonography)"
+     ],
+     "report_example": "On CEUS the lesion shows non-rim arterial phase hyperenhancement followed by late mild washout (LR-5 on CEUS LI-RADS).",
+     "note": "Agents are not nephrotoxic and contain no iodine; they can be used in renal failure. Phase timings follow EFSUMB/WFUMB guidance."
+    },
+    {
+     "term": "Wash-in",
+     "definition": "Arrival and build-up of contrast within a lesion after injection, described by timing, intensity and pattern.",
+     "hindi": "वॉश-इन यानी कॉन्ट्रास्ट का गाँठ में पहुँचना और भरना।",
+     "appearance": "Patterns: homogeneous, heterogeneous, rim, peripheral nodular (discontinuous), centrifugal spoke-wheel.",
+     "diseases": [
+      "HCC (diffuse arterial hyperenhancement)",
+      "Haemangioma (peripheral nodular discontinuous enhancement)",
+      "FNH (centrifugal spoke-wheel)",
+      "Metastases (rim enhancement)"
+     ],
+     "report_example": "The lesion shows peripheral nodular discontinuous enhancement with progressive centripetal fill-in, typical of haemangioma.",
+     "note": ""
+    },
+    {
+     "term": "Wash-out",
+     "definition": "Reduction of a lesion's enhancement relative to surrounding liver after an earlier enhancement, so that it becomes hypoenhancing in portal venous or late phase.",
+     "hindi": "वॉश-आउट यानी कॉन्ट्रास्ट का गाँठ से जल्दी निकल जाना, जिससे गाँठ आसपास के लिवर से काली दिखने लगे; कैंसर का लक्षण।",
+     "appearance": "Lesion becomes darker than the liver over time; described by onset (early <60 s or late ≥60 s) and degree (mild or marked).",
+     "diseases": [
+      "HCC (late, mild washout)",
+      "Metastases and cholangiocarcinoma (early and/or marked washout)"
+     ],
+     "report_example": "The lesion shows early (<60 s) and marked washout, raising concern for a non-hepatocellular malignancy (CEUS LR-M).",
+     "note": "Benign lesions such as haemangioma and FNH typically show no washout."
+    },
+    {
+     "term": "Arterial phase hyperenhancement (APHE)",
+     "definition": "Enhancement of a lesion during the arterial phase that is greater than that of the surrounding liver.",
+     "hindi": "APHE यानी धमनी चरण में गाँठ का आसपास के लिवर से ज़्यादा चमकना।",
+     "appearance": "Lesion becomes brighter than liver in the first ~10–45 s after contrast.",
+     "diseases": [
+      "HCC (non-rim APHE)",
+      "FNH",
+      "Hepatic adenoma",
+      "Hypervascular metastases (often rim)",
+      "Flash-filling haemangioma"
+     ],
+     "report_example": "A 2.2 cm lesion in segment VIII shows non-rim APHE with late mild washout (CEUS LR-5) in this cirrhotic patient.",
+     "note": "In CEUS LI-RADS, non-rim APHE + late (≥60 s) mild washout in a ≥10 mm nodule in an at-risk patient = LR-5 (definite HCC)."
+    }
+   ]
+  },
+  {
+   "title": "Organ-size & report terms",
+   "terms": [
+    {
+     "term": "Normal in size, shape and echotexture",
+     "definition": "Standard report phrase indicating that an organ shows no abnormality of dimensions, contour or internal echo pattern.",
+     "hindi": "यह रिपोर्ट का सामान्य वाक्य है—अंग का आकार, बनावट और अंदरूनी गूँज सब सामान्य।",
+     "appearance": "Organ with normal measurements, smooth outline and homogeneous expected echogenicity.",
+     "diseases": [],
+     "report_example": "Spleen is normal in size (10.2 cm), shape and echotexture. No focal lesion is seen.",
+     "note": "Still record measurements; 'normal' should be supported by numbers where reference values exist."
+    },
+    {
+     "term": "Hepatomegaly",
+     "definition": "Enlargement of the liver.",
+     "hindi": "हेपेटोमेगाली यानी यकृत (लिवर) का बढ़ जाना।",
+     "appearance": "Increased craniocaudal span, rounded inferior edge, right lobe extending below the lower pole of the right kidney.",
+     "diseases": [
+      "Fatty liver",
+      "Acute hepatitis",
+      "Congestive hepatopathy (CHF)",
+      "Malaria, typhoid, kala-azar",
+      "Lymphoma/leukaemia infiltration",
+      "Metastases",
+      "Storage disorders"
+     ],
+     "report_example": "Liver is enlarged in size (17.2 cm in the midclavicular line) with diffusely increased echogenicity.",
+     "note": "Upper limit commonly quoted as about 15.5–16 cm in the right midclavicular line (adults); depends on body habitus. A Riedel lobe is a normal variant that can mimic enlargement."
+    },
+    {
+     "term": "Splenomegaly",
+     "definition": "Enlargement of the spleen.",
+     "hindi": "स्प्लीनोमेगाली यानी तिल्ली (spleen) का बढ़ जाना।",
+     "appearance": "Increased length, rounded tip, spleen extending below the left costal margin or beyond the lower pole of the left kidney.",
+     "diseases": [
+      "Portal hypertension / cirrhosis",
+      "Malaria, kala-azar, typhoid, infectious mononucleosis",
+      "Haemolytic anaemias (thalassaemia, sickle cell disease)",
+      "CML, myelofibrosis, lymphoma",
+      "Storage disorders"
+     ],
+     "report_example": "Spleen is enlarged (15.4 cm) with normal echotexture; no focal lesion.",
+     "note": "Adult upper limit of length commonly quoted as 12–13 cm; >20 cm is often called massive. Splenic size is smaller in children and varies with age and height."
+    },
+    {
+     "term": "Hepatic steatosis (fatty liver)",
+     "definition": "Abnormal accumulation of fat (triglycerides) within hepatocytes; now termed MASLD (formerly NAFLD) when metabolic, or alcohol-related.",
+     "hindi": "हेपेटिक स्टीटोसिस यानी यकृत में चर्बी जमा होना (फैटी लिवर)।",
+     "appearance": "Liver brighter than the right renal cortex. Commonly used visual grading: Grade 1 – mildly increased echogenicity with normal visualisation of diaphragm and intrahepatic vessel walls; Grade 2 – moderate, with blurring of portal vein walls; Grade 3 – marked, with poor visualisation of the diaphragm and posterior right lobe.",
+     "diseases": [
+      "Obesity and metabolic syndrome",
+      "Diabetes mellitus",
+      "Alcohol",
+      "Drugs (steroids, methotrexate, amiodarone)",
+      "Hepatitis C",
+      "Malnutrition / starvation"
+     ],
+     "report_example": "Liver is enlarged (16.5 cm) with diffusely increased echogenicity and blurring of portal vein walls – grade II fatty liver.",
+     "note": "Focal fat and focal fat sparing (typically near the GB fossa, porta and along the falciform ligament) mimic lesions but have no mass effect. Visual grading is subjective; ultrasound attenuation-based methods quantify fat."
+    },
+    {
+     "term": "Parenchymal disease",
+     "definition": "Diffuse disease of the functional tissue (parenchyma) of an organ; in Indian reports usually 'renal parenchymal disease (RPD)' or 'medical renal disease', and 'chronic parenchymal liver disease'.",
+     "hindi": "पैरेंकाइमल रोग यानी अंग के असली काम करने वाले ऊतक की फैली हुई बीमारी, जैसे किडनी या लिवर की पुरानी बीमारी।",
+     "appearance": "Kidney: increased cortical echogenicity, reduced/lost corticomedullary differentiation, cortical thinning, small size. Liver: coarse echotexture, surface nodularity.",
+     "diseases": [
+      "Chronic kidney disease (diabetic nephropathy, hypertension, chronic glomerulonephritis)",
+      "Acute glomerulonephritis (enlarged echogenic kidneys)",
+      "Cirrhosis / chronic hepatitis"
+     ],
+     "report_example": "Both kidneys are small (8.1 and 8.4 cm) with increased cortical echogenicity and poor corticomedullary differentiation – bilateral renal parenchymal disease (grade II).",
+     "note": "Ultrasound grade does not correlate precisely with renal function; correlate with serum creatinine/eGFR."
+    },
+    {
+     "term": "Renal cortical echogenicity",
+     "definition": "Brightness of the renal cortex compared with the adjacent liver (right) or spleen (left). Normally the adult renal cortex is hypoechoic or isoechoic to the normal liver.",
+     "hindi": "रीनल कॉर्टिकल इकोजेनिसिटी यानी किडनी की बाहरी परत (कॉर्टेक्स) की चमक; सामान्य में यह लिवर से कम या बराबर होती है।",
+     "appearance": "Commonly used grading: Grade 0 – cortex less echogenic than liver; Grade I – equal to liver; Grade II – more echogenic than liver; Grade III – equal to renal sinus fat.",
+     "diseases": [
+      "Medical renal disease / CKD",
+      "Acute glomerulonephritis",
+      "HIV nephropathy",
+      "Acute tubular necrosis",
+      "Nephrotic syndrome"
+     ],
+     "report_example": "Renal cortical echogenicity is increased (more than liver) bilaterally – grade II medical renal disease.",
+     "note": "Grade I needs caution: a fatty liver makes the kidney look relatively dark, and a normal neonatal cortex is often isoechoic or hyperechoic to liver."
+    },
+    {
+     "term": "Cortical thinning",
+     "definition": "Reduction of renal cortical (or parenchymal) thickness, indicating loss of functioning tissue.",
+     "hindi": "कॉर्टिकल थिनिंग यानी किडनी की बाहरी परत का पतला हो जाना; पुरानी बीमारी या लंबे समय की रुकावट में।",
+     "appearance": "Thin rim of cortex/parenchyma over the pyramids or the dilated collecting system; focal thinning with a surface notch indicates a scar.",
+     "diseases": [
+      "Chronic kidney disease",
+      "Long-standing hydronephrosis",
+      "Reflux nephropathy / chronic pyelonephritis (focal scars)",
+      "Chronic renal artery stenosis"
+     ],
+     "report_example": "Right kidney shows gross hydronephrosis with marked parenchymal thinning (5 mm).",
+     "note": "Adult parenchymal thickness is commonly quoted as about 1.5–2 cm and cortical thickness about 7–10 mm; values vary and should be compared with the other kidney."
+    },
+    {
+     "term": "Corticomedullary differentiation (CMD) maintained / lost",
+     "definition": "CMD is the visible contrast between the more echogenic cortex and the hypoechoic medullary pyramids. 'Maintained' is normal; 'reduced' or 'lost' indicates parenchymal disease.",
+     "hindi": "CMD यानी किडनी के कॉर्टेक्स और मेडुला (पिरामिड) के बीच का फ़र्क; यह मिट जाए तो किडनी की बीमारी का संकेत।",
+     "appearance": "Maintained: dark pyramids clearly seen against the cortex. Lost: uniform echogenicity, pyramids not separable.",
+     "diseases": [
+      "Medical renal disease / CKD",
+      "Acute glomerulonephritis",
+      "Acute pyelonephritis (focal)"
+     ],
+     "report_example": "Both kidneys are normal in size with maintained corticomedullary differentiation.",
+     "note": "Neonatal and infant pyramids are prominent and hypoechoic – do not mistake them for dilated calyces."
+    },
+    {
+     "term": "Bulky",
+     "definition": "Report term for an organ that is enlarged and full in contour, without necessarily a focal lesion.",
+     "hindi": "बल्की यानी अंग का फूला हुआ या भारी दिखना; अक्सर गर्भाशय, अंडाशय या पैंक्रियाज़ के लिए।",
+     "appearance": "Globally enlarged organ with smooth outline.",
+     "diseases": [
+      "Bulky uterus: adenomyosis, fibroids, post-partum",
+      "Bulky ovaries: polycystic ovarian morphology",
+      "Bulky pancreas: acute pancreatitis, autoimmune pancreatitis",
+      "Bulky kidneys: acute glomerulonephritis, infiltration"
+     ],
+     "report_example": "Uterus is bulky (10.2 × 6.1 × 5.8 cm) with heterogeneous myometrium and asymmetric posterior wall thickening, suggestive of adenomyosis.",
+     "note": "Vague term – always give measurements or volume."
+    },
+    {
+     "term": "Atrophic",
+     "definition": "Reduced in size due to loss of tissue.",
+     "hindi": "एट्रोफ़िक यानी अंग का सिकुड़ कर छोटा हो जाना।",
+     "appearance": "Small organ, often with thin parenchyma and increased echogenicity.",
+     "diseases": [
+      "Atrophic kidney (CKD, chronic renal artery stenosis, chronic obstruction)",
+      "Testicular atrophy (post-torsion, post-orchitis, undescended testis)",
+      "Postmenopausal uterus and ovaries (physiological)",
+      "Pancreatic atrophy (chronic pancreatitis, ageing)"
+     ],
+     "report_example": "Left kidney is small and atrophic (7.2 cm) with thinned echogenic cortex.",
+     "note": ""
+    },
+    {
+     "term": "Contracted",
+     "definition": "Describes a hollow organ that is small and not distended, either physiologically (after emptying) or due to chronic disease.",
+     "hindi": "कॉन्ट्रैक्टेड यानी सिकुड़ा हुआ खोखला अंग, जैसे खाना खाने के बाद पित्ताशय या पुरानी बीमारी में छोटा मूत्राशय।",
+     "appearance": "Small lumen with apparently thick wall.",
+     "diseases": [
+      "Gallbladder: post-prandial, chronic cholecystitis, GB packed with stones (WES)",
+      "Bladder: chronic cystitis, tuberculosis ('thimble bladder'), schistosomiasis",
+      "Kidneys: 'small contracted kidneys' in end-stage CKD"
+     ],
+     "report_example": "Gallbladder is contracted with multiple calculi and WES sign.",
+     "note": "Confirm fasting status (ideally 6–8 hours) before attributing a contracted GB or wall thickening to disease."
+    },
+    {
+     "term": "Distended",
+     "definition": "Describes a hollow organ filled and expanded beyond its resting state, either adequately (for scanning) or abnormally.",
+     "hindi": "डिस्टेंडेड यानी फूला हुआ, भरा हुआ खोखला अंग (पित्ताशय, मूत्राशय, आँत)।",
+     "appearance": "Enlarged lumen with thin, stretched wall.",
+     "diseases": [
+      "Gallbladder hydrops / mucocele, Courvoisier gallbladder",
+      "Urinary retention",
+      "Bowel obstruction (dilated loops)",
+      "Gastric outlet obstruction"
+     ],
+     "report_example": "Urinary bladder is overdistended (volume about 900 mL) – acute urinary retention.",
+     "note": "Commonly quoted: GB hydrops when transverse diameter >4 cm; small-bowel loops dilated when >2.5–3 cm."
+    },
+    {
+     "term": "Prominent",
+     "definition": "Report term for a structure that is more conspicuous or slightly larger than usual but not clearly abnormal (borderline).",
+     "hindi": "प्रॉमिनेंट यानी सामान्य से थोड़ा ज़्यादा दिखाई देने वाला या थोड़ा बड़ा; पक्का असामान्य नहीं।",
+     "appearance": "Borderline size or increased visibility.",
+     "diseases": [
+      "Prominent pelvicalyceal system (full bladder, pregnancy, extrarenal pelvis)",
+      "Prominent CBD",
+      "Prominent bowel loops",
+      "Prominent mesenteric lymph nodes"
+     ],
+     "report_example": "Prominent right pelvicalyceal system (APD 8 mm) with full bladder – suggest post-void evaluation.",
+     "note": "Vague; give a measurement and re-check after voiding or follow-up."
+    },
+    {
+     "term": "Pelvicalyceal system (PCS) dilatation",
+     "definition": "Dilatation of the renal pelvis and calyces (hydronephrosis), usually due to obstruction or reflux.",
+     "hindi": "PCS डाइलेटेशन यानी किडनी के अंदर पेशाब इकट्ठा करने वाली थैली (pelvis) और कप (calyces) का फूलना (hydronephrosis)।",
+     "appearance": "Anechoic branching, communicating spaces in the renal sinus; graded mild (pelvis ± calyceal dilatation), moderate (calyceal rounding/blunting), severe (with parenchymal thinning).",
+     "diseases": [
+      "Ureteric calculus",
+      "PUJ obstruction",
+      "Pregnancy (physiological, right > left)",
+      "BPH / bladder outlet obstruction",
+      "VUR",
+      "Ureteric or pelvic tumours"
+     ],
+     "report_example": "Left kidney shows moderate hydroureteronephrosis up to the vesicoureteric junction, where a 7 mm calculus is seen.",
+     "note": "Mimics: extrarenal pelvis, parapelvic cysts, prominent vessels (use colour Doppler), over-distended bladder. Prenatal/paediatric grading uses the UTD system (APRPD)."
+    },
+    {
+     "term": "Post-void residual (PVR)",
+     "definition": "Volume of urine remaining in the bladder immediately after voiding.",
+     "hindi": "PVR यानी पेशाब करने के तुरंत बाद मूत्राशय में बची हुई पेशाब की मात्रा।",
+     "appearance": "Bladder volume = length × width × height × 0.52 (ellipsoid), measured within a few minutes of voiding.",
+     "diseases": [
+      "Benign prostatic hyperplasia",
+      "Urethral stricture",
+      "Neurogenic bladder (diabetes, spinal injury)",
+      "Detrusor underactivity"
+     ],
+     "report_example": "Pre-void bladder volume 420 mL; post-void residual urine 135 mL – significant.",
+     "note": "Commonly quoted: <50 mL normal in adults; >100–200 mL significant (thresholds vary). Repeat if unexpectedly high (anxiety, delay in scanning)."
+    },
+    {
+     "term": "Dilated / non-dilated CBD",
+     "definition": "Description of the common bile duct calibre, measured inner wall to inner wall, usually in the porta where it lies anterior to the portal vein.",
+     "hindi": "CBD यानी पित्त की मुख्य नली; इसका सामान्य से चौड़ा होना (dilated) नीचे रुकावट का संकेत है।",
+     "appearance": "Tubular anechoic duct anterior to the portal vein; dilated duct forms the 'double-barrel/parallel channel' appearance.",
+     "diseases": [
+      "Choledocholithiasis",
+      "Periampullary or pancreatic head carcinoma",
+      "Cholangiocarcinoma",
+      "Benign stricture",
+      "Choledochal cyst",
+      "Chronic pancreatitis"
+     ],
+     "report_example": "CBD is dilated (11 mm) up to its distal end, where a 9 mm obstructing calculus is seen.",
+     "note": "Commonly quoted upper limit ≤6 mm in adults; may increase by about 1 mm per decade after 60 years and up to about 10 mm after cholecystectomy. Smaller in children."
+    },
+    {
+     "term": "Intrahepatic biliary radicle (IHBR) dilatation",
+     "definition": "Dilatation of the bile ducts within the liver.",
+     "hindi": "IHBR डाइलेटेशन यानी लिवर के अंदर की पित्त नलियों का फूल जाना।",
+     "appearance": "Branching tubular anechoic channels running alongside portal vein branches (parallel channel/double-barrel), irregular 'too many tubes', with posterior enhancement and no colour flow.",
+     "diseases": [
+      "Obstructive jaundice (CBD stone, periampullary tumour)",
+      "Hilar cholangiocarcinoma (Klatskin)",
+      "Porta hepatis nodes",
+      "Caroli disease",
+      "Mirizzi syndrome"
+     ],
+     "report_example": "Intrahepatic biliary radicles are dilated bilaterally with abrupt cut-off at the hilum; CBD is not dilated – suggestive of a hilar obstructing lesion.",
+     "note": "Intrahepatic ducts are considered dilated when >2 mm or >40% of the diameter of the adjacent portal vein (commonly quoted). Colour Doppler separates ducts from vessels."
+    },
+    {
+     "term": "Echogenic bowel (fetal)",
+     "definition": "Fetal bowel with echogenicity similar to or greater than surrounding bone (usually the iliac crest), assessed in the second trimester.",
+     "hindi": "इकोजेनिक बाउल यानी गर्भ में बच्चे की आँत का हड्डी जितना चमकीला दिखना; कई बार सामान्य, कभी-कभी आनुवंशिक या संक्रमण संबंधी समस्या का संकेत।",
+     "appearance": "Bowel as bright as the iliac crest at reduced gain.",
+     "diseases": [
+      "Normal variant (most cases)",
+      "Aneuploidy (trisomy 21)",
+      "Cystic fibrosis",
+      "Congenital infection (especially CMV)",
+      "Fetal growth restriction / placental insufficiency",
+      "Intra-amniotic bleeding (swallowed blood)",
+      "Bowel atresia"
+     ],
+     "report_example": "Fetal bowel appears echogenic, comparable to the iliac crest; no other structural anomaly detected – further evaluation advised.",
+     "note": "Use lower gain and a lower-frequency transducer (commonly ≤5 MHz) to avoid false-positive diagnosis; refer for counselling and further testing."
+    },
+    {
+     "term": "Tumefactive",
+     "definition": "Mass-like; a process that is not a tumour but forms a mass-like appearance.",
+     "hindi": "ट्यूमेफ़ैक्टिव यानी गाँठ जैसा दिखने वाला, पर असल में ट्यूमर नहीं।",
+     "appearance": "Rounded mass-like aggregate or lesion; usually lacks internal vascularity (for sludge) and may change on follow-up.",
+     "diseases": [
+      "Tumefactive biliary sludge (sludge ball)",
+      "Tumefactive focal fat",
+      "Tumefactive inflammatory lesions (e.g. tumefactive demyelination on MRI)"
+     ],
+     "report_example": "A tumefactive sludge aggregate without vascularity is seen in the gallbladder; follow-up scan advised.",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

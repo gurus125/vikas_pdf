@@ -1,0 +1,1246 @@
+{
+  "chapter_id": "chest",
+  "chapter_no": 13,
+  "chapter_title": "Chest, Lung, Heart and Point-of-Care Ultrasound (POCUS)",
+  "chapter_hindi": "छाती, फेफड़े, हृदय और बेडसाइड (पॉइंट-ऑफ़-केयर) अल्ट्रासाउंड",
+  "volume": 3,
+  "intro": "Point-of-care ultrasound (POCUS) is a focused examination performed and interpreted at the bedside to answer specific clinical questions; it complements, and does not replace, comprehensive echocardiography, CT or radiography. Normal aerated lung cannot be imaged directly: the **pleural line** (a bright line about 0.5 cm below the rib line, forming the 'bat sign' with the rib shadows) shows **lung sliding**, and below it horizontal reverberation **A-lines** repeat at equal intervals. M-mode of normal lung gives the **seashore sign**. Disease is inferred from artefacts and from tissue that becomes visible when air is replaced: fluid (effusion), consolidation (tissue-like pattern), or interstitial thickening (vertical **B-lines**). Probes: phased-array 1–5 MHz for heart and lung (fits between ribs), curvilinear 2–5 MHz for bases and pleural fluid, linear 7–15 MHz for pleural line, ribs, eyes and small parts; microconvex/sector 5–10 MHz through the anterior fontanelle for neonatal brain. Structured protocols include the BLUE protocol for acute dyspnoea, international lung ultrasound recommendations (2012), eFAST for trauma and focused cardiac ultrasound (subcostal, parasternal long and short axis, apical four-chamber views, plus IVC). Ocular US uses a linear probe through the closed eyelid with plenty of gel and an ophthalmic low-power preset. No preparation is required; the patient is examined supine or sitting. Always correlate with the clinical picture and know the limits of each focused question.",
+  "intro_hindi": "बेडसाइड अल्ट्रासाउंड (POCUS) मरीज़ के पास ही किसी ख़ास सवाल का तुरंत जवाब देने के लिए किया जाता है – जैसे छाती में पानी, हवा (pneumothorax), निमोनिया, दिल के चारों ओर पानी या दिल की कमज़ोरी। सामान्य फेफड़े में हवा होने से केवल pleural line का खिसकना (lung sliding) और A-lines दिखती हैं; बीमारी में B-lines, पानी या ठोस फेफड़ा दिखाई देता है। आँख और नवजात के दिमाग़ की जाँच भी इसी अध्याय में है।",
+  "technique_points": [
+    "Lung: scan each hemithorax in zones (e.g. anterior, lateral and posterolateral; 8- or 12-region protocols) with the probe perpendicular to the ribs to see the 'bat sign' and pleural line.",
+    "Use depth 4–6 cm and a linear probe for the pleural line (sliding, lung point); use phased/curvilinear probe with deeper setting for B-lines, effusion and consolidation; switch off harmonics/compound imaging when artefacts are being assessed if the machine allows.",
+    "Confirm lung sliding in B-mode and with M-mode (seashore vs barcode sign); look for B-lines and lung pulse, which exclude pneumothorax at that point.",
+    "Effusion: scan the posterior axillary line at the costophrenic angle (PLAPS point) with the patient supine or sitting; identify diaphragm, liver/spleen and the spine sign before diagnosing fluid.",
+    "Focused cardiac US: subcostal four-chamber, parasternal long and short axis, apical four-chamber; assess pericardial effusion, global LV function, RV size and IVC — qualitative answers only.",
+    "Ocular: closed eyelid, copious gel, hand resting on the face, minimal pressure, low-power ophthalmic preset; do not scan if an open-globe injury is suspected.",
+    "Neonatal brain: anterior fontanelle coronal sweep (front to back) and sagittal/parasagittal sweep; add mastoid fontanelle for posterior fossa; keep the baby warm and use a sterile/clean technique in the NICU.",
+    "Record clips (cine loops) rather than single images for dynamic signs, and state clearly in the report that the study is focused/limited."
+  ],
+  "sections": [
+    {
+      "title": "Pleura",
+      "diseases": [
+        {
+          "id": "ch-pleural-effusion",
+          "name": "Pleural effusion",
+          "alt_names": "Hydrothorax; transudative / exudative pleural effusion; parapneumonic effusion",
+          "hindi_name": "प्लूरल इफ्यूज़न – फेफड़े के चारों ओर पानी",
+          "organ": "Pleura",
+          "tags": [
+            "Acquired",
+            "Inflammatory",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "At the lung base the curtain of aerated lung moves down with inspiration and hides the costophrenic recess; the thoracic spine is not seen above the diaphragm (air blocks the beam) and the diaphragm/liver may show a mirror-image artefact.",
+          "abnormal": "A usually anechoic space between parietal pleura and lung, bounded by the diaphragm, chest wall and lung, changing shape with respiration. Large effusions show compressed atelectatic lung floating in fluid. Echo pattern (Yang classification): **anechoic**, **complex non-septated** (internal echoes), **complex septated** (fibrin strands, loculations), and **homogeneously echogenic** (pus or blood). Anechoic effusions may be transudates or exudates; complex, septated or echogenic effusions are almost always exudates. Look for pleural thickening/nodularity and underlying consolidation.",
+          "doppler": "Colour Doppler can show the 'fluid colour sign' (colour signal within fluid with respiration/cardiac motion) helping distinguish small effusion from pleural thickening; not routinely required.",
+          "advanced": "",
+          "grading": "Semi-quantitative size (small/moderate/large) by number of intercostal spaces or the maximal interpleural distance. A commonly quoted estimate (supine, end-expiration, posterior axillary line at the base): volume (mL) ≈ 20 × maximal separation (mm) (Balik formula).",
+          "signs": [
+            "Quad sign — fluid outlined by pleural line, lung line and two rib shadows (B-mode)",
+            "Sinusoid sign — lung line moves towards the pleural line on inspiration (M-mode)",
+            "Spine sign — vertebral bodies visible above the diaphragm",
+            "Floating compressed lung ('jellyfish' appearance) in large effusions",
+            "Septations/loculations (exudate)"
+          ],
+          "report": "Moderate right pleural effusion with maximal depth of 3.5 cm at the base in the posterior axillary line, anechoic without septations; spine sign present. Underlying passive atelectasis of right lower lobe. Left pleural space clear.",
+          "impression": "Moderate anechoic right pleural effusion with basal compressive atelectasis.",
+          "ddx": [
+            "Ascites (below diaphragm)",
+            "Pericardial effusion",
+            "Pleural thickening/mass",
+            "Consolidated or collapsed lung",
+            "Subphrenic collection",
+            "Elevated hemidiaphragm"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US is more sensitive than chest radiography for pleural fluid and is the standard method for detecting and guiding drainage of effusions.",
+          "limitations": "US cannot determine the cause or reliably separate transudate from exudate when fluid is anechoic; volume estimates are approximate; subpulmonic or loculated posterior/mediastinal effusions may be missed.",
+          "next_investigations": "US-guided diagnostic thoracentesis (biochemistry with Light's criteria, cytology, microbiology, ADA in suspected tuberculosis — important in India); CT chest for loculated or malignant-looking effusions.",
+          "hindi_explanation": "फेफड़े और छाती की दीवार के बीच पानी जमा होने को pleural effusion कहते हैं। अल्ट्रासाउंड में यह काले (anechoic) हिस्से जैसा दिखता है और डायाफ्राम के ऊपर रीढ़ की हड्डी दिखने लगती है (spine sign)। अल्ट्रासाउंड बहुत कम पानी भी पकड़ लेता है और पानी निकालने (tapping) में मार्गदर्शन करता है।",
+          "pearl": "US detects small effusions (a few tens of mL) that need roughly 200 mL to blunt the costophrenic angle on an erect PA chest radiograph; always tap under US guidance.",
+          "refs": [
+            "LUS_INTL",
+            "BLUE",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-empyema",
+          "name": "Empyema and complicated parapneumonic effusion",
+          "alt_names": "Pyothorax; complicated parapneumonic effusion; loculated pleural effusion; tuberculous empyema",
+          "hindi_name": "एम्पाइमा – फेफड़े के चारों ओर मवाद",
+          "organ": "Pleura",
+          "tags": [
+            "Infective",
+            "Inflammatory",
+            "Acute"
+          ],
+          "normal": "Pleural layers are thin and smooth; any small simple effusion is anechoic and free-flowing.",
+          "abnormal": "Infected pleural fluid progresses from exudative to fibrinopurulent to organising stages. US shows a **complex septated** collection with fibrin strands, honeycomb loculations, or a **homogeneously echogenic** collection; swirling mobile echoes ('plankton' appearance) may be seen. The pleura is thickened and the collection may be lenticular and non-dependent (loculated), not shifting with posture. Underlying consolidation or lung abscess may be present. In tuberculosis, thick pleura and multiple septations are common.",
+          "doppler": "Increased vascularity of thickened pleura may be seen; no flow within fluid. Useful to differentiate a vascular solid pleural mass from echogenic fluid.",
+          "advanced": "",
+          "grading": "Light's stages of parapneumonic effusion are based on fluid analysis (pH, glucose, LDH, Gram stain/pus), not US; US describes free-flowing vs septated/loculated collection.",
+          "signs": [
+            "Septations and loculations",
+            "Homogeneous echogenic fluid",
+            "Swirling internal echoes",
+            "Thickened pleura",
+            "Lenticular non-dependent collection"
+          ],
+          "report": "Right posterolateral loculated pleural collection (approx. 6 × 3 cm) with multiple thick septations and internal echoes, not shifting with change of posture; pleura thickened (5 mm). Underlying consolidation of right lower lobe with air bronchograms.",
+          "impression": "Loculated septated right pleural collection — likely empyema/complicated parapneumonic effusion; US-guided aspiration advised.",
+          "ddx": [
+            "Haemothorax",
+            "Malignant effusion with septations",
+            "Peripheral lung abscess",
+            "Chylothorax",
+            "Solid pleural tumour"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Septations and echogenic fluid strongly suggest a complicated exudate, but empyema is confirmed by aspiration (frank pus, low pH/glucose, positive culture).",
+          "limitations": "US cannot prove infection; deep, mediastinal or fissural loculations may be missed; anechoic fluid does not exclude infection.",
+          "next_investigations": "US-guided thoracentesis and pleural fluid analysis; contrast CT chest to map loculations, show pleural enhancement (the 'split pleura' sign is a CT sign) and distinguish from lung abscess.",
+          "hindi_explanation": "एम्पाइमा में फेफड़े के चारों ओर मवाद (pus) भर जाता है, अक्सर निमोनिया या टीबी के बाद। अल्ट्रासाउंड में पानी में जाले (septations), खाने (loculations) और गाढ़ी चमकीली गूँज दिखती है और झिल्ली मोटी हो जाती है।",
+          "pearl": "US shows septations better than CT — septated effusions often need a drain rather than simple aspiration.",
+          "refs": [
+            "LUS_INTL",
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-haemothorax",
+          "name": "Haemothorax",
+          "alt_names": "Hemothorax; traumatic haemothorax; haemopneumothorax",
+          "hindi_name": "हीमोथोरैक्स – छाती में खून भरना",
+          "organ": "Pleura",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "No fluid in the costophrenic recesses on eFAST thoracic windows; mirror-image of liver/spleen above the diaphragm.",
+          "abnormal": "Pleural fluid that is anechoic in very early bleeding, but more often contains **diffuse low-level echoes**, swirling particles, layering with a fluid–fluid (haematocrit) level, or echogenic **clot** that can mimic consolidation or a solid mass. Haemopneumothorax: air above fluid may obscure the fluid anteriorly. Look for associated rib fractures, pneumothorax, lung contusion and splenic/hepatic injury.",
+          "doppler": "Clot shows no internal flow (unlike a solid tumour).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Echogenic pleural fluid after trauma",
+            "Fluid–fluid (haematocrit) level",
+            "Clot without flow",
+            "Spine sign",
+            "Loss of mirror-image artefact above diaphragm"
+          ],
+          "report": "eFAST: left pleural effusion with low-level internal echoes and a dependent echogenic component (clot), depth 3 cm at the base. Lung sliding present anteriorly on both sides.",
+          "impression": "Left echogenic pleural collection in the setting of trauma — consistent with haemothorax.",
+          "ddx": [
+            "Pre-existing simple effusion",
+            "Empyema",
+            "Chylothorax",
+            "Lung contusion/consolidation",
+            "Ruptured diaphragm with herniated abdominal contents"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US rapidly detects pleural fluid in trauma, but cannot reliably prove that it is blood; context and aspiration/CT confirm.",
+          "limitations": "Echogenic clot may be mistaken for lung or solid organ; small amounts and posterior collections in supine patients may be missed; nature of fluid not specific.",
+          "next_investigations": "CT chest in stable patients; diagnostic aspiration/tube thoracostomy as decided clinically; haemoglobin trends.",
+          "hindi_explanation": "चोट या ऑपरेशन के बाद छाती (pleural space) में खून भर जाने को हीमोथोरैक्स कहते हैं। अल्ट्रासाउंड में यह हल्की गूँज वाला तरल या जमा हुआ थक्का दिखता है। eFAST जाँच में इसे जल्दी पहचाना जाता है।",
+          "pearl": "In supine trauma patients, scan the most dependent posterior costophrenic recess — a supine radiograph can miss several hundred mL of blood.",
+          "refs": [
+            "FAST_ACEP",
+            "LUS_INTL",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-pneumothorax",
+          "name": "Pneumothorax",
+          "alt_names": "PTX; tension pneumothorax; traumatic / spontaneous pneumothorax",
+          "hindi_name": "न्यूमोथोरैक्स – फेफड़े के बाहर हवा भरना",
+          "organ": "Pleura",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Traumatic"
+          ],
+          "normal": "Visceral pleura slides against parietal pleura producing **lung sliding** (shimmering 'ants marching' along the pleural line); M-mode shows the **seashore sign** (straight lines above the pleural line, granular 'sand' below). B-lines or a **lung pulse** (cardiac pulsation transmitted to the pleural line) may be seen.",
+          "abnormal": "Air between the pleural layers prevents visualisation of the visceral pleura: **absent lung sliding**, **absent B-lines**, with preserved A-lines. M-mode shows the **barcode (stratosphere) sign** — only horizontal lines throughout. The **lung point** — the place where normal sliding lung intermittently appears with respiration at the edge of the pneumothorax — is specific for pneumothorax and helps estimate its extent (more lateral/posterior lung point = larger pneumothorax).",
+          "doppler": "Power/colour Doppler on the pleural line ('power slide') can help show presence of sliding; not usually needed.",
+          "advanced": "",
+          "grading": "US does not measure pneumothorax size reliably; lung point location gives a rough idea (anterior = small; lateral/posterior or absent lung point with absent sliding everywhere = large).",
+          "signs": [
+            "Absent lung sliding",
+            "Absent B-lines with A-lines (A' profile in BLUE)",
+            "Barcode / stratosphere sign on M-mode",
+            "Lung point (specific)",
+            "Absent lung pulse"
+          ],
+          "report": "Right anterior chest (2nd–4th intercostal spaces, midclavicular line): lung sliding and B-lines absent with A-lines; M-mode shows a barcode pattern. A lung point is identified in the right mid-axillary line. Left lung sliding present.",
+          "impression": "Right pneumothorax (lung point in mid-axillary line).",
+          "ddx": [
+            "Pleural adhesions / prior pleurodesis",
+            "Bullous emphysema",
+            "Main-stem (one-lung) intubation or apnoea",
+            "ARDS / severe consolidation with reduced sliding",
+            "Massive atelectasis"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A lung point is regarded as diagnostic; absent sliding with A-lines alone is suggestive, and presence of sliding, B-lines or lung pulse rules out pneumothorax at that site.",
+          "limitations": "Absent sliding is non-specific; subcutaneous emphysema, dressings and obesity hinder views; lung point may be absent in very large pneumothorax; operator-dependent; size cannot be measured.",
+          "next_investigations": "Chest radiograph or CT for size and associated injuries in stable patients; tension pneumothorax is a clinical diagnosis and must not wait for imaging.",
+          "hindi_explanation": "न्यूमोथोरैक्स में फेफड़े और छाती की दीवार के बीच हवा भर जाती है। अल्ट्रासाउंड में फेफड़े का खिसकना (lung sliding) ग़ायब हो जाता है और M-mode में बारकोड जैसी सीधी लाइनें (barcode sign) दिखती हैं। जहाँ सामान्य फेफड़ा आ-जा रहा हो वह 'lung point' है, जो इसकी पुष्टि करता है।",
+          "pearl": "Lung sliding, B-lines or a lung pulse at a point rule out pneumothorax under the probe; a lung point rules it in.",
+          "refs": [
+            "BLUE",
+            "LUS_INTL",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-pleural-thickening-mass",
+          "name": "Pleural thickening and pleural mass (limited)",
+          "alt_names": "Pleural metastases; malignant pleural disease; mesothelioma; fibrothorax; pleural plaque",
+          "hindi_name": "प्लूरा (फेफड़े की झिल्ली) का मोटा होना या गाँठ",
+          "organ": "Pleura",
+          "tags": [
+            "Chronic",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "The pleural line is thin, smooth and regular (normally about 1–2 mm on high-frequency imaging), with sliding.",
+          "abnormal": "Pleural thickening appears as a hypoechoic, solid layer between chest wall and lung, which does not change shape with respiration and has no fluid motion. US features commonly quoted as suggesting **malignancy**: parietal pleural thickening **>1 cm**, **nodular** pleural thickening, and **diaphragmatic thickening >7 mm** or nodules, especially with an effusion and liver metastases. Benign fibrothorax (old TB/empyema) gives smooth thickening, often with calcification (echogenic with shadowing).",
+          "doppler": "Colour Doppler may show internal vascularity in solid pleural masses (helps separate from echogenic fluid or clot).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Pleural thickening >1 cm",
+            "Pleural nodularity",
+            "Diaphragmatic nodules/thickening >7 mm",
+            "Absent fluid colour sign",
+            "Calcified pleural plaques (shadowing)"
+          ],
+          "report": "Left pleural effusion with nodular parietal pleural thickening up to 14 mm along the lateral chest wall and nodular diaphragmatic pleural thickening; vascularity seen within nodules.",
+          "impression": "Left pleural effusion with nodular pleural thickening — suspicious for malignant pleural disease; CT and tissue sampling advised.",
+          "ddx": [
+            "Mesothelioma",
+            "Pleural metastases",
+            "Tuberculous pleuritis",
+            "Organising empyema / fibrothorax",
+            "Loculated echogenic effusion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US features can raise suspicion of malignancy and guide biopsy, but diagnosis is histological.",
+          "limitations": "Mediastinal, paravertebral and apical pleura are poorly seen; absence of these features does not exclude malignancy.",
+          "next_investigations": "Contrast CT chest; pleural fluid cytology; US- or CT-guided pleural biopsy or thoracoscopy.",
+          "hindi_explanation": "फेफड़े की झिल्ली (pleura) का 1 सेमी से अधिक मोटा या गाँठदार होना कैंसर (जैसे mesothelioma या metastasis) का संकेत हो सकता है। अल्ट्रासाउंड से यह दिख सकता है और biopsy के लिए मार्गदर्शन मिलता है, पर पक्का निदान biopsy से ही होता है।",
+          "pearl": "In an effusion, always look at the diaphragm and parietal pleura for nodules — they change the differential from benign to malignant.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lung parenchyma and diaphragm",
+      "diseases": [
+        {
+          "id": "ch-consolidation",
+          "name": "Lung consolidation (pneumonia)",
+          "alt_names": "Pneumonia on lung ultrasound; alveolar consolidation; tissue-like pattern; C-profile",
+          "hindi_name": "फेफड़े का ठोस होना (कंसॉलिडेशन) – निमोनिया",
+          "organ": "Lung",
+          "tags": [
+            "Infective",
+            "Inflammatory",
+            "Acute"
+          ],
+          "normal": "Aerated lung shows only the pleural line with sliding and horizontal A-lines; no lung tissue is directly visible.",
+          "abnormal": "When alveolar air is replaced by fluid/cells and the consolidation reaches the pleura, the lung becomes visible as a **tissue-like ('hepatised') pattern** resembling liver echotexture. The deep border with aerated lung is irregular — the **shred (fractal) sign**. **Dynamic air bronchograms** (bright branching echoes that move centrifugally with inspiration) strongly suggest pneumonia rather than obstructive atelectasis; **fluid bronchograms** (anechoic tubular branching structures) suggest post-obstructive consolidation. Adjacent B-lines, a reduced/abolished sliding and a small parapneumonic effusion are common. Necrosis or abscess appears as hypoechoic/anechoic areas without flow.",
+          "doppler": "Colour Doppler often shows a branching 'tree-like' vascular pattern within pneumonic consolidation; absent flow in an area suggests necrosis/abscess or infarction.",
+          "advanced": "CEUS may help separate pneumonia from infarction or tumour and show necrosis (specialised use).",
+          "grading": "BLUE protocol profiles: C-profile (anterior consolidation), A/B profile (asymmetric B-lines), B'-profile (B-lines with abolished sliding) and A-profile with PLAPS — all associated with pneumonia in acute respiratory failure.",
+          "signs": [
+            "Tissue-like pattern / hepatisation",
+            "Shred (fractal) sign",
+            "Dynamic air bronchogram",
+            "Fluid bronchogram (obstructive)",
+            "Focal B-lines around consolidation",
+            "Tree-like colour flow"
+          ],
+          "report": "Right lower lobe posterolateral zone shows a 6 × 4 cm area of tissue-like consolidation with dynamic air bronchograms and an irregular shredded deep margin; surrounding focal B-lines and a small parapneumonic effusion (1 cm).",
+          "impression": "Right lower lobe consolidation with dynamic air bronchograms — consistent with pneumonia in the clinical context; small parapneumonic effusion.",
+          "ddx": [
+            "Obstructive or compressive atelectasis",
+            "Pulmonary infarction (wedge-shaped, pleural-based)",
+            "Lung contusion",
+            "Peripheral tumour",
+            "Aspiration"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US detects subpleural consolidation sensitively (often better than radiograph), but cannot alone separate infection from other causes; clinical, laboratory and radiographic correlation are needed.",
+          "limitations": "Only consolidation that reaches the pleura is seen; central pneumonias, retroscapular and apical areas may be missed; static air bronchograms are non-specific.",
+          "next_investigations": "Chest radiograph; CT chest for complications (abscess, empyema) or non-resolution; sputum and blood tests as clinically indicated; follow-up US in children to avoid repeated radiation.",
+          "hindi_explanation": "निमोनिया में फेफड़े की हवा की जगह पानी और कोशिकाएँ भर जाती हैं, जिससे फेफड़ा लिवर जैसा ठोस दिखता है (hepatisation)। अंदर चमकीली हिलती हुई रेखाएँ (dynamic air bronchogram) निमोनिया की ओर इशारा करती हैं। अल्ट्रासाउंड केवल वही हिस्सा दिखाता है जो छाती की दीवार से सटा हो।",
+          "pearl": "Dynamic air bronchograms favour pneumonia; static or absent bronchograms with volume loss favour obstructive atelectasis.",
+          "refs": [
+            "LUS_INTL",
+            "BLUE",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-atelectasis",
+          "name": "Atelectasis (lung collapse)",
+          "alt_names": "Compressive (passive) atelectasis; obstructive (resorptive) atelectasis; lobar collapse",
+          "hindi_name": "फेफड़े का पिचकना (एटेलेक्टेसिस)",
+          "organ": "Lung",
+          "tags": [
+            "Acquired",
+            "Obstructive",
+            "Acute"
+          ],
+          "normal": "Aerated lung shows sliding and A-lines; no lung parenchyma is visible.",
+          "abnormal": "**Compressive atelectasis**: a wedge or tongue of collapsed lung floating within a large pleural effusion, tissue-like, flapping with respiration and cardiac motion, re-aerating partially on inspiration. **Obstructive atelectasis** (mucus plug, tumour, foreign body, malposition of endotracheal tube): tissue-like lung with **volume loss**, absent or **static air bronchograms** or fluid bronchograms, often with elevated diaphragm. Complete atelectasis of a whole lung shows abolished sliding with a preserved **lung pulse** (early sign, e.g. after selective intubation).",
+          "doppler": "Collapsed lung usually shows preserved, organised vascular flow on colour Doppler.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Collapsed lung floating in effusion",
+            "Tissue-like pattern with volume loss",
+            "Static air bronchograms or fluid bronchograms",
+            "Lung pulse with absent sliding",
+            "Elevated hemidiaphragm"
+          ],
+          "report": "Left lower lobe shows a tissue-like pattern with volume loss and static air bronchograms; no dynamic air bronchograms. Left lung sliding is abolished with a visible lung pulse. Endotracheal tube position to be checked.",
+          "impression": "Left lower lobe atelectasis, likely obstructive; consider endotracheal tube malposition/mucus plugging.",
+          "ddx": [
+            "Pneumonia (dynamic air bronchograms)",
+            "Pleural effusion",
+            "Pneumothorax (no lung pulse)",
+            "Diaphragmatic paralysis",
+            "Central obstructing tumour"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US shows the collapsed lung and supports the diagnosis, but cause and extent need radiograph, CT or bronchoscopy.",
+          "limitations": "Cannot reliably separate atelectasis from pneumonia in all cases; central causes are not visible.",
+          "next_investigations": "Chest radiograph (tube position); CT chest or bronchoscopy for obstructing lesions.",
+          "hindi_explanation": "जब फेफड़े का कोई हिस्सा हवा न होने से पिचक जाए तो उसे atelectasis कहते हैं – पानी के दबाव से या नली (bronchus) बंद होने से। अल्ट्रासाउंड में यह ठोस, सिकुड़ा हुआ फेफड़ा दिखता है जिसके अंदर की हवा की रेखाएँ हिलती नहीं।",
+          "pearl": "Absent sliding with a lung pulse is not pneumothorax — think one-lung intubation or complete atelectasis.",
+          "refs": [
+            "BLUE",
+            "LUS_INTL",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-pulmonary-oedema",
+          "name": "Cardiogenic pulmonary oedema",
+          "alt_names": "Interstitial / alveolar pulmonary oedema; acute decompensated heart failure; B-profile; haemodynamic pulmonary oedema",
+          "hindi_name": "फेफड़ों में पानी भरना (कार्डियोजेनिक पल्मोनरी एडिमा)",
+          "organ": "Lung",
+          "tags": [
+            "Acute",
+            "Functional",
+            "Diffuse",
+            "Emergency"
+          ],
+          "normal": "A-lines with lung sliding; isolated B-lines (up to about 2 per intercostal space) can be normal, especially at the lung bases.",
+          "abnormal": "**B-lines** are hyperechoic, laser-like vertical artefacts arising from the pleural line, extending to the bottom of the screen without fading, erasing A-lines and moving with lung sliding. A region is positive with **≥3 B-lines** per intercostal space. Cardiogenic oedema shows **diffuse, bilateral, symmetric** positive regions (commonly ≥2 positive regions per side in the 8-region method), with a **smooth, thin pleural line**, preserved sliding and often bilateral pleural effusions. B-lines become more numerous and may coalesce ('white lung') as oedema worsens, and decrease with treatment.",
+          "doppler": "Focused echo may show reduced LV function, dilated LV, raised filling pressures (formal echo) and a plethoric IVC.",
+          "advanced": "",
+          "grading": "BLUE protocol: **B-profile** = bilateral anterior B-lines with lung sliding, associated with haemodynamic (cardiogenic) pulmonary oedema. Semi-quantitative B-line scores (number of B-lines or positive regions) track severity.",
+          "signs": [
+            "Diffuse bilateral ≥3 B-lines per space",
+            "B-profile (BLUE)",
+            "Smooth thin pleural line",
+            "Bilateral pleural effusions",
+            "Plethoric IVC and reduced LV function on focused echo"
+          ],
+          "report": "Lung US: bilateral diffuse B-lines (≥3 per intercostal space) in all 8 anterolateral regions with preserved sliding and a smooth pleural line; small bilateral pleural effusions. Focused cardiac US: globally reduced LV contraction; IVC 2.4 cm with <50% collapse.",
+          "impression": "Bilateral diffuse B-line pattern (B-profile) with reduced LV function and plethoric IVC — consistent with cardiogenic pulmonary oedema.",
+          "ddx": [
+            "ARDS / non-cardiogenic oedema",
+            "Interstitial lung disease / fibrosis",
+            "Bilateral pneumonia (viral, COVID-19)",
+            "Fluid overload in renal failure",
+            "Pulmonary contusion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Bilateral diffuse B-lines are sensitive for interstitial syndrome, but B-lines are not specific to heart failure; clinical, echocardiographic and laboratory data confirm.",
+          "limitations": "B-lines occur in many diseases (interstitial lung disease, ARDS, pneumonia); counting is subjective; obesity and dressings limit windows; chronic interstitial disease may confound.",
+          "next_investigations": "Chest radiograph; natriuretic peptide (BNP/NT-proBNP); formal echocardiography for cause and LV/valve function.",
+          "hindi_explanation": "दिल के कमज़ोर होने पर फेफड़ों में पानी भर जाता है। अल्ट्रासाउंड में दोनों तरफ़ बहुत सी खड़ी चमकीली रेखाएँ (B-lines) दिखती हैं, जिसे B-profile कहते हैं। इलाज (diuretic) के बाद ये रेखाएँ कम हो जाती हैं।",
+          "pearl": "Diffuse bilateral B-lines with a smooth pleural line suggest cardiogenic oedema; patchy B-lines with an irregular pleural line and spared areas suggest ARDS/pneumonia.",
+          "refs": [
+            "BLUE",
+            "LUS_INTL",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-interstitial-syndrome-ards-covid",
+          "name": "Interstitial syndrome, ARDS and COVID-19 lung pattern",
+          "alt_names": "Non-cardiogenic pulmonary oedema; acute respiratory distress syndrome; viral pneumonitis; COVID-19 pneumonia on lung ultrasound; interstitial lung disease",
+          "hindi_name": "फेफड़ों का इंटरस्टिशियल रोग, ARDS और कोविड-19 का पैटर्न",
+          "organ": "Lung",
+          "tags": [
+            "Inflammatory",
+            "Infective",
+            "Acute",
+            "Diffuse"
+          ],
+          "normal": "A-lines with lung sliding and a thin, smooth, continuous pleural line.",
+          "abnormal": "Multiple B-lines in a **non-homogeneous, patchy** distribution with **spared areas** (normal A-line regions between affected regions). The **pleural line is irregular, thickened and fragmented**, with **small subpleural consolidations**; lung sliding may be reduced. Larger, posterior/dependent consolidations appear with severity. In COVID-19 pneumonia, changes are typically bilateral, posterior and basal, B-lines may be separated or coalescent, and a broad band-like B-line ('light beam' artefact) has been described; pleural effusions are uncommon. Chronic interstitial lung disease (fibrosis) shows multiple B-lines with an irregular thickened pleural line, mainly basal, without acute change.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "Lung ultrasound score (commonly used): each of 12 regions scored 0 (A-lines), 1 (≥3 separated B-lines), 2 (coalescent B-lines), 3 (consolidation); total 0–36, used to track aeration change in ICU.",
+          "signs": [
+            "Patchy B-lines with spared areas",
+            "Irregular, thickened, fragmented pleural line",
+            "Small subpleural consolidations",
+            "Reduced lung sliding",
+            "Posterior/dependent consolidation",
+            "Light-beam B-line (described in COVID-19)"
+          ],
+          "report": "Bilateral patchy B-lines, separated and coalescent, predominantly in posterior and basal regions, with spared anterior areas. Pleural line irregular and fragmented with multiple small subpleural consolidations. No pleural effusion. Lung US score 22/36.",
+          "impression": "Bilateral non-homogeneous interstitial–alveolar pattern with pleural line irregularity and subpleural consolidations — consistent with ARDS/viral pneumonia (e.g. COVID-19) in the clinical context.",
+          "ddx": [
+            "Cardiogenic pulmonary oedema",
+            "Bacterial bronchopneumonia",
+            "Interstitial lung disease / fibrosis",
+            "Pulmonary contusion",
+            "Pulmonary haemorrhage/vasculitis"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US shows a pattern consistent with interstitial/alveolar disease and helps monitor it, but it is not specific for ARDS, COVID-19 or any one cause.",
+          "limitations": "Findings overlap among many causes; only peripheral lung is assessed; obesity, dressings and prone positioning limit examination; inter-observer variability.",
+          "next_investigations": "Chest radiograph and CT chest (HRCT for ILD); RT-PCR/microbiology; arterial blood gas; echocardiography to exclude cardiogenic oedema.",
+          "hindi_explanation": "ARDS, कोविड-19 या वायरल निमोनिया में फेफड़ों में B-lines धब्बों में (कहीं-कहीं) दिखती हैं, बीच-बीच में सामान्य हिस्से रहते हैं, और फेफड़े की ऊपरी रेखा (pleural line) टूटी-फूटी और मोटी हो जाती है, जिसके नीचे छोटे ठोस धब्बे दिखते हैं। यह पैटर्न निदान में मदद करता है पर किसी एक बीमारी के लिए पक्का नहीं है।",
+          "pearl": "Spared areas plus an irregular pleural line point away from pure cardiogenic oedema.",
+          "refs": [
+            "LUS_INTL",
+            "BLUE",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-lung-abscess-peripheral-mass",
+          "name": "Lung abscess and peripheral lung mass (limited)",
+          "alt_names": "Peripheral pulmonary nodule/mass; pleural-based lung tumour; necrotising pneumonia; Pancoast tumour (chest wall invasion)",
+          "hindi_name": "फेफड़े का फोड़ा और किनारे की गाँठ",
+          "organ": "Lung",
+          "tags": [
+            "Infective",
+            "Neoplastic",
+            "Focal"
+          ],
+          "normal": "No lung parenchyma is visible beneath the pleural line in aerated lung.",
+          "abnormal": "Only lesions touching the pleura (or seen through consolidation/effusion) are visible. **Lung abscess**: round or oval hypoechoic lesion with an irregular, thick, echogenic wall, often within consolidation, containing fluid, debris and bright air echoes; a fluid–air level may be seen. **Peripheral tumour**: solid hypoechoic mass with sharp or irregular margins, no air bronchograms or only distorted ones, possibly with chest-wall invasion — disruption of the pleural line, loss of sliding (fixation), rib destruction or soft-tissue extension. Large tumours may show necrosis.",
+          "doppler": "Abscess: no flow centrally, increased flow in wall. Tumour: disorganised, irregular vessels may be seen; consolidation has orderly tree-like vessels.",
+          "advanced": "CEUS can show non-enhancing necrotic areas to target viable tissue for biopsy (specialised use).",
+          "grading": "",
+          "signs": [
+            "Hypoechoic cavity with irregular wall and air/fluid (abscess)",
+            "Solid pleural-based mass",
+            "Disrupted pleural line / fixed lesion (chest-wall invasion)",
+            "Rib cortical destruction",
+            "Disorganised vascularity"
+          ],
+          "report": "A 4.5 × 3.8 cm solid hypoechoic mass abuts the right posterior chest wall with irregular margins, loss of lung sliding over it and disruption of the parietal pleura; adjacent rib cortex is irregular. Irregular internal vascularity on colour Doppler.",
+          "impression": "Peripheral right lung mass with features of chest-wall invasion — CT chest and US/CT-guided biopsy advised.",
+          "ddx": [
+            "Lung abscess vs empyema",
+            "Round pneumonia",
+            "Pulmonary infarct",
+            "Primary lung cancer or metastasis",
+            "Tuberculoma / tuberculous cavity",
+            "Hydatid cyst (common in endemic regions)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US can detect and help biopsy pleural-based lesions, but characterisation and staging require CT and histology/microbiology.",
+          "limitations": "Central and aerated-lung-surrounded lesions are invisible; benign and malignant features overlap.",
+          "next_investigations": "Contrast CT chest (and PET-CT for staging of suspected cancer); US-guided aspiration/biopsy of pleural-based lesions; sputum for tuberculosis.",
+          "hindi_explanation": "फेफड़े के किनारे का फोड़ा (abscess) या गाँठ (mass) तभी अल्ट्रासाउंड में दिखती है जब वह छाती की दीवार से सटी हो। फोड़े में मोटी दीवार और अंदर मवाद/हवा दिखती है; कैंसर की गाँठ ठोस होती है और छाती की दीवार में घुस सकती है। पक्की जाँच CT और biopsy से होती है।",
+          "pearl": "Loss of sliding over a pleural-based mass and rib cortical irregularity are US clues to chest-wall invasion; US-guided biopsy avoids radiation and is quick.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-diaphragmatic-paralysis",
+          "name": "Diaphragmatic paralysis and dysfunction",
+          "alt_names": "Hemidiaphragm palsy; phrenic nerve palsy; diaphragmatic weakness; eventration (differential)",
+          "hindi_name": "डायाफ्राम का लकवा या कमज़ोरी",
+          "organ": "Diaphragm",
+          "tags": [
+            "Acquired",
+            "Functional",
+            "Chronic"
+          ],
+          "normal": "Using a curvilinear probe subcostally (liver/spleen window), M-mode shows the diaphragm moving **caudally (towards the probe) in inspiration**. Commonly quoted normal excursion in quiet breathing is about 1–2.5 cm, larger with deep breathing (several cm) and a brisk downward movement on a sniff. With a linear probe at the zone of apposition (lower intercostal space, mid-axillary line) the diaphragm thickens during inspiration.",
+          "abnormal": "Paralysis: absent or markedly reduced excursion, and **paradoxical (cranial) movement during a sniff** or inspiration. Weakness: reduced excursion (commonly <1 cm in quiet breathing) and reduced **thickening fraction** (commonly <20% suggests paralysis/dysfunction). Chronic paralysis gives a thin, atrophic diaphragm. Causes: phrenic nerve injury after cardiac/neck surgery or interscalene block, mediastinal tumour, neuromuscular disease, critical illness and ventilator-induced diaphragm dysfunction.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "Thickening fraction = (thickness at end-inspiration − thickness at end-expiration) ÷ thickness at end-expiration. Low excursion or thickening fraction in ventilated patients is associated with weaning failure (cut-offs vary).",
+          "signs": [
+            "Absent diaphragmatic excursion on M-mode",
+            "Paradoxical cranial motion on sniff",
+            "Reduced thickening fraction (<20%)",
+            "Thin atrophic diaphragm (chronic)",
+            "Elevated hemidiaphragm"
+          ],
+          "report": "M-mode of the right hemidiaphragm shows normal caudal excursion of 1.8 cm in quiet breathing. The left hemidiaphragm shows minimal excursion (0.3 cm) with paradoxical cranial motion on sniff testing; thickening fraction 8%.",
+          "impression": "Left hemidiaphragmatic paralysis.",
+          "ddx": [
+            "Eventration of diaphragm",
+            "Subpulmonic effusion",
+            "Subphrenic collection or mass",
+            "Pain-related splinting",
+            "Phrenic nerve compression by tumour"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "M-mode excursion with sniff test reliably shows absent or paradoxical motion and has largely replaced fluoroscopy; the cause needs further work-up.",
+          "limitations": "Left side is harder to image (gastric/splenic window); excursion depends on effort, posture and ventilator settings; bilateral weakness may be underestimated (accessory muscles cause passive descent).",
+          "next_investigations": "Chest radiograph; CT chest/neck to look for a phrenic nerve lesion; pulmonary function tests (supine vs upright vital capacity); nerve conduction studies.",
+          "hindi_explanation": "डायाफ्राम साँस लेने की मुख्य मांसपेशी है। अल्ट्रासाउंड के M-mode में साँस लेने पर यह नीचे जाता है; लकवे में यह हिलता नहीं या उल्टा ऊपर जाता है (sniff test में paradoxical movement)। यह जाँच बिना एक्स-रे विकिरण के बिस्तर पर ही हो जाती है।",
+          "pearl": "Paradoxical upward movement on a sharp sniff = paralysis; the sniff test was classically fluoroscopic but is now commonly done with M-mode US.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chest wall and mediastinum",
+      "diseases": [
+        {
+          "id": "ch-rib-fracture",
+          "name": "Rib fracture",
+          "alt_names": "Rib and costal cartilage fracture; occult rib fracture",
+          "hindi_name": "पसली की हड्डी टूटना",
+          "organ": "Chest wall",
+          "tags": [
+            "Traumatic",
+            "Acute",
+            "Focal"
+          ],
+          "normal": "On a linear probe placed along the long axis of the rib, the rib cortex is a smooth, continuous, bright echogenic line with posterior acoustic shadowing; costal cartilage is hypoechoic and homogeneous.",
+          "abnormal": "**Cortical discontinuity, step-off or gap** at the point of maximal tenderness, often with an overlying hypoechoic **haematoma**; a reverberation ('chimney' / light-tower) artefact may arise from the fracture gap. Costochondral and cartilage fractures, invisible on radiographs, may be seen as a gap or displacement in cartilage. Healing fractures show hyperechoic callus. Always check for pneumothorax, haemothorax and lung contusion beneath.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Cortical discontinuity / step-off",
+            "Local haematoma",
+            "Reverberation artefact from fracture gap",
+            "Callus (healing)",
+            "Associated pneumothorax or haemothorax"
+          ],
+          "report": "At the site of maximal tenderness over the left 7th rib in the anterior axillary line, there is a cortical step-off of 2 mm with a small overlying haematoma. Lung sliding preserved; no pleural effusion.",
+          "impression": "Undisplaced fracture of left 7th rib (anterior axillary line); no pneumothorax or haemothorax.",
+          "ddx": [
+            "Costochondral junction (normal transition)",
+            "Nutrient vessel channel",
+            "Chest wall contusion without fracture",
+            "Pathological fracture through metastasis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US is more sensitive than radiographs for non-displaced anterior/lateral rib fractures, but cannot survey the whole chest wall.",
+          "limitations": "Time-consuming; painful; posterior ribs under the scapula, upper ribs and the first rib are poorly assessed; not suitable for screening multiple fractures (e.g. suspected non-accidental injury in children).",
+          "next_investigations": "Chest radiograph for complications; CT chest in major trauma or suspected flail chest; skeletal survey in suspected child abuse.",
+          "hindi_explanation": "पसली टूटने पर अल्ट्रासाउंड में हड्डी की चमकीली रेखा टूटी या सीढ़ी जैसी खिसकी दिखती है और ऊपर खून का जमाव (haematoma) होता है। छोटी दरारें जो एक्स-रे में नहीं दिखतीं, अल्ट्रासाउंड में दिख सकती हैं।",
+          "pearl": "Scan exactly where it hurts: US picks up non-displaced and costal-cartilage fractures that radiographs miss.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-thymus-normal",
+          "name": "Normal thymus in children (normal mimic)",
+          "alt_names": "Normal paediatric thymus; thymic 'sail' (radiographic); prominent thymus; ectopic cervical thymus",
+          "hindi_name": "बच्चों में सामान्य थाइमस (गाँठ जैसा दिखने वाला सामान्य अंग)",
+          "organ": "Anterior mediastinum",
+          "tags": [
+            "Normal-variant",
+            "Paediatric",
+            "Benign"
+          ],
+          "normal": "In infants and young children the thymus is large and lies in the anterior mediastinum anterior to the great vessels and heart; it is seen through the parasternal intercostal spaces and suprasternal notch.",
+          "abnormal": "Not a disease: on US the normal thymus is **homogeneous, hypo- to iso-echoic (similar to liver/spleen)** with multiple fine **echogenic linear strands and dots** (a 'starry-sky' like pattern). It is **soft and pliable**: it drapes around vessels, changes shape with respiration and cardiac pulsation, and **does not compress or displace** adjacent vessels or airway. Mild vascularity with orderly vessels. It may extend into the neck (ectopic/cervical thymus) and can be mistaken for a neck mass.",
+          "doppler": "Fine, regular branching vessels; no mass effect on the great vessels.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Homogeneous echotexture like liver/spleen with echogenic strands/dots",
+            "Shape change with respiration",
+            "No compression of vessels or airway",
+            "Continuity with cervical thymic tissue"
+          ],
+          "report": "The anterior mediastinal soft tissue seen on chest radiograph corresponds on US to a homogeneous structure with fine echogenic dots and strands, echotexture similar to liver, which conforms to the great vessels without mass effect and changes shape with respiration.",
+          "impression": "Normal thymus; no anterior mediastinal mass.",
+          "ddx": [
+            "Lymphoma",
+            "Thymic cyst or thymoma (rare in children)",
+            "Germ cell tumour/teratoma",
+            "Lymphatic malformation",
+            "Thymic hyperplasia (rebound)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Typical US features reliably identify a normal thymus and can avoid CT in a child with mediastinal widening on radiograph.",
+          "limitations": "Window narrows with age as the sternum ossifies and lungs expand; heterogeneous or compressive tissue needs CT/MRI.",
+          "next_investigations": "None if typical; CT or MRI if heterogeneous, calcified, compressive or clinically suspicious.",
+          "hindi_explanation": "छोटे बच्चों में थाइमस ग्रंथि बड़ी होती है और छाती के एक्स-रे में गाँठ जैसी लग सकती है। अल्ट्रासाउंड में यह लिवर जैसी, नरम और चमकीले बिंदुओं वाली दिखती है, साँस के साथ आकार बदलती है और नसों को दबाती नहीं – इससे पता चलता है कि यह सामान्य है।",
+          "pearl": "The radiographic 'sail sign' and 'thymic wave sign' are chest X-ray signs; US confirms the normal thymus by its liver-like echotexture and lack of mass effect.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "ch-anterior-mediastinal-mass",
+          "name": "Anterior mediastinal mass (limited)",
+          "alt_names": "Thymoma; mediastinal lymphoma; germ cell tumour/teratoma; retrosternal goitre; 'four Ts'",
+          "hindi_name": "छाती के आगे के बीच के भाग (मीडियास्टिनम) की गाँठ",
+          "organ": "Anterior mediastinum",
+          "tags": [
+            "Neoplastic",
+            "Focal",
+            "Acquired"
+          ],
+          "normal": "Through parasternal and suprasternal windows only the great vessels, normal thymus (in children) and fat are seen; adults have a limited window.",
+          "abnormal": "A solid, cystic or mixed mass anterior to the great vessels that **displaces or compresses** vessels/airway, unlike normal thymus. Classic differentials are the **'4 Ts'**: thymic lesion, teratoma/germ cell tumour, 'terrible' lymphoma, and thyroid (retrosternal goitre). Lymphoma is often homogeneous and hypoechoic, sometimes lobulated nodes; teratoma may contain fat, calcification and cysts; retrosternal goitre is continuous with the thyroid in the neck. Look for pericardial and pleural effusion.",
+          "doppler": "Shows vascularity of solid components and helps identify compressed or displaced vessels; guides avoidance of vessels at biopsy.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Solid/cystic mass with mass effect",
+            "Displacement or compression of great vessels",
+            "Continuity with thyroid (goitre)",
+            "Calcification/fat (teratoma)",
+            "Associated pericardial/pleural effusion"
+          ],
+          "report": "Through the left parasternal window, a 7 × 5 cm lobulated hypoechoic solid mass is seen in the anterior mediastinum, compressing the left brachiocephalic vein, with internal vascularity. Small pericardial effusion.",
+          "impression": "Anterior mediastinal solid mass with vascular compression — lymphoma, thymic or germ cell tumour to be considered; contrast CT chest advised.",
+          "ddx": [
+            "Normal or hyperplastic thymus",
+            "Lymphoma",
+            "Thymoma",
+            "Germ cell tumour/teratoma",
+            "Retrosternal goitre",
+            "Lymphatic malformation"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US can confirm a mass and guide biopsy where a window exists, but characterisation and staging need CT/MRI and histology.",
+          "limitations": "Limited acoustic windows (especially in adults); mediastinal extent, airway and posterior structures cannot be assessed.",
+          "next_investigations": "Contrast CT chest (or MRI); tumour markers (AFP, β-hCG) for germ cell tumours; US- or CT-guided core biopsy. Large masses in children may compromise the airway under sedation/anaesthesia — anaesthetic assessment before procedures.",
+          "hindi_explanation": "छाती के सामने वाले बीच के भाग (anterior mediastinum) की गाँठ थाइमस, लिम्फोमा, टेराटोमा या थायरॉइड से हो सकती है। अल्ट्रासाउंड से कभी-कभी गाँठ दिखती है और biopsy में मदद मिलती है, पर पूरी जाँच के लिए CT ज़रूरी है।",
+          "pearl": "Mass effect on vessels separates a true mass from normal thymus, which is soft and moulds around structures.",
+          "refs": [
+            "GRAINGER",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Focused cardiac ultrasound and trauma (eFAST)",
+      "diseases": [
+        {
+          "id": "ch-pericardial-effusion",
+          "name": "Pericardial effusion",
+          "alt_names": "Fluid in pericardial sac; haemopericardium; tuberculous / uraemic / malignant pericardial effusion",
+          "hindi_name": "पेरिकार्डियल इफ्यूज़न – दिल की झिल्ली में पानी",
+          "organ": "Pericardium",
+          "tags": [
+            "Acquired",
+            "Inflammatory",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "Visceral and parietal pericardium appear as a single bright line around the heart; a trace of physiological fluid may be seen in systole only.",
+          "abnormal": "An echo-free space between the pericardial layers, first seen **posteriorly** (dependent) and then circumferentially. Measure the **end-diastolic** width. Fibrin strands, debris or thickened pericardium suggest an exudate (tuberculosis is a common cause in India), haemopericardium, infection or malignancy. On the parasternal long axis, pericardial fluid lies **anterior to the descending thoracic aorta** whereas left pleural fluid extends **posterior/lateral to it**. Clotted blood after trauma or surgery may be echogenic and loculated.",
+          "doppler": "Not routinely required for diagnosis; used for haemodynamic assessment of tamponade (respiratory variation in inflow).",
+          "advanced": "",
+          "grading": "Commonly used size grading (end-diastolic echo-free space): **trivial** — seen only in systole; **small** <10 mm; **moderate** 10–20 mm; **large** >20 mm. Also describe distribution (circumferential vs loculated) and content.",
+          "signs": [
+            "Anechoic space around heart in diastole",
+            "Fluid anterior to descending aorta (PLAX)",
+            "Swinging heart (large effusion)",
+            "Fibrin strands/thick pericardium (exudate)",
+            "Loculated echogenic collection (post-surgery/haemopericardium)"
+          ],
+          "report": "Moderate circumferential pericardial effusion measuring 14 mm posterior to the LV and 11 mm anterior to the RV in diastole, with a few fibrinous strands. No right atrial or right ventricular collapse. IVC 1.6 cm with >50% inspiratory collapse.",
+          "impression": "Moderate circumferential pericardial effusion with fibrinous strands; no echocardiographic features of tamponade.",
+          "ddx": [
+            "Left pleural effusion",
+            "Epicardial fat pad (anterior, echogenic, moves with heart)",
+            "Ascites seen from subcostal view",
+            "Pericardial cyst",
+            "Pericardial thickening (constriction)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Echocardiography/focused cardiac US is the standard test for detecting and sizing pericardial effusion.",
+          "limitations": "Cannot establish the cause; loculated effusions (e.g. post-cardiac surgery) may be missed on limited views; poor windows in obesity, COPD and ventilated patients.",
+          "next_investigations": "Formal echocardiography; diagnostic pericardiocentesis (fluid ADA/culture for tuberculosis, cytology) when indicated; CT or MRI for loculated effusions and pericardial thickening.",
+          "hindi_explanation": "दिल के चारों ओर की झिल्ली (pericardium) में पानी भर जाने को पेरिकार्डियल इफ्यूज़न कहते हैं। अल्ट्रासाउंड में दिल के चारों ओर काली पट्टी दिखती है; इसकी चौड़ाई (10 मिमी से कम छोटा, 10–20 मिमी मध्यम, 20 मिमी से अधिक बड़ा) नापकर गंभीरता बताई जाती है। भारत में टीबी इसका एक आम कारण है।",
+          "pearl": "In PLAX view, use the descending aorta as the landmark: pericardial fluid tracks in front of it, pleural fluid behind it.",
+          "refs": [
+            "ASE_PERICARD",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-tamponade",
+          "name": "Cardiac tamponade",
+          "alt_names": "Pericardial tamponade; haemodynamically significant pericardial effusion",
+          "hindi_name": "कार्डियक टैम्पोनेड – पानी के दबाव से दिल का दबना",
+          "organ": "Pericardium and heart",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Functional"
+          ],
+          "normal": "Cardiac chambers fill normally; right atrial and right ventricular free walls do not collapse; IVC collapses >50% with inspiration/sniff in a spontaneously breathing patient.",
+          "abnormal": "Tamponade is a **clinical and haemodynamic diagnosis** (hypotension, tachycardia, raised JVP, pulsus paradoxus) supported by echo. A pericardial effusion of any size — even a small one if it accumulates rapidly, or a loculated one — raises intrapericardial pressure. Echo signs: **right atrial systolic collapse** (early, sensitive; collapse lasting more than about one-third of the cardiac cycle is more specific), **right ventricular diastolic collapse** (more specific), **plethoric IVC** (>2.1 cm with <50% inspiratory collapse — sensitive, not specific), exaggerated respiratory septal shift and a swinging heart in large effusions.",
+          "doppler": "Exaggerated respiratory variation of transvalvular inflow: mitral E-wave variation commonly quoted as >25–30% and tricuspid >40–60% (formal echo); hepatic vein diastolic flow reversal in expiration.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Right atrial systolic collapse",
+            "Right ventricular diastolic collapse",
+            "Plethoric non-collapsing IVC",
+            "Swinging heart",
+            "Respiratory variation in mitral/tricuspid inflow",
+            "Interventricular septal bounce"
+          ],
+          "report": "Large circumferential pericardial effusion (24 mm) with swinging heart. Right atrial systolic collapse and right ventricular diastolic collapse are present. IVC is plethoric (2.4 cm) with no inspiratory collapse.",
+          "impression": "Large pericardial effusion with echocardiographic features of tamponade physiology — urgent clinical correlation and cardiology referral.",
+          "ddx": [
+            "Tension pneumothorax",
+            "Massive pulmonary embolism with RV failure",
+            "Constrictive pericarditis",
+            "Cardiogenic shock",
+            "Hypovolaemia with coincidental effusion"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Echo findings support tamponade physiology, but tamponade is a clinical diagnosis made with haemodynamic findings.",
+          "limitations": "Chamber collapse may be absent with raised right heart pressures (pulmonary hypertension, RV hypertrophy) or in loculated effusions; mechanical ventilation alters respiratory signs; poor windows.",
+          "next_investigations": "Urgent cardiology/cardiothoracic referral; formal echocardiography; echo-guided pericardiocentesis or surgical drainage is decided by the treating team.",
+          "hindi_explanation": "टैम्पोनेड में दिल के चारों ओर जमा पानी इतना दबाव डालता है कि दिल ठीक से भर नहीं पाता और BP गिर जाता है। अल्ट्रासाउंड में दायाँ आलिंद (RA) systole में और दायाँ निलय (RV) diastole में पिचकता दिखता है और IVC फूली रहती है। लेकिन यह मूल रूप से एक क्लिनिकल निदान है।",
+          "pearl": "It is the rate of accumulation, not the size, that matters — a small rapidly forming haemopericardium can cause tamponade.",
+          "refs": [
+            "ASE_PERICARD",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-lv-systolic-dysfunction",
+          "name": "LV systolic dysfunction on POCUS (visual ejection fraction)",
+          "alt_names": "Reduced LV ejection fraction; heart failure with reduced EF; cardiomyopathy; eyeball EF",
+          "hindi_name": "बाएँ निलय (LV) की पंप करने की कमज़ोरी",
+          "organ": "Heart (left ventricle)",
+          "tags": [
+            "Acquired",
+            "Chronic",
+            "Acute",
+            "Functional"
+          ],
+          "normal": "The LV walls thicken and move inward symmetrically in systole; the anterior mitral leaflet nearly touches the septum in early diastole; LVEF is normally about 50–55% or more.",
+          "abnormal": "Globally reduced wall thickening and inward motion, often with a **dilated, spherical LV**. Visual estimation ('eyeballing') of EF by a trained operator from PLAX, PSAX (mid-papillary), apical four-chamber and subcostal views categorises function as normal, mildly, moderately or severely reduced. **E-point septal separation (EPSS)** — distance between the anterior mitral leaflet E-point and the septum on M-mode in PLAX — is increased (commonly >7–10 mm) when EF is reduced. Regional wall motion abnormalities suggest ischaemic heart disease but need expert echocardiography.",
+          "doppler": "Not required for POCUS visual EF; formal echo adds Doppler assessment of filling pressures and valves.",
+          "advanced": "",
+          "grading": "Commonly used categories: normal (≥50–55%), mildly reduced (about 40–50%), moderately reduced (about 30–40%), severely reduced (<30%). Formal quantification uses biplane Simpson's method on comprehensive echocardiography.",
+          "signs": [
+            "Poor global wall thickening",
+            "Dilated spherical LV",
+            "Increased EPSS on M-mode",
+            "Reduced fractional shortening",
+            "Associated B-lines and plethoric IVC"
+          ],
+          "report": "Focused cardiac US: LV appears dilated with globally reduced contractility; visual EF severely reduced (approximately 25–30%). EPSS 18 mm. No pericardial effusion. RV size normal.",
+          "impression": "Severely reduced LV systolic function on focused cardiac ultrasound; formal echocardiography advised.",
+          "ddx": [
+            "Ischaemic cardiomyopathy",
+            "Dilated cardiomyopathy",
+            "Septic cardiomyopathy",
+            "Myocarditis",
+            "Takotsubo cardiomyopathy",
+            "Valvular disease"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "POCUS reliably identifies severely reduced or normal LV function in trained hands, but it is qualitative and not a substitute for comprehensive echocardiography.",
+          "limitations": "Operator-dependent; poor windows; tachycardia and arrhythmia hamper estimation; EPSS is invalid with mitral stenosis or significant aortic regurgitation; regional and valvular disease are not assessed.",
+          "next_investigations": "Comprehensive echocardiography; ECG, troponin and natriuretic peptides; coronary evaluation as clinically indicated.",
+          "hindi_explanation": "जब बायाँ निलय (LV) ठीक से सिकुड़कर खून नहीं फेंक पाता तो इसे systolic dysfunction कहते हैं। बेडसाइड अल्ट्रासाउंड में अनुभवी डॉक्टर आँख से देखकर (visual EF) बता सकता है कि दिल की पंपिंग सामान्य है या कम; पक्की नाप पूरे इकोकार्डियोग्राम से होती है।",
+          "pearl": "If the anterior mitral leaflet fails to come close to the septum in early diastole (large EPSS), suspect a low EF.",
+          "refs": [
+            "FAST_ACEP",
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-rv-dilatation-pe",
+          "name": "RV dilatation and signs of pulmonary embolism on POCUS",
+          "alt_names": "Acute cor pulmonale; RV strain; right ventricular dysfunction; massive/submassive pulmonary embolism",
+          "hindi_name": "दाएँ निलय (RV) का फैलना और फेफड़े की धमनी में थक्के के संकेत",
+          "organ": "Heart (right ventricle)",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Vascular"
+          ],
+          "normal": "In the apical four-chamber view the RV is smaller than the LV (basal RV diameter usually less than about two-thirds of the LV) and the LV forms the apex; in PSAX the LV is round ('O'-shaped) throughout the cycle. TAPSE is normally ≥17 mm.",
+          "abnormal": "Acute pressure overload (e.g. PE) causes **RV dilatation** (RV:LV basal diameter ratio >1.0 indicates marked dilatation; RV may form the apex), **septal flattening with a 'D-shaped' LV in PSAX** (the **D-sign**; systolic flattening implies pressure overload, diastolic flattening volume overload), reduced RV function (**TAPSE <17 mm**), and the **McConnell sign** — RV free-wall hypokinesia with preserved/hyperdynamic apical contraction. A thin-walled RV suggests an acute process; a thick wall (>5 mm) suggests chronic pulmonary hypertension. Rarely a mobile **thrombus in transit** is seen in the right heart. A plethoric IVC and DVT on leg compression US support the diagnosis.",
+          "doppler": "Tricuspid regurgitation jet velocity estimates RV systolic pressure (formal echo); a short pulmonary acceleration time with only modestly raised TR gradient ('60/60 sign') has been described in acute PE.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "RV:LV ratio >1",
+            "D-sign (septal flattening)",
+            "McConnell sign",
+            "TAPSE <17 mm",
+            "Right heart thrombus in transit",
+            "Plethoric IVC",
+            "DVT on compression US"
+          ],
+          "report": "Focused cardiac US: RV is dilated (RV:LV basal ratio 1.2) with free-wall hypokinesia and preserved apical contraction (McConnell sign). PSAX shows systolic septal flattening (D-shaped LV). TAPSE 12 mm. IVC plethoric. Compression US: left popliteal DVT.",
+          "impression": "Acute RV dilatation and dysfunction with left popliteal DVT — findings support pulmonary embolism in the clinical context; CT pulmonary angiography advised if the patient is stable.",
+          "ddx": [
+            "Chronic pulmonary hypertension / cor pulmonale",
+            "RV infarction (McConnell sign also seen)",
+            "ARDS or mechanical ventilation-related RV strain",
+            "Atrial septal defect / volume overload",
+            "Arrhythmogenic RV cardiomyopathy"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "RV signs support PE and help risk stratification, but a normal echo does not exclude PE and diagnosis requires CTPA (or V/Q scan).",
+          "limitations": "Sensitivity is low for small/non-massive PE; RV dilatation has many causes; RV assessment is subjective and window-dependent.",
+          "next_investigations": "CT pulmonary angiography (or V/Q scan); in haemodynamically unstable patients where CTPA is not immediately possible, guidelines use bedside echocardiographic RV dysfunction to support decisions — urgent senior/cardiology input.",
+          "hindi_explanation": "फेफड़े की धमनी में थक्का (pulmonary embolism) होने पर दिल का दायाँ हिस्सा (RV) अचानक फैल जाता है। अल्ट्रासाउंड में RV, LV से बड़ा दिखता है, बीच की दीवार चपटी होकर LV 'D' आकार का हो जाता है (D-sign) और RV की दीवार कम हिलती है पर नोक (apex) ठीक चलती है (McConnell sign)। पक्की जाँच CTPA से होती है।",
+          "pearl": "Bedside triad in suspected PE: dilated RV, D-shaped LV and a non-compressible leg vein — but a normal heart scan never excludes PE.",
+          "refs": [
+            "FAST_ACEP",
+            "SRU_DVT",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-ivc-volume-assessment",
+          "name": "IVC assessment for volume status (with limitations)",
+          "alt_names": "IVC collapsibility index; caval index; IVC distensibility index (ventilated); RA pressure estimation",
+          "hindi_name": "IVC देखकर शरीर में पानी (वॉल्यूम) का अंदाज़ा",
+          "organ": "Inferior vena cava",
+          "tags": [
+            "Functional",
+            "Acute",
+            "Emergency"
+          ],
+          "normal": "In the subcostal long-axis view, the IVC enters the right atrium; it is measured about 1–2 cm from the cavo-atrial junction (or just caudal to the hepatic vein inflow). In a spontaneously breathing adult, an IVC ≤2.1 cm that collapses >50% with a sniff suggests normal right atrial pressure.",
+          "abnormal": "ASE estimation of RA pressure (spontaneous breathing): **IVC ≤2.1 cm with >50% collapse** → RAP about 3 mmHg (0–5); **IVC >2.1 cm with <50% collapse** → about 15 mmHg (10–20); other combinations → about 8 mmHg (5–10). A small, nearly completely collapsing IVC ('flat IVC') supports hypovolaemia/low RA pressure; a **plethoric** IVC without collapse suggests raised RA pressure (heart failure, tamponade, PE, tension pneumothorax, fluid overload). In mechanically ventilated patients the IVC distends with inspiration; a distensibility index above roughly 12–18% (cut-offs vary) has been associated with fluid responsiveness.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "Collapsibility index = (max diameter − min diameter) ÷ max diameter × 100 (spontaneous breathing).",
+          "signs": [
+            "Flat, fully collapsing IVC (low RAP)",
+            "Plethoric non-collapsing IVC (high RAP)",
+            "Respiratory variation on M-mode"
+          ],
+          "report": "IVC measures 2.5 cm, 1.5 cm from the RA junction, with <20% collapse on sniff (M-mode).",
+          "impression": "Plethoric IVC with minimal respiratory variation — suggests elevated right atrial pressure (estimated 15 mmHg); interpret with clinical findings.",
+          "ddx": [
+            "Hypovolaemia (flat IVC)",
+            "Right heart failure / tricuspid regurgitation",
+            "Cardiac tamponade",
+            "Pulmonary embolism",
+            "Tension pneumothorax",
+            "Athletes (large normal IVC)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "IVC size and variation give a rough estimate of RA pressure; they predict fluid responsiveness poorly in spontaneously breathing patients and must not be used alone.",
+          "limitations": "Affected by mechanical ventilation, PEEP, raised intra-abdominal pressure, tricuspid regurgitation, RV dysfunction, respiratory effort and athletic build; translational movement and oblique sections ('cylinder effect') cause measurement error; extremes are more meaningful than intermediate values.",
+          "next_investigations": "Integrate with clinical examination, lung US, focused cardiac US and dynamic tests (e.g. passive leg raise with stroke-volume measurement) rather than IVC alone.",
+          "hindi_explanation": "IVC दिल के दाएँ हिस्से में खून लाने वाली बड़ी नस है। अगर यह पतली है और साँस लेने पर पूरी पिचक जाती है तो शरीर में पानी कम हो सकता है; अगर यह मोटी (2.1 सेमी से अधिक) और न पिचकने वाली है तो दाएँ दिल का दबाव बढ़ा हुआ हो सकता है। यह केवल एक अनुमान है, अकेले इस पर इलाज तय नहीं करना चाहिए।",
+          "pearl": "A plethoric IVC in a hypotensive patient should prompt a search for obstructive shock — tamponade, tension pneumothorax or massive PE.",
+          "refs": [
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-efast",
+          "name": "eFAST (Extended Focused Assessment with Sonography in Trauma)",
+          "alt_names": "FAST; extended FAST; trauma ultrasound; haemoperitoneum/haemopericardium/haemothorax/pneumothorax screening",
+          "hindi_name": "ई-फ़ास्ट – चोट के मरीज़ में तुरंत अल्ट्रासाउंड जाँच",
+          "organ": "Abdomen, pericardium and thorax",
+          "tags": [
+            "Traumatic",
+            "Emergency",
+            "Acute"
+          ],
+          "normal": "No free fluid in the hepatorenal space (Morison's pouch), perisplenic/splenorenal space, pelvis or pericardium; lung sliding present anteriorly on both sides; no fluid above the diaphragms (mirror image of liver/spleen present).",
+          "abnormal": "Standard windows: (1) **RUQ** — Morison's pouch, inferior liver tip (most sensitive site) and right costophrenic recess; (2) **LUQ** — perisplenic space (fluid collects first above the spleen, below the diaphragm) and splenorenal recess, left costophrenic recess; (3) **pelvis** — rectovesical pouch / pouch of Douglas in longitudinal and transverse planes; (4) **subxiphoid pericardial** view; plus (5–6) **bilateral anterior chest** for lung sliding (pneumothorax). Free fluid appears as anechoic stripes or collections (clot may be echogenic). Positive findings: haemoperitoneum, haemopericardium, haemothorax, pneumothorax.",
+          "doppler": "",
+          "advanced": "CEUS can detect solid-organ injuries in stable patients in some centres (not part of eFAST).",
+          "grading": "",
+          "signs": [
+            "Anechoic stripe in Morison's pouch",
+            "Perisplenic fluid",
+            "Pelvic free fluid",
+            "Pericardial fluid",
+            "Absent lung sliding / lung point",
+            "Fluid above diaphragm with spine sign"
+          ],
+          "report": "eFAST: free fluid in Morison's pouch and the perisplenic space; moderate free fluid in the pelvis. No pericardial effusion. Lung sliding present bilaterally; no pleural fluid.",
+          "impression": "eFAST positive for intraperitoneal free fluid (presumed haemoperitoneum in trauma); no haemopericardium or pneumothorax.",
+          "ddx": [
+            "Pre-existing ascites",
+            "Physiological pelvic fluid in women",
+            "Urine from bladder rupture",
+            "Bowel contents from perforation",
+            "Perinephric/retroperitoneal haematoma (not reliably seen)",
+            "Epicardial fat pad mimicking pericardial fluid"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "eFAST is a rapid triage tool that detects free fluid and pneumothorax; it does not characterise organ injuries and a negative scan does not exclude injury.",
+          "limitations": "A minimum volume of fluid (commonly quoted as a few hundred mL) is needed in the abdomen; poor sensitivity for solid-organ, bowel, mesenteric, diaphragmatic and retroperitoneal injuries; early scans may be negative; obesity and subcutaneous emphysema limit views.",
+          "next_investigations": "Haemodynamically unstable with positive FAST: surgical decision according to trauma protocols; stable patients: contrast CT; repeat FAST if clinical status changes.",
+          "hindi_explanation": "eFAST चोट के मरीज़ में बिस्तर पर कुछ ही मिनटों में की जाने वाली अल्ट्रासाउंड जाँच है। इसमें पेट (लिवर, तिल्ली के पास और पेल्विस में) खून, दिल के चारों ओर खून और छाती में हवा (pneumothorax) या खून देखा जाता है। नकारात्मक (negative) जाँच से चोट पूरी तरह ख़ारिज नहीं होती।",
+          "pearl": "In the RUQ view, scan down to the inferior tip of the liver — free fluid often appears there before it fills Morison's pouch.",
+          "refs": [
+            "FAST_ACEP",
+            "BLUE",
+            "RUMACK"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ocular POCUS",
+      "diseases": [
+        {
+          "id": "ch-retinal-detachment",
+          "name": "Retinal detachment (ocular POCUS)",
+          "alt_names": "RD; rhegmatogenous / tractional / exudative retinal detachment",
+          "hindi_name": "रेटिना का अपनी जगह से हटना (रेटिनल डिटैचमेंट)",
+          "organ": "Eye (globe)",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Acquired"
+          ],
+          "normal": "The vitreous is anechoic; the posterior globe wall (retina, choroid and sclera) is a single smooth echogenic curve; the optic nerve appears as a hypoechoic band behind the globe.",
+          "abnormal": "A **bright, thick, echogenic membrane** in the posterior chamber that is **anchored at the optic disc** and at the ora serrata. A total detachment forms a **'V' or funnel shape** with its apex at the optic disc. On eye movement the detached retina moves, but its motion is relatively **restricted/undulating** (less free 'after-movement' than a vitreous detachment). Chronic detachments become stiff and may develop cysts. Subretinal fluid or haemorrhage may be seen beneath it.",
+          "doppler": "Colour Doppler may show **blood flow within the detached retina** (continuous with the central retinal artery), which helps distinguish it from posterior vitreous detachment and vitreous membranes (no flow).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Thick bright membrane tethered to optic disc",
+            "V-shaped/funnel configuration (total RD)",
+            "Restricted undulating movement",
+            "Colour flow within membrane",
+            "Subretinal fluid"
+          ],
+          "report": "Right eye: a thick, highly reflective undulating membrane is seen in the posterior segment, attached at the optic disc and extending to the periphery, with restricted after-movement; colour flow is seen within it.",
+          "impression": "Right retinal detachment — urgent ophthalmology referral.",
+          "ddx": [
+            "Posterior vitreous detachment",
+            "Vitreous haemorrhage with membranes",
+            "Choroidal detachment (dome-shaped, does not attach to optic disc)",
+            "Intraocular tumour (e.g. melanoma, retinoblastoma in children)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Ocular POCUS can strongly suggest retinal detachment, particularly when the fundus cannot be seen, but confirmation and grading require ophthalmological examination.",
+          "limitations": "Small or peripheral detachments are easily missed; distinguishing from posterior vitreous detachment can be difficult; operator-dependent; contraindicated in suspected open-globe injury.",
+          "next_investigations": "Urgent ophthalmology review with dilated fundoscopy; B-scan by ophthalmologist; macula status determines urgency (clinical).",
+          "hindi_explanation": "रेटिनल डिटैचमेंट में आँख के पीछे की परदा (retina) अपनी जगह से उखड़ जाता है, जिससे अचानक धुंधलापन या परदा गिरने जैसा लगता है। अल्ट्रासाउंड में मोटी चमकीली झिल्ली दिखती है जो आँख की नस (optic disc) से जुड़ी रहती है और 'V' आकार बनाती है। यह आपातकालीन स्थिति है।",
+          "pearl": "Retinal detachment stays tethered to the optic disc; a membrane that floats free of the disc favours posterior vitreous detachment.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-posterior-vitreous-detachment",
+          "name": "Posterior vitreous detachment (ocular POCUS)",
+          "alt_names": "PVD; vitreous detachment",
+          "hindi_name": "आँख के जेल (विट्रियस) का पीछे की दीवार से अलग होना",
+          "organ": "Eye (vitreous)",
+          "tags": [
+            "Degenerative",
+            "Acquired",
+            "Acute"
+          ],
+          "normal": "The vitreous is anechoic and attached to the retina; no membranes are seen.",
+          "abnormal": "Age-related separation of the posterior vitreous face from the retina, common after middle age and in myopia (floaters, flashes). US shows a **thin, smooth, low-reflectivity membrane** in the vitreous that moves **freely with marked after-movement** ('swirling' with eye movement). In complete PVD it is not attached to the optic disc; in incomplete PVD it may remain attached at the disc or elsewhere, which can mimic retinal detachment. Associated vitreous haemorrhage may be present.",
+          "doppler": "No flow within the membrane (unlike detached retina).",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Thin low-reflectivity mobile membrane",
+            "Marked after-movement",
+            "Usually not tethered to optic disc",
+            "No colour flow in membrane"
+          ],
+          "report": "Left eye: a thin, smooth, low-reflectivity membrane is seen in the posterior vitreous, highly mobile with prominent after-movement and not attached to the optic disc; no colour flow within it. No retinal detachment identified.",
+          "impression": "Left posterior vitreous detachment; no retinal detachment seen on POCUS — ophthalmology review advised.",
+          "ddx": [
+            "Retinal detachment",
+            "Vitreous haemorrhage",
+            "Vitreous membranes (e.g. diabetic)",
+            "Asteroid hyalosis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US features suggest PVD, but a coexisting retinal tear cannot be excluded on POCUS.",
+          "limitations": "Retinal tears that accompany PVD are not seen on US; incomplete PVD attached at the disc mimics RD; low gain may miss the thin membrane.",
+          "next_investigations": "Ophthalmology review with dilated fundoscopy to look for a retinal tear, especially with new flashes, many new floaters or a visual-field shadow.",
+          "hindi_explanation": "उम्र के साथ आँख के अंदर का जेल (vitreous) पीछे की दीवार से अलग हो सकता है, जिससे आँख के सामने तैरते धब्बे और चमक दिखती है। अल्ट्रासाउंड में पतली, बहुत ज़्यादा हिलने वाली झिल्ली दिखती है जो आमतौर पर optic disc से जुड़ी नहीं होती।",
+          "pearl": "Thin, very mobile and usually free of the disc = PVD; thick, bright and tethered to the disc = retinal detachment.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-vitreous-haemorrhage",
+          "name": "Vitreous haemorrhage (ocular POCUS)",
+          "alt_names": "Vitreous hemorrhage; intravitreal blood",
+          "hindi_name": "आँख के अंदर (विट्रियस में) खून",
+          "organ": "Eye (vitreous)",
+          "tags": [
+            "Acute",
+            "Acquired",
+            "Traumatic"
+          ],
+          "normal": "Anechoic vitreous at normal and increased gain.",
+          "abnormal": "Fresh haemorrhage gives **diffuse, mobile, low-level echoes** in the vitreous that swirl with eye movement (often described as a 'washing-machine' or snow-globe effect) and may settle dependently; they may be invisible at low gain, so **increase gain**. Older haemorrhage organises into membranes and clumps. Causes: diabetic retinopathy, PVD with retinal tear, retinal vein occlusion, trauma. Always look for an associated retinal detachment, which changes urgency.",
+          "doppler": "No flow within haemorrhage or its membranes.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Mobile low-level echoes in vitreous",
+            "Swirling with eye movement",
+            "Dependent layering",
+            "Visible only at higher gain (fresh)",
+            "Organised membranes (old)"
+          ],
+          "report": "Right eye: diffuse low-level mobile echoes throughout the vitreous, swirling with eye movement and layering inferiorly, best seen at increased gain. No membrane attached to the optic disc to suggest retinal detachment.",
+          "impression": "Right vitreous haemorrhage; no retinal detachment seen on POCUS.",
+          "ddx": [
+            "Vitreous debris/asteroid hyalosis",
+            "Endophthalmitis",
+            "Posterior vitreous detachment",
+            "Retinal detachment with haemorrhage"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US shows vitreous echoes consistent with haemorrhage and checks for retinal detachment when the fundus is obscured; cause needs ophthalmological evaluation.",
+          "limitations": "Mild haemorrhage may be missed at low gain; dense haemorrhage can hide a retinal detachment or tumour; endophthalmitis can look similar.",
+          "next_investigations": "Ophthalmology referral; formal B-scan to exclude retinal detachment or tumour; blood sugar and retinal vascular work-up.",
+          "hindi_explanation": "आँख के अंदर के जेल में खून आने से अचानक दृष्टि धुंधली हो जाती है। अल्ट्रासाउंड में आँख हिलाने पर अंदर हल्की गूँज वाले कण घूमते दिखते हैं, जो gain बढ़ाने पर अच्छे दिखते हैं। साथ में रेटिनल डिटैचमेंट को ज़रूर देखना चाहिए।",
+          "pearl": "Turn up the gain: fresh vitreous haemorrhage is easily missed at the default low gain used for the globe.",
+          "refs": [
+            "RUMACK",
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "ch-raised-icp-onsd",
+          "name": "Raised intracranial pressure — optic nerve sheath diameter (ONSD)",
+          "alt_names": "ONSD measurement; papilloedema on ocular US; intracranial hypertension",
+          "hindi_name": "दिमाग़ का दबाव बढ़ना – आँख की नस के आवरण (ONSD) का नाप",
+          "organ": "Optic nerve sheath",
+          "tags": [
+            "Acute",
+            "Emergency",
+            "Functional"
+          ],
+          "normal": "Behind the globe the optic nerve is a hypoechoic band with the surrounding subarachnoid space and dura forming the sheath; normal adult ONSD measured 3 mm behind the globe is commonly up to about 5 mm.",
+          "abnormal": "The optic nerve sheath is continuous with the intracranial subarachnoid space, so raised intracranial pressure distends it. Measure **3 mm behind the globe** (posterior to the optic disc) in transverse and sagittal planes of each eye and average. Commonly quoted adult cut-offs for raised ICP are **ONSD >5–6 mm** (many studies use about 5.0–5.9 mm); paediatric values commonly quoted are >4.5 mm in children over 1 year and >4.0 mm in infants. Optic disc elevation (papilloedema) may also be visible.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "ONSD >5–6 mm (adult, commonly quoted)",
+            "Optic disc elevation (papilloedema)",
+            "Distended hypoechoic sheath behind globe"
+          ],
+          "report": "Optic nerve sheath diameter measured 3 mm behind the globe: right 6.4 mm, left 6.2 mm (mean of transverse and sagittal planes). Mild optic disc elevation bilaterally.",
+          "impression": "Bilaterally increased optic nerve sheath diameter — suggests raised intracranial pressure; urgent neuroimaging/clinical correlation advised.",
+          "ddx": [
+            "Raised ICP from any cause",
+            "Optic neuritis or optic nerve tumour",
+            "Idiopathic intracranial hypertension",
+            "Measurement artefact (lamina cribrosa shadow, oblique plane)",
+            "Thyroid eye disease"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "ONSD is a non-invasive bedside screening tool for raised ICP; it does not replace CT/MRI or invasive ICP monitoring.",
+          "limitations": "Cut-offs vary between studies and populations; operator-dependent with artefacts from the lamina cribrosa shadow and oblique measurement; may not reflect rapid ICP change; contraindicated in open-globe injury.",
+          "next_investigations": "Urgent CT or MRI brain; neurosurgical/neurological assessment; invasive ICP monitoring where indicated.",
+          "hindi_explanation": "जब दिमाग़ के अंदर दबाव (ICP) बढ़ता है तो आँख की नस के चारों ओर की थैली (sheath) फूल जाती है। आँख के पीछे 3 मिमी पर इसका व्यास नापा जाता है; बड़ों में 5–6 मिमी से अधिक होने पर बढ़ा दबाव माना जाता है। पक्की जाँच CT/MRI से होती है।",
+          "pearl": "Always measure 3 mm behind the globe, in two planes, both eyes — and treat ONSD as a red flag, not as proof.",
+          "refs": [
+            "FAST_ACEP",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Neonatal cranial ultrasound",
+      "diseases": [
+        {
+          "id": "ch-germinal-matrix-ivh",
+          "name": "Germinal matrix – intraventricular haemorrhage (neonatal cranial US)",
+          "alt_names": "GMH-IVH; preterm intraventricular haemorrhage; subependymal haemorrhage; periventricular haemorrhagic infarction (PVHI)",
+          "hindi_name": "समय से पहले जन्मे शिशु के दिमाग़ में (वेंट्रिकल के पास) रक्तस्राव",
+          "organ": "Neonatal brain",
+          "tags": [
+            "Paediatric",
+            "Acute",
+            "Vascular"
+          ],
+          "normal": "In the preterm brain the germinal matrix lies at the caudothalamic groove; it is not normally visible as a discrete echogenic focus. The echogenic choroid plexus lies in the bodies and atria of the lateral ventricles and does **not** extend anterior to the caudothalamic groove/foramen of Monro.",
+          "abnormal": "Haemorrhage from the fragile germinal matrix in preterm infants (mainly <32 weeks or <1500 g), usually within the first 72 hours of life. Acute GMH is a **round echogenic focus at the caudothalamic groove** (coronal and parasagittal views). Intraventricular blood is echogenic material in the ventricle, which may cast and distort the choroid; ventricles may dilate. **Periventricular haemorrhagic infarction** is a fan-shaped echogenic parenchymal lesion adjacent to the ventricle (venous infarction), later becoming a porencephalic cyst. Clot later retracts and becomes hypoechoic; post-haemorrhagic ventricular dilatation may follow.",
+          "doppler": "Not required for diagnosis; Doppler of terminal veins may show reduced flow in haemorrhagic venous infarction.",
+          "advanced": "",
+          "grading": "**Papile grading (1978):** Grade I — germinal matrix (subependymal) haemorrhage only; Grade II — intraventricular haemorrhage without ventricular dilatation; Grade III — IVH with ventricular dilatation; Grade IV — IVH with parenchymal haemorrhage (now usually termed periventricular haemorrhagic infarction). Grades III–IV are 'severe' IVH.",
+          "signs": [
+            "Echogenic focus at caudothalamic groove",
+            "Echogenic clot in lateral ventricle",
+            "Ventricular dilatation",
+            "Fan-shaped periventricular parenchymal echogenicity (PVHI)",
+            "Porencephalic cyst (late)"
+          ],
+          "report": "Coronal and parasagittal views via the anterior fontanelle: echogenic haemorrhage at the left caudothalamic groove extending into the left lateral ventricle, which is dilated (ventricular index above the 97th centile). No parenchymal involvement. Right side normal.",
+          "impression": "Left germinal matrix–intraventricular haemorrhage with ventricular dilatation (Papile grade III); follow-up scans advised.",
+          "ddx": [
+            "Normal choroid plexus (lobulated, posterior to caudothalamic groove)",
+            "Subependymal pseudocyst",
+            "Periventricular leukomalacia (flare)",
+            "Ventriculitis with debris",
+            "Lenticulostriate vasculopathy"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Cranial US through the fontanelle is the standard bedside test for detecting and grading GMH-IVH in preterm infants.",
+          "limitations": "Small haemorrhages, posterior fossa (cerebellar) haemorrhage and peripheral cortical lesions are easily missed; mastoid fontanelle views help; operator-dependent.",
+          "next_investigations": "Serial cranial US (protocols commonly include scans in the first week, later in the neonatal period and at term-equivalent age) to detect progression and post-haemorrhagic hydrocephalus; MRI at term-equivalent age for prognosis in selected infants.",
+          "hindi_explanation": "समय से पहले जन्मे बच्चों में दिमाग़ के वेंट्रिकल के पास की नाज़ुक परत (germinal matrix) से खून बह सकता है, अक्सर जन्म के पहले 3 दिनों में। फॉन्टानेल (सिर का नरम हिस्सा) से अल्ट्रासाउंड में चमकीला धब्बा और वेंट्रिकल में खून दिखता है। इसे Papile के अनुसार ग्रेड I से IV में बाँटा जाता है।",
+          "pearl": "Choroid plexus never extends anterior to the caudothalamic groove — an echogenic lump there in a preterm baby is germinal matrix haemorrhage.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "ch-periventricular-leukomalacia",
+          "name": "Periventricular leukomalacia (neonatal cranial US)",
+          "alt_names": "PVL; white matter injury of prematurity; cystic PVL",
+          "hindi_name": "समय से पहले जन्मे शिशु में वेंट्रिकल के पास सफ़ेद पदार्थ (white matter) की क्षति",
+          "organ": "Neonatal brain",
+          "tags": [
+            "Paediatric",
+            "Vascular",
+            "Acquired"
+          ],
+          "normal": "Periventricular white matter is normally slightly less echogenic than the choroid plexus; a mild symmetric periventricular 'halo' can be normal in preterm infants.",
+          "abnormal": "Ischaemic/inflammatory injury of periventricular white matter in preterm infants. Early: **increased periventricular echogenicity** ('flare'), typically at the trigones and adjacent to the frontal horns, as bright as or brighter than the choroid plexus, often bilateral and asymmetric. Echogenicity persisting beyond about 7 days is more significant. **Cystic PVL** develops weeks later (commonly 2–6 weeks): multiple small periventricular cysts that later collapse, leaving **ventriculomegaly with irregular ventricular margins** and white-matter volume loss.",
+          "doppler": "",
+          "advanced": "",
+          "grading": "de Vries grading: Grade 1 — periventricular echogenicity persisting ≥7 days without cysts; Grade 2 — echogenicity evolving into small localised fronto-parietal cysts; Grade 3 — echogenicity evolving into extensive periventricular cystic lesions (fronto-parietal and occipital); Grade 4 — echogenicity extending into deep white matter, evolving into extensive subcortical cysts.",
+          "signs": [
+            "Periventricular flare (≥ choroid plexus echogenicity)",
+            "Persistence beyond 7 days",
+            "Multiple periventricular cysts",
+            "Irregular ventricular margins with ventriculomegaly (late)",
+            "White matter volume loss"
+          ],
+          "report": "Bilateral periventricular white matter shows multiple small cysts adjacent to the trigones and posterior bodies of the lateral ventricles, evolving from echogenicity noted on the scan at day 5. Ventricles mildly prominent.",
+          "impression": "Bilateral cystic periventricular leukomalacia (de Vries grade 3); MRI at term-equivalent age advised.",
+          "ddx": [
+            "Normal periventricular halo",
+            "Periventricular haemorrhagic infarction (usually unilateral, adjacent to IVH)",
+            "Subependymal pseudocysts / connatal cysts",
+            "Congenital infection",
+            "Metabolic disease"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Cystic PVL is reliably seen on US, but non-cystic (diffuse) white matter injury is often missed and is better shown by MRI.",
+          "limitations": "Early echogenicity is subjective and gain-dependent; cysts may be missed if the timing of scans is wrong; diffuse white matter injury is poorly detected.",
+          "next_investigations": "Serial cranial US over several weeks; MRI brain at term-equivalent age; neurodevelopmental follow-up (PVL is associated with spastic diplegia/cerebral palsy).",
+          "hindi_explanation": "PVL में समय से पहले जन्मे बच्चों के दिमाग़ के वेंट्रिकल के पास का सफ़ेद पदार्थ (white matter) ख़ून की कमी से ख़राब हो जाता है। पहले अल्ट्रासाउंड में वहाँ चमक (flare) बढ़ती है, फिर कुछ हफ़्तों बाद छोटे-छोटे पानी भरे छेद (cysts) बन जाते हैं। इससे आगे चलकर cerebral palsy हो सकता है।",
+          "pearl": "Periventricular echogenicity brighter than choroid and lasting more than a week needs follow-up scans for cyst formation.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "ch-neonatal-hydrocephalus",
+          "name": "Neonatal hydrocephalus / ventriculomegaly (cranial US)",
+          "alt_names": "Post-haemorrhagic ventricular dilatation; aqueductal stenosis; congenital hydrocephalus",
+          "hindi_name": "नवजात शिशु में दिमाग़ में पानी बढ़ना (हाइड्रोसेफ़ेलस)",
+          "organ": "Neonatal brain ventricles",
+          "tags": [
+            "Paediatric",
+            "Congenital",
+            "Acquired",
+            "Obstructive"
+          ],
+          "normal": "Lateral ventricles are slit-like or small with sharp, concave ('comma-shaped') frontal horns; the third ventricle is thin; extra-axial CSF spaces are small. Reference charts exist for ventricular index (Levene), anterior horn width and thalamo-occipital distance.",
+          "abnormal": "Dilated lateral ventricles with **rounding (ballooning) of the frontal horns**, dilated third ventricle (and fourth ventricle in communicating hydrocephalus or outlet obstruction), thinning of the cortical mantle and small extra-axial spaces. Look for the cause: **post-haemorrhagic** (clot, debris), **aqueductal stenosis** (lateral and third ventricles dilated, normal fourth), **Chiari II** with myelomeningocele, **Dandy–Walker malformation** (posterior fossa cyst), **ventriculitis** (echogenic ependyma, debris, septations), or mass. Distinguish from **ex-vacuo ventriculomegaly** (atrophy: prominent sulci and extra-axial spaces, normal-shaped frontal horns).",
+          "doppler": "Resistive index of the anterior cerebral artery tends to rise with raised intracranial pressure; a marked rise in RI with gentle fontanelle compression is commonly quoted as supporting raised ICP (adjunct only).",
+          "advanced": "",
+          "grading": "Commonly used measurements: Levene ventricular index (midline to lateral ventricular wall at the foramen of Monro, coronal) plotted against gestational age; anterior horn width (commonly >6 mm considered enlarged); thalamo-occipital distance (commonly >25 mm considered enlarged).",
+          "signs": [
+            "Rounded dilated frontal horns",
+            "Dilated third ventricle",
+            "Ventricular index above 97th centile",
+            "Ependymal echogenicity/debris (ventriculitis)",
+            "Thinned cortical mantle",
+            "Small extra-axial spaces (vs atrophy)"
+          ],
+          "report": "Both lateral ventricles are dilated with rounded frontal horns; ventricular index 15 mm bilaterally (above the 97th centile + 4 mm for age); anterior horn width 9 mm; third ventricle 5 mm; fourth ventricle normal. Retracting clot in the left occipital horn from previous IVH.",
+          "impression": "Progressive post-haemorrhagic ventricular dilatation; neurosurgical review and serial scans advised.",
+          "ddx": [
+            "Ex-vacuo ventriculomegaly (atrophy, PVL)",
+            "Benign enlargement of subarachnoid spaces",
+            "Colpocephaly (agenesis of corpus callosum)",
+            "Holoprosencephaly",
+            "Hydranencephaly"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Cranial US reliably detects and serially measures ventricular dilatation in infants with an open fontanelle; the cause often needs MRI.",
+          "limitations": "Posterior fossa and aqueduct are less well seen; cause may not be identified; window closes as the fontanelle closes (usually by 12–18 months); measurements vary with technique.",
+          "next_investigations": "Serial US with head-circumference charting; MRI brain for cause; CSF studies if ventriculitis suspected; neurosurgical referral.",
+          "hindi_explanation": "हाइड्रोसेफ़ेलस में दिमाग़ के वेंट्रिकल में पानी (CSF) बढ़ जाता है और वे फूल जाते हैं; बच्चे का सिर तेज़ी से बढ़ता है और फॉन्टानेल उभरा हुआ लगता है। अल्ट्रासाउंड में वेंट्रिकल बड़े और उनके आगे के सिरे गोल दिखते हैं। कारण जानने के लिए MRI की ज़रूरत हो सकती है।",
+          "pearl": "Rounded frontal horns with small extra-axial spaces = hydrocephalus; normal-shaped horns with large sulci/extra-axial spaces = atrophy.",
+          "refs": [
+            "RUMACK",
+            "RADIOPAEDIA",
+            "DAHNERT"
+          ]
+        }
+      ]
+    }
+  ]
+}

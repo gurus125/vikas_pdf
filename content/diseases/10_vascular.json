@@ -1,0 +1,1406 @@
+{
+  "chapter_id": "vascular",
+  "chapter_no": 10,
+  "chapter_title": "Vascular Doppler Ultrasound",
+  "chapter_hindi": "रक्त-वाहिकाओं का डॉप्लर अल्ट्रासाउंड",
+  "volume": 3,
+  "intro": "Vascular ultrasound combines B-mode (grey-scale) imaging of the vessel wall and lumen with Doppler, which detects the frequency shift of sound reflected from moving red cells. **Colour Doppler** maps mean velocity and direction (by convention red/blue relative to the probe, not artery/vein) over a box; it shows patency, aliasing at stenoses and flow direction. **Power Doppler** displays the amplitude of the Doppler signal: it is more sensitive to slow, low-volume flow and less angle-dependent, but conventionally gives no direction or velocity. **Spectral (pulsed-wave) Doppler** samples one small gate and displays velocity against time; it is the only mode used for measurements. Because measured velocity depends on the cosine of the insonation angle, the angle cursor must be aligned with the flow and the angle kept **≤60°** (ideally 45–60°); above 60° small angle errors produce large velocity errors. Key parameters: peak systolic velocity (PSV), end-diastolic velocity (EDV), resistive index RI = (PSV − EDV)/PSV and pulsatility index PI = (PSV − EDV)/mean velocity. Normal resting limb arteries are high-resistance with a **triphasic** waveform (forward systole, brief early-diastolic reversal, small late forward flow); organs with continuous demand (brain, kidney, liver) normally show low-resistance flow with continuous forward diastole. A **monophasic, damped (tardus-parvus)** waveform in a limb artery indicates proximal disease. **Aliasing** occurs when the Doppler shift exceeds the Nyquist limit (half the pulse repetition frequency): colour wraps from red to blue through yellow, and the spectral peak is cut off and wraps below the baseline. Correct it by raising the scale/PRF, lowering the baseline, using a lower-frequency probe or increasing the angle within limits. Linear 5–12 MHz probes are used for limbs and neck; curvilinear 2–5 MHz for abdomen and aorta (fasting improves abdominal views).",
+  "intro_hindi": "डॉप्लर अल्ट्रासाउंड से नसों और धमनियों में खून के बहाव की दिशा और रफ़्तार देखी जाती है। कलर डॉप्लर बहाव और उसकी दिशा दिखाता है, पावर डॉप्लर धीमे बहाव को भी पकड़ लेता है, और स्पेक्ट्रल डॉप्लर से रफ़्तार (PSV, EDV) और RI/PI नापे जाते हैं। सही नाप के लिए angle 60° या उससे कम रखना ज़रूरी है। अगर रफ़्तार मशीन की सीमा (Nyquist limit) से ज़्यादा हो तो aliasing होता है, जिसे scale बढ़ाकर ठीक किया जाता है।",
+  "technique_points": [
+    "Optimise B-mode first: wall, plaque, thrombus and lumen are judged on grey-scale; Doppler should confirm, not replace, B-mode findings.",
+    "Set colour scale (PRF) to the expected velocity: low scale and low wall filter for veins and slow flow; high scale for arterial stenoses to avoid aliasing everywhere.",
+    "Steer the colour box and angle-correct the spectral cursor parallel to the vessel wall or flow jet; keep the angle ≤60° and use the same angle for serial studies.",
+    "Place a small sample volume (gate) in the centre of the lumen; measure PSV at and just beyond the point of maximal colour aliasing, and compare with a normal proximal segment (velocity ratio).",
+    "For veins, combine transverse compression every 1–2 cm with colour filling, spectral phasicity and augmentation; compare both common femoral (or subclavian) waveforms.",
+    "Always compare side to side and proximal to distal: waveform change (triphasic to monophasic, low- to high-resistance) localises disease.",
+    "Report vessel, segment, length and severity of disease, the criteria used (e.g. SRU 2003 for carotid), and any technical limitation (calcification, bowel gas, obesity, oedema).",
+    "In emergencies (torsion, acute limb ischaemia, ruptured aneurysm) imaging must not delay surgical referral when clinical suspicion is high."
+  ],
+  "sections": [
+    {
+      "title": "Venous disease",
+      "diseases": [
+        {
+          "id": "vas-dvt",
+          "name": "Deep vein thrombosis (lower limb)",
+          "alt_names": "DVT; acute deep venous thrombosis; proximal (femoropopliteal) DVT; isolated calf (distal) DVT",
+          "hindi_name": "डीप वेन थ्रोम्बोसिस – पैर की गहरी नस में खून का थक्का",
+          "organ": "Lower-limb deep veins",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Acquired",
+            "Emergency"
+          ],
+          "normal": "Normal deep veins are anechoic, thin-walled and collapse completely (walls touch) with gentle transverse probe pressure; colour fills the lumen wall to wall, and the common femoral vein (CFV) shows spontaneous flow that varies with respiration (phasicity) and increases with calf squeeze (augmentation).",
+          "abnormal": "The key B-mode sign is **non-compressibility** of the vein in transverse section. **Acute thrombus** is hypoechoic to almost anechoic (fresh clot may be invisible on grey-scale, so compression is essential), the vein is distended (often larger than the accompanying artery), the clot is smooth and may have a free-floating proximal tail. **Chronic (post-thrombotic) change** is echogenic, eccentric or wall-adherent, with a contracted, thick-walled vein, intraluminal bands/synechiae, partial recanalisation and collaterals.",
+          "doppler": "Colour Doppler shows absent flow (occlusive) or a flow channel around a non-occlusive clot. Spectral Doppler of the CFV: loss of respiratory phasicity (continuous, flat flow) or a blunted response to Valsalva suggests a more proximal (iliac vein / IVC) obstruction not directly seen; absent augmentation suggests obstruction between the calf and the probe. Always compare both CFV waveforms.",
+          "advanced": "",
+          "grading": "By extent: proximal DVT (popliteal vein or above: popliteal, femoral, common femoral, iliac) vs distal/isolated calf DVT (posterior tibial, peroneal, gastrocnemius, soleal veins). By age: acute vs chronic post-thrombotic change (SRU 2018 recommends the term 'chronic post-thrombotic change' rather than 'chronic DVT'). Protocol: **2-point (limited) compression** of CFV and popliteal vein (common in POCUS; a negative study in a patient with ongoing suspicion needs a repeat scan in about 1 week) vs **whole-leg / complete duplex US** from groin to ankle with CFV spectral Doppler bilaterally (SRU 2018 consensus preferred approach).",
+          "signs": [
+            "Non-compressible vein (primary criterion)",
+            "Echogenic or hypoechoic intraluminal thrombus",
+            "Distended vein larger than the companion artery (acute)",
+            "Free-floating thrombus tail",
+            "Absent colour filling / absent augmentation",
+            "Loss of respiratory phasicity in CFV (proximal obstruction)"
+          ],
+          "report": "The left popliteal and femoral veins are distended and non-compressible, containing hypoechoic intraluminal thrombus extending from the popliteal vein to the mid femoral vein, with no colour flow. The common femoral vein is compressible with normal phasic flow. Calf veins on the left: posterior tibial veins non-compressible.",
+          "impression": "Acute occlusive deep vein thrombosis of left femoropopliteal and posterior tibial veins.",
+          "ddx": [
+            "Chronic post-thrombotic change",
+            "Baker's (popliteal) cyst / ruptured Baker's cyst",
+            "Cellulitis or calf haematoma",
+            "Muscle tear (e.g. medial gastrocnemius)",
+            "Lymphoedema",
+            "External venous compression by mass or nodes"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Compression US is the accepted first-line diagnostic test for symptomatic proximal DVT; a non-compressible vein with thrombus is sufficient to diagnose DVT.",
+          "limitations": "Iliac veins and IVC are often poorly seen (bowel gas, obesity); calf veins are technically difficult and less reliably assessed; distinguishing acute-on-chronic thrombus is difficult; oedema, casts and wounds limit compression.",
+          "next_investigations": "Clinical probability (Wells score) and D-dimer guide whether imaging is needed and whether a repeat scan is required; CT or MR venography if iliac/IVC thrombosis is suspected but not shown; CT pulmonary angiography if pulmonary embolism is suspected.",
+          "hindi_explanation": "DVT में पैर की गहरी नस में खून का थक्का (clot) बन जाता है। अल्ट्रासाउंड में probe से दबाने पर नस नहीं दबती (non-compressible) और कलर डॉप्लर में बहाव नहीं दिखता। नया थक्का काला/हल्का और नस फूली हुई होती है, पुराना थक्का सफ़ेद-चमकीला और नस सिकुड़ी हुई।",
+          "pearl": "Fresh thrombus can be anechoic and invisible on grey-scale — never call a vein patent on appearance alone; compression in transverse is the test. Do not compress hard on a free-floating tail.",
+          "refs": [
+            "SRU_DVT",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-upper-limb-dvt",
+          "name": "Upper-extremity deep vein thrombosis",
+          "alt_names": "Upper-limb DVT; subclavian/axillary vein thrombosis; catheter-related thrombosis; Paget–Schroetter syndrome (effort thrombosis)",
+          "hindi_name": "हाथ की गहरी नस में खून का थक्का",
+          "organ": "Upper-limb and neck veins",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Acquired",
+            "Iatrogenic"
+          ],
+          "normal": "Internal jugular, axillary, brachial and peripheral arm veins are compressible; the subclavian vein (under the clavicle) cannot be compressed but shows full colour filling, respiratory phasicity and transmitted cardiac pulsatility, and narrows briefly with a quick sniff.",
+          "abnormal": "Non-compressible jugular, axillary or brachial vein with intraluminal echogenic or hypoechoic thrombus, often around a central line, PICC or pacemaker lead. In the subclavian vein thrombus is shown as an intraluminal filling defect with absent or reduced colour filling. Chronic thrombus is echogenic and wall-adherent with collaterals around the shoulder.",
+          "doppler": "Absent colour flow or flow around a non-occlusive clot. Loss of cardiac pulsatility and respiratory phasicity, or a dampened monophasic subclavian/jugular waveform compared with the other side, suggests central (brachiocephalic vein / SVC) obstruction that US cannot see directly. Prominent chest-wall collaterals support chronic central venous obstruction.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Non-compressible IJV/axillary/brachial vein",
+            "Thrombus around catheter or lead",
+            "Absent subclavian colour filling",
+            "Loss of cardiac pulsatility and phasicity (central obstruction)",
+            "Asymmetric waveform compared with opposite side",
+            "Venous collaterals"
+          ],
+          "report": "The right axillary and brachial veins are non-compressible and contain hypoechoic thrombus surrounding the PICC line, with no colour flow. The right subclavian vein shows a monophasic waveform with loss of cardiac pulsatility compared with the left.",
+          "impression": "Acute catheter-related thrombosis of right axillary and brachial veins; dampened subclavian waveform raises possibility of more central extension.",
+          "ddx": [
+            "Extrinsic compression (thoracic outlet, mass, nodes)",
+            "Chronic post-thrombotic change",
+            "Superficial thrombophlebitis (cephalic/basilic vein)",
+            "Lymphoedema",
+            "Central venous stenosis in dialysis patients"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "A non-compressible jugular/axillary/arm vein with thrombus is diagnostic, but central veins are not directly assessable.",
+          "limitations": "Medial subclavian, brachiocephalic veins and SVC are hidden by clavicle, sternum and lung; non-compressibility cannot be tested under the clavicle; findings in central veins are indirect.",
+          "next_investigations": "CT or MR venography (or catheter venography) to show central venous thrombosis/stenosis and thoracic outlet anatomy when indirect signs are present or symptoms persist with a normal US.",
+          "hindi_explanation": "हाथ या गर्दन की गहरी नस में थक्का अक्सर कैथेटर (PICC, central line) या pacemaker के तार के कारण बनता है। अल्ट्रासाउंड में नस नहीं दबती और कलर बहाव नहीं दिखता। हंसली के नीचे और छाती के अंदर की नसें अल्ट्रासाउंड में ठीक से नहीं दिखतीं।",
+          "pearl": "Effort thrombosis (Paget–Schroetter) occurs in young people after repetitive arm exertion, usually with venous thoracic outlet compression — look at the subclavian/axillary junction.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-superficial-thrombophlebitis",
+          "name": "Superficial thrombophlebitis",
+          "alt_names": "Superficial vein thrombosis (SVT); thrombophlebitis of great/small saphenous vein; infusion phlebitis",
+          "hindi_name": "सतही नस में सूजन के साथ थक्का",
+          "organ": "Superficial veins",
+          "tags": [
+            "Vascular",
+            "Inflammatory",
+            "Acute",
+            "Acquired"
+          ],
+          "normal": "The great saphenous vein (GSV) lies in the saphenous fascial compartment ('saphenous eye' on transverse view), is compressible and joins the CFV at the saphenofemoral junction (SFJ); the small saphenous vein (SSV) joins the popliteal vein at the saphenopopliteal junction (SPJ).",
+          "abnormal": "A tender, cord-like superficial vein (often a varicosity or cannulation site) that is non-compressible and contains echogenic or hypoechoic thrombus, with surrounding echogenic, oedematous subcutaneous fat. The key measurements are the **length of thrombus** and the **distance of its upper end from the SFJ or SPJ**, and whether it extends into the deep system (via the junction or a perforator).",
+          "doppler": "Absent colour flow in the thrombosed segment; hyperaemia in surrounding inflamed tissue. Deep veins must be examined because concomitant DVT is not uncommon.",
+          "advanced": "",
+          "grading": "Management-relevant descriptors (commonly used): thrombus ≥5 cm long, thrombus within about 3 cm of the SFJ/SPJ (often treated like DVT), and extension into the CFV or popliteal vein (= DVT).",
+          "signs": [
+            "Non-compressible superficial vein",
+            "Intraluminal thrombus in a tender cord",
+            "Perivenous fat oedema/echogenicity",
+            "Thrombus tip distance from the junction"
+          ],
+          "report": "A 9 cm segment of the left great saphenous vein in the medial thigh is non-compressible with intraluminal thrombus; the upper end of the thrombus lies 4.5 cm below the saphenofemoral junction. Deep veins of the left lower limb are compressible with normal flow.",
+          "impression": "Superficial thrombophlebitis of left GSV, tip 4.5 cm from the SFJ; no deep vein thrombosis.",
+          "ddx": [
+            "Deep vein thrombosis",
+            "Cellulitis",
+            "Lymphangitis",
+            "Haematoma",
+            "Erythema nodosum"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US confirms the thrombosed superficial vein, measures its extent and excludes deep extension.",
+          "limitations": "Clinical diagnosis is often obvious, but clinical examination underestimates extent; US must specifically assess junctions and deep veins.",
+          "next_investigations": "Usually none beyond US; a repeat scan may be requested if symptoms progress. Recurrent or migratory thrombophlebitis without varicose veins warrants clinical evaluation for malignancy or thrombophilia.",
+          "hindi_explanation": "जब त्वचा के पास की नस (जैसे saphenous vein) में थक्का और सूजन हो जाए तो उसे superficial thrombophlebitis कहते हैं। अल्ट्रासाउंड में यह नस नहीं दबती और उसके अंदर थक्का दिखता है। सबसे ज़रूरी है देखना कि थक्का गहरी नस के जोड़ के कितना पास है।",
+          "pearl": "Always measure the distance of the thrombus tip from the saphenofemoral junction — a thrombus near or into the junction changes management.",
+          "refs": [
+            "RUMACK",
+            "HAGEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-varicose-veins",
+          "name": "Varicose veins",
+          "alt_names": "Primary superficial venous insufficiency; saphenous reflux; varicosities",
+          "hindi_name": "वैरिकोज़ वेन्स – पैर की फूली, टेढ़ी-मेढ़ी नसें",
+          "organ": "Lower-limb superficial veins",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Degenerative",
+            "Acquired"
+          ],
+          "normal": "With the patient standing, competent valves allow only brief retrograde flow after a calf squeeze or Valsalva before closing; the GSV is normally a few millimetres in diameter and stays within its fascial compartment.",
+          "abnormal": "Dilated, tortuous subcutaneous tributaries (varicose veins are ≥3 mm in diameter standing). The GSV and/or SSV may be dilated with an incompetent junction. Map the source of reflux: SFJ, SPJ, an incompetent perforator, pelvic veins, or a segmental/tributary source. Look for post-thrombotic deep-vein changes, which suggest secondary varicosities.",
+          "doppler": "Reflux is tested **standing** (or in steep reverse Trendelenburg) with distal augmentation release or Valsalva, using spectral Doppler. Commonly used cut-offs: reflux **>0.5 s** in superficial veins (GSV, SSV, tributaries), deep femoral (profunda) and calf deep veins; **>1 s** in the common femoral, femoral and popliteal veins; perforator outward flow >0.35–0.5 s. A 'pathological perforator' is commonly defined as outward flow ≥0.5 s with diameter ≥3.5 mm beneath a healed or active ulcer.",
+          "advanced": "",
+          "grading": "Clinical CEAP classification (C class): C0 no visible signs; C1 telangiectasia/reticular veins; C2 varicose veins; C3 oedema; C4 skin changes (pigmentation, eczema, lipodermatosclerosis, atrophie blanche); C5 healed ulcer; C6 active ulcer. Duplex supplies the anatomic (A) and pathophysiologic (P: reflux/obstruction) parts.",
+          "signs": [
+            "Reflux duration above cut-off on spectral Doppler",
+            "Incompetent SFJ/SPJ",
+            "Dilated GSV/SSV",
+            "Incompetent perforator (outward flow)",
+            "Tortuous dilated tributaries ≥3 mm"
+          ],
+          "report": "Right SFJ is incompetent with reflux of 2.4 s on Valsalva. The GSV is dilated (7 mm at the groin) and refluxing from the SFJ to the upper calf, feeding varicose tributaries in the medial calf. An incompetent mid-calf perforator (4 mm) is noted. Deep veins are compressible, without reflux.",
+          "impression": "Right great saphenous vein incompetence from SFJ to upper calf with varicose tributaries and an incompetent calf perforator; deep venous system competent.",
+          "ddx": [
+            "Secondary varicosities due to post-thrombotic syndrome",
+            "Pelvic venous reflux / vulvar varices",
+            "Klippel–Trénaunay syndrome (congenital)",
+            "Arteriovenous malformation/fistula",
+            "Iliac vein compression (May–Thurner)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Duplex US is the standard test for mapping venous reflux and anatomy before any intervention.",
+          "limitations": "Reflux timing depends on posture, manoeuvre and operator; pelvic venous sources are difficult to assess; results vary with warm vs cold room and time of day.",
+          "next_investigations": "Usually none; transvaginal/abdominal pelvic venous Doppler or CT/MR venography if pelvic or iliac venous disease is suspected; referral to a vascular service for treatment planning.",
+          "hindi_explanation": "वैरिकोज़ वेन्स में नसों के वाल्व ख़राब होने से खून नीचे की ओर उल्टा बहता है और नसें फूलकर टेढ़ी हो जाती हैं। मरीज़ को खड़ा करके डॉप्लर से उल्टे बहाव (reflux) का समय नापा जाता है – सतही नस में 0.5 सेकंड से ज़्यादा reflux असामान्य माना जाता है।",
+          "pearl": "Reflux studies must be done standing (or steep reverse Trendelenburg); supine examination underestimates reflux.",
+          "refs": [
+            "RUMACK",
+            "HAGEN",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-chronic-venous-insufficiency",
+          "name": "Chronic venous insufficiency and post-thrombotic syndrome",
+          "alt_names": "CVI; post-thrombotic syndrome (PTS); chronic post-thrombotic change; deep venous reflux; venous ulcer disease",
+          "hindi_name": "पुरानी नस-कमज़ोरी और थक्के के बाद की नस-क्षति",
+          "organ": "Lower-limb deep and superficial veins",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Acquired",
+            "Degenerative"
+          ],
+          "normal": "Deep veins are thin-walled, fully compressible, with smooth lumen, mobile thin valve cusps and no significant reflux on standing.",
+          "abnormal": "After DVT the vein may recanalise incompletely: echogenic wall thickening, intraluminal webs, bands or synechiae, a small-calibre or contracted vein, residual echogenic material, thickened immobile valves and collateral veins. In CVI of any cause, look for deep, superficial and perforator reflux; subcutaneous oedema and skin thickening are seen near ulcers.",
+          "doppler": "Deep venous reflux (commonly >1 s in femoral/popliteal veins), reduced or absent phasicity if obstruction persists, multiple flow channels within a partially recanalised vein, and collateral pathways. Incompetent perforators near the medial ankle ('gaiter area') are common in ulcer disease.",
+          "advanced": "",
+          "grading": "Clinical CEAP (C0–C6) for CVI; post-thrombotic syndrome severity is graded clinically (e.g. Villalta score), not on US.",
+          "signs": [
+            "Thickened echogenic vein wall",
+            "Intraluminal synechiae/webs",
+            "Partial recanalisation with multiple channels",
+            "Deep venous reflux",
+            "Collateral veins",
+            "Incompetent perforators near ulcer"
+          ],
+          "report": "The left femoral and popliteal veins are small in calibre with thickened echogenic walls and intraluminal synechiae, partially recanalised, compressible except for residual wall-adherent echogenic material. There is reflux of 2.5 s in the popliteal vein. Incompetent perforator noted above the medial malleolus.",
+          "impression": "Chronic post-thrombotic changes in left femoropopliteal veins with deep venous reflux; no acute DVT.",
+          "ddx": [
+            "Acute DVT (acute-on-chronic)",
+            "Primary deep venous reflux",
+            "Lymphoedema",
+            "Iliac vein obstruction (May–Thurner)",
+            "Arterial ulcer (check pulses/ABI)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US characterises reflux and post-thrombotic change, but CVI/PTS is a clinical diagnosis and US cannot reliably date thrombus.",
+          "limitations": "Differentiating new thrombus from chronic change is difficult without a prior baseline scan; iliac obstruction may be missed.",
+          "next_investigations": "Comparison with previous scans; CT/MR venography or intravascular US for suspected iliac obstruction; ankle–brachial index before compression therapy to exclude arterial disease.",
+          "hindi_explanation": "पुराने थक्के के बाद नस की दीवार मोटी हो जाती है, अंदर जाले (bands) बन जाते हैं और वाल्व ख़राब हो जाते हैं, जिससे खून उल्टा बहता है। इससे पैर में सूजन, त्वचा काली पड़ना और घाव (ulcer) होते हैं। अल्ट्रासाउंड नस की यह पुरानी क्षति और reflux दिखाता है।",
+          "pearl": "Report chronic changes as 'chronic post-thrombotic change' (SRU 2018) and always store a baseline scan after treatment of DVT — it makes later recurrence diagnosable.",
+          "refs": [
+            "SRU_DVT",
+            "RUMACK",
+            "HAGEN"
+          ]
+        },
+        {
+          "id": "vas-ivc-thrombosis",
+          "name": "Inferior vena cava thrombosis",
+          "alt_names": "IVC thrombosis; caval thrombus; IVC tumour thrombus (e.g. from renal cell carcinoma or HCC)",
+          "hindi_name": "महाशिरा (IVC) में थक्का",
+          "organ": "Inferior vena cava",
+          "tags": [
+            "Vascular",
+            "Acquired",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "The IVC is an anechoic, thin-walled tube to the right of the aorta whose calibre varies with respiration and cardiac cycle; colour fills it completely and spectral Doppler shows phasic, pulsatile flow towards the heart.",
+          "abnormal": "Echogenic or hypoechoic intraluminal material filling or partially filling the IVC, often with distension and loss of respiratory calibre change. Look for its source: extension from iliofemoral DVT, from renal vein (renal cell carcinoma, nephrotic syndrome), from hepatic veins (HCC, Budd–Chiari), or around an IVC filter. Determine the upper limit (infrarenal, intrahepatic, right atrium).",
+          "doppler": "Absent flow in occlusive thrombus or a peripheral flow channel; dampened, non-phasic flow in the iliac/femoral veins below. **Arterial-type (pulsatile) flow within the thrombus on spectral Doppler indicates tumour thrombus**, whereas bland thrombus is avascular.",
+          "advanced": "CEUS can show enhancement of tumour thrombus versus non-enhancing bland thrombus.",
+          "grading": "Level of tumour thrombus (e.g. infrahepatic, intrahepatic, supradiaphragmatic/atrial) is staged on CT/MRI for surgical planning.",
+          "signs": [
+            "Intraluminal echogenic material in IVC",
+            "Distended non-collapsing IVC",
+            "Absent colour flow",
+            "Arterial flow within thrombus (tumour thrombus)",
+            "Bilateral monophasic CFV waveforms"
+          ],
+          "report": "A heterogeneous echogenic thrombus is seen extending from the left renal vein into the IVC up to the intrahepatic segment; arterial-type pulsatile flow is detected within it on spectral Doppler. A 7 cm heterogeneous solid mass arises from the left kidney.",
+          "impression": "Left renal mass with renal vein and IVC tumour thrombus extending to the intrahepatic IVC — likely renal cell carcinoma; CT/MRI staging advised.",
+          "ddx": [
+            "Bland thrombus vs tumour thrombus",
+            "Primary IVC leiomyosarcoma",
+            "Flow artefact / slow flow",
+            "Extrinsic compression by mass or nodes",
+            "Congenital IVC anomaly (interruption, duplication)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US may detect IVC thrombus and suggest tumour thrombus, but extent and cause need cross-sectional imaging.",
+          "limitations": "Bowel gas and obesity often obscure the infrarenal IVC; slow flow can mimic thrombus; upper extent into the right atrium needs echocardiography or CT/MRI.",
+          "next_investigations": "Contrast CT or MRI (abdomen/venography) for extent and cause; echocardiography if atrial extension is suspected.",
+          "hindi_explanation": "IVC शरीर के निचले हिस्से का खून दिल तक ले जाने वाली बड़ी नस है। इसमें थक्का पैर की नसों से या गुर्दे/लिवर के कैंसर से फैल सकता है। अगर थक्के के अंदर डॉप्लर में धमनी जैसा धड़कता बहाव दिखे तो वह कैंसर वाला (tumour) थक्का होता है।",
+          "pearl": "Pulsatile arterial flow inside a venous thrombus = tumour thrombus until proven otherwise (renal cell carcinoma, HCC).",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "vas-may-thurner-syndrome",
+          "name": "May–Thurner syndrome",
+          "alt_names": "Iliac vein compression syndrome; Cockett syndrome; non-thrombotic iliac vein lesion",
+          "hindi_name": "मे-थर्नर सिंड्रोम – बाईं इलियक नस का दबना",
+          "organ": "Left common iliac vein",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "Both common iliac veins are patent, with phasic flow; the right common iliac artery crosses anterior to the left common iliac vein at the confluence without significant narrowing.",
+          "abnormal": "Compression of the left common iliac vein between the overlying right common iliac artery and the lumbar spine causes narrowing and intimal fibrous 'spurs', predisposing to left iliofemoral DVT (classically in young women) or chronic left-leg swelling. On transabdominal US the narrowed segment is sometimes seen, but more often only indirect signs or the resulting left iliofemoral DVT are visible.",
+          "doppler": "Indirect: monophasic, non-phasic left CFV waveform with normal phasic right CFV waveform; focal velocity increase or aliasing at the compressed segment if visible; pelvic/suprapubic cross-over collaterals.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Left iliofemoral DVT in a young patient",
+            "Asymmetric left CFV waveform (loss of phasicity)",
+            "Focal narrowing of left common iliac vein under the right iliac artery",
+            "Pelvic cross-pubic collaterals"
+          ],
+          "report": "Left common femoral vein shows continuous non-phasic flow with poor response to Valsalva, whereas the right is phasic. The left common iliac vein is not adequately visualised due to bowel gas. No infrainguinal DVT.",
+          "impression": "Asymmetric left CFV waveform suggests left iliac venous outflow obstruction (e.g. iliac vein compression or thrombosis); CT/MR venography advised.",
+          "ddx": [
+            "Iliac vein thrombosis from other cause",
+            "Pelvic mass or lymphadenopathy compressing veins",
+            "Retroperitoneal fibrosis",
+            "Lymphoedema"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "US usually shows only indirect signs or the resulting DVT; the compression itself is confirmed by venography or intravascular US.",
+          "limitations": "Deep pelvic location, bowel gas and body habitus limit direct imaging; anatomical compression is also common in asymptomatic people, so imaging must be correlated clinically.",
+          "next_investigations": "CT or MR venography; catheter venography with intravascular US is the reference for diagnosis and treatment planning.",
+          "hindi_explanation": "इसमें दाईं इलियक धमनी बाईं इलियक नस को रीढ़ की हड्डी पर दबा देती है, जिससे बाएँ पैर में सूजन या थक्का (DVT) हो सकता है। अल्ट्रासाउंड में अक्सर केवल बाएँ पैर की नस का बदला हुआ बहाव या थक्का दिखता है; पक्की पुष्टि CT/MR venography से होती है।",
+          "pearl": "Left-sided iliofemoral DVT in a young woman without obvious cause should prompt a search for May–Thurner compression.",
+          "refs": [
+            "RADIOPAEDIA",
+            "DAHNERT",
+            "GRAINGER"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Abdominal and visceral vessels",
+      "diseases": [
+        {
+          "id": "vas-portal-vein-thrombosis-doppler",
+          "name": "Portal vein thrombosis (Doppler perspective)",
+          "alt_names": "PVT; bland portal vein thrombus; tumour thrombus of portal vein; cavernous transformation (portal cavernoma). See also liver chapter entry liv-portal-vein-thrombosis.",
+          "hindi_name": "पोर्टल वेन में थक्का – डॉप्लर से जाँच",
+          "organ": "Portal venous system",
+          "tags": [
+            "Vascular",
+            "Acquired",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "The main portal vein (usually up to about 13 mm in diameter in quiet breathing) is anechoic, with hepatopetal (towards the liver) flow that is gently undulating with respiration and cardiac cycle; colour fills it wall to wall.",
+          "abnormal": "**Acute** thrombus is hypoechoic, sometimes nearly anechoic, with a distended vein. **Chronic** thrombus is echogenic and the vein may be small or invisible; **cavernous transformation** appears over weeks to months as multiple serpiginous collateral channels in the porta hepatis (portal cavernoma). **Tumour thrombus** (most often from HCC) expands the vein, is contiguous with a liver mass and may break through the vein wall. Note extent into splenic vein and SMV.",
+          "doppler": "Absent flow or flow around a partial thrombus; low PRF and low wall filter are needed to avoid falsely diagnosing thrombosis in slow flow. In cavernoma, colour shows a tangle of hepatopetal venous channels. **Arterial (pulsatile) signal within the thrombus on spectral Doppler strongly suggests tumour thrombus.** Compensatory increase in hepatic arterial flow may be seen.",
+          "advanced": "CEUS: tumour thrombus shows arterial-phase enhancement with washout, whereas bland thrombus does not enhance; useful when Doppler is equivocal.",
+          "grading": "Extent: partial vs occlusive; main trunk vs branches; extension to SMV/splenic vein. Yerdel grading (I–IV) is used in transplant surgery, based mainly on CT/surgical findings.",
+          "signs": [
+            "Intraluminal echogenic/hypoechoic material in portal vein",
+            "Absent colour flow with low-flow settings",
+            "Cavernous transformation (periportal collateral tangle)",
+            "Arterial waveform within thrombus (tumour thrombus)",
+            "Distended vein contiguous with liver mass (tumour)"
+          ],
+          "report": "The main portal vein is distended (15 mm) and filled with hypoechoic material with no colour flow on optimised low-velocity settings; thrombus extends into the right portal vein. No arterial signal is detected within the thrombus. Liver is coarse with nodular surface; mild splenomegaly.",
+          "impression": "Acute occlusive bland-appearing thrombosis of main and right portal veins in a cirrhotic liver; contrast CT/MRI advised to confirm and assess for HCC.",
+          "ddx": [
+            "Slow flow mimicking thrombus (technical)",
+            "Tumour thrombus (HCC)",
+            "Cavernous transformation from old thrombosis",
+            "Hepatofugal flow misread as absent flow",
+            "Pancreatitis-related splenic/portal thrombosis"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Colour/spectral Doppler is the first-line test and often strongly suggestive, but slow flow can mimic thrombus and bland vs tumour thrombus often needs CEUS, CT or MRI.",
+          "limitations": "Obesity, ascites and bowel gas limit visualisation; very slow flow in advanced cirrhosis gives false positives; small branch thrombi and mesenteric extension are missed.",
+          "next_investigations": "Contrast-enhanced CT or MRI (portal venous phase) to confirm, define extent into SMV/splenic vein and detect HCC or abdominal causes (pancreatitis, sepsis); CEUS if tumour thrombus is in question.",
+          "hindi_explanation": "पोर्टल वेन आँतों से खून लिवर तक ले जाती है। इसमें थक्का होने पर डॉप्लर में बहाव नहीं दिखता; पुराने थक्के के बाद इसके चारों ओर बहुत सी छोटी टेढ़ी नसें (cavernoma) बन जाती हैं। अगर थक्के में धमनी जैसा बहाव मिले तो यह लिवर कैंसर (HCC) का tumour thrombus हो सकता है।",
+          "pearl": "Before calling portal vein thrombosis, lower the colour scale and wall filter and increase colour gain — very slow flow in cirrhosis is the commonest false positive.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "EFSUMB_CEUS",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-portal-hypertension-tips-doppler",
+          "name": "Portal hypertension and TIPS assessment (Doppler)",
+          "alt_names": "Portal hypertension Doppler; hepatofugal portal flow; portosystemic collaterals; transjugular intrahepatic portosystemic shunt (TIPS) surveillance",
+          "hindi_name": "पोर्टल हाइपरटेंशन और TIPS की डॉप्लर जाँच",
+          "organ": "Portal venous system and TIPS stent",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Acquired",
+            "Iatrogenic"
+          ],
+          "normal": "Normal portal flow is hepatopetal, continuous and mildly phasic (mean velocity commonly quoted around 15–20 cm/s or more); splenic and superior mesenteric veins vary in calibre with respiration.",
+          "abnormal": "B-mode: dilated portal vein (>13 mm commonly quoted), loss of respiratory calibre variation of splenic/SMV, splenomegaly, ascites, cirrhotic liver and portosystemic collaterals: recanalised paraumbilical vein in the ligamentum teres, left gastric (coronary) vein enlargement, splenorenal and gastro-oesophageal varices. TIPS: echogenic metallic stent from a hepatic vein (usually right) to an intrahepatic portal branch.",
+          "doppler": "Portal hypertension: reduced portal velocity, loss of phasicity, to-and-fro flow and eventually **hepatofugal (reversed) flow** away from the liver; hepatofugal flow in the left gastric vein or flow in the paraumbilical vein confirms portosystemic shunting. **After TIPS:** flow is normally high within the stent (commonly quoted roughly 90–190 cm/s) and intrahepatic portal branches normally become **hepatofugal** (flowing into the stent). Signs of dysfunction (commonly used, institution-dependent): stent velocity <90 or >190 cm/s, a change of >50 cm/s from baseline, low main portal vein velocity (<30 cm/s), **reversion of intrahepatic portal flow to hepatopetal**, absent flow (occlusion), and recurrent ascites/varices.",
+          "advanced": "Liver and spleen elastography (shear-wave or transient) estimate fibrosis and help non-invasive assessment of clinically significant portal hypertension.",
+          "grading": "",
+          "signs": [
+            "Hepatofugal portal flow",
+            "Recanalised paraumbilical vein",
+            "Dilated left gastric (coronary) vein with hepatofugal flow",
+            "Splenorenal shunt",
+            "TIPS velocity outside reference range",
+            "Change of intrahepatic portal flow from hepatofugal to hepatopetal after TIPS"
+          ],
+          "report": "Main portal vein measures 14 mm with low-velocity hepatofugal flow. Recanalised paraumbilical vein and splenorenal collaterals are seen. Spleen 15.5 cm. Moderate ascites. TIPS stent (follow-up): mid-stent velocity 65 cm/s compared with 140 cm/s at baseline; left portal vein flow is now hepatopetal.",
+          "impression": "Portal hypertension with hepatofugal flow and portosystemic collaterals. Reduced TIPS velocity with hepatopetal intrahepatic portal flow — suspicious for TIPS stenosis/dysfunction; venographic assessment advised.",
+          "ddx": [
+            "Cirrhosis-related portal hypertension",
+            "Pre-hepatic cause (portal vein thrombosis)",
+            "Post-hepatic cause (Budd–Chiari, cardiac)",
+            "Non-cirrhotic portal fibrosis (common in India)",
+            "Technical error in flow direction"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Doppler supports portal hypertension and screens TIPS function; portal pressure and TIPS stenosis are confirmed invasively (HVPG, venography).",
+          "limitations": "Velocities are angle- and operator-dependent; absolute TIPS thresholds vary between centres, so comparison with the post-procedure baseline is most useful.",
+          "next_investigations": "Upper GI endoscopy for varices; hepatic venous pressure gradient measurement; TIPS venography if Doppler suggests dysfunction; CT/MRI for collateral mapping.",
+          "hindi_explanation": "लिवर सिरोसिस में पोर्टल नस में दबाव बढ़ जाता है; डॉप्लर में बहाव धीमा या उल्टा (लिवर से दूर – hepatofugal) दिखता है और नाभि के पास व पेट में नई नसें (collaterals) बन जाती हैं। TIPS एक स्टेंट है जो इस दबाव को कम करता है; उसकी रफ़्तार कम-ज़्यादा होना या बहाव की दिशा बदलना स्टेंट के सिकुड़ने का संकेत है।",
+          "pearl": "After TIPS, hepatofugal intrahepatic portal flow is expected and good; its return to hepatopetal flow is a warning sign of shunt dysfunction.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "SRU_ELASTO",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-hepatic-vein-waveform-abnormalities",
+          "name": "Hepatic vein waveform abnormalities",
+          "alt_names": "Pulsatile hepatic venous flow; monophasic (flattened) hepatic vein waveform; hepatic venous outflow obstruction",
+          "hindi_name": "लिवर की नसों (hepatic veins) के डॉप्लर तरंग-रूप में बदलाव",
+          "organ": "Hepatic veins",
+          "tags": [
+            "Vascular",
+            "Functional",
+            "Chronic"
+          ],
+          "normal": "The normal hepatic vein waveform is phasic (often called triphasic, strictly tetraphasic) and reflects right atrial pressure: a small retrograde **A wave** (atrial contraction), a large antegrade **S wave** (systole), a transitional **v wave** and an antegrade **D wave** (diastole), with S usually larger than D.",
+          "abnormal": "B-mode may be normal, or may show dilated hepatic veins and IVC (right heart failure), cirrhotic liver (narrowed veins), or features of Budd–Chiari syndrome (non-visualised or thrombosed hepatic veins, intrahepatic 'comma-shaped' collaterals, caudate lobe hypertrophy) — see liver chapter for Budd–Chiari.",
+          "doppler": "**Increased pulsatility** (tall A and v waves): right heart failure, tricuspid regurgitation (reduced or **reversed S wave** in significant TR), constrictive pericarditis. **Decreased phasicity / monophasic flat flow**: cirrhosis, steatosis, hepatic venous outflow obstruction (Budd–Chiari), extrinsic compression by mass or ascites. **Absent or reversed flow** in a hepatic vein with intrahepatic collaterals suggests Budd–Chiari syndrome.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Reversed S wave (tricuspid regurgitation)",
+            "Tall A wave (right heart pressure rise)",
+            "Monophasic flat waveform (cirrhosis/outflow obstruction)",
+            "Absent hepatic venous flow with collaterals (Budd–Chiari)",
+            "Dilated hepatic veins and IVC (congestion)"
+          ],
+          "report": "Hepatic veins and IVC are dilated. Spectral Doppler of the hepatic veins shows a markedly pulsatile waveform with systolic flow reversal (reversed S wave).",
+          "impression": "Congestive hepatopathy pattern with systolic flow reversal in hepatic veins, suggestive of significant tricuspid regurgitation/right heart failure; echocardiography advised.",
+          "ddx": [
+            "Tricuspid regurgitation / right heart failure",
+            "Cirrhosis",
+            "Budd–Chiari syndrome",
+            "Constrictive pericarditis",
+            "Extrinsic compression by ascites or mass"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Waveform changes are non-specific clues that point to cardiac or hepatic disease and need clinical, echocardiographic or cross-sectional confirmation.",
+          "limitations": "Waveforms change with respiration, breath-hold, arrhythmia and probe pressure; a monophasic waveform has many causes and is not diagnostic of any one.",
+          "next_investigations": "Echocardiography for pulsatile patterns; liver function tests, elastography or CT/MRI for flattened waveforms; CT/MR venography when Budd–Chiari is suspected.",
+          "hindi_explanation": "लिवर की नसों का डॉप्लर तरंग-रूप दिल के दाएँ हिस्से के दबाव को दर्शाता है। दिल की बीमारी (tricuspid regurgitation) में तरंगें ज़्यादा धड़कती हैं, जबकि सिरोसिस या नस के रुकने (Budd–Chiari) में तरंग सपाट हो जाती है।",
+          "pearl": "A reversed S wave in the hepatic veins is a liver-ultrasound clue to significant tricuspid regurgitation.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-renal-artery-stenosis",
+          "name": "Renal artery stenosis",
+          "alt_names": "RAS; renovascular hypertension; atherosclerotic renal artery stenosis; fibromuscular dysplasia (FMD) of renal artery",
+          "hindi_name": "गुर्दे की धमनी का सिकुड़ना",
+          "organ": "Renal arteries",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Obstructive",
+            "Acquired"
+          ],
+          "normal": "Main renal arteries show a low-resistance waveform with a rapid systolic upstroke, a sharp early systolic peak and continuous forward diastolic flow; PSV is usually below about 180 cm/s. Intrarenal (segmental/interlobar) arteries show a brisk upstroke with acceleration time <70 ms and RI roughly 0.5–0.7.",
+          "abnormal": "B-mode is often normal; with significant stenosis the affected kidney may become small (a length difference of >1.5–2 cm between kidneys is a clue). Atherosclerotic RAS typically affects the ostium/proximal artery in older patients with vascular risk factors; fibromuscular dysplasia affects the mid–distal artery in young women.",
+          "doppler": "**Direct (main artery) criteria:** focal colour aliasing with PSV **>180–200 cm/s** (commonly quoted), post-stenotic turbulence, and renal-to-aortic PSV ratio (**RAR) >3.5**, which suggests ≥60% stenosis. **Indirect (intrarenal) criteria:** **tardus-parvus** waveform — slowed upstroke with **acceleration time >70 ms** (some use >100 ms), low acceleration index (commonly <300 cm/s²) and loss of the early systolic peak; an RI difference between kidneys may also be seen. Absent flow with a small kidney suggests occlusion.",
+          "advanced": "",
+          "grading": "Duplex criteria grade ≥60% stenosis (PSV >180–200 cm/s with RAR >3.5) vs <60% (high PSV but RAR <3.5) vs occlusion (no flow, small kidney, low-amplitude intrarenal signal).",
+          "signs": [
+            "Focal colour aliasing at ostium/proximal artery",
+            "PSV >180–200 cm/s",
+            "RAR >3.5",
+            "Tardus-parvus intrarenal waveform (AT >70 ms)",
+            "Loss of early systolic peak",
+            "Asymmetric small kidney"
+          ],
+          "report": "Left renal artery ostium shows focal aliasing with PSV of 320 cm/s; aortic PSV 70 cm/s (RAR 4.6), with post-stenotic turbulence. Left intrarenal arteries show tardus-parvus waveforms with acceleration time of 110 ms. Left kidney measures 8.6 cm vs right 10.4 cm.",
+          "impression": "Haemodynamically significant (≥60%) left renal artery stenosis with small left kidney; CT/MR angiography advised.",
+          "ddx": [
+            "Fibromuscular dysplasia vs atherosclerosis",
+            "Takayasu arteritis (young Indian patients)",
+            "Aortic coarctation or aortic stenosis (bilateral tardus-parvus)",
+            "Renal artery kinking",
+            "Accessory renal artery (missed)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Duplex US is a non-invasive screening test in renovascular hypertension; significant stenosis is confirmed by CTA/MRA or catheter angiography.",
+          "limitations": "Highly operator-dependent and time-consuming; obesity and bowel gas limit views; accessory renal arteries and distal FMD lesions are often missed; tardus-parvus may be absent in non-compliant (stiff) vessels.",
+          "next_investigations": "CT angiography or MR angiography; catheter angiography (with pressure gradient) is the reference standard. 'String-of-beads' appearance of FMD is an angiographic/CTA sign, not a US sign.",
+          "hindi_explanation": "गुर्दे की धमनी सिकुड़ने से उच्च रक्तचाप (renovascular hypertension) हो सकता है। डॉप्लर में सिकुड़ी जगह पर खून की रफ़्तार 180–200 cm/s से अधिक और गुर्दे के अंदर की धमनियों में धीमी-चढ़ती, छोटी तरंग (tardus-parvus) दिखती है।",
+          "pearl": "Bilateral tardus-parvus waveforms with no renal stenosis seen: look upstream — aortic stenosis, coarctation or aortic occlusion.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-renal-vein-thrombosis",
+          "name": "Renal vein thrombosis",
+          "alt_names": "RVT; renal venous thrombosis; neonatal renal vein thrombosis; tumour thrombus in renal vein",
+          "hindi_name": "गुर्दे की नस में थक्का",
+          "organ": "Renal veins",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Acquired",
+            "Paediatric"
+          ],
+          "normal": "The renal vein is anechoic with continuous, mildly phasic flow towards the IVC; the left renal vein passes between the aorta and SMA.",
+          "abnormal": "Acute: enlarged, oedematous kidney with altered echogenicity and loss of corticomedullary differentiation; echogenic thrombus may be seen in the renal vein and may extend into the IVC. In neonates (dehydration, maternal diabetes, sepsis) echogenic streaks along interlobar/interlobular vessels are an early sign; adrenal haemorrhage may coexist. Chronic: small, echogenic kidney with collaterals.",
+          "doppler": "Absent venous flow in the renal vein or intrarenal veins. Arterial waveform becomes high-resistance and may show **reversed diastolic flow** (especially in renal transplants, where this is an important but non-specific sign). Collaterals may restore some venous flow in native kidneys, so arterial changes can be subtle.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Enlarged hypoechoic/heterogeneous kidney",
+            "Thrombus in renal vein",
+            "Absent renal venous flow",
+            "Reversed diastolic arterial flow (transplant)",
+            "Neonatal echogenic interlobular streaks"
+          ],
+          "report": "Right kidney is enlarged (12.8 cm) with loss of corticomedullary differentiation. Right renal vein is distended with echogenic thrombus and no flow. Intrarenal arterial waveforms show reversed diastolic flow.",
+          "impression": "Findings consistent with acute right renal vein thrombosis.",
+          "ddx": [
+            "Acute pyelonephritis",
+            "Renal artery occlusion/infarction",
+            "Acute transplant rejection or acute tubular necrosis",
+            "Tumour thrombus from renal cell carcinoma"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler can show the thrombus and flow changes, but findings overlap with other causes of renal swelling and need confirmation.",
+          "limitations": "Partial thrombus and collateral flow make native-kidney RVT easy to miss; reversed diastolic flow is non-specific.",
+          "next_investigations": "Contrast CT or MR venography; urine protein evaluation (nephrotic syndrome, especially membranous nephropathy, is a classic adult cause).",
+          "hindi_explanation": "गुर्दे की नस में थक्का बनने पर गुर्दा सूजकर बड़ा हो जाता है और डॉप्लर में नस में बहाव नहीं मिलता। बड़ों में यह अक्सर nephrotic syndrome में और नवजात में पानी की कमी (dehydration) में होता है।",
+          "pearl": "Reversed diastolic flow in a renal transplant artery within days of surgery — exclude renal vein thrombosis urgently.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "vas-mesenteric-ischaemia",
+          "name": "Mesenteric ischaemia (SMA / coeliac stenosis)",
+          "alt_names": "Chronic mesenteric ischaemia; intestinal angina; superior mesenteric artery stenosis; coeliac artery stenosis; median arcuate ligament syndrome; acute mesenteric ischaemia",
+          "hindi_name": "आँतों को खून की कमी – मेसेंटेरिक इस्कीमिया",
+          "organ": "Coeliac trunk and superior mesenteric artery",
+          "tags": [
+            "Vascular",
+            "Chronic",
+            "Acute",
+            "Obstructive"
+          ],
+          "normal": "Fasting: the SMA has a **high-resistance** waveform (little or reversed early diastolic flow) which becomes low-resistance with increased diastolic flow after a meal; the coeliac trunk normally has a **low-resistance** waveform. Both arise from the anterior aorta, coeliac first.",
+          "abnormal": "B-mode may show ostial plaque/calcification. In chronic mesenteric ischaemia (weight loss, post-prandial pain, 'food fear') significant stenosis usually involves at least two of the three mesenteric vessels. Acute mesenteric ischaemia (embolus or thrombosis) is usually a CT diagnosis; US may show occlusive material in the SMA, thick-walled aperistaltic bowel, free fluid and portal venous gas (bright moving echoes in portal vein).",
+          "doppler": "Fasting duplex criteria (commonly quoted): **SMA PSV >275 cm/s** suggests ≥70% stenosis; **coeliac PSV >200 cm/s** suggests ≥70% stenosis (newer criteria also use EDV, e.g. SMA EDV >45 cm/s). Post-stenotic turbulence; reversed flow in the common hepatic artery suggests coeliac occlusion with collateral filling from the SMA. **Median arcuate ligament syndrome:** coeliac velocity rises markedly in expiration and normalises in deep inspiration.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Focal aliasing at SMA/coeliac origin",
+            "SMA PSV >275 cm/s",
+            "Coeliac PSV >200 cm/s",
+            "Reversed common hepatic artery flow (coeliac occlusion)",
+            "Expiratory coeliac velocity rise (median arcuate ligament)",
+            "Portal venous gas (acute, severe)"
+          ],
+          "report": "Fasting study: SMA origin shows calcified plaque with focal aliasing and PSV of 340 cm/s, EDV 60 cm/s. Coeliac trunk PSV 260 cm/s with post-stenotic turbulence.",
+          "impression": "Duplex findings suggestive of ≥70% stenosis of SMA and coeliac trunk; in the appropriate clinical setting, consistent with chronic mesenteric ischaemia — CT angiography advised.",
+          "ddx": [
+            "Median arcuate ligament compression",
+            "Vasculitis (Takayasu, polyarteritis)",
+            "Aortic dissection involving mesenteric origins",
+            "Non-vascular causes of weight loss/pain (malignancy, peptic disease)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Duplex is a good non-invasive screening test for chronic mesenteric stenosis; acute mesenteric ischaemia requires urgent CT angiography.",
+          "limitations": "Requires fasting and a good window; bowel gas and obesity limit views; distal branch and non-occlusive ischaemia cannot be assessed; a normal US does not exclude acute ischaemia.",
+          "next_investigations": "CT angiography (first line in suspected acute ischaemia and for confirmation of chronic disease); catheter angiography if intervention planned. The 'hooked' coeliac appearance of median arcuate ligament syndrome is a CTA/angiographic sign.",
+          "hindi_explanation": "आँतों को खून देने वाली धमनियाँ (SMA, coeliac) सिकुड़ने से खाना खाने के बाद पेट दर्द और वज़न घटता है। खाली पेट डॉप्लर में इन धमनियों की रफ़्तार बहुत बढ़ी हुई मिलती है। अचानक होने वाली (acute) इस्कीमिया में CT angiography ज़रूरी है।",
+          "pearl": "Scan the SMA fasting: a post-prandial low-resistance waveform is normal and must not be mistaken for disease.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Aorta and aneurysms",
+      "diseases": [
+        {
+          "id": "vas-aneurysm",
+          "name": "Arterial aneurysm (general principles)",
+          "alt_names": "True aneurysm; fusiform aneurysm; saccular aneurysm; arteriomegaly; mycotic (infected) aneurysm",
+          "hindi_name": "धमनी का गुब्बारे जैसा फूलना (एन्यूरिज़्म)",
+          "organ": "Arteries (any)",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic",
+            "Focal"
+          ],
+          "normal": "Arteries taper gradually from proximal to distal, with parallel walls, pulsatile laminar flow and no focal dilatation.",
+          "abnormal": "A **true aneurysm** is a permanent focal dilatation involving all three wall layers, generally defined as ≥50% (1.5 times) increase over the expected normal diameter. It may be **fusiform** (circumferential) or **saccular** (eccentric outpouching). Mural thrombus (laminated, echogenic, often crescentic) and wall calcification are common; the residual lumen may look normal-sized despite a large aneurysm. Common sites: infrarenal aorta, iliac, popliteal (commonest peripheral), femoral and visceral arteries (splenic is the commonest visceral). Mycotic aneurysms are often saccular, lobulated and in unusual sites.",
+          "doppler": "Swirling or vortical flow in the dilated lumen; no flow in mural thrombus. Doppler distinguishes an aneurysm from a cyst or node and differentiates a true aneurysm from a pseudoaneurysm (narrow neck with to-and-fro flow) and assesses distal run-off.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Focal dilatation ≥1.5 × normal diameter",
+            "Fusiform or saccular shape",
+            "Mural thrombus",
+            "Swirling colour flow",
+            "Wall calcification"
+          ],
+          "report": "The right common iliac artery shows fusiform aneurysmal dilatation to 2.6 cm (outer to outer) over 4 cm length with eccentric mural thrombus; patent lumen 1.4 cm.",
+          "impression": "Right common iliac artery aneurysm (2.6 cm) with mural thrombus.",
+          "ddx": [
+            "Pseudoaneurysm",
+            "Arteriomegaly / ectasia",
+            "Cystic mass or lymph node adjacent to artery",
+            "Haematoma",
+            "Arteriovenous malformation"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "US reliably shows and measures accessible aneurysms; cross-sectional imaging is needed for deep/visceral lesions and for treatment planning.",
+          "limitations": "Deep and visceral aneurysms may be obscured; tortuous vessels make perpendicular measurement difficult; thrombus can make the lumen appear normal.",
+          "next_investigations": "CT angiography for extent, branch involvement and pre-procedure planning; blood cultures if mycotic aneurysm suspected.",
+          "hindi_explanation": "एन्यूरिज़्म में धमनी की दीवार कमज़ोर होकर गुब्बारे की तरह फूल जाती है (सामान्य से डेढ़ गुना या अधिक)। अल्ट्रासाउंड इसका आकार नापता है और अंदर जमा थक्का (mural thrombus) दिखाता है; डॉप्लर में अंदर घूमता हुआ बहाव दिखता है।",
+          "pearl": "Always measure the outer wall-to-outer wall diameter perpendicular to the vessel axis — the lumen alone underestimates aneurysm size when thrombus is present.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "vas-aaa",
+          "name": "Abdominal aortic aneurysm",
+          "alt_names": "AAA; infrarenal aortic aneurysm; ruptured AAA",
+          "hindi_name": "पेट की महाधमनी का फूलना (AAA)",
+          "organ": "Abdominal aorta",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic",
+            "Emergency"
+          ],
+          "normal": "The normal infrarenal aorta measures less than about 2–2.5 cm and tapers towards the bifurcation; it lies left of the IVC, anterior to the spine.",
+          "abnormal": "An abdominal aorta with maximal diameter **≥3 cm** is an AAA (a diameter 2.5–2.9 cm is often called ectatic/sub-aneurysmal). Most are fusiform and infrarenal; describe relation to renal arteries, length, maximal AP and transverse diameters, mural thrombus, and iliac involvement. Rupture: US may show a periaortic or retroperitoneal haematoma or free fluid, but **a normal-appearing periaortic space does not exclude rupture**.",
+          "doppler": "Swirling flow in the lumen, no flow in thrombus; colour helps locate renal artery origins and iliac arteries. Not essential for diagnosis.",
+          "advanced": "CEUS is used in some centres for endoleak surveillance after endovascular repair (EVAR), showing contrast within the sac outside the stent graft.",
+          "grading": "Size-based surveillance (commonly used, e.g. UK screening programme): 3.0–4.4 cm annual US; 4.5–5.4 cm 3-monthly US; ≥5.5 cm (men) referral to vascular surgery. Common repair thresholds: ≥5.5 cm men, ≥5.0 cm women, rapid growth (>1 cm/year) or symptoms.",
+          "signs": [
+            "Aortic diameter ≥3 cm",
+            "Loss of distal tapering",
+            "Crescentic mural thrombus",
+            "Periaortic haematoma (rupture)",
+            "Wall calcification"
+          ],
+          "report": "Infrarenal abdominal aorta shows fusiform aneurysmal dilatation commencing 2 cm below the renal arteries, maximal diameter 5.8 cm (AP, outer to outer) × 5.6 cm (transverse), length 8 cm, with circumferential mural thrombus. Common iliac arteries are not dilated. No periaortic collection seen.",
+          "impression": "Infrarenal abdominal aortic aneurysm, maximum diameter 5.8 cm — vascular surgical referral advised.",
+          "ddx": [
+            "Ectatic/tortuous aorta",
+            "Retroperitoneal lymphadenopathy (mantle of nodes)",
+            "Horseshoe kidney isthmus",
+            "Inflammatory aneurysm (periaortic soft-tissue cuff)",
+            "Aortic dissection"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US is the standard screening and surveillance tool for AAA (e.g. men aged 65 in screening programmes); rupture assessment and repair planning need CT.",
+          "limitations": "Bowel gas/obesity can limit views; measurement method (outer–outer vs inner–inner) must be stated and kept consistent; US is insensitive for rupture and for suprarenal extension.",
+          "next_investigations": "CT angiography for repair planning or when rupture is suspected in a stable patient. CT signs such as the 'hyperattenuating crescent' and 'draped aorta' (impending/contained rupture) are CT, not US, signs.",
+          "hindi_explanation": "जब पेट की महाधमनी (aorta) का व्यास 3 सेमी या उससे अधिक हो जाए तो उसे AAA कहते हैं। अल्ट्रासाउंड इसकी स्क्रीनिंग और नियमित नाप के लिए सबसे अच्छा तरीका है। फटने (rupture) की आशंका में CT ज़रूरी है।",
+          "pearl": "Pulsatile abdominal mass, pain and hypotension in an older smoker = ruptured AAA until proven otherwise; bedside US can confirm the aneurysm but must not delay surgical care.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "AIUM",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-popliteal-artery-aneurysm",
+          "name": "Popliteal artery aneurysm",
+          "alt_names": "PAA; peripheral aneurysm of the popliteal artery",
+          "hindi_name": "घुटने के पीछे की धमनी का फूलना",
+          "organ": "Popliteal artery",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic"
+          ],
+          "normal": "The popliteal artery is commonly under about 1 cm in diameter, of uniform calibre, with a triphasic waveform; it lies deep to the popliteal vein in the popliteal fossa.",
+          "abnormal": "Fusiform (or saccular) dilatation of the popliteal artery, commonly defined as diameter ≥1.5 cm or ≥1.5 times the adjacent normal segment, often with extensive mural thrombus. It is the commonest peripheral arterial aneurysm, frequently **bilateral (about half)** and associated with **AAA (in roughly a third to a half)**. Complications are mainly thrombosis and distal embolisation causing acute limb ischaemia; rupture is uncommon. It may compress the popliteal vein (DVT, oedema).",
+          "doppler": "Swirling flow in the sac; reduced or absent distal flow if thrombosed or if tibial arteries are occluded by emboli. A fully thrombosed aneurysm shows no flow and may mimic a mass.",
+          "advanced": "",
+          "grading": "Commonly quoted repair consideration: diameter ≥2 cm, or symptomatic/thrombus-laden aneurysm (surgical decision).",
+          "signs": [
+            "Dilated popliteal artery ≥1.5 cm",
+            "Mural thrombus",
+            "Swirling colour flow",
+            "Absent flow (thrombosed aneurysm)",
+            "Contralateral aneurysm"
+          ],
+          "report": "The right popliteal artery is fusiformly dilated to 2.4 cm over 6 cm length with eccentric mural thrombus; patent lumen 1.1 cm. Triphasic flow distally. Left popliteal artery measures 1.7 cm. Abdominal aorta 3.4 cm.",
+          "impression": "Bilateral popliteal artery aneurysms (right 2.4 cm with thrombus, left 1.7 cm) with small infrarenal AAA.",
+          "ddx": [
+            "Baker's (popliteal) cyst",
+            "Popliteal vein aneurysm",
+            "Adventitial cystic disease",
+            "Soft-tissue tumour",
+            "Popliteal artery entrapment"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Duplex confirms and measures the aneurysm and distinguishes it from a Baker's cyst; CTA is needed for run-off and planning.",
+          "limitations": "Distal tibial run-off may be incompletely assessed; a thrombosed aneurysm without flow can be mistaken for a cystic or solid mass if Doppler is not used.",
+          "next_investigations": "Scan the contralateral popliteal artery and the abdominal aorta; CT angiography of the run-off for treatment planning.",
+          "hindi_explanation": "घुटने के पीछे की धमनी (popliteal artery) के फूलने को popliteal aneurysm कहते हैं। इसमें थक्का बनकर पैर में खून का बहाव अचानक रुक सकता है। यह अक्सर दोनों पैरों में होता है और पेट की aorta के फूलने के साथ भी मिलता है।",
+          "pearl": "A pulsatile popliteal mass is not a Baker's cyst until colour Doppler says so — and if a popliteal aneurysm is found, scan the other knee and the aorta.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-pseudoaneurysm",
+          "name": "Pseudoaneurysm (false aneurysm)",
+          "alt_names": "False aneurysm; post-catheterisation femoral pseudoaneurysm; iatrogenic pseudoaneurysm",
+          "hindi_name": "नकली एन्यूरिज़्म – धमनी से रिसता खून जो थैली बना ले",
+          "organ": "Arteries (commonly common femoral artery)",
+          "tags": [
+            "Vascular",
+            "Iatrogenic",
+            "Traumatic",
+            "Acute"
+          ],
+          "normal": "After arterial puncture, the puncture site seals; a small surrounding haematoma without flow may be present.",
+          "abnormal": "A pseudoaneurysm is a contained rupture: blood escapes through a wall defect into a sac bounded only by surrounding tissue/haematoma (no true arterial wall layers). B-mode shows a round anechoic or partly thrombosed sac adjacent to the artery, connected by a **neck**. Commonest cause is femoral arterial catheterisation (especially puncture below the CFA bifurcation, anticoagulation, large sheaths); others include trauma, infection, anastomoses and pancreatitis (visceral pseudoaneurysms).",
+          "doppler": "Colour shows swirling flow in the sac, the classic **'yin-yang' sign** (half red, half blue). Spectral Doppler in the neck shows the pathognomonic **'to-and-fro' waveform**: high-velocity flow into the sac in systole and out of it in diastole. Measure sac size, neck length and width, and check for coexisting arteriovenous fistula.",
+          "advanced": "",
+          "grading": "Descriptors: simple (single sac) vs complex (multilobulated); sac diameter; neck length and width (relevant to management).",
+          "signs": [
+            "Yin-yang colour pattern in sac",
+            "To-and-fro spectral waveform in neck",
+            "Communicating neck to native artery",
+            "Perisac haematoma"
+          ],
+          "report": "A 2.8 × 2.2 cm anechoic sac arises from the anterior wall of the right common femoral artery via a 6 mm long, 2 mm wide neck. Colour Doppler shows swirling yin-yang flow and the neck shows to-and-fro flow. No arteriovenous fistula.",
+          "impression": "Right common femoral artery pseudoaneurysm (2.8 cm) with narrow neck, post catheterisation.",
+          "ddx": [
+            "Haematoma (no internal flow)",
+            "True aneurysm",
+            "Arteriovenous fistula",
+            "Lymph node or abscess",
+            "Seroma/lymphocoele"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Colour and spectral Doppler findings (yin-yang sac, to-and-fro neck flow) are diagnostic.",
+          "limitations": "Deep or visceral pseudoaneurysms may be hidden; partial thrombosis can reduce flow; obese groins and large haematomas make the neck hard to find.",
+          "next_investigations": "Referral to interventional radiology/vascular surgery; established options include US-guided compression or US-guided thrombin injection, and surgery for complex cases. CT angiography for visceral pseudoaneurysms.",
+          "hindi_explanation": "जब धमनी में छेद (जैसे angiography के बाद) से खून बाहर निकलकर ऊतकों के बीच एक थैली बना ले, तो उसे pseudoaneurysm कहते हैं। कलर डॉप्लर में थैली में आधा लाल-आधा नीला (yin-yang) बहाव और उसकी गर्दन (neck) में आगे-पीछे (to-and-fro) बहाव दिखता है।",
+          "pearl": "Every groin swelling after catheterisation needs colour Doppler: haematoma has no flow, pseudoaneurysm shows yin-yang flow with to-and-fro neck flow.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-aortic-dissection",
+          "name": "Aortic dissection (limited ultrasound role)",
+          "alt_names": "Acute aortic syndrome; Stanford type A / type B dissection; DeBakey classification",
+          "hindi_name": "महाधमनी की दीवार का फटना (एओर्टिक डाइसेक्शन)",
+          "organ": "Thoracic and abdominal aorta",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Emergency",
+            "Acquired"
+          ],
+          "normal": "The aorta has a single lumen with smooth walls; the aortic root on parasternal long-axis echo is usually under about 4 cm.",
+          "abnormal": "An intimal flap appears as a thin, linear, mobile echogenic membrane dividing the lumen into true and false lumens; the false lumen may be larger, slower-flowing or thrombosed. Focused cardiac and abdominal US may show a dilated aortic root (>4 cm), pericardial effusion (type A, ominous), aortic regurgitation, or a flap in the abdominal aorta extending from the chest. Check involvement of coeliac, SMA, renal and iliac origins.",
+          "doppler": "Different flow patterns in the two lumens (true lumen: brisk systolic flow; false lumen: delayed, reversed or absent flow); entry/re-entry tears may show jets across the flap. Branch vessels arising from the false lumen may show damped flow.",
+          "advanced": "Transoesophageal echocardiography is highly accurate for thoracic dissection where available; CEUS can help confirm a flap in the abdominal aorta.",
+          "grading": "Stanford type A (ascending aorta involved, surgical emergency) vs type B (ascending aorta spared). Classification is made on CT/TOE.",
+          "signs": [
+            "Mobile intimal flap",
+            "Double lumen (true and false)",
+            "Dilated aortic root >4 cm",
+            "Pericardial effusion (type A)",
+            "Different flow in two lumens"
+          ],
+          "report": "A mobile linear intimal flap is seen in the abdominal aorta from the diaphragmatic hiatus to the bifurcation, with brisk flow in the anterior (true) lumen and slow flow in the posterior false lumen. SMA and right renal artery arise from the true lumen. Bedside echo: aortic root 4.6 cm; small pericardial effusion.",
+          "impression": "Findings consistent with aortic dissection extending into the abdominal aorta; urgent CT aortography advised.",
+          "ddx": [
+            "Reverberation/mirror artefact mimicking a flap",
+            "Intramural haematoma",
+            "Penetrating atherosclerotic ulcer",
+            "Mural thrombus in aneurysm",
+            "Acute coronary syndrome or pulmonary embolism (clinical mimics)"
+          ],
+          "usg_role": "Supportive",
+          "usg_role_note": "Transabdominal/POCUS findings support the diagnosis but cannot exclude it; CT angiography is the test of choice.",
+          "limitations": "Most of the thoracic aorta is not visible on transthoracic/abdominal US; a normal study does not exclude dissection; linear artefacts can mimic a flap.",
+          "next_investigations": "Emergency CT angiography of the chest, abdomen and pelvis; TOE or MRI in selected cases.",
+          "hindi_explanation": "एओर्टिक डाइसेक्शन में महाधमनी की अंदरूनी परत फट जाती है और खून दीवार की परतों के बीच दूसरा रास्ता (false lumen) बना लेता है। अल्ट्रासाउंड में एक पतली हिलती हुई झिल्ली (flap) दिख सकती है, लेकिन सामान्य अल्ट्रासाउंड से यह बीमारी ख़ारिज नहीं होती; CT angiography ज़रूरी है।",
+          "pearl": "A normal bedside US never excludes aortic dissection — sudden tearing chest/back pain needs CT angiography.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Carotid, vertebral and subclavian arteries",
+      "diseases": [
+        {
+          "id": "vas-carotid-plaque-cimt",
+          "name": "Carotid plaque characterisation and carotid intima-media thickness (CIMT)",
+          "alt_names": "Carotid atherosclerotic plaque; vulnerable plaque; CIMT; intima-media thickness",
+          "hindi_name": "कैरोटिड धमनी में प्लाक और दीवार की मोटाई (CIMT)",
+          "organ": "Carotid arteries",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic"
+          ],
+          "normal": "The far wall of the common carotid artery (CCA) shows a smooth 'double-line' pattern: an echogenic intimal line and an echogenic adventitial line separated by a hypoechoic media; normal CIMT increases with age (commonly well under 1 mm in adults).",
+          "abnormal": "**Plaque** is commonly defined (Mannheim consensus) as a focal structure encroaching into the lumen by ≥0.5 mm or ≥50% of the surrounding IMT, or a thickness >1.5 mm. Describe site (bulb/ICA origin commonest), extent, echogenicity, texture and surface. **Echolucent (hypoechoic)** plaques are lipid-rich or contain haemorrhage and are considered more vulnerable; **echogenic/calcified** plaques (with acoustic shadowing) are more stable; **heterogeneous** plaques and those with **surface irregularity or ulceration** (a crater-like defect) carry higher embolic risk. A thin, mobile component suggests thrombus.",
+          "doppler": "Colour helps outline hypoechoic plaque and ulcer craters; haemodynamic significance is graded separately with spectral Doppler (see carotid stenosis).",
+          "advanced": "CEUS can show intraplaque neovascularisation and improve detection of ulceration (research/specialised use).",
+          "grading": "Gray-Weale plaque types: 1 uniformly echolucent; 2 predominantly echolucent; 3 predominantly echogenic; 4 uniformly echogenic (type 5 added by Geroulakos for heavily calcified, unclassifiable plaque). CIMT: measured on the far wall of the distal CCA about 1 cm proximal to the bulb, free of plaque, from lumen–intima to media–adventitia interface; values >1.0 mm (or above the 75th percentile for age/sex) are commonly quoted as increased.",
+          "signs": [
+            "Double-line pattern of intima-media",
+            "Focal plaque ≥1.5 mm or ≥0.5 mm into lumen",
+            "Echolucent (vulnerable) plaque",
+            "Calcified plaque with acoustic shadow",
+            "Surface ulceration",
+            "Mobile thrombus"
+          ],
+          "report": "Right carotid bulb shows a heterogeneous, predominantly hypoechoic plaque with irregular surface and a 2 mm ulcer crater, extending into the proximal ICA; causing <50% stenosis by velocity criteria. Mean CIMT of right distal CCA far wall 1.1 mm.",
+          "impression": "Heterogeneous, predominantly echolucent ulcerated plaque at right carotid bulb (<50% stenosis); increased CIMT.",
+          "ddx": [
+            "Intimal thickening without plaque",
+            "Carotid dissection (intramural haematoma)",
+            "Takayasu arteritis (diffuse homogeneous CCA wall thickening)",
+            "Radiation vasculopathy",
+            "Reverberation artefact on near wall"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "US identifies and characterises plaque and measures CIMT as risk markers; plaque vulnerability is suggested, not proven.",
+          "limitations": "Echogenicity is subjective and gain-dependent; calcification shadows plaque and lumen; CIMT has small measurement differences and reproducibility issues. Several recent cardiovascular-prevention guidelines no longer recommend routine CIMT for risk prediction, whereas presence of plaque is a stronger marker.",
+          "next_investigations": "Duplex velocity grading for stenosis; CTA/MRA (MRI can show intraplaque haemorrhage) when plaque appears symptomatic or vulnerable; cardiovascular risk-factor assessment.",
+          "hindi_explanation": "कैरोटिड धमनी की दीवार में चर्बी और कैल्शियम जमा होने से प्लाक बनता है। काला दिखने वाला (echolucent) और खुरदरी सतह वाला प्लाक ज़्यादा ख़तरनाक माना जाता है क्योंकि उससे टुकड़े टूटकर दिमाग़ में जा सकते हैं। CIMT दीवार की मोटाई का नाप है जो उम्र के साथ बढ़ती है।",
+          "pearl": "Hypoechoic plaque can be almost invisible on grey-scale — use colour Doppler to find the 'missing' lumen narrowing.",
+          "refs": [
+            "SRU_CAROTID",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-carotid-stenosis",
+          "name": "Carotid artery stenosis",
+          "alt_names": "Internal carotid artery (ICA) stenosis; carotid atherosclerotic stenosis; extracranial carotid disease",
+          "hindi_name": "गर्दन की कैरोटिड धमनी का सिकुड़ना",
+          "organ": "Carotid arteries",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic",
+            "Obstructive"
+          ],
+          "normal": "The ICA has a **low-resistance** waveform with continuous diastolic flow and normal PSV below 125 cm/s; the ECA is **high-resistance** with branches in the neck and shows oscillations with temporal artery tapping; the CCA is intermediate. Flow reversal in the bulb is normal (boundary-layer separation).",
+          "abnormal": "Plaque at the bulb/proximal ICA narrows the lumen. Grey-scale and colour estimate the visible narrowing, but grading is primarily by **spectral Doppler velocities** measured at the tightest point with correct angle (≤60°). Distal to a severe stenosis there is turbulence (spectral broadening) and, further on, a damped waveform.",
+          "doppler": "Primary parameters (SRU 2003): **ICA PSV** and **visible plaque/lumen reduction**. Secondary: **ICA/CCA PSV ratio** and **ICA EDV**. Colour aliasing and a post-stenotic mosaic pattern mark the stenosis. A high-resistance CCA waveform suggests distal severe disease/occlusion; damped (tardus-parvus) CCA/ICA waveforms suggest proximal (CCA origin/innominate) disease. Contralateral severe disease can raise velocities on the less-diseased side (overestimation).",
+          "advanced": "",
+          "grading": "SRU consensus criteria 2003 (ICA, NASCET-equivalent diameter stenosis): **Normal** – PSV <125 cm/s, no plaque or intimal thickening, ICA/CCA ratio <2.0, EDV <40 cm/s. **<50%** – PSV <125 cm/s, plaque (<50% diameter reduction), ratio <2.0, EDV <40 cm/s. **50–69%** – PSV 125–230 cm/s, plaque ≥50%, ratio 2.0–4.0, EDV 40–100 cm/s. **≥70% but less than near occlusion** – PSV >230 cm/s, plaque ≥50%, ratio >4.0, EDV >100 cm/s. **Near occlusion** – PSV high, low or undetectable; markedly narrowed lumen on colour; ratio and EDV variable. **Total occlusion** – no detectable patent lumen and no flow; ratio and EDV not applicable.",
+          "signs": [
+            "Focal colour aliasing at ICA origin",
+            "ICA PSV >125 cm/s (≥50%) or >230 cm/s (≥70%)",
+            "ICA/CCA ratio >2 or >4",
+            "EDV >100 cm/s (≥70%)",
+            "Post-stenotic turbulence/spectral broadening"
+          ],
+          "report": "Left ICA origin: heterogeneous calcified plaque with focal aliasing; PSV 310 cm/s, EDV 120 cm/s, ICA/CCA ratio 4.8, with post-stenotic turbulence. Right ICA: PSV 95 cm/s with small plaque. Antegrade flow in both vertebral arteries.",
+          "impression": "Left ICA stenosis ≥70% (SRU 2003 criteria); right ICA <50% stenosis. Correlation with CTA/MRA advised for treatment planning.",
+          "ddx": [
+            "Near-occlusion (velocity may be falsely low)",
+            "Contralateral occlusion causing compensatory high velocity",
+            "Kinking/coiling of ICA",
+            "Carotid dissection",
+            "Fibromuscular dysplasia (mid/distal ICA)"
+          ],
+          "usg_role": "Screening",
+          "usg_role_note": "Duplex is the first-line test to detect and grade carotid stenosis; before intervention, findings are usually confirmed with CTA or MRA.",
+          "limitations": "Heavy calcification shadows the lumen; high bifurcation, short neck and tortuosity limit assessment; velocities may mislead in contralateral occlusion, tandem lesions, low cardiac output and near-occlusion; intracranial disease is not assessed.",
+          "next_investigations": "CT angiography or MR angiography (including intracranial vessels) before carotid endarterectomy/stenting; brain imaging in symptomatic patients.",
+          "hindi_explanation": "कैरोटिड धमनी दिमाग़ को खून पहुँचाती है; इसके सिकुड़ने से लकवा (stroke) का ख़तरा बढ़ता है। डॉप्लर में सिकुड़ी जगह पर रफ़्तार (PSV) नापकर सिकुड़न का प्रतिशत बताया जाता है – जैसे PSV 230 cm/s से अधिक हो तो 70% या अधिक सिकुड़न।",
+          "pearl": "Know the SRU 2003 numbers: 125 cm/s marks ≥50% and 230 cm/s marks ≥70% ICA stenosis; grading is velocity-based, not by how narrow the lumen looks.",
+          "refs": [
+            "SRU_CAROTID",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-carotid-occlusion-near-occlusion",
+          "name": "Carotid occlusion and near-occlusion",
+          "alt_names": "ICA occlusion; subtotal (near) occlusion; 'string sign'; pseudo-occlusion; trickle flow",
+          "hindi_name": "कैरोटिड धमनी का पूरा या लगभग पूरा बंद होना",
+          "organ": "Internal carotid artery",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Obstructive",
+            "Chronic"
+          ],
+          "normal": "The ICA shows a patent lumen with colour filling and low-resistance spectral flow along its visible cervical length.",
+          "abnormal": "**Occlusion:** the ICA lumen is filled with echogenic or hypoechoic material with no flow; a chronically occluded ICA may become small and hard to identify. **Near-occlusion:** a severe stenosis with a markedly narrowed lumen and collapse (reduced diameter) of the distal ICA; only a thin, thread-like channel of flow is present.",
+          "doppler": "Occlusion: no colour, power or spectral flow in the ICA; the ipsilateral CCA becomes **high-resistance** (absent or reversed diastolic flow, 'thump'), and the ECA may develop low-resistance 'internalised' flow as it supplies collaterals; contralateral ICA velocities may rise. Near-occlusion: a **thin trickle of flow** ('string sign' on colour/power Doppler — the term originates from angiography) with velocities that may be high, low or undetectable; use low scale, low wall filter, power Doppler and/or CEUS to find it.",
+          "advanced": "CEUS may detect very slow trickle flow and distinguish near-occlusion from occlusion.",
+          "grading": "SRU 2003: near occlusion — velocities variable with markedly narrowed lumen on colour Doppler; total occlusion — no detectable patent lumen on grey-scale and no flow on spectral, power and colour Doppler.",
+          "signs": [
+            "Absent ICA flow on colour/power/spectral Doppler",
+            "High-resistance ipsilateral CCA waveform",
+            "Internalisation of ECA waveform",
+            "Thread-like trickle of flow (string sign)",
+            "Small collapsed distal ICA"
+          ],
+          "report": "Right ICA is filled with heterogeneous echogenic material with no detectable flow on colour, power or spectral Doppler using low-flow settings. Right CCA shows a high-resistance waveform with absent diastolic flow. Right ECA shows low-resistance flow.",
+          "impression": "Right ICA occlusion suspected; CTA/MRA advised to exclude near-occlusion (string sign).",
+          "ddx": [
+            "Near-occlusion with undetected trickle flow",
+            "Carotid dissection with tapered occlusion",
+            "ECA misidentified as ICA",
+            "Acoustic shadowing from calcified plaque"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler suggests occlusion, but very slow flow in near-occlusion can be missed, so confirmation by CTA/MRA (or CEUS) is usual.",
+          "limitations": "Very slow or low-volume flow may be below Doppler sensitivity; calcification hides the lumen; distinguishing ICA from ECA can be difficult when one is occluded.",
+          "next_investigations": "CT angiography or MR angiography (and catheter angiography in selected cases) to separate near-occlusion from total occlusion, as management differs; brain imaging if symptomatic.",
+          "hindi_explanation": "जब कैरोटिड धमनी पूरी तरह बंद हो जाए तो डॉप्लर में कोई बहाव नहीं मिलता। लगभग-बंद (near-occlusion) धमनी में बस एक धागे जैसी पतली धारा (string sign) बचती है, जो आसानी से छूट सकती है, इसलिए CTA/MRA से पुष्टि की जाती है।",
+          "pearl": "Identify the ECA before calling ICA occlusion: ECA has neck branches and shows oscillations on temporal artery tapping.",
+          "refs": [
+            "SRU_CAROTID",
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-subclavian-steal",
+          "name": "Subclavian (vertebral) steal",
+          "alt_names": "Subclavian steal phenomenon / syndrome; vertebral steal; reversed vertebral artery flow",
+          "hindi_name": "सबक्लेवियन स्टील – कशेरुका धमनी में उल्टा बहाव",
+          "organ": "Vertebral and subclavian arteries",
+          "tags": [
+            "Vascular",
+            "Obstructive",
+            "Chronic",
+            "Degenerative"
+          ],
+          "normal": "Both vertebral arteries show antegrade (towards the head) low-resistance flow, in the same direction as the CCA; subclavian arteries have triphasic high-resistance waveforms.",
+          "abnormal": "A stenosis or occlusion of the proximal subclavian artery (more often left) or innominate artery, proximal to the vertebral origin, causes the arm to draw blood from the vertebral artery. B-mode may show plaque at the subclavian origin if visible.",
+          "doppler": "Vertebral artery waveform progression: **mid-systolic deceleration/notch** (early or 'pre-steal'); **alternating (bidirectional, to-and-fro) flow** — antegrade in diastole and retrograde in systole (partial steal); **complete reversal** of vertebral flow (complete steal). The ipsilateral subclavian/axillary artery shows a damped, monophasic or tardus-parvus waveform. A provocation test (arm cuff inflated above systolic pressure for a few minutes, then released) can unmask or worsen the steal through reactive hyperaemia.",
+          "advanced": "",
+          "grading": "Commonly described stages: I – systolic deceleration (notch); II – alternating flow; III – complete reversal.",
+          "signs": [
+            "Reversed vertebral artery flow (opposite to CCA)",
+            "Bidirectional (alternating) vertebral flow",
+            "Mid-systolic notch in vertebral waveform",
+            "Monophasic damped ipsilateral arm arterial waveform",
+            "Arm blood pressure difference (clinical)"
+          ],
+          "report": "Left vertebral artery shows complete flow reversal (flow away from the head). Left subclavian and axillary arteries show monophasic damped waveforms. Right vertebral artery antegrade. Left arm BP 110/70 mmHg vs right 150/90 mmHg.",
+          "impression": "Left subclavian steal with complete reversal of left vertebral flow, consistent with proximal left subclavian artery stenosis/occlusion.",
+          "ddx": [
+            "Innominate artery stenosis (right-sided steal, may affect right CCA)",
+            "Takayasu arteritis (young patients)",
+            "Mislabelled vessel/flow direction error",
+            "Hypoplastic vertebral artery (high resistance, not reversed)"
+          ],
+          "usg_role": "Diagnostic",
+          "usg_role_note": "Reversed vertebral flow on duplex is diagnostic of the steal phenomenon; the causative proximal lesion is often better shown by CTA/MRA.",
+          "limitations": "The subclavian origin (especially left) is deep and often not visible; symptom correlation is essential because most steals are asymptomatic.",
+          "next_investigations": "Bilateral arm blood pressure; CT or MR angiography of the aortic arch and great vessels if intervention is being considered.",
+          "hindi_explanation": "जब सबक्लेवियन धमनी का शुरुआती हिस्सा सिकुड़ जाए तो बाँह को खून देने के लिए कशेरुका (vertebral) धमनी में खून उल्टा बहने लगता है। डॉप्लर में vertebral धमनी का बहाव दिमाग़ से दूर (उल्टा) या आगे-पीछे दिखता है। दोनों बाँहों के BP में अंतर भी मिलता है।",
+          "pearl": "Most subclavian steals are asymptomatic; always compare vertebral flow direction with the ipsilateral CCA and check both arm pressures.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-carotid-vertebral-dissection",
+          "name": "Cervical carotid / vertebral artery dissection",
+          "alt_names": "Cervical artery dissection; ICA dissection; vertebral artery dissection; intramural haematoma",
+          "hindi_name": "गर्दन की धमनी की दीवार का फटना",
+          "organ": "Carotid and vertebral arteries",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Traumatic",
+            "Emergency"
+          ],
+          "normal": "Smooth thin walls with a single lumen and normal low-resistance ICA/vertebral flow.",
+          "abnormal": "A tear in the intima allows blood into the wall. US may show a **mobile intimal flap with double lumen**, a **hypoechoic crescentic intramural haematoma** narrowing the lumen, or a **smoothly tapering** lumen ending in occlusion. ICA dissection typically begins a few centimetres beyond the bifurcation and often extends towards the skull base, so the lesion itself may be out of view. Occurs in younger patients (neck pain, headache, Horner syndrome, stroke), spontaneously or after trauma/neck manipulation.",
+          "doppler": "Proximal to a distal dissection the ICA may show a **high-resistance** waveform with low or absent diastolic flow, or **bidirectional/alternating** flow; flow in the two lumens may differ; occluded segments show no flow.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Intimal flap with double lumen",
+            "Hypoechoic crescentic wall haematoma",
+            "Tapered ICA occlusion",
+            "High-resistance or bidirectional proximal ICA flow",
+            "Absent vertebral flow segment"
+          ],
+          "report": "The right ICA shows a smoothly tapering lumen 2 cm beyond the bifurcation with hypoechoic eccentric wall thickening; the proximal ICA shows a high-resistance waveform with minimal diastolic flow. No atherosclerotic plaque.",
+          "impression": "Findings suggestive of right ICA dissection; urgent CTA/MRA with fat-suppressed MRI advised.",
+          "ddx": [
+            "Atherosclerotic stenosis/occlusion",
+            "Fibromuscular dysplasia",
+            "Takayasu arteritis",
+            "Embolic ICA occlusion"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US may show direct or indirect signs, but a normal study does not exclude dissection, which is confirmed by CTA or MRI/MRA.",
+          "limitations": "Distal ICA and intracranial segments, and much of the vertebral artery, are hidden by bone; small dissections without haemodynamic effect are missed.",
+          "next_investigations": "CT angiography or MRI with MRA (fat-suppressed T1 showing a crescentic mural haematoma is an MRI sign); brain imaging for infarction.",
+          "hindi_explanation": "धमनी की अंदरूनी परत फटने पर दीवार में खून भर जाता है और धमनी सिकुड़ या बंद हो सकती है; यह युवाओं में लकवे का एक कारण है। अल्ट्रासाउंड में झिल्ली (flap), दीवार में काला अर्धचंद्राकार थक्का या धीरे-धीरे पतली होती धमनी दिख सकती है, पर पक्की जाँच CTA/MRI से होती है।",
+          "pearl": "Stroke or Horner syndrome with neck pain in a young adult: think dissection — a high-resistance ICA waveform without plaque is a clue to a distal lesion.",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Peripheral arteries and dialysis access",
+      "diseases": [
+        {
+          "id": "vas-pad",
+          "name": "Peripheral arterial disease (lower limb)",
+          "alt_names": "PAD; peripheral arterial occlusive disease; chronic limb ischaemia; atherosclerotic stenosis of femoropopliteal/tibial arteries",
+          "hindi_name": "पैरों की धमनियों का सिकुड़ना (PAD)",
+          "organ": "Lower-limb arteries",
+          "tags": [
+            "Vascular",
+            "Degenerative",
+            "Chronic",
+            "Obstructive"
+          ],
+          "normal": "Resting limb arteries have smooth walls and a **triphasic** high-resistance waveform (sharp systolic upstroke, brief early-diastolic reversal, small late-diastolic forward flow) with gradually decreasing PSV distally. Ankle–brachial index (ABI) is normally about 1.0–1.4.",
+          "abnormal": "Calcified and non-calcified plaques, focal or long-segment narrowing, or occlusion (no flow, often with echogenic material) — commonly the superficial femoral artery at the adductor canal, aorto-iliac and, in diabetics, tibial arteries. Collaterals arise above an occlusion and reconstitute the artery below it.",
+          "doppler": "At a stenosis: colour aliasing and focal PSV rise; the **PSV ratio** (PSV at stenosis ÷ PSV in the normal segment just proximal) **≥2.0 indicates ≥50% diameter stenosis**; a ratio of about ≥4 is often quoted for ≥75% stenosis (criteria vary). Post-stenotic turbulence (spectral broadening). Distal to significant disease the waveform becomes **biphasic then monophasic, damped (tardus-parvus)** with low PSV. Occlusion: no flow; describe length and reconstitution site.",
+          "advanced": "",
+          "grading": "Duplex: <50%, ≥50% (PSV ratio ≥2), occlusion. ABI (clinical/Doppler pressure test): ≤0.90 indicates PAD; values <0.4 suggest severe ischaemia; >1.4 indicates non-compressible calcified arteries (diabetes, CKD). Fontaine/Rutherford classifications are clinical.",
+          "signs": [
+            "Focal aliasing with PSV ratio ≥2",
+            "Triphasic to monophasic waveform change",
+            "Tardus-parvus distal waveform",
+            "Occluded segment with collaterals and reconstitution",
+            "Calcified plaque with shadowing"
+          ],
+          "report": "Right SFA: diffuse calcified plaque; focal stenosis in the distal SFA with PSV 290 cm/s vs 110 cm/s proximally (ratio 2.6) and post-stenotic turbulence. Popliteal and tibial arteries show monophasic damped waveforms. Right ABI 0.62.",
+          "impression": "Haemodynamically significant (≥50%) stenosis of right distal SFA with damped distal flow; consistent with moderate PAD.",
+          "ddx": [
+            "Acute embolic/thrombotic occlusion",
+            "Popliteal entrapment or cystic adventitial disease",
+            "Vasculitis (Takayasu, thromboangiitis obliterans in young smokers)",
+            "Spinal canal stenosis (neurogenic claudication)",
+            "Venous claudication"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Duplex localises and grades stenoses/occlusions well; treatment planning usually needs CTA, MRA or catheter angiography.",
+          "limitations": "Dense calcification obscures segments; aorto-iliac and tibial segments are technically difficult; long examination time; tandem lesions complicate velocity ratios.",
+          "next_investigations": "ABI and toe pressures (especially in diabetics); CT or MR angiography for run-off mapping; catheter angiography for intervention.",
+          "hindi_explanation": "PAD में पैरों की धमनियों में चर्बी जमने से वे सिकुड़ जाती हैं, जिससे चलने पर पिंडली में दर्द (claudication) होता है। डॉप्लर में सिकुड़ी जगह पर रफ़्तार दोगुनी से अधिक (PSV ratio ≥2) हो तो 50% या अधिक सिकुड़न मानी जाती है, और आगे की धमनियों में सामान्य तीन-भाग वाली (triphasic) तरंग एक-भाग वाली (monophasic) हो जाती है।",
+          "pearl": "A monophasic waveform in the common femoral artery means inflow (aorto-iliac) disease even if you cannot see the iliac lesion.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-arterial-embolic-occlusion",
+          "name": "Acute arterial embolic occlusion (acute limb ischaemia)",
+          "alt_names": "Arterial embolism; acute limb ischaemia; saddle embolus; acute arterial thrombosis",
+          "hindi_name": "धमनी में अचानक थक्का अटकना – पैर/हाथ में अचानक खून रुकना",
+          "organ": "Limb arteries",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Emergency",
+            "Obstructive"
+          ],
+          "normal": "Patent arteries with triphasic flow down to the ankle/wrist.",
+          "abnormal": "Abrupt cut-off of the arterial lumen by intraluminal material, typically lodging at **branch points** (common femoral bifurcation, popliteal trifurcation, brachial bifurcation, aortic bifurcation). Emboli come from the heart (atrial fibrillation, post-infarct mural thrombus) or from aneurysms. In embolic occlusion the rest of the arterial tree is often relatively normal with **few collaterals**, whereas **in-situ thrombosis** occurs on long-standing atherosclerosis with collaterals.",
+          "doppler": "No flow beyond the occlusion; immediately proximal, a high-resistance 'thump' waveform with low velocity and absent diastolic flow. Distal arteries show very damped flow or none. Venous flow should be checked to exclude phlegmasia (massive DVT).",
+          "advanced": "",
+          "grading": "Clinical Rutherford acute limb ischaemia categories: I viable; IIa marginally threatened; IIb immediately threatened; III irreversible. Graded clinically (sensory/motor loss, Doppler signals at the ankle), not by imaging.",
+          "signs": [
+            "Abrupt arterial cut-off at a bifurcation",
+            "Intraluminal echogenic/hypoechoic embolus",
+            "Absent distal flow",
+            "Pre-occlusive high-resistance 'thump' waveform",
+            "Paucity of collaterals (embolus)"
+          ],
+          "report": "Left common femoral artery bifurcation contains intraluminal hypoechoic material with abrupt cut-off of flow; no flow in the left SFA or profunda origins. Left popliteal and tibial arteries show no detectable flow. Contralateral arteries show triphasic flow.",
+          "impression": "Acute occlusion of left CFA bifurcation, likely embolic, with absent distal flow — urgent vascular surgical review.",
+          "ddx": [
+            "In-situ thrombosis on atherosclerosis",
+            "Thrombosed popliteal aneurysm",
+            "Arterial dissection",
+            "Phlegmasia cerulea dolens (venous)",
+            "Compartment syndrome"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Duplex can confirm and localise the occlusion at the bedside, but acute limb ischaemia is a clinical emergency and treatment planning usually relies on CTA/angiography.",
+          "limitations": "Time-critical setting; distal extent and run-off are incompletely assessed; cannot reliably separate embolus from thrombosis.",
+          "next_investigations": "Immediate vascular surgical referral; CT angiography or catheter angiography as directed by surgeons — imaging should not delay treatment of an immediately threatened limb. ECG/echocardiography to find the embolic source.",
+          "hindi_explanation": "अचानक दिल या किसी फूली धमनी से थक्का टूटकर हाथ-पैर की धमनी में अटक जाए तो अंग में अचानक दर्द, ठंडापन, पीलापन और नब्ज़ ग़ायब होती है। डॉप्लर में अक्सर धमनी के बँटने की जगह पर बहाव अचानक रुका दिखता है। यह आपात स्थिति है।",
+          "pearl": "Remember the 6 Ps of acute limb ischaemia: pain, pallor, pulselessness, paraesthesia, paralysis, poikilothermia (perishing cold).",
+          "refs": [
+            "RUMACK",
+            "GRAINGER",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-av-fistula-dialysis",
+          "name": "Arteriovenous fistula for haemodialysis",
+          "alt_names": "AVF; radiocephalic (Brescia–Cimino) fistula; brachiocephalic fistula; dialysis access; fistula maturation; access stenosis",
+          "hindi_name": "डायलिसिस के लिए बनाई गई धमनी-नस फिस्टुला (AVF)",
+          "organ": "Upper-limb arteries and veins",
+          "tags": [
+            "Vascular",
+            "Iatrogenic",
+            "Chronic"
+          ],
+          "normal": "Pre-operative mapping: commonly used minimum sizes are a cephalic vein of about ≥2–2.5 mm and a radial artery of about ≥2 mm, with a compressible, continuous outflow vein. A mature fistula shows a large superficial outflow vein with high-volume, low-resistance turbulent flow and a low-resistance feeding artery.",
+          "abnormal": "**Maturation 'rule of 6s'** (KDOQI): by about **6 weeks**, flow **>600 mL/min**, outflow vein diameter **>6 mm** and depth **<6 mm** from the skin. Complications: juxta-anastomotic or outflow venous **stenosis**, **thrombosis** (non-compressible, no flow), aneurysmal dilatation or pseudoaneurysm at puncture sites, haematoma, accessory veins diverting flow, and **steal syndrome**.",
+          "doppler": "Volume flow is measured in the brachial artery (or straight outflow vein). Stenosis: focal aliasing with PSV ratio (stenosis vs 2 cm upstream) commonly ≥2 in the arterial inflow and ≥3 in the venous outflow, suggesting ≥50% stenosis (criteria vary). Steal: **reversed flow in the radial artery distal to the anastomosis** with hand ischaemia. Low brachial artery flow or high-resistance waveform suggests poor function.",
+          "advanced": "",
+          "grading": "Maturation by rule of 6s (flow >600 mL/min, diameter >6 mm, depth <6 mm, by 6 weeks).",
+          "signs": [
+            "Volume flow >600 mL/min (mature)",
+            "Outflow vein >6 mm diameter, <6 mm depth",
+            "Focal aliasing with high PSV ratio (stenosis)",
+            "Non-compressible thrombosed vein",
+            "Reversed distal radial artery flow (steal)"
+          ],
+          "report": "Left radiocephalic AVF, 8 weeks post creation. Brachial artery volume flow 420 mL/min. Juxta-anastomotic cephalic vein shows focal narrowing (1.8 mm) with PSV 520 cm/s vs 140 cm/s upstream. Outflow cephalic vein 4.5 mm, depth 7 mm.",
+          "impression": "Immature left radiocephalic AVF with significant juxta-anastomotic venous stenosis; referral for fistulography/intervention advised.",
+          "ddx": [
+            "Central venous stenosis (arm swelling, normal peripheral findings)",
+            "Accessory veins causing poor maturation",
+            "Arterial inflow stenosis",
+            "Haematoma vs pseudoaneurysm at needling site"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Duplex maps vessels before surgery and assesses maturation and complications; central veins and intervention need fistulography.",
+          "limitations": "Volume flow measurements vary with angle and diameter measurement; central venous stenosis cannot be seen; compression may distort the superficial vein.",
+          "next_investigations": "Fistulography/angiography for stenosis treatment; CT or catheter venography for central venous stenosis.",
+          "hindi_explanation": "डायलिसिस के लिए हाथ की धमनी और नस को जोड़कर फिस्टुला बनाई जाती है। लगभग 6 हफ़्ते में यह तैयार (mature) मानी जाती है जब बहाव 600 mL/min से अधिक, नस 6 मिमी से चौड़ी और त्वचा से 6 मिमी से कम गहराई पर हो – इसे 'rule of 6s' कहते हैं।",
+          "pearl": "Rule of 6s: 6 weeks, 600 mL/min, 6 mm wide, under 6 mm deep.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "HAGEN"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vasculitis and Doppler in torsion",
+      "diseases": [
+        {
+          "id": "vas-takayasu-arteritis",
+          "name": "Takayasu arteritis",
+          "alt_names": "Pulseless disease; aortoarteritis; non-specific aortoarteritis (term often used in India); large-vessel vasculitis",
+          "hindi_name": "ताकायासु आर्टेराइटिस – बड़ी धमनियों की सूजन",
+          "organ": "Aorta and its major branches",
+          "tags": [
+            "Vascular",
+            "Inflammatory",
+            "Chronic",
+            "Rare"
+          ],
+          "normal": "The common carotid artery wall is thin with a smooth double-line intima-media pattern and no circumferential thickening.",
+          "abnormal": "Granulomatous large-vessel vasculitis mainly of young women (usually under 40), relatively common in Asia including India. The characteristic US sign in the common carotid artery is the **'macaroni sign'**: long-segment, smooth, homogeneous, circumferential, moderately echogenic (or hypoechoic in active disease) wall thickening — unlike atherosclerotic plaque, which is focal, eccentric, often calcified and at the bulb. Other findings: stenosis or occlusion of subclavian, carotid, renal arteries and abdominal aorta, aneurysmal dilatation, and asymmetric arm pulses.",
+          "doppler": "Stenoses show aliasing and raised PSV; distal arteries show damped tardus-parvus waveforms; subclavian involvement may cause vertebral steal; renal artery involvement causes renovascular hypertension (common in Indian series).",
+          "advanced": "CEUS may show wall neovascularisation as a marker of activity (specialised use).",
+          "grading": "Angiographic (Numano) types I–V describe distribution (I: aortic arch branches; IIa/IIb: ascending aorta/arch ± descending thoracic; III: descending thoracic, abdominal aorta ± renal; IV: abdominal aorta ± renal; V: combined) — based on CTA/MRA/angiography, not US.",
+          "signs": [
+            "Macaroni sign — long-segment concentric homogeneous CCA wall thickening",
+            "Long smooth tapered stenoses",
+            "Subclavian stenosis/occlusion with steal",
+            "Renal artery stenosis in a young patient",
+            "Absent or unequal pulses (clinical)"
+          ],
+          "report": "Both common carotid arteries show long-segment, smooth, homogeneous, circumferential wall thickening (right 2.8 mm, left 3.2 mm) narrowing the lumen without focal plaque or calcification. Left subclavian artery shows monophasic damped flow with reversal of left vertebral flow.",
+          "impression": "Bilateral long-segment concentric CCA wall thickening (macaroni sign) with left subclavian steal — suggestive of Takayasu arteritis in this young patient; CTA/MRA and rheumatology correlation advised.",
+          "ddx": [
+            "Atherosclerosis",
+            "Giant cell arteritis (older patients)",
+            "Radiation arteritis",
+            "Fibromuscular dysplasia",
+            "Intramural haematoma / dissection"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "The macaroni sign strongly suggests large-vessel vasculitis, but diagnosis needs clinical criteria and CTA/MRA (or PET) to map the disease.",
+          "limitations": "The aortic arch, proximal subclavian arteries and thoracic aorta are poorly seen; wall thickening does not reliably indicate activity.",
+          "next_investigations": "CT or MR angiography of aorta and branches; ESR/CRP; FDG-PET/CT for disease activity in selected cases; rheumatology referral.",
+          "hindi_explanation": "ताकायासु आर्टेराइटिस बड़ी धमनियों (aorta और उसकी शाखाओं) की सूजन है, जो ज़्यादातर युवा महिलाओं में होती है। अल्ट्रासाउंड में गर्दन की कैरोटिड धमनी की दीवार लंबी दूरी तक बराबर मोटी, पाइप/मैकरोनी जैसी दिखती है – इसे 'macaroni sign' कहते हैं।",
+          "pearl": "Young woman with unequal arm pulses, hypertension and concentric smooth CCA wall thickening = think Takayasu (macaroni sign is an ultrasound sign).",
+          "refs": [
+            "RADIOPAEDIA",
+            "DAHNERT",
+            "GRAINGER"
+          ]
+        },
+        {
+          "id": "vas-giant-cell-arteritis",
+          "name": "Giant cell arteritis (temporal artery ultrasound)",
+          "alt_names": "GCA; temporal arteritis; cranial arteritis; large-vessel GCA (axillary involvement)",
+          "hindi_name": "जायंट सेल आर्टेराइटिस – कनपटी की धमनी की सूजन",
+          "organ": "Superficial temporal and axillary arteries",
+          "tags": [
+            "Vascular",
+            "Inflammatory",
+            "Acute",
+            "Chronic"
+          ],
+          "normal": "On a high-frequency linear probe (commonly ≥15 MHz for temporal arteries) the superficial temporal artery shows a thin, barely visible wall and a fully compressible lumen; with probe pressure the walls disappear.",
+          "abnormal": "Vasculitis of medium/large arteries in people over 50 (headache, jaw claudication, scalp tenderness, visual loss, raised ESR/CRP). The key sign is the **'halo sign'**: homogeneous, hypoechoic, concentric wall thickening around the lumen of the temporal artery (frontal and parietal branches and common trunk) seen in both planes. The **'compression sign'**: the thickened hypoechoic wall remains visible when the artery is compressed by the probe (normal walls vanish). Similar halo-type thickening of the **axillary arteries** indicates large-vessel GCA (axillary IMT ≥1.0 mm is commonly quoted as abnormal).",
+          "doppler": "Colour shows the lumen surrounded by a dark halo; stenoses show aliasing and turbulent flow; occluded segments show no flow.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Halo sign — hypoechoic concentric wall thickening",
+            "Positive compression sign",
+            "Segmental stenosis/occlusion of temporal artery branches",
+            "Axillary artery halo (large-vessel GCA)"
+          ],
+          "report": "Both superficial temporal arteries (common trunk, frontal and parietal branches) show homogeneous hypoechoic circumferential wall thickening (halo) in longitudinal and transverse planes, with a positive compression sign. Axillary arteries show normal wall thickness.",
+          "impression": "Bilateral temporal artery halo sign with positive compression sign — supports giant cell arteritis in the appropriate clinical context.",
+          "ddx": [
+            "Atherosclerotic wall thickening (heterogeneous, often calcified)",
+            "Other vasculitis (e.g. ANCA-associated)",
+            "Technical artefact from excessive gain or oblique section",
+            "Takayasu arteritis (younger patients)"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "EULAR recommends US as first-line imaging in suspected (predominantly cranial) GCA; a positive halo in high clinical suspicion strongly supports the diagnosis, but results are interpreted with clinical findings and sometimes biopsy.",
+          "limitations": "Highly operator-dependent; halo diminishes within days of glucocorticoid therapy, so scan early; atherosclerosis in elderly patients can mimic wall thickening.",
+          "next_investigations": "ESR/CRP; urgent rheumatology/ophthalmology review; temporal artery biopsy when US is negative or equivocal and suspicion persists; FDG-PET/CT or MRI for large-vessel involvement.",
+          "hindi_explanation": "जायंट सेल आर्टेराइटिस 50 वर्ष से अधिक उम्र में धमनियों की सूजन है, जिसमें सिरदर्द, जबड़ा दुखना और अचानक दृष्टि जाना हो सकता है। अल्ट्रासाउंड में कनपटी की धमनी के चारों ओर एक काला घेरा (halo sign) दिखता है, और दबाने पर भी यह मोटी दीवार दिखती रहती है (compression sign)।",
+          "pearl": "Scan before or within the first few days of steroids — the halo sign fades with treatment; never delay steroids for imaging when vision is threatened.",
+          "refs": [
+            "RADIOPAEDIA",
+            "GRAINGER",
+            "DAHNERT"
+          ]
+        },
+        {
+          "id": "vas-testicular-torsion-doppler",
+          "name": "Testicular torsion (Doppler-focused)",
+          "alt_names": "Spermatic cord torsion; intravaginal torsion; partial/incomplete torsion; torsion–detorsion. See male genital chapter entry mal-testicular-torsion.",
+          "hindi_name": "अंडकोष का मुड़ना (टेस्टिकुलर टॉर्शन) – डॉप्लर जाँच",
+          "organ": "Testis and spermatic cord",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Emergency",
+            "Paediatric"
+          ],
+          "normal": "Both testes show symmetric intratesticular arterial and venous flow on colour/power Doppler with slow-flow settings; intratesticular arteries have a low-resistance waveform. The spermatic cord runs straight from the inguinal canal to the testis.",
+          "abnormal": "Early: testis may look normal on B-mode or slightly enlarged and hypoechoic; later heterogeneous (infarction/haemorrhage), with reactive hydrocele and scrotal wall thickening, and abnormal (horizontal) lie. The **'whirlpool sign'** — a spiral twist of the spermatic cord just above the testis/epididymis, seen on B-mode and colour — is the most specific direct sign.",
+          "doppler": "**Absent or markedly reduced intratesticular flow compared with the normal side** is the classic finding. Optimise settings (low PRF/scale, low wall filter, high colour gain, power Doppler, compare both testes on one split screen). **Partial torsion** may preserve some flow but with asymmetry, high-resistance arterial waveforms and absent diastolic or venous flow. **Spontaneous detorsion** may show normal flow or reactive hyperaemia that mimics orchitis. Peritesticular hyperaemia with absent central flow suggests late (missed) torsion.",
+          "advanced": "CEUS can show absent testicular perfusion or segmental infarction in equivocal cases (specialised use).",
+          "grading": "",
+          "signs": [
+            "Absent/reduced intratesticular flow vs contralateral",
+            "Whirlpool sign of twisted cord",
+            "Enlarged heterogeneous testis (late)",
+            "High-resistance or absent diastolic intratesticular flow (partial)",
+            "Reactive hydrocele and scrotal wall thickening"
+          ],
+          "report": "Left testis is enlarged (4.6 × 2.8 cm) and mildly hypoechoic with no detectable intratesticular flow on colour and power Doppler using low-flow settings that show normal flow in the right testis. A twisted spermatic cord (whirlpool sign) is seen above the left testis. Small reactive hydrocele.",
+          "impression": "Left testicular torsion — emergency urological referral.",
+          "ddx": [
+            "Epididymo-orchitis (hyperaemia)",
+            "Torsion of testicular appendage",
+            "Spontaneous detorsion with reactive hyperaemia",
+            "Testicular trauma/rupture",
+            "Incarcerated inguinal hernia"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "Doppler is highly useful when positive, but preserved flow does not exclude partial torsion; torsion is a clinical-surgical diagnosis.",
+          "limitations": "Prepubertal and neonatal testes have little detectable flow; partial or intermittent torsion may show flow; operator-dependent. Imaging must not delay surgery when clinical suspicion is high (salvage falls sharply after about 6 hours).",
+          "next_investigations": "Urgent surgical (urological) exploration when clinically suspected, regardless of equivocal Doppler; repeat US if symptoms recur after spontaneous relief.",
+          "hindi_explanation": "टेस्टिकुलर टॉर्शन में अंडकोष की नली (spermatic cord) मुड़ जाती है और अंडकोष में खून बंद हो जाता है। डॉप्लर में प्रभावित अंडकोष में दूसरी तरफ़ की तुलना में बहाव नहीं या बहुत कम मिलता है और मुड़ी हुई नली (whirlpool sign) दिखती है। यह आपात स्थिति है – 6 घंटे के अंदर सर्जरी ज़रूरी है।",
+          "pearl": "Always compare with the normal testis using identical Doppler settings; flow present does NOT exclude torsion — look for the whirlpool sign.",
+          "refs": [
+            "RUMACK",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        },
+        {
+          "id": "vas-ovarian-torsion-doppler",
+          "name": "Ovarian (adnexal) torsion (Doppler-focused)",
+          "alt_names": "Adnexal torsion; ovarian torsion; tubo-ovarian torsion. See gynaecology chapter entry gyn-ovarian-torsion.",
+          "hindi_name": "अंडाशय का मुड़ना (ओवेरियन टॉर्शन) – डॉप्लर जाँच",
+          "organ": "Ovary and vascular pedicle",
+          "tags": [
+            "Vascular",
+            "Acute",
+            "Emergency",
+            "Paediatric"
+          ],
+          "normal": "The ovaries lie in the adnexa with follicles distributed through the ovary, and show arterial and venous flow on colour Doppler; ovarian volume is roughly comparable on both sides.",
+          "abnormal": "The most consistent B-mode finding is a **unilaterally enlarged, oedematous ovary** (often with stromal oedema and **peripherally displaced follicles**), frequently with a lead mass (commonly a dermoid or cyst; normal ovaries can twist in children). The ovary may lie in an abnormal position (midline or above the uterus). The **twisted vascular pedicle ('whirlpool sign')** is a highly specific sign. Free fluid is common.",
+          "doppler": "Doppler findings are variable because the ovary has a **dual blood supply** (ovarian and uterine arteries) and torsion may be partial or intermittent. Venous flow is usually lost first, then arterial flow. **Absent flow supports torsion, but presence of arterial or venous flow does NOT exclude it.** The twisted pedicle may show a coiled or circular colour pattern.",
+          "advanced": "",
+          "grading": "",
+          "signs": [
+            "Unilateral enlarged oedematous ovary",
+            "Peripherally displaced follicles",
+            "Whirlpool sign of twisted pedicle",
+            "Absent or reduced venous/arterial flow",
+            "Adnexal mass as lead point",
+            "Ovary in abnormal (midline) position"
+          ],
+          "report": "Right ovary is enlarged (volume 48 mL vs 7 mL on left) with stromal oedema and peripherally displaced follicles, containing a 5 cm echogenic lesion with posterior shadowing. A twisted vascular pedicle is seen adjacent to it. Intraovarian venous flow is absent; minimal arterial flow present. Small free fluid in pouch of Douglas.",
+          "impression": "Right adnexal torsion with likely dermoid cyst as lead point — urgent gynaecological referral.",
+          "ddx": [
+            "Haemorrhagic or ruptured ovarian cyst",
+            "Ectopic pregnancy",
+            "Tubo-ovarian abscess/PID",
+            "Appendicitis",
+            "Massive ovarian oedema"
+          ],
+          "usg_role": "Suggestive",
+          "usg_role_note": "US with Doppler is the first-line test and can strongly suggest torsion, but normal flow does not exclude it and confirmation is surgical (laparoscopy).",
+          "limitations": "Normal Doppler flow is common in proven torsion; the whirlpool sign may be hard to demonstrate; findings overlap with haemorrhagic cysts.",
+          "next_investigations": "Urine/serum β-hCG; urgent gynaecological/surgical referral for laparoscopy when clinically suspected; MRI or CT only if US is inconclusive and the patient is stable.",
+          "hindi_explanation": "ओवेरियन टॉर्शन में अंडाशय अपनी नली पर मुड़ जाता है जिससे उसमें खून का बहाव रुकने लगता है। अल्ट्रासाउंड में एक तरफ़ का अंडाशय सूजा और बड़ा दिखता है, फॉलिकल किनारों पर खिसके होते हैं और मुड़ी नली (whirlpool) दिख सकती है। डॉप्लर में बहाव होने पर भी टॉर्शन हो सकता है।",
+          "pearl": "Ovarian torsion is diagnosed on an enlarged, oedematous ovary in the right clinical setting — preserved Doppler flow must never be used to exclude it.",
+          "refs": [
+            "RUMACK",
+            "CALLEN",
+            "MIDDLETON",
+            "RADIOPAEDIA"
+          ]
+        }
+      ]
+    }
+  ]
+}
