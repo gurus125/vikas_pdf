@@ -1,3 +1,4 @@
 build/_tmp/
 __pycache__/
 *.pyc
+pharma/build/_tmp/

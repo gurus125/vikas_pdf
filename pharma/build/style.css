@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif; font-size: 8.4pt; line-height: 1.36; color: #1f2328; margin: 0; }
+b { font-weight: 700; }
+a { color: inherit; text-decoration: none; }
+h1, h2, .cv-title, .pp-t { font-family: "Noto Serif", "Noto Sans Devanagari", serif; font-weight: 500; }
+
+/* cover */
+.cover { height: 266mm; display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 12mm;
+  background: #12355b; color: #fff; border-radius: 3mm; page-break-after: always; }
+.cv-top { letter-spacing: 3px; font-size: 9pt; color: #a9c1da; margin-bottom: 16mm; }
+.cv-title { font-size: 30pt; line-height: 1.2; }
+.cv-sub { font-size: 13pt; margin-top: 5mm; color: #e8eef5; }
+.cv-hi { font-size: 12.5pt; margin-top: 6mm; color: #ffd27a; }
+.cv-chips { margin-top: 14mm; }
+.cv-chips span { display: inline-block; border: 1px solid #7f9cbb; border-radius: 10px; padding: 1.2mm 3.2mm; margin: 1mm; font-size: 8.6pt; color: #dbe6f2; }
+.cv-stat { margin-top: 12mm; font-size: 11pt; font-weight: 700; color: #ffd27a; }
+.cv-foot { margin-top: 18mm; font-size: 8.4pt; color: #a9c1da; line-height: 1.6; }
+
+.front { page-break-after: always; font-size: 9.6pt; }
+.front p { margin: 0 0 3mm; }
+h1.fp { font-size: 22pt; margin: 0 0 4mm; color: #1f2328; }
+.howbox { border-left: 3px solid #c9ccd1; padding: 1mm 0 1mm 5mm; margin: 3mm 0 4mm; }
+.howbox ol { margin: 1.5mm 0; }
+
+/* toc */
+.toc { page-break-after: always; }
+.toc a { display: flex; align-items: baseline; }
+.toc .tt { flex: 0 1 auto; }
+.toc .dots { flex: 1 1 auto; border-bottom: 1px dotted #a0a6ae; margin: 0 2mm; min-width: 6mm; }
+.toc .pg { flex: 0 0 auto; min-width: 8mm; text-align: right; font-variant-numeric: tabular-nums; }
+.t0 { font-weight: 800; font-size: 10.5pt; color: #12355b; margin: 4mm 0 1mm; border-bottom: 1px solid #d0d4d9; }
+.t1 { font-weight: 700; font-size: 9.4pt; margin-top: 1.8mm; }
+.t2 { font-size: 8.4pt; margin-left: 5mm; color: #36404a; }
+
+/* part divider */
+.partpage { page-break-before: always; page-break-after: always; height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.pp-k { font-size: 12pt; letter-spacing: 4px; color: #6b7480; text-transform: uppercase; }
+.pp-t { font-size: 26pt; margin-top: 4mm; color: #12355b; }
+.pp-hi { font-size: 14pt; margin-top: 4mm; color: #b5651d; font-family: "Noto Sans Devanagari", sans-serif; }
+
+/* chapter */
+.chapter { page-break-before: always; }
+h1.chap { font-size: 22pt; margin: 0 0 1mm; color: #1f2328; }
+.chap-hi { font-size: 11pt; color: #b5651d; margin-bottom: 3mm; font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif; }
+h2.sec { font-size: 14.5pt; margin: 7mm 0 2.5mm; color: #1f2328; page-break-after: avoid; border-top: 1px solid #d0d4d9; padding-top: 3mm; }
+ol.cls { margin: 0 0 2mm; padding-left: 6mm; font-size: 9.2pt; }
+ol.cls li { margin-bottom: 1mm; }
+.dis { font-size: 8.8pt; margin: 0 0 2mm; color: #333c45; }
+p.intro { font-size: 9pt; margin: 0 0 2.5mm; }
+p.exam { font-size: 8.8pt; margin: 2.5mm 0; }
+.hindi { font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif; background: #fff6e8; border-left: 3px solid #e3a15a; padding: 1.8mm 3mm; margin: 2.5mm 0 3mm; font-size: 9pt; page-break-inside: avoid; }
+ul.sum { font-size: 9.2pt; padding-left: 6mm; }
+ul.sum li { margin-bottom: 1mm; }
+
+/* tables */
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2.5mm; table-layout: fixed; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { background: #f2f3f4; color: #555d66; font-weight: 500; text-align: left; vertical-align: top; }
+th, td { border: 1px solid #dcdfe3; padding: 1.4mm 1.6mm; vertical-align: top; overflow-wrap: break-word; hyphens: auto; }
+table.main { font-size: 7.6pt; }
+table.main td.brand { color: #0d4f8b; }
+.cf { font-weight: 400; color: #444c55; }
+col.c-gen { width: 15%; } col.c-brand { width: 11%; } col.c-dose { width: 20%; }
+col.c-ind { width: 16%; } col.c-ci { width: 19%; } col.c-moa { width: 19%; }
+.sbox-title { font-weight: 700; font-size: 10pt; margin: 3mm 0 1mm; page-break-after: avoid; }
+table.safe { font-size: 7.9pt; }
+col.s-gen { width: 16%; } col.s-ae { width: 34%; } col.s-preg { width: 20%; } col.s-exam { width: 30%; }
+.xcap { font-weight: 700; font-size: 9.6pt; margin: 3mm 0 1mm; page-break-after: avoid; }
+table.extra { font-size: 7.8pt; table-layout: auto; }
+table.gidx { font-size: 7.8pt; }
