@@ -1,0 +1,808 @@
+{
+  "chapter_no": 7,
+  "part": "A",
+  "title": "Nervous System & Psychiatry",
+  "hindi_title": "तंत्रिका तंत्र एवं मनोरोग (Nervous system & psychiatry)",
+  "classification": [
+    "**Antiepileptics**: Sodium valproate, Carbamazepine, Oxcarbazepine, Phenytoin (Fosphenytoin), Levetiracetam, Lamotrigine, Phenobarbitone, Clobazam, Topiramate, Ethosuximide (absence)",
+    "**Anxiolytics / hypnotics**: Benzodiazepines (Alprazolam, Clonazepam, Lorazepam, Diazepam); Z-drugs (Zolpidem); Melatonin receptor agonists (Melatonin, Ramelteon)",
+    "**Antidepressants**: SSRIs (Fluoxetine, Sertraline, Escitalopram, Paroxetine); TCAs (Amitriptyline); SNRIs (Venlafaxine, Duloxetine); NaSSA (Mirtazapine); NDRI (Bupropion)",
+    "**Antipsychotics**: Typical (Haloperidol, Chlorpromazine); Atypical (Risperidone, Olanzapine, Quetiapine, Aripiprazole, Clozapine)",
+    "**Mood stabilisers**: Lithium, Valproate, Carbamazepine, Lamotrigine (bipolar depression)",
+    "**Antiparkinsonian drugs**: Dopamine precursor (Levodopa + Carbidopa); Dopamine agonists (Pramipexole, Ropinirole); MAO-B inhibitors (Rasagiline, Selegiline); Central anticholinergics (Trihexyphenidyl); NMDA antagonist / DA releaser (Amantadine)",
+    "**Antimigraine**: Acute (Sumatriptan, NSAIDs, paracetamol); Prophylaxis (Propranolol, Flunarizine, Topiramate, Amitriptyline)",
+    "**Antivertigo**: Betahistine, Cinnarizine (also prochlorperazine, promethazine short-term)",
+    "**Anti-dementia**: Cholinesterase inhibitors (Donepezil, Rivastigmine, Galantamine); NMDA antagonist (Memantine)",
+    "**Anti-myasthenia / anticholinesterases**: Pyridostigmine, Neostigmine",
+    "**De-addiction**: Disulfiram (aversive), Naltrexone, Acamprosate (anti-craving), Thiamine (Wernicke prevention), Naloxone (opioid overdose)",
+    "**Antidotes**: Atropine + Pralidoxime, N-acetylcysteine, Polyvalent ASV, Flumazenil, Fomepizole/Ethanol, Desferrioxamine, Protamine, Vitamin K"
+  ],
+  "sections": [
+    {
+      "title": "Antiepileptic drugs",
+      "disease": "Epilepsy (focal, generalised tonic-clonic, absence, myoclonic), status epilepticus; also neuropathic pain, bipolar disorder, migraine",
+      "intro": "Common principles: start **monotherapy** at low dose and titrate; continue till seizure-free for at least 2 years, then taper slowly over months (**never stop abruptly** - risk of status epilepticus). Main mechanisms: (1) **Na+ channel blockade** (phenytoin, carbamazepine, oxcarbazepine, lamotrigine, valproate, topiramate); (2) **GABA enhancement** (benzodiazepines, barbiturates, valproate, topiramate); (3) **T-type Ca2+ blockade** (ethosuximide, valproate) - absence seizures; (4) **SV2A binding** (levetiracetam). **Enzyme inducers**: carbamazepine, phenytoin, phenobarbitone (reduce OCP, warfarin efficacy). **Enzyme inhibitor**: valproate. Women on enzyme inducers need IUD or higher-dose contraception; all women of childbearing age need folic acid.",
+      "hindi": "मिर्गी (epilepsy) की दवा कभी अचानक बंद न करें - दौरे और status epilepticus हो सकता है। प्रजनन आयु की महिलाओं में valproate से बचें (बच्चे में spina bifida); folic acid 5 mg रोज़ दें।",
+      "drugs": [
+        {
+          "generic": "Sodium valproate",
+          "class_form": "broad-spectrum AED; tablets EC/CR 200, 300, 500 mg, syrup 200 mg/5 mL, injection 100 mg/mL",
+          "brands": "Valparin, Encorate",
+          "dose": "Oral: start 10-15 mg/kg/day (about 500 mg/day) in 2 divided doses (CR once/twice daily); increase to 20-30 mg/kg/day (usual 1-2 g/day; max 60 mg/kg/day). Status epilepticus: 40 mg/kg IV (max 3 g) over 10 min. Mania: 750 mg/day, titrate to serum level 50-125 mcg/mL",
+          "indications": "**Broad spectrum**: GTCS, absence, myoclonic (JME - DOC), atonic, focal seizures, Lennox-Gastaut; status epilepticus (2nd line); bipolar mania; migraine prophylaxis",
+          "contraindications": "Active liver disease, family history of severe hepatitis, **urea cycle disorders**, mitochondrial disease (POLG), porphyria; **women of childbearing potential** unless pregnancy prevention programme. Interactions: inhibits metabolism of **lamotrigine** (halve LTG dose), phenobarbitone; **carbapenems** sharply lower valproate levels",
+          "moa": "Multiple: blocks voltage-gated Na+ channels, inhibits **T-type Ca2+** currents, raises brain **GABA** (inhibits GABA transaminase, stimulates GAD)",
+          "adverse": "Nausea, **weight gain**, tremor, **hair loss** (curly regrowth), **hepatotoxicity** (children <2 y on polytherapy), **pancreatitis**, thrombocytopenia, **hyperammonaemic encephalopathy**, PCOS/menstrual irregularity",
+          "pregnancy": "**Most teratogenic AED**: neural tube defects (spina bifida 1-2%), fetal valproate syndrome, lower IQ, autism. Avoid; if unavoidable, lowest dose + folic acid 5 mg. Lactation: acceptable",
+          "exam": "DOC for JME and for mixed absence + GTCS in males. Enzyme INHIBITOR (vs CBZ/PHT inducers). LFT and platelets before start. Fetal valproate syndrome = most asked AED teratogen"
+        },
+        {
+          "generic": "Carbamazepine",
+          "class_form": "iminostilbene AED; tablets 100, 200, 400 mg, CR 200/400 mg, syrup 100 mg/5 mL",
+          "brands": "Tegretol, Mazetol, Zen Retard",
+          "dose": "Epilepsy: 100-200 mg once/twice daily, increase by 100-200 mg weekly to 800-1200 mg/day in 2-3 divided doses (CR twice daily); max 1600-2000 mg/day. Trigeminal neuralgia: 100 mg BD, increase to 200 mg TDS-QID (max 1200 mg/day). Therapeutic level 4-12 mcg/mL",
+          "indications": "**Focal seizures** (with or without secondary generalisation), GTCS; **trigeminal neuralgia (DOC)**; bipolar disorder (2nd line); neuropathic pain, diabetes insipidus (older)",
+          "contraindications": "AV block, bone marrow depression, acute porphyria, MAOI within 14 days, **HLA-B*1502 positive** (test in Indians/South-East Asians - SJS/TEN). **Worsens absence and myoclonic seizures**. Strong CYP3A4 inducer: OCP failure, warfarin, doxycycline; macrolides/grapefruit raise its level",
+          "moa": "Blocks voltage-gated **Na+ channels** in the inactivated state (use-dependent), preventing high-frequency repetitive firing",
+          "adverse": "Diplopia, ataxia, dizziness (dose-related), **hyponatraemia (SIADH-like)**, rash, **SJS/TEN**, DRESS, agranulocytosis/**aplastic anaemia**, hepatitis, osteomalacia",
+          "pregnancy": "Neural tube defects (about 0.5-1%), craniofacial defects; lower risk than valproate. Folic acid; vitamin K in last month. Lactation: compatible",
+          "exam": "**Autoinduction** (t1/2 falls from ~35 h to ~15 h in 2-4 weeks). DOC trigeminal neuralgia. Screen HLA-B*1502 before starting in Asians. Do CBC, sodium periodically"
+        },
+        {
+          "generic": "Oxcarbazepine",
+          "class_form": "keto-analogue of carbamazepine (prodrug); tablets 150, 300, 600 mg, suspension 300 mg/5 mL",
+          "brands": "Oxetol, Oxrate",
+          "dose": "Oral: 300 mg BD, increase by up to 600 mg/day weekly to 600-1200 mg BD (max 2400 mg/day). Child: 8-10 mg/kg/day in 2 doses initially. Renal (CrCl <30): start 150 mg BD",
+          "indications": "Focal seizures +/- secondary generalisation (monotherapy or add-on); trigeminal neuralgia (off-label alternative to CBZ)",
+          "contraindications": "Hypersensitivity (25-30% cross-reactivity with CBZ), HLA-B*1502 caution; **worsens absence/myoclonic**. Induces CYP3A4 (reduces OCP efficacy - use alternative contraception). Caution hyponatraemia-prone patients (diuretics, elderly)",
+          "moa": "Converted to active **10-monohydroxy derivative (MHD, licarbazepine)**; blocks voltage-gated Na+ channels",
+          "adverse": "**Hyponatraemia (more than CBZ)**, dizziness, diplopia, somnolence, rash; less marrow toxicity than CBZ",
+          "pregnancy": "Limited data; appears lower risk than valproate. Lactation: probably acceptable, monitor infant",
+          "exam": "No autoinduction and fewer interactions than CBZ, no epoxide metabolite; but more hyponatraemia. Check serum Na+ in first 3 months"
+        },
+        {
+          "generic": "Phenytoin (Fosphenytoin = IV prodrug)",
+          "class_form": "hydantoin AED; capsules/tablets 50, 100, 300 mg ER, suspension 30 mg/5 mL, injection 50 mg/mL",
+          "brands": "Eptoin, Dilantin",
+          "dose": "Oral: 3-5 mg/kg/day (usual 300 mg/day) once or twice daily; adjust by 25-50 mg steps. Status epilepticus: **20 mg/kg IV** at **not more than 50 mg/min** in normal saline (not dextrose - precipitates), with ECG/BP monitoring. Fosphenytoin 20 mg PE/kg IV up to 150 mg PE/min. Therapeutic level **10-20 mcg/mL**",
+          "indications": "Focal and GTCS seizures; status epilepticus (2nd line after BZD); seizure prophylaxis after head injury/neurosurgery; class IB antiarrhythmic (digitalis arrhythmia - historical)",
+          "contraindications": "IV: sinus bradycardia, SA block, 2nd/3rd degree AV block, Adams-Stokes; acute porphyria; HLA-B*1502 caution. **Worsens absence/myoclonic**. Enzyme inducer (OCP, warfarin, steroids); levels raised by isoniazid, cimetidine, valproate (displaces), fluconazole",
+          "moa": "Blocks voltage-gated **Na+ channels** (prolongs inactivated state), limiting high-frequency repetitive firing",
+          "adverse": "Nystagmus, ataxia, diplopia (dose-related); **gingival hyperplasia**, hirsutism, coarse facies, acne; megaloblastic anaemia (folate), osteomalacia (vit D), lymphadenopathy, SJS; IV: hypotension, arrhythmia, **purple glove syndrome**",
+          "pregnancy": "**Fetal hydantoin syndrome** (cleft lip/palate, hypoplastic nails/phalanges, microcephaly); neonatal haemorrhage (give vitamin K). Lactation: compatible",
+          "exam": "**Zero-order (saturation) kinetics** at therapeutic levels - small dose increase gives large level rise; TDM needed. Highly protein-bound (~90%); free fraction rises in uraemia/hypoalbuminaemia. Gum hyperplasia = classic viva point"
+        },
+        {
+          "generic": "Levetiracetam",
+          "class_form": "pyrrolidone AED; tablets 250, 500, 750, 1000 mg, solution 100 mg/mL, injection 500 mg/5 mL",
+          "brands": "Levipil, Keppra",
+          "dose": "Oral/IV: 500 mg BD, increase by 500 mg BD every 2 weeks to max 1500 mg BD. Status epilepticus: **60 mg/kg IV (max 4500 mg)** over 10-15 min. Renal: reduce dose by CrCl (e.g. CrCl 30-50: 250-750 mg BD)",
+          "indications": "Focal seizures (mono/add-on), GTCS, myoclonic seizures (JME); status epilepticus (2nd line); seizure prophylaxis in neurosurgery/ICU; preferred AED in women of childbearing age",
+          "contraindications": "Hypersensitivity. Caution: renal impairment (dose adjust), history of depression/psychosis/suicidality. Practically **no hepatic or CYP interactions**",
+          "moa": "Binds **synaptic vesicle protein SV2A**, modulating neurotransmitter (glutamate) release; also inhibits N-type Ca2+ channels",
+          "adverse": "Somnolence, dizziness, **behavioural changes** (irritability, aggression, depression, rarely psychosis/suicidal ideation), asthenia",
+          "pregnancy": "Among the **safest AEDs in pregnancy** (with lamotrigine); levels fall in pregnancy - monitor. Lactation: compatible",
+          "exam": "Renally excreted, no CYP interactions, IV and oral 1:1 - favourite in ICU, liver disease and pregnancy. Watch for mood/behaviour change ('Keppra rage')"
+        },
+        {
+          "generic": "Lamotrigine",
+          "class_form": "phenyltriazine AED; tablets 25, 50, 100, 200 mg (dispersible available)",
+          "brands": "Lamictal, Lametec",
+          "dose": "Monotherapy: 25 mg OD x 2 wk, 50 mg OD x 2 wk, then increase by 50-100 mg every 1-2 wk to 100-200 mg/day (max 500 mg). **With valproate**: 25 mg alternate days x 2 wk, then 25 mg OD x 2 wk, maintenance 100-200 mg/day. With enzyme inducers: double the doses",
+          "indications": "Focal and GTCS seizures (SANAD: first-line for focal), absence (2nd line), Lennox-Gastaut; **bipolar depression / maintenance** (prevents depressive relapses)",
+          "contraindications": "Previous lamotrigine rash. **Valproate doubles its level** (slow titration); enzyme inducers and **oestrogen OCPs** lower its level. May worsen myoclonic seizures in some. Caution Brugada/structural heart disease",
+          "moa": "Blocks voltage-gated **Na+ channels**, reduces release of **glutamate**; also weak Ca2+ channel effect",
+          "adverse": "**Rash, SJS/TEN** (highest risk with fast titration, valproate co-therapy, children), dizziness, diplopia, ataxia, headache, insomnia; rarely HLH, aseptic meningitis",
+          "pregnancy": "**Among the safest AEDs** (low malformation rate); clearance rises in pregnancy - dose adjust; give folic acid. Lactation: compatible, monitor infant",
+          "exam": "Slow titration is MANDATORY to avoid SJS. Mood stabiliser that treats the depressive pole (not acute mania). Non-sedating, no weight gain"
+        },
+        {
+          "generic": "Phenobarbitone (Phenobarbital)",
+          "class_form": "long-acting barbiturate; tablets 30, 60 mg, injection 200 mg/mL",
+          "brands": "Gardenal, Luminal",
+          "dose": "Epilepsy: 60-180 mg at night (child 3-5 mg/kg/day). Neonatal seizures: **20 mg/kg IV** loading, then 3-5 mg/kg/day. Status epilepticus: 15-20 mg/kg IV at 50-100 mg/min (when other 2nd line agents unavailable). Therapeutic level 15-40 mcg/mL",
+          "indications": "**Neonatal seizures (DOC)**; GTCS and focal seizures (cheap, WHO essential, used in resource-limited settings); status epilepticus; febrile seizure (historical)",
+          "contraindications": "Acute intermittent porphyria (induces ALA synthase), severe respiratory depression, severe hepatic impairment; alcohol/CNS depressants. **Potent enzyme inducer**: OCP, warfarin, steroids, many ARVs",
+          "moa": "Binds GABA-A receptor and **increases duration of Cl- channel opening**; at high doses directly opens channel (GABA-mimetic) and blocks AMPA glutamate receptors",
+          "adverse": "Sedation, cognitive impairment, **paradoxical hyperactivity in children**, depression, dependence/withdrawal seizures, rash, megaloblastic anaemia, osteomalacia; overdose: respiratory depression, coma",
+          "pregnancy": "Congenital malformations (cardiac, cleft), **neonatal haemorrhage** (vitamin K deficiency), neonatal withdrawal. Lactation: infant sedation - monitor",
+          "exam": "Barbiturates increase DURATION, BZDs increase FREQUENCY of Cl- channel opening. No antidote; overdose - supportive + **urine alkalinisation** (weak acid). DOC neonatal seizures"
+        },
+        {
+          "generic": "Clobazam",
+          "class_form": "1,5-benzodiazepine; tablets 5, 10, 20 mg",
+          "brands": "Frisium, Lobazam",
+          "dose": "Epilepsy (adjunct): 10-20 mg/day at night or in 2 doses, max 30 mg/day (up to 60 mg in some labels). Child (LGS): 5 mg/day initially, titrate by weight. Intermittent (catamenial/cluster/febrile): short courses of 5-10 mg BD for few days",
+          "indications": "**Adjunct** in refractory focal and generalised epilepsy, **Lennox-Gastaut syndrome**; catamenial epilepsy, seizure clusters; short-term anxiety",
+          "contraindications": "**Myasthenia gravis**, severe respiratory insufficiency, sleep apnoea, severe hepatic impairment, history of drug/alcohol dependence. CNS depressants, opioids (respiratory depression); CYP2C19 inhibitors raise active metabolite",
+          "moa": "Positive allosteric modulator of **GABA-A** receptor - increases **frequency** of Cl- channel opening; 1,5-structure = less sedation than 1,4-BZDs",
+          "adverse": "Sedation, dizziness, ataxia, drooling in children, behavioural change; **tolerance** to anticonvulsant effect; dependence and withdrawal seizures if stopped abruptly; rarely SJS",
+          "pregnancy": "Avoid in 1st trimester if possible; near term - floppy infant syndrome, neonatal withdrawal. Lactation: avoid / monitor sedation",
+          "exam": "Less sedating BZD used as AED add-on; tolerance limits long-term use - intermittent use preferred. Schedule H1 drug in India"
+        },
+        {
+          "generic": "Topiramate",
+          "class_form": "sulfamate-substituted monosaccharide AED; tablets 25, 50, 100 mg",
+          "brands": "Topamac, Topamax",
+          "dose": "Epilepsy: 25-50 mg/day, increase by 25-50 mg weekly to 100-200 mg BD (max 400 mg/day). **Migraine prophylaxis**: 25 mg at night, increase by 25 mg weekly to 50 mg BD. Renal (CrCl <70): halve dose",
+          "indications": "Focal and GTCS seizures, Lennox-Gastaut (adjunct); **migraine prophylaxis**; off-label: weight loss (with phentermine), alcohol use disorder, idiopathic intracranial hypertension",
+          "contraindications": "History of nephrolithiasis, **angle-closure glaucoma**, metabolic acidosis; avoid with other carbonic anhydrase inhibitors (acetazolamide), ketogenic diet. Reduces OCP efficacy at >200 mg/day",
+          "moa": "Multiple: blocks Na+ channels, enhances **GABA-A**, blocks **AMPA/kainate** glutamate receptors, weak **carbonic anhydrase inhibition**",
+          "adverse": "**Cognitive slowing, word-finding difficulty** ('Dopamax'), paraesthesia, **weight loss**, anorexia, **renal stones**, metabolic acidosis, oligohidrosis/hyperthermia (children), acute myopia with **secondary angle-closure glaucoma**",
+          "pregnancy": "**Cleft lip/palate**, low birth weight - avoid if possible. Lactation: monitor infant (diarrhoea, sedation)",
+          "exam": "AED that causes WEIGHT LOSS (valproate, gabapentin, pregabalin cause weight gain). Kidney stones + acute glaucoma + cognitive slowing = topiramate triad"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Status epilepticus protocol (adult; AES/NCS guidance, adapted for India)",
+          "headers": ["Phase (time)", "Drug and dose", "Notes"],
+          "rows": [
+            ["Stabilisation (0-5 min)", "ABC, O2, IV access, check capillary glucose; if hypoglycaemia: **thiamine 100-200 mg IV first**, then 50 mL 25-50% dextrose (child: 2-5 mL/kg 10% dextrose)", "Time the seizure; send glucose, electrolytes, Ca, Mg, AED levels, toxicology. Seizure >5 min or recurrent without recovery = status epilepticus"],
+            ["1st line: Benzodiazepine (5-20 min)", "**Lorazepam 0.1 mg/kg IV** (max 4 mg/dose) at 2 mg/min, may repeat once after 5-10 min; OR **Midazolam 10 mg IM** (>40 kg; 5 mg if 13-40 kg) or 0.2-0.3 mg/kg buccal/intranasal; OR Diazepam 0.15-0.2 mg/kg IV (max 10 mg/dose) or 0.5 mg/kg rectal", "IM midazolam as good as IV lorazepam when no IV access (RAMPART). Watch respiration; give max 2 BZD doses"],
+            ["2nd line: established SE (20-40 min)", "**Levetiracetam 60 mg/kg IV** (max 4500 mg) over 10 min; OR **Valproate 40 mg/kg IV** (max 3000 mg) over 10 min; OR **Fosphenytoin 20 mg PE/kg IV** (max 1500 mg PE) at up to 150 mg PE/min (Phenytoin 20 mg/kg at max 50 mg/min if fosphenytoin unavailable); Phenobarbitone 15-20 mg/kg IV if none available", "ESETT trial: LEV, VPA, fosPHT equally effective (~50%). Avoid valproate in liver disease/pregnancy; avoid phenytoin in heart block/hypotension"],
+            ["3rd line: refractory SE (>40 min)", "ICU, intubation, continuous EEG. **Midazolam infusion** 0.2 mg/kg bolus then 0.05-2 mg/kg/h; OR **Propofol** 1-2 mg/kg bolus then infusion; OR **Thiopentone/pentobarbitone** to burst suppression", "Continue maintenance AED. Propofol infusion syndrome with prolonged high dose"],
+            ["Super-refractory (>24 h on anaesthesia)", "Ketamine infusion, add other AEDs (lacosamide, topiramate), immunotherapy if autoimmune encephalitis suspected, ketogenic diet", "Search cause: neurocysticercosis, TB meningitis, encephalitis, eclampsia, drug withdrawal"]
+          ]
+        },
+        {
+          "caption": "Seizure type vs drug of choice",
+          "headers": ["Seizure type / syndrome", "Drug of choice", "Alternatives", "Avoid / notes"],
+          "rows": [
+            ["Focal (partial) +/- secondary generalisation", "**Lamotrigine** or **Carbamazepine** / Oxcarbazepine; Levetiracetam", "Phenytoin, valproate, topiramate, lacosamide, clobazam (add-on)", "SANAD II: lamotrigine best tolerated"],
+            ["Generalised tonic-clonic (GTCS)", "**Sodium valproate** (males)", "Levetiracetam, lamotrigine (women of childbearing age), topiramate, phenytoin, carbamazepine", "Avoid valproate in women who may become pregnant"],
+            ["Absence (petit mal)", "**Ethosuximide** (pure absence, child); **Valproate** (absence + GTCS)", "Lamotrigine", "**Carbamazepine, oxcarbazepine, phenytoin, gabapentin, vigabatrin worsen absence**"],
+            ["Myoclonic / Juvenile myoclonic epilepsy", "**Valproate**", "Levetiracetam (women), topiramate, clonazepam", "Carbamazepine, phenytoin worsen; lamotrigine may worsen myoclonus"],
+            ["Infantile spasms (West syndrome)", "**ACTH** or oral prednisolone", "**Vigabatrin** (DOC if tuberous sclerosis)", "Vigabatrin: visual field constriction"],
+            ["Lennox-Gastaut syndrome", "**Valproate**", "Lamotrigine, clobazam, rufinamide, topiramate", "Usually needs polytherapy"],
+            ["Febrile seizures", "Antipyretic + reassurance; acute >5 min: buccal/intranasal midazolam or rectal diazepam", "Intermittent clobazam during fever in recurrent cases", "Continuous prophylaxis usually not needed"],
+            ["Neonatal seizures", "**Phenobarbitone**", "Levetiracetam, phenytoin, midazolam", "Correct glucose, Ca, Mg; pyridoxine trial if refractory"],
+            ["Eclampsia", "**Magnesium sulphate** (Pritchard: 4 g IV + 10 g IM loading, then 5 g IM 4-hourly; or Zuspan IV regimen)", "-", "Monitor knee jerk, RR >12/min, urine >30 mL/h; antidote: **calcium gluconate 1 g IV**"],
+            ["Status epilepticus", "**Lorazepam IV / Midazolam IM**", "See status epilepticus protocol", "-"],
+            ["Trigeminal neuralgia (not a seizure)", "**Carbamazepine**", "Oxcarbazepine, baclofen, gabapentin", "-"]
+          ]
+        }
+      ],
+      "exam_points": "**Zero-order kinetics**: phenytoin (also alcohol, aspirin high dose). **Gum hyperplasia**: phenytoin (also cyclosporine, nifedipine). **Hyponatraemia**: oxcarbazepine > carbamazepine. **SJS + HLA-B*1502**: carbamazepine, phenytoin. **Weight loss**: topiramate; **weight gain**: valproate. **Teratogen ranking**: valproate highest; lamotrigine and levetiracetam safest. **Neonatal seizures**: phenobarbitone. Valproate is enzyme inhibitor; CBZ, PHT, PB are inducers."
+    },
+    {
+      "title": "Anxiolytics and hypnotics",
+      "disease": "Generalised anxiety, panic disorder, insomnia, alcohol withdrawal, status epilepticus, preanaesthetic sedation",
+      "intro": "**Benzodiazepines (BZDs)** bind the alpha-gamma interface of GABA-A receptor and **increase the frequency** of Cl- channel opening (need GABA to act - safer than barbiturates). Effects: anxiolysis, sedation-hypnosis, anticonvulsant, muscle relaxation, anterograde amnesia. Problems: tolerance, **dependence**, withdrawal (rebound anxiety, insomnia, seizures), falls in elderly, respiratory depression with opioids/alcohol. Use for **short term (2-4 weeks)** and taper. Antidote: **flumazenil**. For long-term anxiety, **SSRIs/SNRIs are first line**. All BZDs are Schedule H/H1 in India.",
+      "hindi": "नींद और घबराहट की दवाएँ (benzodiazepines) आदत डालती हैं - 2-4 हफ्ते से ज़्यादा न दें और धीरे-धीरे कम करके बंद करें। शराब या opioid के साथ लेने पर साँस रुक सकती है।",
+      "drugs": [
+        {
+          "generic": "Alprazolam",
+          "class_form": "high-potency, short-intermediate acting triazolo-BZD; tablets 0.25, 0.5, 1 mg, SR 0.5/1 mg",
+          "brands": "Alprax, Restyl, Alzolam",
+          "dose": "Anxiety: 0.25-0.5 mg TDS, max 4 mg/day. Panic disorder: 0.5 mg TDS, titrate (usual 4-6 mg/day; max 10 mg in US labels). Elderly: 0.25 mg BD-TDS. Taper by no more than 0.5 mg every 3 days",
+          "indications": "Generalised anxiety (short term), **panic disorder**, anxiety with depression (short term)",
+          "contraindications": "Acute angle-closure glaucoma, myasthenia gravis, severe respiratory insufficiency, sleep apnoea, severe hepatic impairment; **ketoconazole/itraconazole** (CYP3A4 - contraindicated), alcohol, opioids",
+          "moa": "Positive allosteric modulator of **GABA-A** receptor - increases frequency of Cl- channel opening -> neuronal hyperpolarisation",
+          "adverse": "Drowsiness, psychomotor impairment, anterograde amnesia, **dependence**, interdose and **rebound anxiety**, severe withdrawal incl. **seizures**; paradoxical agitation; falls in elderly",
+          "pregnancy": "Avoid especially 1st trimester and near term (floppy infant, neonatal withdrawal). Lactation: avoid (sedation in infant)",
+          "exam": "Most commonly misused/abused BZD in India; short t1/2 (~12 h) = high dependence and withdrawal risk. Also has antidepressant-like claim (triazolo ring)"
+        },
+        {
+          "generic": "Clonazepam",
+          "class_form": "high-potency long-acting BZD; tablets 0.25, 0.5, 1, 2 mg, MD tablets",
+          "brands": "Rivotril, Clonotril, Lonazep",
+          "dose": "Panic disorder: 0.25 mg BD, increase to 1 mg/day (max 4 mg/day). Epilepsy: 0.5 mg TDS or 1 mg at night, titrate to 4-8 mg/day (max 20 mg). Restless legs / REM sleep behaviour disorder: 0.25-1 mg at bedtime",
+          "indications": "**Panic disorder**, absence and **myoclonic seizures**, infantile spasms (adjunct), REM sleep behaviour disorder, restless legs, akathisia, mania (adjunct)",
+          "contraindications": "Myasthenia gravis, severe respiratory or hepatic insufficiency, sleep apnoea, acute narrow-angle glaucoma; alcohol, opioids, other CNS depressants",
+          "moa": "GABA-A positive allosteric modulator (increases frequency of Cl- channel opening); long t1/2 (20-50 h)",
+          "adverse": "Sedation, ataxia, **hypersalivation/bronchial secretions in children**, behavioural disinhibition, tolerance to anticonvulsant action, dependence, withdrawal seizures",
+          "pregnancy": "Avoid if possible; floppy infant and neonatal withdrawal near term. Lactation: avoid / monitor sedation",
+          "exam": "Long-acting -> less rebound than alprazolam, preferred for panic disorder. Used in myoclonic epilepsy and REM behaviour disorder"
+        },
+        {
+          "generic": "Lorazepam",
+          "class_form": "intermediate-acting BZD; tablets 1, 2 mg, injection 2 mg/mL (refrigerate)",
+          "brands": "Ativan, Larpose",
+          "dose": "Anxiety: 1-4 mg/day in divided doses. Insomnia with anxiety: 1-2 mg at bedtime. Preanaesthetic: 2-4 mg night before / 1-2 h pre-op. **Status epilepticus: 0.1 mg/kg IV (max 4 mg/dose)**, repeat once after 5-10 min. Alcohol withdrawal: 2-4 mg 4-6 hourly, taper",
+          "indications": "**Status epilepticus (DOC)**, anxiety, preanaesthetic medication, **alcohol withdrawal in liver disease**, agitation/delirium tremens, chemotherapy-induced anticipatory nausea",
+          "contraindications": "Severe respiratory insufficiency, sleep apnoea, myasthenia gravis, acute narrow-angle glaucoma. Opioids/alcohol (respiratory depression). IV: propylene glycol toxicity with very high infusion doses",
+          "moa": "GABA-A positive allosteric modulator; **no active metabolite**, metabolised only by **glucuronidation**",
+          "adverse": "Sedation, anterograde amnesia, respiratory depression and hypotension (IV), dependence, withdrawal",
+          "pregnancy": "Avoid if possible; neonatal hypotonia/withdrawal near term. Lactation: small amounts; monitor",
+          "exam": "**LOT** BZDs (Lorazepam, Oxazepam, Temazepam) undergo only phase II glucuronidation - safe in **liver disease and elderly**. Longer brain effect than IV diazepam in SE (less redistribution)"
+        },
+        {
+          "generic": "Diazepam",
+          "class_form": "long-acting BZD; tablets 2, 5, 10 mg, injection 5 mg/mL, rectal gel/solution",
+          "brands": "Valium, Calmpose",
+          "dose": "Anxiety: 2-10 mg BD-TDS. Muscle spasm: 2-10 mg TDS-QID. **Alcohol withdrawal**: 10-20 mg 6-hourly on day 1, tapered over 5-7 days (or symptom-triggered by CIWA-Ar). Status epilepticus: 0.15-0.2 mg/kg IV (max 10 mg/dose) at 2-5 mg/min; **child rectal 0.5 mg/kg**. Tetanus: high-dose IV infusion",
+          "indications": "Anxiety, **alcohol withdrawal**, status epilepticus/febrile seizures (rectal), muscle spasm, **tetanus**, cerebral palsy spasticity, preanaesthetic/endoscopy sedation, eclampsia (older)",
+          "contraindications": "Severe respiratory insufficiency, sleep apnoea, myasthenia gravis, severe hepatic disease (accumulation), acute narrow-angle glaucoma; CNS depressants; avoid IM (erratic absorption)",
+          "moa": "GABA-A positive allosteric modulator; **active metabolites** (desmethyldiazepam t1/2 up to 100 h); highly lipid-soluble -> rapid onset but redistribution shortens anticonvulsant action",
+          "adverse": "Sedation, ataxia, confusion and falls in elderly, dependence, **thrombophlebitis** (IV), respiratory depression and apnoea with rapid IV",
+          "pregnancy": "Floppy infant syndrome, neonatal withdrawal; avoid regular use, especially 3rd trimester. Lactation: accumulates in infant - avoid",
+          "exam": "Long t1/2 + active metabolites = smooth self-tapering -> **preferred BZD for alcohol withdrawal** (use lorazepam/oxazepam if liver disease or elderly). Rectal diazepam for seizures at home"
+        },
+        {
+          "generic": "Zolpidem",
+          "class_form": "non-BZD hypnotic (Z-drug, imidazopyridine); tablets 5, 10 mg, CR 6.25/12.5 mg",
+          "brands": "Zolfresh, Nitrest, Stilnoct",
+          "dose": "10 mg at bedtime (women and elderly/hepatic impairment: **5 mg**), immediately before bed with at least 7-8 h available for sleep. Max 10 mg/night; short term (up to 2-4 weeks)",
+          "indications": "Short-term treatment of **insomnia** (sleep-onset difficulty)",
+          "contraindications": "Previous **complex sleep behaviour** (sleep-walking, sleep-driving), severe hepatic impairment, sleep apnoea, myasthenia gravis, severe respiratory insufficiency; alcohol, opioids; CYP3A4 inhibitors raise levels",
+          "moa": "Binds **BZ1 (alpha-1 subunit) site** of GABA-A receptor selectively -> hypnotic only; minimal anxiolytic, anticonvulsant, or muscle-relaxant action; t1/2 ~2.5 h",
+          "adverse": "**Complex sleep behaviours** (boxed warning), next-morning impairment (driving), amnesia, hallucinations, dizziness, dependence (less than BZD), rebound insomnia",
+          "pregnancy": "Avoid near term (neonatal respiratory depression, hypotonia). Lactation: small amounts; avoid if possible",
+          "exam": "Z-drugs (zolpidem, zaleplon, eszopiclone) preserve sleep architecture better than BZD; effects **reversed by flumazenil**. Non-drug sleep hygiene/CBT-I is first-line for chronic insomnia"
+        },
+        {
+          "generic": "Melatonin",
+          "class_form": "pineal hormone, MT1/MT2 agonist; tablets 3 mg, prolonged-release 2 mg",
+          "brands": "Meloset",
+          "dose": "Insomnia: 2-5 mg 1-2 h before bedtime (prolonged-release 2 mg for patients >=55 y, up to 13 weeks). Jet lag: 3-5 mg at local bedtime for 2-5 days",
+          "indications": "Primary insomnia in elderly, **jet lag**, delayed sleep phase syndrome, shift-work sleep disorder, insomnia in children with autism/ADHD (specialist)",
+          "contraindications": "Hypersensitivity; caution autoimmune disease, hepatic impairment; **fluvoxamine** (CYP1A2) greatly raises levels; additive sedation with alcohol, BZD",
+          "moa": "Agonist at **MT1** (promotes sleep onset) and **MT2** (phase-shifts circadian rhythm) receptors in the **suprachiasmatic nucleus**",
+          "adverse": "Headache, dizziness, daytime drowsiness, vivid dreams; very low dependence potential",
+          "pregnancy": "Insufficient data - avoid. Lactation: avoid",
+          "exam": "No dependence, no rebound, no abuse - preferred in elderly. Synthetic analogues: **ramelteon**, agomelatine (antidepressant: MT1/2 agonist + 5-HT2C antagonist)"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "**Flumazenil** reverses BZDs and Z-drugs, not barbiturates. BZD increases FREQUENCY, barbiturate increases DURATION of Cl- channel opening. Safe in liver disease: **LOT** (lorazepam, oxazepam, temazepam). Ultra-short BZD for procedures: **midazolam** (water-soluble at acid pH). Buspirone: 5-HT1A partial agonist anxiolytic - no sedation, no dependence, delayed onset."
+    },
+    {
+      "title": "Antidepressants",
+      "disease": "Major depressive disorder, anxiety disorders (GAD, panic, OCD, PTSD), neuropathic pain, smoking cessation",
+      "intro": "Monoamine hypothesis: depression is linked with reduced **5-HT and NA** transmission; antidepressants raise synaptic monoamines immediately, but clinical effect needs **2-4 weeks** (receptor down-regulation, neuroplasticity, BDNF). Continue **6-12 months after remission** (longer if recurrent). **SSRIs are first line** (safe in overdose). Never combine with **MAOIs** (serotonin syndrome); allow 2 weeks washout (5 weeks after fluoxetine). **Black box**: increased suicidal thinking in children and young adults (<25 y) in early weeks. Taper on stopping (discontinuation syndrome).",
+      "hindi": "Antidepressant का असर 2-4 हफ्ते में आता है, इसलिए जल्दी बंद न करें; ठीक होने के बाद भी 6-12 महीने तक दवा जारी रखें। शुरू के हफ्तों में युवाओं में आत्महत्या के विचार पर नज़र रखें।",
+      "drugs": [
+        {
+          "generic": "Fluoxetine",
+          "class_form": "SSRI; capsules/tablets 10, 20, 40, 60 mg, dispersible tablets",
+          "brands": "Fludac, Prodep",
+          "dose": "Depression: 20 mg OD in the morning, increase after 3-4 wk if needed (max 60 mg/day). OCD: 20-60 mg/day. Bulimia nervosa: 60 mg/day. Child depression (>=8 y): 10 mg/day, may increase to 20 mg",
+          "indications": "Major depression (**DOC in children/adolescents**), OCD, **bulimia nervosa**, panic disorder, PMDD; with olanzapine for bipolar depression",
+          "contraindications": "**MAOIs** (wait 5 weeks after stopping fluoxetine before MAOI), linezolid, methylene blue, pimozide, thioridazine; mania. Strong **CYP2D6 inhibitor**: raises TCAs, beta-blockers, antipsychotics; reduces **tamoxifen** activation. Bleeding risk with NSAIDs/anticoagulants",
+          "moa": "**Selectively inhibits serotonin transporter (SERT)** -> increased synaptic 5-HT; active metabolite **norfluoxetine** (t1/2 7-15 days)",
+          "adverse": "Nausea, anorexia, insomnia, anxiety/jitteriness, headache, **sexual dysfunction**, hyponatraemia (SIADH, elderly), GI bleeding, activation of mania, suicidality <25 y; serotonin syndrome",
+          "pregnancy": "Reasonable data; small risk of PPHN with late exposure and neonatal adaptation syndrome. Lactation: long t1/2 in infant - sertraline preferred",
+          "exam": "Longest t1/2 SSRI -> **least discontinuation syndrome**, but long washout before MAOI. Activating - give in morning. First antidepressant licensed in children"
+        },
+        {
+          "generic": "Sertraline",
+          "class_form": "SSRI; tablets 25, 50, 100 mg",
+          "brands": "Serta, Daxid, Serlift",
+          "dose": "Depression/OCD: 50 mg OD, increase by 50 mg at weekly intervals to max 200 mg/day. Panic/PTSD: 25 mg OD for 1 week, then 50 mg OD",
+          "indications": "Major depression (incl. **post-MI / cardiac patients**), OCD (incl. children >=6 y), panic disorder, PTSD, social anxiety, PMDD; **depression in pregnancy/lactation**",
+          "contraindications": "**MAOIs** (2-week washout), pimozide, linezolid; caution with NSAIDs/anticoagulants (bleeding), other serotonergic drugs (tramadol, triptans), hepatic impairment (reduce dose)",
+          "moa": "Selective **SERT inhibition**; weak dopamine reuptake inhibition; minimal CYP inhibition at usual doses",
+          "adverse": "Nausea, **diarrhoea** (most of SSRIs), insomnia, sexual dysfunction, sweating, tremor, hyponatraemia, bleeding",
+          "pregnancy": "Among preferred antidepressants in pregnancy; **preferred SSRI in breastfeeding** (low milk levels)",
+          "exam": "**Safest SSRI in ischaemic heart disease** (SADHART trial) and breastfeeding. Few drug interactions"
+        },
+        {
+          "generic": "Escitalopram",
+          "class_form": "SSRI (S-enantiomer of citalopram); tablets 5, 10, 20 mg",
+          "brands": "Nexito, Stalopam",
+          "dose": "10 mg OD, may increase to 20 mg after 1 week or more. Elderly (>65 y) and hepatic impairment: 5 mg OD, max 10 mg/day. Panic disorder: start 5 mg for first week",
+          "indications": "Major depression, **generalised anxiety disorder**, panic disorder, social anxiety, OCD",
+          "contraindications": "**Known QT prolongation** or congenital long QT; with other QT-prolonging drugs (e.g. antipsychotics, macrolides, antiarrhythmics); MAOIs, pimozide, linezolid",
+          "moa": "**Most selective SSRI** - potent inhibition of SERT (also allosteric site binding); minimal effect on other receptors",
+          "adverse": "Nausea, headache, insomnia/somnolence, sweating, sexual dysfunction, **dose-dependent QT prolongation**, hyponatraemia",
+          "pregnancy": "Similar to other SSRIs (not first choice due to less data than sertraline). Lactation: acceptable with monitoring",
+          "exam": "Most widely prescribed SSRI in India; good tolerability, few CYP interactions; check ECG in cardiac patients (QT)"
+        },
+        {
+          "generic": "Paroxetine",
+          "class_form": "SSRI; tablets 10, 20, 30, CR 12.5/25 mg",
+          "brands": "Pexep, Paxil",
+          "dose": "Depression: 20 mg OD in the morning (max 50 mg). OCD/panic: start 10-20 mg, target 40 mg (max 60 mg). CR: 12.5-25 mg OD (max 62.5 mg). Elderly/renal/hepatic: max 40 mg",
+          "indications": "Depression, panic disorder, social anxiety, OCD, GAD, PTSD, PMDD; premature ejaculation (off-label), menopausal hot flushes (low dose)",
+          "contraindications": "MAOIs, thioridazine, pimozide; **pregnancy** (avoid); strong **CYP2D6 inhibitor** (tamoxifen, metoprolol, TCAs)",
+          "moa": "Most potent **SERT inhibitor**; weak NET inhibition and noticeable **muscarinic blockade**",
+          "adverse": "Sedation, **anticholinergic effects**, **weight gain**, sexual dysfunction (highest among SSRIs), **severe discontinuation syndrome** (dizziness, 'brain zaps', irritability)",
+          "pregnancy": "**Avoid - 1st trimester cardiac malformations (VSD/ASD)**. Lactation: low milk levels, acceptable",
+          "exam": "Shortest t1/2 + no active metabolite -> **worst discontinuation syndrome**; most anticholinergic and sedating SSRI; teratogenic (cardiac)"
+        },
+        {
+          "generic": "Amitriptyline",
+          "class_form": "tricyclic antidepressant (tertiary amine); tablets 10, 25, 50, 75 mg",
+          "brands": "Tryptomer",
+          "dose": "Depression: 25-75 mg at bedtime, increase gradually to 150 mg/day (max 200-300 mg in hospital). Elderly: 10-25 mg. Neuropathic pain / migraine / tension headache prophylaxis: **10-25 mg at bedtime**, up to 75 mg",
+          "indications": "Depression (2nd line), **neuropathic pain** (diabetic neuropathy, post-herpetic neuralgia), **migraine and tension-type headache prophylaxis**, fibromyalgia, IBS, nocturnal enuresis (older)",
+          "contraindications": "**Recent MI**, arrhythmia/heart block, mania, severe liver disease, **narrow-angle glaucoma, BPH/urinary retention**, MAOI within 14 days; caution epilepsy, elderly. CYP2D6 inhibitors (fluoxetine) raise levels; clonidine effect blocked",
+          "moa": "Blocks reuptake of **NA and 5-HT** (NET + SERT); also blocks **muscarinic, H1, alpha-1** receptors and cardiac **Na+ channels**",
+          "adverse": "**Anticholinergic** (dry mouth, constipation, urinary retention, blurred vision, confusion), **sedation**, weight gain, postural hypotension, QRS/QT prolongation, seizures, sexual dysfunction",
+          "pregnancy": "Neonatal withdrawal/anticholinergic effects; use only if clearly needed. Lactation: low dose acceptable",
+          "exam": "**TCA overdose = 3 Cs**: Coma, Convulsions, Cardiotoxicity (wide QRS); treat with **IV sodium bicarbonate**. Dangerous in suicidal patients (narrow safety margin)"
+        },
+        {
+          "generic": "Venlafaxine / Duloxetine",
+          "class_form": "SNRIs; venlafaxine tablets/XR capsules 37.5, 75, 150 mg; duloxetine capsules 20, 30, 60 mg",
+          "brands": "Venlor, Veniz XR (venlafaxine); Duzela (duloxetine)",
+          "dose": "Venlafaxine: 75 mg/day (XR OD with food), increase to 150-225 mg/day (max 375 mg in severe/inpatient). Duloxetine: 60 mg OD (start 30 mg to reduce nausea), max 120 mg/day; diabetic neuropathy 60 mg OD",
+          "indications": "Major depression, **GAD**, panic, social anxiety; duloxetine: **diabetic peripheral neuropathic pain**, **fibromyalgia**, chronic musculoskeletal pain, stress urinary incontinence (some countries)",
+          "contraindications": "MAOIs, linezolid; venlafaxine: **uncontrolled hypertension**, high cardiac risk; duloxetine: **hepatic impairment, heavy alcohol use**, CrCl <30, uncontrolled narrow-angle glaucoma. CYP1A2 inhibitors (fluvoxamine, ciprofloxacin) raise duloxetine",
+          "moa": "Inhibit reuptake of **5-HT and NA** (venlafaxine: serotonergic at low dose, noradrenergic above ~150 mg); no significant muscarinic/H1 blockade",
+          "adverse": "Nausea, sweating, insomnia, sexual dysfunction, **dose-related hypertension** (venlafaxine), tachycardia, hyponatraemia; **severe discontinuation syndrome** (venlafaxine); duloxetine: **hepatotoxicity**, urinary hesitancy",
+          "pregnancy": "Limited data; neonatal adaptation syndrome; possible PPH risk late pregnancy. Lactation: present in milk - monitor",
+          "exam": "SNRIs useful when depression co-exists with chronic pain. Monitor BP with venlafaxine. Venlafaxine more toxic in overdose than SSRIs"
+        },
+        {
+          "generic": "Mirtazapine",
+          "class_form": "NaSSA (tetracyclic); tablets 7.5, 15, 30, 45 mg, orally disintegrating",
+          "brands": "Mirtaz",
+          "dose": "15 mg at bedtime, increase after 1-2 weeks to 30-45 mg at bedtime (max 45 mg). Reduce in renal/hepatic impairment",
+          "indications": "Major depression, especially with **insomnia, anxiety, poor appetite/weight loss**; depression in elderly; SSRI-induced sexual dysfunction (switch); off-label nausea, appetite stimulation",
+          "contraindications": "MAOIs (14-day gap), hypersensitivity; caution: epilepsy, hepatic/renal impairment, diabetes (weight gain), bone marrow suppression history",
+          "moa": "**Presynaptic alpha-2 antagonist** -> increases NA and 5-HT release; blocks **5-HT2 and 5-HT3** (less anxiety, sexual dysfunction and nausea) and potent **H1 blocker** (sedation, appetite)",
+          "adverse": "**Sedation** (more at low dose), **increased appetite and weight gain**, dry mouth, dyslipidaemia, oedema; rare **agranulocytosis** (stop if fever/sore throat)",
+          "pregnancy": "Limited data; use if benefit outweighs risk. Lactation: low levels - acceptable",
+          "exam": "Antidepressant of choice when patient is underweight and sleepless; minimal sexual dysfunction and no GI upset (5-HT3 block). Less sedation at higher dose (NA effect dominates)"
+        },
+        {
+          "generic": "Bupropion",
+          "class_form": "NDRI (aminoketone); SR tablets 150 mg, XL 150/300 mg",
+          "brands": "Bupron SR",
+          "dose": "Depression: SR 150 mg OD for 3 days, then 150 mg BD (max 300-400 mg/day; doses >=8 h apart). **Smoking cessation**: 150 mg OD x 3 days, then 150 mg BD for 7-12 weeks; set quit date in week 2",
+          "indications": "Major depression (esp. with fatigue, hypersomnia, sexual dysfunction on SSRI), **smoking cessation**, seasonal affective disorder; with naltrexone for obesity",
+          "contraindications": "**Seizure disorder**, **bulimia/anorexia nervosa**, abrupt withdrawal of alcohol/BZDs/barbiturates, CNS tumour, MAOIs; severe hepatic cirrhosis. CYP2D6 inhibitor; CYP2B6 metabolism",
+          "moa": "Inhibits reuptake of **dopamine and noradrenaline** (NDRI); also non-competitive **nicotinic receptor antagonist** - reduces craving and withdrawal",
+          "adverse": "**Dose-related seizures**, insomnia, agitation, headache, dry mouth, tremor, hypertension, **weight loss**; neuropsychiatric effects (monitor)",
+          "pregnancy": "Limited data; not first choice. Lactation: seizures reported in infants - avoid/monitor",
+          "exam": "Antidepressant with **no sexual dysfunction and no weight gain**. Contraindicated in seizures and eating disorders. Other smoking-cessation drugs: varenicline (alpha4-beta2 partial agonist), nicotine replacement"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Serotonin syndrome vs Neuroleptic malignant syndrome",
+          "headers": ["Feature", "Serotonin syndrome", "Neuroleptic malignant syndrome (NMS)"],
+          "rows": [
+            ["Cause", "SSRI/SNRI + MAOI, linezolid, tramadol, triptans, pethidine, ondansetron", "D2 antagonists (haloperidol most) or abrupt levodopa withdrawal"],
+            ["Onset", "Rapid (within 24 h)", "Slow (days to weeks)"],
+            ["Neuromuscular", "**Clonus, hyperreflexia**, tremor, myoclonus", "**Lead-pipe rigidity**, bradyreflexia"],
+            ["Other", "Diarrhoea, mydriasis, agitation", "Hyperthermia, autonomic instability, high **CPK**"],
+            ["Treatment", "Stop drug, BZD, **cyproheptadine**", "Stop drug, cooling, **dantrolene, bromocriptine**"]
+          ]
+        }
+      ],
+      "exam_points": "First-line antidepressant: SSRI. Cardiac patient: **sertraline**. Child: **fluoxetine**. Pregnancy: avoid **paroxetine**. Breastfeeding: **sertraline**. Weight gain + insomnia: **mirtazapine** helps. Sexual dysfunction: **bupropion/mirtazapine**. Neuropathic pain + depression: **duloxetine/amitriptyline**. TCA overdose: **sodium bicarbonate**. Cheese reaction with MAOIs (tyramine)."
+    },
+    {
+      "title": "Antipsychotics and mood stabilisers",
+      "disease": "Schizophrenia, acute psychosis, bipolar disorder (mania), delirium, agitation, Tourette syndrome",
+      "intro": "Antipsychotics block **D2 receptors** in the mesolimbic pathway (reduce positive symptoms). D2 block in other pathways causes adverse effects: **nigrostriatal** -> extrapyramidal symptoms (EPS); **tuberoinfundibular** -> hyperprolactinaemia; **mesocortical** -> worsening negative symptoms. **Atypicals (SGAs)** also block **5-HT2A** -> fewer EPS but more **metabolic syndrome** (weight gain, diabetes, dyslipidaemia). EPS sequence: acute dystonia (hours-days) -> akathisia (days-weeks) -> parkinsonism (weeks) -> tardive dyskinesia (months-years). **All antipsychotics increase mortality in elderly patients with dementia** (black box). Bipolar: **lithium** (classic), valproate, atypicals.",
+      "hindi": "Lithium की safe range बहुत कम है - पानी कम पीने, दस्त, या NSAID/diuretic लेने से level बढ़कर ज़हर बन सकता है। Clozapine में WBC (ANC) की नियमित जाँच ज़रूरी है।",
+      "drugs": [
+        {
+          "generic": "Haloperidol",
+          "class_form": "typical (high-potency) butyrophenone; tablets 0.25, 1.5, 5, 10 mg, injection 5 mg/mL, decanoate depot 50 mg/mL",
+          "brands": "Serenace, Senorm",
+          "dose": "Schizophrenia: 2-10 mg/day orally in 1-2 doses (max 20 mg/day). **Acute agitation**: 5 mg IM (often with promethazine 25-50 mg IM or lorazepam), repeat after 30-60 min (max 20 mg/day). Delirium: 0.5-1 mg oral/IM. Depot decanoate: 50-200 mg deep IM every 4 weeks",
+          "indications": "Acute psychosis and **agitation/violence**, schizophrenia, mania, **delirium**, Tourette syndrome, intractable hiccups, nausea/vomiting (palliative)",
+          "contraindications": "**Parkinson disease, Lewy body dementia**, CNS depression/coma, QT prolongation or with QT-prolonging drugs, uncorrected hypokalaemia; caution elderly with dementia, epilepsy",
+          "moa": "Potent **D2 receptor antagonist**; little anticholinergic, antihistaminic or alpha-blocking activity",
+          "adverse": "**High EPS**: acute dystonia (oculogyric crisis, torticollis), akathisia, parkinsonism, **tardive dyskinesia**; **NMS**; hyperprolactinaemia; **QT prolongation / torsades** (IV); low sedation and hypotension",
+          "pregnancy": "Long experience, relatively safe; neonatal EPS/withdrawal if used near term. Lactation: acceptable with monitoring",
+          "exam": "**Acute dystonia** treated with IM **promethazine/diphenhydramine or benztropine/trihexyphenidyl**; akathisia with **propranolol**; NMS with **dantrolene/bromocriptine**; TD with **tetrabenazine/valbenazine** (anticholinergics worsen TD)"
+        },
+        {
+          "generic": "Chlorpromazine",
+          "class_form": "typical (low-potency) phenothiazine; tablets 25, 50, 100 mg, injection 25 mg/mL",
+          "brands": "Largactil (historical); many generics",
+          "dose": "Psychosis: 25 mg TDS or 75 mg at bedtime, increase to usual 75-300 mg/day (up to 1 g/day in severe cases). Intractable hiccups: 25-50 mg TDS-QID. IM: 25-50 mg deep IM (patient supine - hypotension)",
+          "indications": "Schizophrenia (rarely now), acute mania, **intractable hiccups**, nausea and vomiting, tetanus (adjunct), behavioural emergencies",
+          "contraindications": "CNS depression, bone marrow depression, phaeochromocytoma, narrow-angle glaucoma, BPH, epilepsy (lowers seizure threshold), Parkinson disease, hepatic impairment; alcohol/CNS depressants",
+          "moa": "**D2 antagonist** plus marked **muscarinic, H1 and alpha-1 blockade** (low potency, high side-effect breadth)",
+          "adverse": "**Sedation, postural hypotension** (alpha block), anticholinergic effects, **cholestatic jaundice**, **photosensitivity**, skin/corneal/lens pigmentation, agranulocytosis, weight gain, lowered seizure threshold, galactorrhoea; fewer EPS than haloperidol",
+          "pregnancy": "Use only if clearly needed; neonatal EPS/withdrawal. Lactation: drowsiness in infant - monitor",
+          "exam": "**First antipsychotic** (1952). Low potency = more sedation/autonomic effects, fewer EPS; high potency (haloperidol) = reverse. Thioridazine (phenothiazine) causes **retinal pigmentation** and QT"
+        },
+        {
+          "generic": "Risperidone",
+          "class_form": "atypical (benzisoxazole); tablets 0.5, 1, 2, 3, 4 mg, oral solution 1 mg/mL, long-acting injection 25/37.5/50 mg",
+          "brands": "Sizodon, Risdone, Risperdal",
+          "dose": "Schizophrenia: 2 mg/day, increase to **4-6 mg/day** in 1-2 doses (max 16 mg, rarely >8 mg). Mania: 2-6 mg/day. Elderly/renal: 0.5 mg BD. Autism irritability (child >=5 y, >=20 kg): 0.5 mg/day, titrate. Depot: 25-50 mg IM every 2 weeks",
+          "indications": "Schizophrenia, **acute mania**, bipolar maintenance, **irritability in autism**, conduct disorder, short-term aggression in Alzheimer dementia (caution)",
+          "contraindications": "Hypersensitivity; caution dementia-related psychosis (stroke, mortality), Parkinson disease, QT prolongation, diabetes, seizures; carbamazepine lowers, fluoxetine/paroxetine raise levels",
+          "moa": "**5-HT2A and D2 antagonist** (serotonin-dopamine antagonist, SDA); also alpha-1, alpha-2 and H1 block",
+          "adverse": "**Hyperprolactinaemia** (highest among SGAs: galactorrhoea, amenorrhoea, gynaecomastia), dose-related **EPS** (>6 mg), weight gain, metabolic effects, orthostatic hypotension, sedation",
+          "pregnancy": "Limited data; neonatal EPS/withdrawal near term. Lactation: present in milk - monitor",
+          "exam": "Most 'typical-like' atypical (EPS and prolactin rise at higher doses). Active metabolite **paliperidone** (9-hydroxy-risperidone) is marketed separately as depot"
+        },
+        {
+          "generic": "Olanzapine",
+          "class_form": "atypical (thienobenzodiazepine); tablets/MD tablets 2.5, 5, 7.5, 10, 15, 20 mg, injection 10 mg",
+          "brands": "Oleanz, Olimelt",
+          "dose": "Schizophrenia/mania: 10 mg OD (range 5-20 mg/day). Acute agitation: 10 mg IM (repeat after 2 h; max 30 mg/day; avoid with IM/IV BZD within 1 h). **CINV**: 5-10 mg OD for 3-4 days (with NK1 + 5-HT3 antagonist + dexamethasone)",
+          "indications": "Schizophrenia, **acute mania**, bipolar maintenance, agitation; with fluoxetine for bipolar/treatment-resistant depression; **chemotherapy-induced nausea and vomiting**; anorexia nervosa (off-label)",
+          "contraindications": "Known risk of narrow-angle glaucoma; caution diabetes/obesity/dyslipidaemia, elderly dementia, seizures, BPH, paralytic ileus; smoking lowers levels (CYP1A2 induction), fluvoxamine raises",
+          "moa": "Antagonist at **5-HT2A, D2**, also H1, M1-5, alpha-1 receptors (structurally related to clozapine)",
+          "adverse": "**Largest weight gain and metabolic syndrome** (with clozapine) - diabetes, dyslipidaemia; sedation, increased appetite, anticholinergic effects, raised liver enzymes; low EPS; depot pamoate: post-injection delirium/sedation syndrome",
+          "pregnancy": "Relatively more data than other SGAs; monitor gestational diabetes. Lactation: acceptable with infant monitoring",
+          "exam": "Clozapine-like structure **without agranulocytosis**. Monitor weight, waist, glucose, lipids (baseline, 3 months, yearly). Useful antiemetic in refractory CINV"
+        },
+        {
+          "generic": "Quetiapine",
+          "class_form": "atypical (dibenzothiazepine); tablets 25, 50, 100, 200, 300 mg, XR 50-400 mg",
+          "brands": "Qutipin, Seroquel",
+          "dose": "Schizophrenia: day 1: 50 mg, day 2: 100 mg, day 3: 200 mg, day 4: 300 mg (divided), usual 300-450 mg/day (max 750 mg). Mania: up to 800 mg/day. **Bipolar depression**: 300 mg at bedtime (XR/IR). Elderly: start 25 mg",
+          "indications": "Schizophrenia, mania, **bipolar depression**, bipolar maintenance, adjunct in major depression (XR), **psychosis in Parkinson disease** (low dose), delirium (off-label)",
+          "contraindications": "Strong CYP3A4 inhibitors (ketoconazole, ritonavir, clarithromycin); caution QT prolongation, elderly dementia, cataract, hepatic impairment, diabetes",
+          "moa": "Antagonist at **5-HT2A > D2** (low and transient D2 occupancy -> very low EPS), strong **H1** and alpha-1 block; metabolite norquetiapine inhibits NET",
+          "adverse": "**Sedation**, **orthostatic hypotension** (titrate), dizziness, weight gain, metabolic effects, dry mouth, QT prolongation, **cataract** (lens exam advised), hypothyroidism; misuse at low dose for sleep",
+          "pregnancy": "Limited data; use if benefit outweighs risk. Lactation: low levels - acceptable with monitoring",
+          "exam": "Lowest EPS and prolactin rise (with clozapine) - antipsychotic of choice in **Parkinson disease psychosis / Lewy body** (with clozapine, pimavanserin). Not a sleeping pill"
+        },
+        {
+          "generic": "Aripiprazole",
+          "class_form": "atypical 'third-generation' (dopamine partial agonist); tablets 5, 10, 15, 20, 30 mg, depot monthly injection",
+          "brands": "Arip MT, Abilify",
+          "dose": "Schizophrenia: 10-15 mg OD (max 30 mg). Mania: 15 mg OD (max 30 mg). Adjunct in depression: 2-5 mg, max 15 mg. Tourette/autism irritability (child): 2 mg/day, titrate. Halve dose with strong CYP2D6/3A4 inhibitors",
+          "indications": "Schizophrenia, mania, bipolar maintenance, **adjunct in major depression**, irritability in autism, **Tourette syndrome**; antipsychotic-induced hyperprolactinaemia (add-on)",
+          "contraindications": "Hypersensitivity; caution: elderly dementia, seizures, history of impulse-control or gambling problems, cardiovascular disease",
+          "moa": "**Partial agonist at D2** (acts as antagonist in hyperdopaminergic and agonist in hypodopaminergic states) and **5-HT1A**; antagonist at **5-HT2A**",
+          "adverse": "**Akathisia**, restlessness, insomnia, nausea, headache, **impulse-control disorders** (gambling, hypersexuality); **minimal weight gain, metabolic effects and prolactin rise** (prolactin may fall)",
+          "pregnancy": "Limited data; may reduce lactation (lowers prolactin). Use only if clearly needed",
+          "exam": "'Dopamine system stabiliser' - least metabolic and least prolactin-raising antipsychotic; activating (give in morning). Brexpiprazole and cariprazine are related partial agonists"
+        },
+        {
+          "generic": "Clozapine",
+          "class_form": "atypical (dibenzodiazepine) - reserve drug; tablets 25, 50, 100 mg",
+          "brands": "Sizopin, Lozapin",
+          "dose": "12.5 mg once or twice on day 1, then increase by 25-50 mg/day to **300-450 mg/day** in divided doses over 2-3 weeks (max 900 mg/day). If missed >48 h, re-titrate from 12.5 mg. Target level ~350 ng/mL",
+          "indications": "**Treatment-resistant schizophrenia** (failure of >=2 antipsychotics incl. 1 atypical, adequate dose/duration); **reduces suicidal behaviour** in schizophrenia; psychosis in Parkinson disease (low dose 6.25-50 mg)",
+          "contraindications": "History of **agranulocytosis**/bone marrow disorder, uncontrolled epilepsy, **myocarditis**/severe cardiac disease, paralytic ileus, severe hepatic/renal disease, alcoholic/toxic psychosis; avoid with carbamazepine (marrow), co-trimoxazole. Smoking lowers; ciprofloxacin/fluvoxamine raise levels (CYP1A2)",
+          "moa": "Weak **D2** (low occupancy), higher **D4** affinity, potent **5-HT2A**, M, H1, alpha-1 blockade; no EPS or tardive dyskinesia",
+          "adverse": "**Agranulocytosis (~0.8%)**, **seizures** (dose-related), **myocarditis/cardiomyopathy** (first 4-8 weeks), **sialorrhoea** (hypersalivation), severe **constipation/ileus**, weight gain, diabetes, sedation, orthostatic hypotension, fever, NMS",
+          "pregnancy": "Limited data; monitor glucose. **Lactation: avoid** (agranulocytosis/sedation in infant)",
+          "exam": "**ANC monitoring**: weekly for 18 weeks, then 2-weekly up to 1 year, then monthly. Most effective antipsychotic; only one proven to reduce suicide. Hypersalivation is paradoxical (anticholinergic drug)"
+        },
+        {
+          "generic": "Lithium carbonate",
+          "class_form": "mood stabiliser (monovalent cation); tablets 300 mg, SR 400/450 mg",
+          "brands": "Licab, Lithosun",
+          "dose": "Start 300 mg BD-TDS (or SR at night), adjust to serum level: **acute mania 0.8-1.2 mEq/L**, **maintenance 0.6-1.0 mEq/L** (0.4-0.8 elderly), measured **12 h after last dose**, 5-7 days after each dose change, then every 3 months. Toxicity >1.5 mEq/L",
+          "indications": "**Bipolar disorder - prophylaxis (DOC)** and acute mania, augmentation in treatment-resistant depression, **reduces suicide**; schizoaffective disorder; cluster headache prophylaxis",
+          "contraindications": "Severe renal impairment, cardiac disease (sick sinus), Brugada syndrome, untreated hypothyroidism, Addison disease, dehydration/**low-sodium diet**. **Raise level**: thiazides, ACE inhibitors/ARBs, **NSAIDs**, metronidazole, dehydration. **Lower level**: theophylline, caffeine, acetazolamide, osmotic diuretics",
+          "moa": "**Inhibits inositol monophosphatase** -> depletes inositol/PIP2 (inositol depletion hypothesis) and dampens second-messenger signalling; inhibits **GSK-3beta**; neuroprotective",
+          "adverse": "Fine **tremor** (propranolol), **polyuria/polydipsia - nephrogenic diabetes insipidus** (amiloride), **hypothyroidism** and goitre, weight gain, acne, psoriasis flare, leukocytosis, **hypercalcaemia (hyperparathyroidism)**, T-wave flattening, CKD with long use. **Toxicity**: coarse tremor, vomiting, diarrhoea, ataxia, dysarthria, confusion, seizures, arrhythmia",
+          "pregnancy": "**Ebstein anomaly** (tricuspid valve; absolute risk low) - avoid in 1st trimester if possible; fetal echo if used; levels change around delivery. Lactation: generally avoid (infant toxicity)",
+          "exam": "Narrow therapeutic index; renally handled like sodium (Na+ depletion -> Li retention). Toxicity treatment: stop drug, IV saline, **haemodialysis** (not activated charcoal - does not bind). Check RFT, TFT, calcium before and 6-monthly"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Agranulocytosis: **clozapine** (also mirtazapine, carbamazepine). Max weight gain: **olanzapine, clozapine**. Max prolactin: **risperidone** (and typicals). Least metabolic: **aripiprazole**. Max QT: thioridazine, IV haloperidol, ziprasidone. Parkinson psychosis: **quetiapine/clozapine/pimavanserin**. Treatment-resistant schizophrenia: **clozapine**. Lithium: Ebstein anomaly, nephrogenic DI (treat with amiloride), hypothyroidism."
+    },
+    {
+      "title": "Antiparkinsonian drugs",
+      "disease": "Parkinson disease, drug-induced parkinsonism, restless legs syndrome",
+      "intro": "Parkinson disease = loss of **dopaminergic neurons of substantia nigra** (pars compacta) -> relative excess of striatal acetylcholine. Cardinal features: bradykinesia, rest tremor, rigidity, postural instability (TRAP). Strategy: **restore dopamine** (levodopa, agonists, MAO-B or COMT inhibitors) or **reduce cholinergic activity** (anticholinergics). Young patients: start with dopamine agonist/MAO-B inhibitor to delay levodopa motor complications; elderly: levodopa first. Drug-induced parkinsonism (antipsychotics, metoclopramide, flunarizine) is treated with anticholinergics, NOT levodopa.",
+      "hindi": "Parkinson में दिमाग में dopamine कम और acetylcholine ज़्यादा हो जाता है। Levodopa सबसे असरदार दवा है, पर खाने के protein के साथ इसका असर घटता है - खाने से 30-60 मिनट पहले दें।",
+      "drugs": [
+        {
+          "generic": "Levodopa + Carbidopa",
+          "class_form": "dopamine precursor + peripheral dopa-decarboxylase inhibitor; tablets 100/10, 100/25, 250/25 mg (levodopa/carbidopa), CR 200/50 mg",
+          "brands": "Syndopa, Tidomet, Sinemet",
+          "dose": "Start 100/25 mg half to 1 tablet TDS, increase by 1/2-1 tablet every few days; usual **300-800 mg levodopa/day** in 3-6 divided doses (max ~1.5-2 g). Carbidopa at least **70-100 mg/day** to prevent nausea. Take **30-60 min before meals**",
+          "indications": "**Parkinson disease (most effective symptomatic drug)**, especially in elderly; dopa-responsive dystonia; restless legs (limited due to augmentation)",
+          "contraindications": "**Non-selective MAOIs** (stop 14 days before - hypertensive crisis), **narrow-angle glaucoma**, suspicious skin lesions/**melanoma history**, severe psychosis. Interactions: **antipsychotics, metoclopramide** (antagonise), **pyridoxine** (enhances peripheral decarboxylation of levodopa given alone), iron and high-protein meals reduce absorption",
+          "moa": "Levodopa crosses BBB (large neutral amino acid transporter) and is converted by **dopa decarboxylase** to dopamine in striatum. **Carbidopa** inhibits peripheral DDC (does not cross BBB) -> reduces levodopa dose ~75% and peripheral effects",
+          "adverse": "Nausea, vomiting, **postural hypotension**, cardiac arrhythmia; long-term **motor fluctuations** (wearing-off, **on-off phenomenon**) and **peak-dose dyskinesias** (after 5-10 years); hallucinations, psychosis, impulse-control disorders, red-brown urine/sweat",
+          "pregnancy": "Limited data; use only if needed. Lactation: suppresses prolactin/lactation - avoid",
+          "exam": "Does **not slow disease progression**. On-off and dyskinesias managed with dose fractionation, COMT inhibitor (entacapone), amantadine (dyskinesia). Abrupt stop -> NMS-like syndrome. Benserazide = other DDC inhibitor (Madopar)"
+        },
+        {
+          "generic": "Pramipexole / Ropinirole",
+          "class_form": "non-ergot dopamine D2/D3 agonists; pramipexole tablets 0.125, 0.25, 0.5, 1 mg (as salt), ER; ropinirole tablets 0.25, 0.5, 1, 2 mg, PR 2-8 mg",
+          "brands": "Ropark, Requip (ropinirole); pramipexole: many generics (Mirapex internationally)",
+          "dose": "Pramipexole: 0.125 mg TDS, double weekly to 0.5-1.5 mg TDS (salt; max 4.5 mg/day); RLS 0.125 mg 2-3 h before bedtime (max 0.75 mg). Ropinirole: 0.25 mg TDS, increase weekly; usual 3-9 mg/day (max 24 mg/day); RLS 0.25 mg at night (max 4 mg)",
+          "indications": "**Early Parkinson disease (young patients)** as monotherapy to delay levodopa; adjunct to levodopa in fluctuations; **restless legs syndrome**",
+          "contraindications": "Severe psychosis, severe cardiovascular disease; pramipexole: dose-adjust in **renal** impairment (renally excreted); ropinirole: hepatic, **CYP1A2 inhibitors** (ciprofloxacin, fluvoxamine) raise levels; dopamine antagonists reduce effect",
+          "moa": "Directly stimulate post-synaptic **D2/D3 receptors** in striatum - do not need conversion by degenerating neurons; longer t1/2 than levodopa (less fluctuation)",
+          "adverse": "Nausea, **sudden sleep attacks** (warn drivers), **impulse-control disorders** (gambling, hypersexuality, shopping, binge eating), hallucinations, confusion in elderly, ankle oedema, orthostatic hypotension; **augmentation** in RLS",
+          "pregnancy": "Insufficient data - avoid. Lactation: inhibits lactation - avoid",
+          "exam": "Ergot agonists (bromocriptine, cabergoline, pergolide) cause **fibrosis** (valvular, pulmonary, retroperitoneal) - non-ergots preferred. Ask about gambling/impulse control at every visit"
+        },
+        {
+          "generic": "Rasagiline",
+          "class_form": "selective irreversible MAO-B inhibitor; tablets 0.5, 1 mg",
+          "brands": "Rasalect, Azilect",
+          "dose": "1 mg OD (monotherapy or adjunct). 0.5 mg OD with ciprofloxacin/other CYP1A2 inhibitors or mild hepatic impairment",
+          "indications": "Early Parkinson disease monotherapy (mild symptoms); **adjunct to levodopa** to reduce 'off' time (wearing-off)",
+          "contraindications": "**Pethidine, tramadol, methadone, dextromethorphan**, other MAOIs, St John's wort (serotonin syndrome); moderate-severe hepatic impairment; caution SSRIs/SNRIs/TCAs; sympathomimetics (nasal decongestants)",
+          "moa": "Irreversibly inhibits **MAO-B** -> reduces breakdown of striatal dopamine; metabolite aminoindan (**no amphetamine metabolites**)",
+          "adverse": "Headache, arthralgia, dyspepsia, depression; with levodopa: dyskinesia, orthostatic hypotension, hallucinations; possible melanoma (skin checks)",
+          "pregnancy": "Insufficient data - avoid. Lactation: may inhibit prolactin - avoid",
+          "exam": "**Selegiline** is metabolised to **amphetamine/methamphetamine** (insomnia) - rasagiline is not. MAO-B selective at usual dose so **cheese reaction** is unlikely. Possible (unproven) neuroprotection - ADAGIO trial"
+        },
+        {
+          "generic": "Trihexyphenidyl (Benzhexol)",
+          "class_form": "central anticholinergic; tablets 2 mg",
+          "brands": "Pacitane",
+          "dose": "1 mg on day 1, increase by 2 mg every 3-5 days to **2 mg TDS** (usual 6-10 mg/day; max 15 mg). Drug-induced EPS: 2-5 mg/day in divided doses",
+          "indications": "**Drug-induced parkinsonism** and **acute dystonia** due to antipsychotics (DOC), tremor-predominant Parkinson disease in young patients, dystonia",
+          "contraindications": "**Narrow-angle glaucoma**, **BPH/urinary retention**, GI obstruction, myasthenia gravis, **elderly / dementia** (confusion); **tardive dyskinesia** (worsens)",
+          "moa": "Blocks central **muscarinic (M1)** receptors in the striatum, restoring dopamine-acetylcholine balance; mainly reduces **tremor and rigidity** (little effect on bradykinesia)",
+          "adverse": "Dry mouth, constipation, urinary retention, blurred vision, tachycardia; **confusion, hallucinations, memory impairment** (elderly); **euphoria and misuse**",
+          "pregnancy": "Limited data - avoid unless essential. Lactation: may reduce milk - avoid",
+          "exam": "Anticholinergics: **effective for drug-induced parkinsonism, NOT for tardive dyskinesia** (worsens). Avoid in elderly - Beers criteria. Others: benztropine, procyclidine, biperiden"
+        },
+        {
+          "generic": "Amantadine",
+          "class_form": "NMDA antagonist / dopamine releaser (also antiviral); capsules/tablets 100 mg",
+          "brands": "Amantrel; many generics",
+          "dose": "100 mg OD for 1 week, then 100 mg BD (max 400 mg/day). Reduce dose in renal impairment (CrCl <50: 100 mg OD or alternate days); avoid if CrCl <15",
+          "indications": "Early mild Parkinson disease, **levodopa-induced dyskinesia** (best evidence among oral drugs), drug-induced EPS; influenza A (**obsolete** due to resistance); fatigue in multiple sclerosis (off-label)",
+          "contraindications": "**Severe renal impairment** (renally excreted), epilepsy, history of gastric ulcer, narrow-angle glaucoma; caution heart failure, psychosis; anticholinergics (additive confusion)",
+          "moa": "**NMDA glutamate receptor antagonist**; enhances **dopamine release** and inhibits its reuptake; weak anticholinergic. Antiviral: blocks influenza A **M2 ion channel** (uncoating)",
+          "adverse": "**Livedo reticularis**, **ankle oedema**, insomnia, dizziness, hallucinations, confusion, seizures; withdrawal can cause NMS-like syndrome",
+          "pregnancy": "Teratogenic in animals - avoid. Lactation: avoid",
+          "exam": "Livedo reticularis + ankle oedema = amantadine. Only antiparkinsonian drug that **reduces dyskinesia**. Rimantadine/amantadine no longer recommended for influenza"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "**Carbidopa** inhibits peripheral DDC; **entacapone/tolcapone** inhibit COMT (tolcapone hepatotoxic); **selegiline/rasagiline** inhibit MAO-B. Drug-induced parkinsonism: **anticholinergics** (not levodopa). Levodopa with pyridoxine (vitamin B6) - reduced efficacy when given without carbidopa. **Apomorphine** SC for rescue in 'off' episodes. Psychosis in PD: quetiapine/clozapine/pimavanserin (never haloperidol)."
+    },
+    {
+      "title": "Antimigraine and antivertigo drugs",
+      "disease": "Migraine (acute attack and prophylaxis), cluster headache, vertigo, Meniere disease, motion sickness",
+      "intro": "**Acute migraine**: mild-moderate - paracetamol, aspirin, ibuprofen, naproxen +/- antiemetic (metoclopramide/domperidone); moderate-severe - **triptans**. Avoid using acute drugs >10-15 days/month (**medication-overuse headache**). **Prophylaxis** if >=4 attacks/month or disabling attacks: **propranolol, flunarizine, topiramate, amitriptyline**, valproate; newer CGRP monoclonal antibodies (erenumab). Ergotamine is now rarely used (ergotism, vasospasm). **Vertigo**: vestibular suppressants (cinnarizine, prochlorperazine, promethazine) only short term - they delay central compensation; betahistine for Meniere disease. BPPV is treated with Epley manoeuvre, not drugs.",
+      "hindi": "माइग्रेन के तेज़ दर्द में sumatriptan दें; महीने में 4 या ज़्यादा दौरे हों तो रोकथाम के लिए propranolol या flunarizine रोज़ दें। चक्कर (vertigo) की दवाएँ लंबे समय तक न दें।",
+      "drugs": [
+        {
+          "generic": "Sumatriptan",
+          "class_form": "triptan (5-HT1B/1D agonist); tablets 25, 50, 100 mg, nasal spray 10/20 mg, SC injection 6 mg",
+          "brands": "Suminat, Imitrex",
+          "dose": "Oral: **50-100 mg at onset of headache**; if headache recurs, repeat after at least 2 h (max 300 mg/day per label; usually 200 mg). SC: 6 mg (max 12 mg/day). Nasal: 10-20 mg (max 40 mg/day). Not more than ~10 days/month",
+          "indications": "**Acute migraine** with or without aura (moderate-severe or NSAID failure); **cluster headache** (SC/nasal - fastest)",
+          "contraindications": "**Ischaemic heart disease**, Prinzmetal angina, previous MI, **uncontrolled hypertension**, stroke/TIA, peripheral vascular disease, hemiplegic/basilar (brainstem) migraine, severe hepatic impairment; **ergotamine within 24 h**, MAOI within 2 weeks; caution SSRIs/SNRIs (serotonin syndrome)",
+          "moa": "Agonist at **5-HT1B** (constricts dilated cranial vessels) and **5-HT1D** (inhibits release of **CGRP** and substance P from trigeminal nerve endings - blocks neurogenic inflammation)",
+          "adverse": "'Triptan sensations' - tingling, warmth, **chest/throat tightness**, flushing, dizziness, fatigue; rarely coronary vasospasm, MI, arrhythmia; medication-overuse headache",
+          "pregnancy": "Registry data reasonably reassuring; may be used if needed. Lactation: acceptable (some advise withholding feeds for 12 h)",
+          "exam": "Triptans are for ACUTE attacks only, **not prophylaxis**; not effective if taken during aura - take at onset of headache. Give with antiemetic (metoclopramide also improves gastric absorption). Gepants (rimegepant) and lasmiditan are triptan alternatives in CVD"
+        },
+        {
+          "generic": "Propranolol (migraine prophylaxis)",
+          "class_form": "non-selective beta-blocker; tablets 10, 20, 40, 80 mg, SR 40/80 mg",
+          "brands": "Ciplar, Inderal",
+          "dose": "Prophylaxis: 40 mg BD-TDS (or SR 40-80 mg OD), increase to **80-160 mg/day** (max 240 mg). Assess benefit after 6-8 weeks; continue 6-12 months then taper",
+          "indications": "**Migraine prophylaxis (first-line)**, especially with hypertension, anxiety or essential tremor; also performance anxiety, essential tremor, thyrotoxicosis, portal hypertension",
+          "contraindications": "**Asthma/COPD**, sinus bradycardia, 2nd/3rd degree heart block, decompensated heart failure, cardiogenic shock, severe PVD, Prinzmetal angina; **masks hypoglycaemia** in diabetics; verapamil/diltiazem (heart block). Avoid combining with rizatriptan without dose reduction",
+          "moa": "Blocks beta-1 and beta-2 receptors; mechanism in migraine uncertain - may stabilise vascular tone, reduce cortical spreading depression and central noradrenergic activity",
+          "adverse": "Fatigue, bradycardia, **cold extremities**, bronchospasm, vivid dreams, depression, erectile dysfunction, exercise intolerance; abrupt withdrawal -> rebound angina/tachycardia",
+          "pregnancy": "Can be used (IUGR, neonatal bradycardia/hypoglycaemia - monitor). Lactation: compatible",
+          "exam": "Beta-blockers with **intrinsic sympathomimetic activity** (pindolol, acebutolol) are NOT effective in migraine prophylaxis. Metoprolol, timolol also used"
+        },
+        {
+          "generic": "Flunarizine (migraine prophylaxis)",
+          "class_form": "non-selective calcium channel blocker with H1-antihistamine action (difluoro-derivative of cinnarizine); tablets 5, 10 mg",
+          "brands": "Sibelium, many generics",
+          "dose": "**5-10 mg once daily at bedtime** (5 mg in patients >65 y). Review after 2 months; if response, give 5 days/week or take 2-day weekly drug holiday; maximum continuous course ~6 months",
+          "indications": "**Migraine prophylaxis** (widely used in India, including children), vestibular vertigo (adjunct)",
+          "contraindications": "**History of depression**, pre-existing **Parkinson disease or other EPS**; caution elderly; additive sedation with alcohol/hypnotics",
+          "moa": "Blocks Ca2+ entry (T-type and others) into neurons and smooth muscle - prevents cellular Ca2+ overload; **H1 antagonism**; weak D2 block",
+          "adverse": "**Drowsiness**, **weight gain** (increased appetite), **depression**, **extrapyramidal symptoms / drug-induced parkinsonism** (elderly, long use), galactorrhoea",
+          "pregnancy": "Insufficient data - avoid. Lactation: avoid",
+          "exam": "Not approved in US. Weight gain + depression + EPS = flunarizine. Prefer in a thin patient with insomnia; avoid in depressed or obese patient"
+        },
+        {
+          "generic": "Topiramate (migraine prophylaxis; cross-ref Antiepileptics)",
+          "class_form": "AED; tablets 25, 50, 100 mg",
+          "brands": "Topamac",
+          "dose": "25 mg at night, increase by 25 mg weekly to **50 mg BD** (100 mg/day); some need up to 200 mg/day. Assess after 8-12 weeks",
+          "indications": "**Episodic and chronic migraine prophylaxis**, especially in **obese** patients; idiopathic intracranial hypertension (adjunct)",
+          "contraindications": "Renal stones, angle-closure glaucoma, metabolic acidosis, pregnancy (cleft lip/palate) - see Antiepileptics section",
+          "moa": "Na+ channel block, GABA-A enhancement, AMPA/kainate block, carbonic anhydrase inhibition - reduces cortical hyperexcitability",
+          "adverse": "Paraesthesia (most common), cognitive slowing, **weight loss**, kidney stones, acute glaucoma",
+          "pregnancy": "Avoid; ensure effective contraception (reduces OCP efficacy at higher doses)",
+          "exam": "Best prophylaxis choice for an overweight migraineur; propranolol for hypertensive; amitriptyline for one with insomnia/depression/tension headache"
+        },
+        {
+          "generic": "Betahistine",
+          "class_form": "histamine analogue; tablets 8, 16, 24 mg",
+          "brands": "Vertin, Serc",
+          "dose": "**8-16 mg TDS** or 24 mg BD with meals (max 48 mg/day). Benefit may take several weeks; continue 2-3 months and review",
+          "indications": "**Meniere disease** (vertigo, tinnitus, hearing loss) - reduces frequency of attacks; vestibular vertigo",
+          "contraindications": "**Phaeochromocytoma**; caution **active peptic ulcer**, **bronchial asthma**, urticaria; antihistamines antagonise effect",
+          "moa": "Weak **H1 agonist** and strong **H3 antagonist** -> improves inner-ear (stria vascularis) microcirculation, reduces endolymphatic pressure, and modulates vestibular nuclei",
+          "adverse": "Nausea, dyspepsia, headache, rash/pruritus; **not sedating**",
+          "pregnancy": "Insufficient data - avoid. Lactation: avoid",
+          "exam": "Antivertigo drug that does **NOT sedate** and does not impair vestibular compensation (unlike cinnarizine, promethazine). Meniere disease: also salt restriction, diuretics"
+        },
+        {
+          "generic": "Cinnarizine",
+          "class_form": "piperazine antihistamine with calcium channel blocking action; tablets 25, 75 mg",
+          "brands": "Stugeron",
+          "dose": "Vertigo/Meniere: **25 mg TDS** (max 225 mg/day per some labels; usual up to 75 mg TDS). Motion sickness: 30 mg 2 h before travel, then 15 mg every 8 h during journey (child 5-12 y: half adult dose)",
+          "indications": "Vestibular vertigo, nausea and vomiting of **Meniere disease**, **motion sickness**; peripheral vascular disease (older use)",
+          "contraindications": "**Parkinson disease**, porphyria; caution hepatic/renal impairment, elderly; additive sedation with alcohol and CNS depressants",
+          "moa": "**H1 antagonist** with anticholinergic action plus **Ca2+ channel blockade** in vestibular hair cells -> suppresses vestibular stimulation",
+          "adverse": "**Drowsiness**, weight gain, dry mouth, GI upset; long-term use in elderly -> **drug-induced parkinsonism / EPS**, depression",
+          "pregnancy": "Avoid unless essential. Lactation: avoid",
+          "exam": "Vestibular sedatives should be used **short term only** (they delay central vestibular compensation). Cinnarizine and flunarizine are common causes of drug-induced parkinsonism in Indian elderly"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Triptans contraindicated in **IHD and uncontrolled hypertension**. Migraine prophylaxis drugs: **propranolol, flunarizine, topiramate, amitriptyline, valproate**, CGRP mAbs. Cluster headache: acute - **100% oxygen**, SC sumatriptan; prophylaxis - **verapamil**. Ergotamine: risk of ergotism; never combine with triptans. Motion sickness DOC: **hyoscine (scopolamine)** patch; antihistamines (promethazine, cinnarizine)."
+    },
+    {
+      "title": "Anti-dementia drugs and anticholinesterases (myasthenia gravis)",
+      "disease": "Alzheimer disease, Parkinson disease dementia, myasthenia gravis, reversal of neuromuscular block, paralytic ileus, urinary retention",
+      "intro": "**Alzheimer disease**: loss of cholinergic neurons (nucleus basalis of Meynert) and glutamate excitotoxicity. **Cholinesterase inhibitors** (donepezil, rivastigmine, galantamine) for mild-moderate-severe disease; **memantine** for moderate-severe (can combine). They give modest symptomatic benefit and **do not stop disease progression**; newer anti-amyloid antibodies (lecanemab, donanemab) are disease-modifying but not widely available. **Myasthenia gravis**: autoantibodies against nicotinic ACh receptors at the NMJ; **pyridostigmine** for symptoms, plus immunosuppression (prednisolone, azathioprine), thymectomy, IVIG/plasmapheresis for crisis. Quaternary anticholinesterases (neostigmine, pyridostigmine) **do not cross the BBB**.",
+      "hindi": "Alzheimer में acetylcholine बढ़ाने वाली दवाएँ (donepezil) केवल याददाश्त के लक्षण थोड़ा सुधारती हैं, बीमारी नहीं रोकतीं। Myasthenia gravis में pyridostigmine मुख्य दवा है; ज़्यादा डोज़ से भी कमज़ोरी (cholinergic crisis) हो सकती है।",
+      "drugs": [
+        {
+          "generic": "Donepezil",
+          "class_form": "reversible centrally acting AChE inhibitor (piperidine); tablets 5, 10, 23 mg, MD tablets",
+          "brands": "Donep, Aricept",
+          "dose": "**5 mg once daily at bedtime** for 4-6 weeks, then **10 mg OD** (23 mg OD for moderate-severe after >=3 months on 10 mg, where available). Give in morning if insomnia/vivid dreams",
+          "indications": "**Alzheimer disease** (mild, moderate, severe), Lewy body dementia, Parkinson disease dementia, vascular/mixed dementia (off-label)",
+          "contraindications": "Hypersensitivity to piperidine derivatives. Caution: **sick sinus syndrome, bradycardia, AV block**, **peptic ulcer** (or NSAID use), asthma/COPD, seizures, urinary outflow obstruction; anticholinergic drugs oppose effect; succinylcholine effect prolonged",
+          "moa": "Selective, reversible inhibition of **acetylcholinesterase** in brain -> increases ACh in cortical synapses; long t1/2 (~70 h) allows once-daily dosing",
+          "adverse": "**Nausea, vomiting, diarrhoea**, anorexia, weight loss, **insomnia/vivid dreams**, muscle cramps, fatigue, **bradycardia, syncope**, urinary incontinence",
+          "pregnancy": "Not applicable usually; no data - avoid. Lactation: avoid",
+          "exam": "Most used anti-dementia drug; once daily, few interactions. Check pulse/ECG (bradycardia, syncope) - falls in elderly. Effect: modest improvement in cognition/ADL"
+        },
+        {
+          "generic": "Memantine",
+          "class_form": "NMDA receptor antagonist; tablets 5, 10, 20 mg, ER 7-28 mg",
+          "brands": "Admenta, Namenda",
+          "dose": "5 mg OD, increase by 5 mg weekly to **10 mg BD or 20 mg OD** (week 4). Renal (CrCl 5-29 mL/min): max 10 mg/day (5 mg BD)",
+          "indications": "**Moderate to severe Alzheimer disease** (monotherapy or with donepezil); vascular dementia (off-label)",
+          "contraindications": "Hypersensitivity; severe renal impairment (dose reduce); caution epilepsy, recent MI, uncontrolled hypertension; drugs that alkalinise urine (acetazolamide, sodium bicarbonate) reduce clearance; other NMDA antagonists (amantadine, ketamine, dextromethorphan) - psychosis risk",
+          "moa": "**Uncompetitive, low-affinity, voltage-dependent NMDA receptor (open-channel) blocker** -> blocks tonic pathological glutamate (excitotoxicity) while allowing physiological transmission",
+          "adverse": "Dizziness, headache, **constipation**, somnolence, hypertension, confusion, hallucinations; generally well tolerated (few GI effects)",
+          "pregnancy": "No data - avoid. Lactation: avoid",
+          "exam": "Structural analogue of **amantadine**; excreted unchanged by kidneys. Combination with donepezil common in moderate-severe AD"
+        },
+        {
+          "generic": "Rivastigmine",
+          "class_form": "pseudo-irreversible (carbamate) AChE + BuChE inhibitor; capsules 1.5, 3, 4.5, 6 mg, transdermal patch 4.6, 9.5, 13.3 mg/24 h",
+          "brands": "Exelon; many generics",
+          "dose": "Oral: 1.5 mg BD **with food**, increase by 1.5 mg BD every 2 weeks to **3-6 mg BD** (max 12 mg/day). Patch: 4.6 mg/24 h, after 4 weeks 9.5 mg/24 h (max 13.3 mg/24 h). If interrupted >3 days, restart at lowest dose",
+          "indications": "Mild-moderate **Alzheimer disease**, **Parkinson disease dementia** (licensed); Lewy body dementia",
+          "contraindications": "Hypersensitivity to carbamates, previous patch allergic contact dermatitis; caution sick sinus/conduction defects, peptic ulcer, asthma/COPD, seizures, low body weight (<50 kg)",
+          "moa": "Inhibits both **acetylcholinesterase and butyrylcholinesterase**; carbamylated enzyme recovers slowly ('pseudo-irreversible'); metabolised by cholinesterases, **not CYP450**",
+          "adverse": "**GI effects most marked** with oral (nausea, vomiting, anorexia, weight loss) - patch reduces them; dizziness, bradycardia, worsening tremor in PD, patch-site erythema",
+          "pregnancy": "No data - avoid. Lactation: avoid",
+          "exam": "Only cholinesterase inhibitor available as **transdermal patch** and licensed for **PD dementia**; minimal drug interactions (no CYP metabolism)"
+        },
+        {
+          "generic": "Pyridostigmine",
+          "class_form": "quaternary carbamate AChE inhibitor; tablets 60 mg, SR 180 mg",
+          "brands": "Mestinon; many generics",
+          "dose": "Myasthenia: **30-60 mg every 4-6 h** while awake, titrate to response (usual 60 mg 3-5 times daily; rarely >360 mg/day; label max up to 1.2 g/day). SR 180 mg at bedtime for morning weakness. Give 30-60 min before meals (chewing/swallowing)",
+          "indications": "**Myasthenia gravis - symptomatic treatment (DOC)**; reversal of non-depolarising neuromuscular block (less used); Lambert-Eaton syndrome (adjunct); pre-treatment against nerve agent (soman) in military; orthostatic hypotension (off-label)",
+          "contraindications": "**Mechanical intestinal or urinary obstruction**, peritonitis; caution **bronchial asthma**, bradycardia/AV block, recent MI, epilepsy, peptic ulcer, Parkinsonism; drugs that worsen MG (aminoglycosides, fluoroquinolones, magnesium, beta-blockers, macrolides)",
+          "moa": "**Reversible carbamylation of acetylcholinesterase** -> increased ACh at nicotinic NMJ (and muscarinic sites); quaternary - **does not cross BBB**; longer duration (3-6 h) than neostigmine",
+          "adverse": "**Muscarinic**: abdominal cramps, diarrhoea, salivation, sweating, lacrimation, bronchorrhoea, bradycardia (counter with glycopyrrolate/atropine); nicotinic: fasciculations, cramps; overdose -> **cholinergic crisis** (weakness resembling myasthenic crisis)",
+          "pregnancy": "**Drug of choice for MG in pregnancy** (no teratogenicity); avoid IV anticholinesterases near term (uterine contractions). Lactation: compatible",
+          "exam": "Myasthenic crisis vs cholinergic crisis - historically differentiated by **edrophonium (Tensilon) test** (improves myasthenic crisis); now ice-pack test, anti-AChR/MuSK antibodies, repetitive nerve stimulation. Pyridostigmine is longer-acting and better tolerated than neostigmine"
+        },
+        {
+          "generic": "Neostigmine",
+          "class_form": "quaternary carbamate AChE inhibitor; injection 0.5 mg/mL, tablets 15 mg",
+          "brands": "Myostigmin; many generics",
+          "dose": "**Reversal of non-depolarising NMB**: 0.04-0.07 mg/kg IV (max 5 mg) with **glycopyrrolate 0.2 mg per 1 mg neostigmine** (or atropine 0.6-1.2 mg). MG: 15-30 mg orally every 2-4 h, or 0.5-2.5 mg IM/SC. Post-op urinary retention/paralytic ileus: 0.5-2.5 mg SC/IM. Cobra/krait bite (Indian protocol): neostigmine with atropine pre-treatment, 'neostigmine test' then repeat doses if response",
+          "indications": "**Reversal of non-depolarising neuromuscular blockers** (vecuronium, atracurium), myasthenia gravis (diagnosis/treatment), **post-operative paralytic ileus and urinary retention**, acute colonic pseudo-obstruction (Ogilvie), **neurotoxic snake bite** (adjunct to ASV)",
+          "contraindications": "**Mechanical GI/urinary obstruction**, peritonitis, **depolarising block (succinylcholine)** - worsens phase I block; caution asthma, bradycardia, recent MI, epilepsy, hyperthyroidism",
+          "moa": "Reversibly inhibits **AChE** (carbamylation) + **direct agonist action on nicotinic NM receptors**; quaternary - no CNS action; duration 2-4 h",
+          "adverse": "Bradycardia, bronchospasm, salivation, sweating, abdominal cramps, diarrhoea, increased bronchial secretions; overdose - cholinergic crisis",
+          "pregnancy": "Short-term use acceptable; IV may induce uterine contractions near term. Lactation: compatible",
+          "exam": "Always co-administer **glycopyrrolate/atropine** to block muscarinic effects during NMB reversal. **Sugammadex** reverses rocuronium/vecuronium by encapsulation. For atropine/datura poisoning use **physostigmine** (tertiary, crosses BBB), not neostigmine"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Tertiary anticholinesterases (physostigmine, donepezil, rivastigmine, galantamine) **cross BBB**; quaternary (neostigmine, pyridostigmine, edrophonium) do **not**. **Edrophonium** = shortest acting (Tensilon test). Organophosphates = **irreversible** AChE inhibitors (phosphorylation; 'ageing'). Galantamine also allosterically potentiates nicotinic receptors. Drugs that worsen MG: aminoglycosides, FQs, macrolides, Mg sulphate, beta-blockers, D-penicillamine (induces MG)."
+    },
+    {
+      "title": "Drugs for alcohol and opioid dependence; antidotes in poisoning",
+      "disease": "Alcohol use disorder, Wernicke encephalopathy, opioid dependence and overdose, acute poisoning",
+      "intro": "**Alcohol dependence**: (1) **detoxification** with long-acting BZD (diazepam/chlordiazepoxide; lorazepam if liver disease) + **thiamine**; (2) **relapse prevention**: disulfiram (aversive, needs motivated patient and supervision), naltrexone and acamprosate (anti-craving), topiramate/baclofen (off-label); plus counselling. **Opioid dependence**: detox with buprenorphine or clonidine; maintenance with **buprenorphine (+naloxone) or methadone** (opioid substitution therapy, OST centres under NACO/national programme); naltrexone for abstinence maintenance. **Poisoning general measures**: ABC, decontamination (activated charcoal 1 g/kg within 1 h for adsorbable poisons; gastric lavage only selected cases), enhanced elimination, specific antidotes.",
+      "hindi": "शराब छुड़ाने में disulfiram लेने के बाद शराब पीने पर उल्टी, घबराहट और लाली (aversion) होती है। कीटनाशक (organophosphate) ज़हर में atropine तब तक दें जब तक छाती साफ, नाड़ी >80 और पुतलियाँ सामान्य न हों।",
+      "drugs": [
+        {
+          "generic": "Disulfiram",
+          "class_form": "aldehyde dehydrogenase inhibitor (aversive agent); tablets 250, 500 mg",
+          "brands": "Many generics (Antabuse internationally)",
+          "dose": "Start at least **24 h after last drink**: 500 mg OD (morning) for 1-2 weeks, then maintenance **125-500 mg (usually 250 mg) OD**; under supervision of a family member. Effect persists up to 14 days after last dose",
+          "indications": "Maintenance of abstinence in **motivated** alcohol-dependent patients (adjunct to counselling)",
+          "contraindications": "**Alcohol intoxication** or recent intake, ischaemic heart disease, heart failure, history of CVA, **psychosis**, severe liver disease, pregnancy; patient unaware of therapy. Avoid alcohol in any form (cough syrups, tonics, mouthwash, sauces). Interactions: **metronidazole** (psychosis), warfarin, phenytoin (inhibits metabolism), isoniazid",
+          "moa": "**Irreversibly inhibits aldehyde dehydrogenase** -> acetaldehyde accumulates after alcohol -> **disulfiram-ethanol reaction** (flushing, throbbing headache, nausea, vomiting, sweating, palpitations, hypotension); also inhibits dopamine beta-hydroxylase",
+          "adverse": "Drowsiness, **metallic/garlic taste**, halitosis, headache, **hepatotoxicity**, peripheral/optic neuropathy, psychosis; severe reaction with alcohol -> arrhythmia, shock, death",
+          "pregnancy": "Contraindicated (possible limb defects). Lactation: avoid",
+          "exam": "**Disulfiram-like reaction**: metronidazole, tinidazole, cefoperazone/cefotetan (NMTT side chain), chlorpropamide, griseofulvin, procarbazine, ketoconazole. Fomepizole/ethanol compete at alcohol dehydrogenase (not ALDH)"
+        },
+        {
+          "generic": "Naltrexone",
+          "class_form": "long-acting oral opioid antagonist; tablets 25, 50 mg (IM depot 380 mg internationally)",
+          "brands": "Naltima, Nodict",
+          "dose": "Alcohol dependence: **50 mg OD** for 3-6 months or longer (start 25 mg for first day). Opioid dependence: start only after **7-10 days opioid-free** (negative urine screen +/- naloxone challenge), 25 mg then 50 mg OD (or 100-150 mg three times a week). Depot: 380 mg IM monthly",
+          "indications": "**Alcohol dependence** (reduces craving and heavy drinking), **opioid dependence** (relapse prevention after detox); off-label: impulse-control disorders, obesity (with bupropion)",
+          "contraindications": "**Current opioid use / dependence** (precipitates acute withdrawal), need for opioid analgesics, **acute hepatitis or liver failure**, positive opioid urine screen",
+          "moa": "Competitive **mu (>kappa) opioid receptor antagonist**; orally effective with long action (active metabolite 6-beta-naltrexol); blocks opioid euphoria and alcohol-induced mesolimbic dopamine (reward) release",
+          "adverse": "Nausea, headache, dizziness, fatigue, insomnia, **dose-related hepatotoxicity**; risk of **fatal overdose** if opioids used after stopping (loss of tolerance) or in trying to overcome blockade",
+          "pregnancy": "Limited data; generally avoid (opioid-dependent pregnant women - buprenorphine/methadone). Lactation: limited data - avoid",
+          "exam": "Naltrexone = oral, long-acting; naloxone = parenteral, short-acting. Can be started while patient is still drinking (unlike disulfiram). Check LFT"
+        },
+        {
+          "generic": "Acamprosate",
+          "class_form": "calcium acetylhomotaurinate (anti-craving); delayed-release tablets 333 mg",
+          "brands": "Acamprol, Campral",
+          "dose": ">=60 kg: **666 mg (2 tablets) TDS**; <60 kg: 666 mg morning, 333 mg afternoon, 333 mg night. Start as soon as possible after detoxification; continue for **1 year** even if relapse. Renal (CrCl 30-50): 333 mg TDS",
+          "indications": "Maintenance of **abstinence** in alcohol dependence (combined with counselling)",
+          "contraindications": "**Severe renal impairment (CrCl <=30)**, hypersensitivity, lactation; caution severe hepatic impairment (Child-Pugh C)",
+          "moa": "Modulates **NMDA (glutamate)** receptor and enhances GABA transmission -> restores glutamate-GABA balance disrupted by chronic alcohol; reduces negative-reinforcement craving",
+          "adverse": "**Diarrhoea** (most common), nausea, abdominal pain, pruritus, rash, libido change; rare depression/suicidal thoughts",
+          "pregnancy": "Not recommended (limited data). Lactation: contraindicated",
+          "exam": "**Not metabolised by liver**, excreted unchanged by kidneys -> **safe in liver disease (alcoholic cirrhosis)** but not in renal failure. No aversive reaction, no abuse potential"
+        },
+        {
+          "generic": "Thiamine (Vitamin B1)",
+          "class_form": "water-soluble vitamin; injection 100 mg/mL, tablets 50, 100 mg; also in B-complex",
+          "brands": "Many generics; Neurobion (with B6, B12)",
+          "dose": "**Wernicke encephalopathy**: **200-500 mg IV TDS** (in 100 mL saline over 30 min) for 3-5 days, then 250 mg OD IV/IM for 3-5 days, then oral 100 mg/day. **Prophylaxis** in alcohol withdrawal/malnutrition: 100 mg IV/IM/oral OD-TDS. Wet beriberi: 100 mg IV then daily. Always **before IV glucose** in at-risk patients",
+          "indications": "**Wernicke encephalopathy** (confusion, ophthalmoplegia, ataxia), prevention of Wernicke-Korsakoff in alcoholics, malnutrition, **hyperemesis gravidarum**, refeeding syndrome; beriberi (wet/dry), unexplained coma (with dextrose)",
+          "contraindications": "Known hypersensitivity to parenteral thiamine; give IV slowly with resuscitation facilities available",
+          "moa": "Converted to **thiamine pyrophosphate**, coenzyme for **pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase**; deficiency impairs brain glucose metabolism",
+          "adverse": "Very safe; rarely **anaphylaxis with IV** (more with rapid push), local pain at injection site",
+          "pregnancy": "Safe; recommended in hyperemesis gravidarum. Lactation: safe",
+          "exam": "**Glucose before thiamine can precipitate Wernicke encephalopathy** - give thiamine first in alcoholics/malnourished. Classic triad: confusion, ataxia, ophthalmoplegia (all three in only ~10%)"
+        },
+        {
+          "generic": "Naloxone",
+          "class_form": "pure opioid antagonist; injection 0.4 mg/mL, nasal spray 4 mg (international)",
+          "brands": "Many generics (Narcan internationally)",
+          "dose": "Opioid overdose: **0.4-2 mg IV** (or IM/SC/intranasal), repeat every 2-3 min to max ~10 mg; in opioid-dependent patients start **0.04-0.1 mg** and titrate to respiration (avoid withdrawal). Infusion: 2/3 of effective bolus dose per hour (long-acting opioids). Post-op respiratory depression: 0.1-0.2 mg IV every 2-3 min. Neonate: 10 mcg/kg IV/IM",
+          "indications": "**Opioid overdose** (coma, respiratory depression, **pinpoint pupils**), post-operative opioid respiratory depression, neonatal respiratory depression due to maternal opioids, diagnostic in unknown coma",
+          "contraindications": "Hypersensitivity. Caution: **opioid-dependent patients** (acute withdrawal), cardiovascular disease (hypertension, pulmonary oedema, arrhythmia), post-op (pain returns)",
+          "moa": "**Competitive antagonist at mu, kappa, delta opioid receptors**; no agonist activity; onset 1-2 min IV; short t1/2 (~60-90 min)",
+          "adverse": "Precipitated **acute withdrawal** (agitation, vomiting, diarrhoea, tachycardia), hypertension, pulmonary oedema, arrhythmias, seizures (rare), reversal of analgesia",
+          "pregnancy": "Use if needed; may precipitate fetal withdrawal in dependent mother. Lactation: compatible",
+          "exam": "**Short t1/2 < most opioids** (morphine, methadone) -> **re-narcotisation**; observe patient and repeat/infuse. Poor oral bioavailability (high first-pass) - hence used in buprenorphine+naloxone tablets to deter injection. **Buprenorphine** overdose needs high naloxone doses (high receptor affinity)"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Common poisonings in India and their antidotes",
+          "headers": ["Poison", "Antidote", "Dose (adult)", "Key clues / notes"],
+          "rows": [
+            ["**Organophosphate** / carbamate insecticides (commonest suicidal poisoning)", "**Atropine** + **Pralidoxime (2-PAM)**", "Atropine **1.8-3 mg IV bolus, double the dose every 5 min** until atropinised (clear chest, HR >80, SBP >80 mmHg, dry axillae, pupils no longer pinpoint), then infusion 10-20% of loading dose/h. Pralidoxime **30 mg/kg IV over 30 min, then 8 mg/kg/h** infusion (WHO)", "SLUDGE/DUMBELS + miosis + fasciculations. Remove clothes, wash skin. Oxime must be given **before ageing** of enzyme; benefit uncertain in carbamates. Watch for **intermediate syndrome** (neck/proximal weakness at 24-96 h)"],
+            ["**Paracetamol**", "**N-acetylcysteine (NAC)**", "IV 21-h regimen: **150 mg/kg over 1 h, then 50 mg/kg over 4 h, then 100 mg/kg over 16 h** (newer 2-bag: 200 mg/kg over 4 h + 100 mg/kg over 16 h). Oral: 140 mg/kg, then 70 mg/kg 4-hourly x 17 doses", "Toxic dose >150 mg/kg (or >7.5-10 g in adult). Plot 4-h level on **Rumack-Matthew nomogram**. NAC replenishes **glutathione**; most effective within **8 h**. Late: hepatic failure, King's College criteria"],
+            ["**Snake bite** (Big Four: cobra, common krait, Russell's viper, saw-scaled viper)", "**Polyvalent anti-snake venom (ASV)**", "**8-10 vials** (10 mL each) IV in NS over 1 h (same dose for children); haemotoxic: repeat 6 vials 6-hourly until **20WBCT** normal; neurotoxic: repeat after 1-2 h if worsening, plus **atropine 0.6 mg + neostigmine 1.5-2 mg IV** (cobra)", "ASV only for **systemic envenomation** or severe local swelling. Keep **adrenaline 0.5 mg IM** ready for anaphylaxis. No tourniquet, incision or suction. Ventilation for respiratory paralysis (krait)"],
+            ["**Benzodiazepines**", "**Flumazenil**", "**0.2 mg IV over 15 s**, then 0.1-0.2 mg every 60 s to max 1 mg (up to 3 mg/h)", "Competitive GABA-A (BZD site) antagonist; short t1/2 (~1 h) - resedation. **Avoid in mixed overdose with TCAs, epilepsy or chronic BZD dependence** (seizures). Supportive care usually enough"],
+            ["**Opioids** (morphine, heroin/smack, tramadol)", "**Naloxone**", "0.4-2 mg IV, repeat every 2-3 min (max ~10 mg); 0.04 mg in dependent patients", "Triad: coma, **pinpoint pupils**, respiratory depression. Re-narcotisation - observe/infuse"],
+            ["**Methanol** (illicit 'hooch' liquor) / ethylene glycol", "**Fomepizole** or **Ethanol**", "Fomepizole **15 mg/kg IV**, then 10 mg/kg 12-hourly x 4 doses, then 15 mg/kg 12-hourly. Ethanol: loading ~0.6-0.8 g/kg (IV 10% or oral), maintain blood ethanol **100-150 mg/dL**. Plus **folinic/folic acid 50 mg IV 6-hourly**, sodium bicarbonate, **haemodialysis**", "Both inhibit **alcohol dehydrogenase** (block formic acid formation). High anion gap metabolic acidosis + osmolar gap; **blurred 'snowfield' vision**, optic atrophy, putamen necrosis"],
+            ["**Iron** (children's iron tablets)", "**Desferrioxamine**", "**15 mg/kg/h IV infusion** (usually <=24 h; max ~80 mg/kg/day)", "Toxic >60 mg/kg elemental iron. Tablets radio-opaque on X-ray. **Vin-rose urine** with chelation. Activated charcoal does NOT bind iron. Prolonged infusion - ARDS, Yersinia sepsis"],
+            ["**Heparin** (cross-ref Chapter 4 (Blood))", "**Protamine sulphate**", "**1 mg per 100 units** of heparin given in previous ~2 h (max 50 mg), slow IV <=5 mg/min; LMWH: 1 mg per 1 mg enoxaparin (partial reversal)", "Strongly basic protein forms inactive complex with acidic heparin. Excess protamine is itself anticoagulant; hypotension, anaphylaxis (fish allergy, NPH insulin users)"],
+            ["**Warfarin** (cross-ref Chapter 4 (Blood))", "**Vitamin K1 (phytomenadione)** +/- PCC / FFP", "Major bleeding: **vitamin K 5-10 mg slow IV** + **4-factor PCC** (25-50 IU/kg) or FFP 15 mL/kg. High INR without bleeding: oral vitamin K 1-2.5 mg", "Vitamin K takes 6-24 h - PCC/FFP for immediate effect. Also for superwarfarin rodenticide poisoning (prolonged therapy)"],
+            ["**Datura / atropine** (anticholinergic)", "**Physostigmine**", "0.5-2 mg slow IV (only in severe central toxicity, with monitoring)", "'Hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter'. BZD for agitation. Avoid physostigmine in TCA overdose"],
+            ["**Aluminium / zinc phosphide** (rodenticide 'celphos')", "**No specific antidote**", "Supportive: early ICU, treat shock (vasopressors), magnesium sulphate, gastric lavage with KMnO4/coconut oil (unproven)", "Phosphine gas - garlic/rotten-fish odour, refractory shock, high mortality in North India"],
+            ["**Dapsone / nitrites** (methaemoglobinaemia)", "**Methylene blue**", "**1-2 mg/kg IV** over 5 min, may repeat after 1 h", "Chocolate-brown blood, cyanosis with normal PaO2. Contraindicated in **G6PD deficiency** (haemolysis) and with serotonergic drugs"]
+          ]
+        }
+      ],
+      "exam_points": "**Disulfiram** = aversive (ALDH inhibitor); **naltrexone** and **acamprosate** = anti-craving. Liver disease: prefer **acamprosate**; renal failure: prefer **naltrexone**. Thiamine **before** glucose. Naloxone re-narcotisation. Organophosphate: **atropine is the mainstay** (titrate to drying of secretions, not pupil size alone); oximes act only before ageing. Paracetamol: NAC within 8 h. Methanol: fomepizole/ethanol + folinic acid + dialysis. Heparin: protamine; warfarin: vitamin K."
+    }
+  ],
+  "summary": [
+    "**Never stop antiepileptics abruptly**; valproate is the most teratogenic AED (neural tube defects) - prefer lamotrigine or levetiracetam in women of childbearing age.",
+    "**Phenytoin**: zero-order kinetics, gum hyperplasia, hirsutism, fetal hydantoin syndrome; IV at <=50 mg/min in saline.",
+    "**Carbamazepine**: DOC trigeminal neuralgia, autoinduction, hyponatraemia, HLA-B*1502 - SJS; worsens absence and myoclonic seizures.",
+    "**Status epilepticus**: lorazepam IV / midazolam IM -> levetiracetam, valproate or fosphenytoin -> anaesthetic infusion (midazolam, propofol, thiopentone).",
+    "Absence: **ethosuximide/valproate**; JME: **valproate**; infantile spasms: **ACTH/vigabatrin**; neonatal: **phenobarbitone**; eclampsia: **magnesium sulphate**.",
+    "BZDs increase **frequency**, barbiturates increase **duration** of GABA-A Cl- channel opening; flumazenil reverses BZD and Z-drugs; LOT BZDs safe in liver disease.",
+    "**SSRIs** are first-line antidepressants; effect takes 2-4 weeks; black-box suicidality <25 y; sertraline safest in cardiac disease and lactation; paroxetine avoided in pregnancy.",
+    "**TCA overdose**: coma, convulsions, cardiotoxicity (wide QRS) - treat with IV sodium bicarbonate.",
+    "**Bupropion**: no sexual dysfunction, aids smoking cessation, contraindicated in seizures/eating disorders; **mirtazapine**: sedation and weight gain.",
+    "Typical antipsychotics -> **EPS, hyperprolactinaemia**; atypicals -> **metabolic syndrome** (olanzapine, clozapine most); aripiprazole least metabolic.",
+    "**Clozapine**: treatment-resistant schizophrenia, reduces suicide; agranulocytosis (ANC monitoring), seizures, myocarditis, sialorrhoea.",
+    "**Lithium**: narrow therapeutic index (0.6-1.0 mEq/L), toxicity raised by thiazides, ACEI, NSAIDs, dehydration; nephrogenic DI, hypothyroidism, Ebstein anomaly; dialysis for toxicity.",
+    "**Levodopa + carbidopa** is the most effective antiparkinsonian drug; long-term on-off and dyskinesia; avoid with non-selective MAOIs, antipsychotics, metoclopramide.",
+    "Dopamine agonists cause **sleep attacks and impulse-control disorders**; amantadine causes livedo reticularis and reduces dyskinesia; anticholinergics for drug-induced parkinsonism only.",
+    "**Sumatriptan** for acute migraine (5-HT1B/1D agonist), contraindicated in IHD; prophylaxis: propranolol, flunarizine, topiramate, amitriptyline.",
+    "**Betahistine** (H3 antagonist) for Meniere disease is non-sedating; cinnarizine/flunarizine cause drug-induced parkinsonism in elderly.",
+    "Cholinesterase inhibitors (donepezil, rivastigmine) and memantine give **symptomatic** benefit only in Alzheimer disease; watch bradycardia.",
+    "**Pyridostigmine** = DOC for myasthenia; neostigmine + glycopyrrolate for reversal of non-depolarising NMB; quaternary drugs do not cross BBB.",
+    "Alcohol dependence: **disulfiram** (aversive), **naltrexone/acamprosate** (anti-craving); **thiamine before glucose** to prevent Wernicke encephalopathy.",
+    "Key antidotes: **OP - atropine + pralidoxime; paracetamol - NAC; snake - polyvalent ASV; BZD - flumazenil; opioid - naloxone; methanol - fomepizole/ethanol; iron - desferrioxamine; heparin - protamine; warfarin - vitamin K**."
+  ]
+}

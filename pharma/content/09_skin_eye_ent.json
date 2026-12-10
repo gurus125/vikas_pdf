@@ -1,0 +1,396 @@
+{
+  "chapter_no": 9,
+  "part": "A",
+  "title": "Skin, Eye & ENT",
+  "hindi_title": "त्वचा, आँख और कान-नाक-गला (Skin, eye & ENT)",
+  "classification": [
+    "**Scabicides and pediculicides**: Permethrin 5% (scabies) / 1% (lice), Ivermectin (oral), Benzyl benzoate 25%, Crotamiton, Lindane (withdrawn/restricted - neurotoxic)",
+    "**Anti-acne (topical)**: Benzoyl peroxide, Retinoids (Adapalene, Tretinoin), Topical antibiotics (Clindamycin, Nadifloxacin), Azelaic acid",
+    "**Anti-acne (systemic)**: Doxycycline, Minocycline, Azithromycin; Isotretinoin; Hormonal (combined OCP, spironolactone)",
+    "**Antipsoriatic**: Topical corticosteroids, Calcipotriol, Coal tar, Salicylic acid, Dithranol; Systemic - Methotrexate, Cyclosporine, Acitretin, Apremilast, Biologics; Phototherapy (NB-UVB, PUVA)",
+    "**Topical corticosteroids by potency**: Very potent - Clobetasol propionate 0.05%; Potent - Betamethasone valerate 0.1%, Betamethasone dipropionate 0.05%, Mometasone furoate 0.1%; Moderate - Clobetasone butyrate 0.05%; Mild - Hydrocortisone 1%",
+    "**Topical antibacterials**: Mupirocin, Fusidic acid, Retapamulin, Neomycin/Framycetin, Silver sulfadiazine (burns), Povidone-iodine",
+    "**Antiglaucoma**: Beta-blockers (Timolol, Betaxolol), Prostaglandin analogues (Latanoprost, Bimatoprost, Travoprost), Alpha2 agonists (Brimonidine), Carbonic anhydrase inhibitors (Dorzolamide, Brinzolamide topical; Acetazolamide oral/IV), Miotics (Pilocarpine), Osmotics (Mannitol IV, Glycerol oral)",
+    "**Ocular anti-infectives**: Moxifloxacin, Gatifloxacin, Ofloxacin, Tobramycin, Chloramphenicol eye drops; Natamycin (fungal keratitis); Acyclovir/Ganciclovir (herpes keratitis)",
+    "**Mydriatics/Cycloplegics**: Antimuscarinics - Atropine (longest), Homatropine, Cyclopentolate, Tropicamide (shortest); Sympathomimetic mydriatic - Phenylephrine (no cycloplegia)",
+    "**Ocular lubricants**: Carboxymethylcellulose, Hydroxypropyl methylcellulose, Polyvinyl alcohol, Sodium hyaluronate; Cyclosporine 0.05% (dry eye)",
+    "**ENT drops**: Antibacterial ear drops - Ciprofloxacin, Ofloxacin (± steroid); Antifungal - Clotrimazole; Wax softeners - Sodium bicarbonate, Olive oil, Paradichlorobenzene-based drops; Systemic - Amoxicillin, Amoxicillin-clavulanate for otitis media"
+  ],
+  "sections": [
+    {
+      "title": "Scabies and Lice",
+      "disease": "Scabies (Sarcoptes scabiei var. hominis) including crusted (Norwegian) scabies; head lice (Pediculus humanus capitis), body lice, pubic lice",
+      "intro": "Scabies spreads by close skin contact; itching is worse at night; burrows in finger webs, wrists, axillae, genitals, umbilicus. Principles: **treat the patient and all close contacts at the same time** (even without symptoms), apply **from neck to toes** (include scalp and face in infants, elderly and immunocompromised), **repeat after 7 days** (kills newly hatched mites), wash clothes and bedding in hot water or keep sealed in a bag for 72 h. **Itch may persist 2–4 weeks** after cure (post-scabetic itch) - treat with antihistamines and emollients, not repeated scabicide.",
+      "hindi": "खुजली (scabies) में **Permethrin 5% क्रीम** गर्दन से पैर तक रात में लगाएँ, 8–14 घंटे बाद नहाएँ और 7 दिन बाद दोबारा लगाएँ। पूरे परिवार का इलाज एक साथ करें, कपड़े-बिस्तर गर्म पानी में धोएँ।",
+      "drugs": [
+        {
+          "generic": "Permethrin",
+          "class_form": "synthetic pyrethroid; scabicide/pediculicide; **5% cream** (scabies), **1% lotion/cream rinse** (head lice)",
+          "brands": "Permite (5% cream), Scaboma; Perlice (1% lotion)",
+          "dose": "**Scabies**: apply 5% cream thinly to whole body from neck down (about 30 g for adult), leave **8–14 h (overnight)**, then wash; **repeat after 7 days**. **Head lice**: apply 1% lotion to washed, towel-dried hair, leave **10 min**, rinse; repeat after 7–10 days; remove nits with fine-tooth comb",
+          "indications": "**Drug of choice for scabies** (including pregnancy, lactation, infants >= 2 months); head lice, pubic lice",
+          "contraindications": "Hypersensitivity to pyrethroids or chrysanthemums; infants < 2 months (limited data). Avoid eyes and mucous membranes; do not apply on broken/inflamed skin extensively",
+          "moa": "Blocks **voltage-gated Na+ channels** of arthropod nerve cell membrane -> delayed repolarisation -> **paralysis and death** of mites, lice and eggs. Poorly absorbed through human skin, rapidly hydrolysed",
+          "adverse": "Transient burning, stinging, itching, erythema; contact dermatitis (rare)",
+          "pregnancy": "**Safe** - preferred scabicide in pregnancy and lactation (remove from nipples before feeding)",
+          "exam": "Most effective and least toxic topical scabicide; **one application kills mites and eggs** but second application at 7 days is recommended. Treat all contacts simultaneously"
+        },
+        {
+          "generic": "Ivermectin (oral)",
+          "class_form": "macrocyclic lactone (avermectin); broad-spectrum antiparasitic; tablet 3/6/12 mg",
+          "brands": "Ivermectol",
+          "dose": "**Scabies: 200 mcg/kg orally single dose, repeat after 7–14 days** (2 doses). **Crusted scabies**: 200 mcg/kg on days 1, 2, 8, 9 and 15 (plus days 22 and 29 if severe) **with topical permethrin**. Head lice: 200–400 mcg/kg, repeat in 7–10 days. Take with food for scabies (better absorption)",
+          "indications": "Scabies (mass treatment, institutional outbreaks, when topical difficult), **crusted scabies (with topical)**, resistant head lice; **strongyloidiasis** (drug of choice), onchocerciasis, lymphatic filariasis (MDA with DEC + albendazole), cutaneous larva migrans (cross-ref: Anthelmintics chapter)",
+          "contraindications": "**Children < 15 kg (or < 5 y)**, pregnancy, breastfeeding (avoid), **Loa loa infection with high microfilaraemia** (fatal encephalopathy), severe liver disease. Caution with CNS depressants; warfarin (raised INR)",
+          "moa": "Binds **glutamate-gated chloride channels** in invertebrate nerve and muscle -> increased Cl- permeability -> **hyperpolarisation -> paralysis and death** of parasite. Does not cross human blood-brain barrier (P-glycoprotein) -> safe in humans",
+          "adverse": "Usually mild: itching, dizziness, headache, nausea, transient eosinophilia; **Mazzotti reaction** in onchocerciasis (fever, rash, lymphadenitis due to dying microfilariae); does not kill eggs reliably -> repeat dose",
+          "pregnancy": "Avoid in pregnancy (use permethrin); avoid during breastfeeding",
+          "exam": "Oral scabicide; not ovicidal -> 2 doses. Drug of choice for **strongyloidiasis** and crusted scabies (with topical). Nobel Prize 2015 (Campbell and Omura)"
+        },
+        {
+          "generic": "Benzyl benzoate",
+          "class_form": "aromatic ester; scabicide/pediculicide; **25% emulsion/lotion**",
+          "brands": "Ascabiol (older); many generics",
+          "dose": "Adult: after bath, apply 25% emulsion over entire body from neck down; let dry; **re-apply after 12–24 h**; wash off **24 h after last application** (some regimens use 3 applications). **Children: dilute to 12.5%** with equal volume of water; infants: dilute further to about 6% (permethrin preferred)",
+          "indications": "Scabies (cheap alternative where permethrin not available), pediculosis",
+          "contraindications": "**Broken or inflamed skin**, eyes and mucosa; infants (permethrin preferred); avoid in pregnancy/lactation if alternative available",
+          "moa": "Neurotoxic to the mite (exact mechanism unclear); kills mites and lice; weakly ovicidal",
+          "adverse": "**Burning and irritation** (common, especially on excoriated skin and genitals), contact dermatitis, conjunctivitis if it reaches eyes; seizures if ingested",
+          "pregnancy": "Prefer permethrin; not first choice",
+          "exam": "Old, cheap, irritant scabicide; dilute for children. Lindane (gamma benzene hexachloride) is **neurotoxic** (seizures, aplastic anaemia) - withdrawn/restricted; never in infants or pregnancy"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "How to apply scabicides and pediculicides (patient instructions)",
+          "headers": ["Drug / condition", "How to apply", "Contact time", "Repeat", "Practical tips"],
+          "rows": [
+            ["**Permethrin 5% cream** (scabies)", "Trim nails, bath and dry skin; apply thinly from neck to toes incl. finger webs, under nails, genitals, soles; infants/elderly also scalp, face (avoid eyes, mouth)", "8–14 h (overnight), then wash", "After 7 days", "Re-apply to hands if washed during contact time; treat all household contacts the same night; wash clothes/bedding in hot water or seal in bag 72 h"],
+            ["**Benzyl benzoate 25%** (scabies)", "After bath, paint whole body from neck down; dilute 1:1 with water for children", "Re-apply after 12–24 h; wash off 24 h after last coat", "Repeat course after 7 days if needed", "Burning is common; avoid excoriated/genital areas if very irritated"],
+            ["**Ivermectin oral** (scabies)", "200 mcg/kg single dose with food", "Not applicable", "Repeat after 7–14 days", "Not < 15 kg or in pregnancy; combine with topical in crusted scabies"],
+            ["**Permethrin 1% lotion** (head lice)", "Shampoo, towel-dry hair, saturate hair and scalp", "10 min, then rinse", "After 7–10 days", "Comb out nits with fine-tooth comb; avoid conditioner before use; check family members"],
+            ["**Crusted (Norwegian) scabies**", "Topical permethrin daily for 7 days, then twice weekly till cure + keratolytic (salicylic acid) for crusts", "As above", "Ivermectin days 1, 2, 8, 9, 15 (± 22, 29)", "Highly contagious; isolate, contact precautions; often in HIV, elderly, leprosy, steroid users"]
+          ]
+        }
+      ],
+      "exam_points": "Permethrin 5% = drug of choice for scabies, safe in pregnancy and infants >= 2 months; apply neck to toes, overnight, repeat at day 7, treat all contacts. Ivermectin 200 mcg/kg x 2 doses; avoid < 15 kg and pregnancy. Crusted scabies: oral ivermectin + topical permethrin. Lindane neurotoxic."
+    },
+    {
+      "title": "Acne and Psoriasis (including Topical Corticosteroids)",
+      "disease": "Acne vulgaris (comedonal, inflammatory, nodulocystic), psoriasis, eczema/dermatitis (topical steroids)",
+      "intro": "Acne has four steps: **increased sebum** (androgens), **follicular hyperkeratinisation** (comedone), **Cutibacterium (Propionibacterium) acnes** colonisation and **inflammation**. Comedonal acne -> topical retinoid; mild-moderate inflammatory -> **benzoyl peroxide + retinoid ± topical antibiotic** (never topical antibiotic alone - resistance); moderate-severe -> add **oral doxycycline** for max 3–4 months with BPO; severe nodulocystic/scarring or failed therapy -> **isotretinoin**. Results take 6–12 weeks. Psoriasis: limited plaques -> **topical steroid + calcipotriol**, coal tar, salicylic acid; extensive -> phototherapy, methotrexate, cyclosporine, acitretin, biologics. **Avoid systemic steroids in psoriasis** (rebound pustular psoriasis on withdrawal). In India, **misuse of OTC steroid creams** (often in FDCs with antifungals) causes steroid-modified tinea (tinea incognito), atrophy and rosacea.",
+      "hindi": "मुँहासों में Benzoyl peroxide और Adapalene रात में लगाएँ; Clindamycin अकेले न दें। Isotretinoin बहुत असरदार है पर गर्भ में बच्चे को नुकसान करता है - गर्भनिरोध ज़रूरी। Steroid क्रीम (जैसे Clobetasol) चेहरे पर और लंबे समय तक न लगाएँ।",
+      "drugs": [
+        {
+          "generic": "Benzoyl peroxide",
+          "class_form": "oxidising antibacterial and keratolytic; gel/cream/wash 2.5%, 5%",
+          "brands": "Persol, Benzac AC",
+          "dose": "Apply 2.5% (start low) thin layer once daily at night to whole affected area, increase to BD if tolerated; wash off variants 1–2 times daily",
+          "indications": "**Mild-moderate acne** (comedonal and inflammatory) - first line; combined with topical/oral antibiotics to **prevent bacterial resistance**; pitted keratolysis",
+          "contraindications": "Hypersensitivity; avoid eyes, lips, mucosa, broken skin; avoid simultaneous application with tretinoin (oxidises it - apply at different times) ",
+          "moa": "Releases **free oxygen radicals** -> **bactericidal against C. acnes** (no resistance develops); mild keratolytic and comedolytic; reduces free fatty acids",
+          "adverse": "Dryness, peeling, erythema, burning; contact dermatitis; **bleaches hair, clothes and bed linen**",
+          "pregnancy": "Considered safe (minimal absorption)",
+          "exam": "No bacterial resistance; always add BPO when using any antibiotic for acne. Bleaches fabrics"
+        },
+        {
+          "generic": "Adapalene",
+          "class_form": "third-generation topical retinoid (naphthoic acid derivative); gel/cream 0.1%, 0.3%; FDC with BPO 2.5% or clindamycin",
+          "brands": "Adaferin, Deriva; Deriva-BPO (with benzoyl peroxide), Deriva-CMS (with clindamycin)",
+          "dose": "Apply thin layer of 0.1% gel **once daily at night** to clean dry skin of whole affected area; use sunscreen by day. Improvement in 8–12 weeks; continue for maintenance",
+          "indications": "**Comedonal acne (first line)** and inflammatory acne (with BPO/antibiotic), **maintenance therapy** after clearance; photoageing (tretinoin)",
+          "contraindications": "**Pregnancy** (avoid all topical retinoids), eczema, sunburn, broken skin; avoid with other irritants (astringents, abrasive scrubs, alcohol-based products)",
+          "moa": "Selective agonist of nuclear **retinoic acid receptors (RAR-beta and RAR-gamma)** -> normalises follicular keratinocyte differentiation -> **comedolytic and prevents microcomedone formation**; also anti-inflammatory",
+          "adverse": "Dryness, erythema, scaling, burning (less irritant than tretinoin), **initial flare** in first 2–4 weeks, photosensitivity",
+          "pregnancy": "Avoid in pregnancy; minimal data in lactation (avoid on breast)",
+          "exam": "Retinoid = drug for comedones; adapalene is more stable to light and BPO than tretinoin and less irritant; apply at night"
+        },
+        {
+          "generic": "Clindamycin (topical)",
+          "class_form": "lincosamide antibiotic; gel/lotion 1%; FDC with nicotinamide or adapalene/BPO",
+          "brands": "Clindac A, Faceclin",
+          "dose": "Apply 1% gel thinly **twice daily** to affected areas; limit course to about **12 weeks**; always combine with benzoyl peroxide",
+          "indications": "**Inflammatory (papulopustular) acne** in combination with BPO ± retinoid; also bacterial vaginosis (vaginal cream) - different formulation",
+          "contraindications": "Hypersensitivity to clindamycin or lincomycin; history of **antibiotic-associated colitis**, regional enteritis or ulcerative colitis",
+          "moa": "Binds **50S ribosomal subunit** -> inhibits bacterial protein synthesis (bacteriostatic) against C. acnes; anti-inflammatory (reduces neutrophil chemotaxis)",
+          "adverse": "Local dryness, irritation, folliculitis by gram-negative bacteria; rarely **pseudomembranous colitis** (C. difficile) even with topical use; resistance if used alone",
+          "pregnancy": "Topical use considered safe",
+          "exam": "**Never use topical antibiotic as monotherapy** in acne (resistance) - combine with BPO. Do not combine topical and oral antibiotics together"
+        },
+        {
+          "generic": "Isotretinoin",
+          "class_form": "oral retinoid (13-cis-retinoic acid); capsule 5/10/20/30/40 mg",
+          "brands": "Isotroin, Sotret",
+          "dose": "**0.5–1 mg/kg/day** with fatty food (start 0.5 mg/kg/day) until **cumulative dose 120–150 mg/kg** (about 16–24 weeks). Low-dose regimens (0.25–0.4 mg/kg/day or 10–20 mg/day) widely used in India for moderate acne with fewer adverse effects",
+          "indications": "**Severe nodulocystic acne**, acne with scarring, acne not responding to 3 months of oral antibiotic + topical therapy, acne with severe psychological distress; gram-negative folliculitis, rosacea (low dose)",
+          "contraindications": "**Pregnancy (absolute)** and women unable to use effective contraception, breastfeeding, **hepatic impairment**, **hypervitaminosis A**, **hyperlipidaemia**; with **tetracyclines** (both cause **pseudotumour cerebri / benign intracranial hypertension**); vitamin A supplements; caution in depression",
+          "moa": "Binds retinoic acid receptors indirectly -> **shrinks sebaceous glands and reduces sebum production (up to 90%)**, normalises follicular keratinisation, reduces C. acnes (secondary) and inflammation - acts on **all four pathogenic factors**",
+          "adverse": "**Cheilitis** (most common), dry skin, dry eyes, epistaxis, **teratogenicity**, raised **triglycerides** and LFT, myalgia, **mood changes/depression/suicidal ideation**, intracranial hypertension, night blindness, hyperostosis, premature epiphyseal closure, photosensitivity, initial acne flare",
+          "pregnancy": "**Absolutely contraindicated (category X)** - craniofacial, cardiac, CNS and thymic defects. Negative pregnancy test before start and monthly; **two forms of contraception from 1 month before, during, and 1 month after stopping** (iPLEDGE). Do not donate blood during and 1 month after",
+          "exam": "Only drug acting on all 4 pathogenic factors of acne. Classic exam: isotretinoin + tetracycline = pseudotumour cerebri. Monitor LFT, lipids at baseline and 1 month"
+        },
+        {
+          "generic": "Doxycycline (cross-ref: Antimicrobials - Tetracyclines)",
+          "class_form": "second-generation tetracycline; capsule/tablet 100 mg, sub-antimicrobial 40 mg MR",
+          "brands": "Doxy-1, Doxt",
+          "dose": "Acne: **100 mg OD** (or 50–100 mg BD) after food with full glass of water, sit upright 30 min; for **max 3–4 months**, always with topical BPO ± retinoid. Rosacea: 40 mg MR OD",
+          "indications": "**Moderate-severe inflammatory acne**, rosacea; other uses: rickettsial infections (scrub typhus - drug of choice), leptospirosis, cholera, brucellosis (with rifampicin/streptomycin), malaria prophylaxis, chlamydia",
+          "contraindications": "**Children < 8 y** (tooth discoloration, bone deposition), pregnancy, breastfeeding (prolonged), with **isotretinoin** (intracranial hypertension). Absorption reduced by antacids, iron, calcium, zinc (separate by 2–3 h); enzyme inducers reduce levels",
+          "moa": "Binds **30S ribosomal subunit** -> blocks aminoacyl-tRNA binding -> inhibits protein synthesis (bacteriostatic); at sub-antimicrobial dose inhibits **matrix metalloproteinases** and neutrophil chemotaxis (anti-inflammatory)",
+          "adverse": "**Pill oesophagitis**, nausea, **photosensitivity**, vaginal candidiasis, intracranial hypertension, tooth staining (children)",
+          "pregnancy": "Avoid (tooth and bone effects); short courses in lactation acceptable",
+          "exam": "Oral antibiotic of choice in acne; limit to 3–4 months and combine with BPO to prevent resistance. Minocycline: more pigmentation and lupus-like syndrome"
+        },
+        {
+          "generic": "Clobetasol propionate",
+          "class_form": "**very potent (super-potent, class I)** topical corticosteroid; cream/ointment/lotion 0.05%",
+          "brands": "Tenovate, Dermovate",
+          "dose": "Apply thin layer once or twice daily for **max 2 (to 4) weeks** on small areas, **max 50 g/week**; then taper or switch to weaker steroid. Measure by **fingertip unit (FTU = about 0.5 g, covers 2 adult palms)**",
+          "indications": "Short courses for **resistant thick plaques of psoriasis** (scalp, palms, soles), lichen planus, discoid lupus, lichen simplex chronicus, severe chronic hand eczema, vitiligo (limited areas), alopecia areata",
+          "contraindications": "**Untreated skin infections (tinea, scabies, herpes, impetigo)**, acne, rosacea, perioral dermatitis, **face, flexures, genitals and children** (avoid very potent steroids), widespread plaque psoriasis (rebound/pustular flare), occlusion over large areas",
+          "moa": "Binds cytoplasmic **glucocorticoid receptor** -> gene transcription changes: induces **lipocortin (annexin-1)** -> inhibits phospholipase A2; reduces cytokines -> **anti-inflammatory, immunosuppressive, anti-proliferative (antimitotic) and vasoconstrictor** effects",
+          "adverse": "**Skin atrophy, striae, telangiectasia**, steroid acne, rosacea, perioral dermatitis, hypertrichosis, hypopigmentation, **tinea incognito**, delayed wound healing, **HPA axis suppression and Cushing's syndrome** with large areas/occlusion/children, glaucoma/cataract near eyes, rebound flare (topical steroid withdrawal)",
+          "pregnancy": "Mild-moderate potency preferred; avoid large amounts of very potent steroids (low birth weight)",
+          "exam": "Most potent topical steroid. Indian problem: **topical steroid abuse (fairness creams, steroid-antifungal-antibiotic FDCs)** -> steroid-modified dermatophytosis. Ointments are more potent than creams of the same steroid"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Topical corticosteroid potency ladder (UK classification; US class I = strongest, VII = weakest)",
+          "headers": ["Potency", "Examples (strength)", "Common Indian brands", "Where to use", "Max duration / caution"],
+          "rows": [
+            ["**Very potent** (US class I)", "**Clobetasol propionate 0.05%**; Halobetasol 0.05%", "Tenovate, Dermovate", "Thick plaques of psoriasis, palms/soles, lichen planus, discoid lupus", "2–4 weeks, max 50 g/week; never face, flexures, infants"],
+            ["**Potent** (US class II–III)", "**Betamethasone valerate 0.1%**, Betamethasone dipropionate 0.05%, **Mometasone furoate 0.1%** (class II–IV depending on base), Fluticasone 0.05%", "Betnovate (betamethasone valerate), Elocon (mometasone)", "Trunk and limbs in eczema/psoriasis, scalp", "Up to 4 weeks then taper; mometasone once daily, low systemic absorption - can be used short term on face"],
+            ["**Moderate** (US class IV–V)", "Clobetasone butyrate 0.05%, Fluocinolone acetonide 0.025%, Hydrocortisone butyrate 0.1%", "Eumosone (clobetasone butyrate)", "Children (short), face/flexures briefly, mild eczema", "1–2 weeks on face/flexures"],
+            ["**Mild** (US class VI–VII)", "**Hydrocortisone 1%** (0.5–2.5%), Desonide 0.05%", "Many generics", "Face, flexures, genitals, **infants**, napkin dermatitis, mild eczema", "Safest; still avoid prolonged use on large areas in infants"]
+          ]
+        }
+      ],
+      "exam_points": "Acne: retinoid for comedones; BPO prevents antibiotic resistance; never topical antibiotic alone; oral doxycycline max 3–4 months; isotretinoin acts on all four mechanisms, is teratogenic (2 contraceptive methods) and must not be combined with tetracyclines (pseudotumour cerebri). Topical steroids: clobetasol strongest; hydrocortisone mildest; avoid potent steroids on face, flexures, infants; FTU = 0.5 g. Systemic steroids avoided in psoriasis (pustular flare on withdrawal)."
+    },
+    {
+      "title": "Topical Agents for Bacterial Skin Infections and Burns",
+      "disease": "Impetigo, folliculitis, infected eczema, nasal MRSA carriage, minor wounds; burn wound infection prophylaxis",
+      "intro": "Localised superficial infections (impetigo, small areas of folliculitis) can be treated with topical antibiotics for 5–10 days. **Extensive impetigo, cellulitis, fever or lymphangitis need oral antibiotics** (cloxacillin/flucloxacillin, cephalexin, or amoxicillin-clavulanate; cross-ref Antimicrobials). Limit topical antibiotic courses to prevent resistance; reserve **mupirocin for MRSA decolonisation** where possible. Burns: clean, cover, and use topical antimicrobial (silver sulfadiazine) for partial-thickness burns; assess fluid needs (Parkland formula).",
+      "hindi": "छोटे इम्पेटिगो/फुंसी में Mupirocin या Fusidic acid क्रीम 5–10 दिन लगाएँ। जले हुए घाव (burns) पर Silver sulfadiazine क्रीम, पर सल्फा एलर्जी और नवजात में नहीं।",
+      "drugs": [
+        {
+          "generic": "Mupirocin",
+          "class_form": "pseudomonic acid (from Pseudomonas fluorescens); topical antibiotic; 2% ointment/cream, 2% nasal ointment",
+          "brands": "T-Bact, Bactroban",
+          "dose": "Skin: apply **2–3 times daily for 5–10 days** (review if no response by 3–5 days). **Nasal MRSA decolonisation**: 2% nasal ointment into both anterior nares **BD for 5 days**",
+          "indications": "**Impetigo** (localised), folliculitis, furunculosis, infected minor wounds and eczema (Staph. aureus, Strep. pyogenes); **eradication of nasal MRSA carriage** (pre-operative, outbreaks, recurrent boils)",
+          "contraindications": "Hypersensitivity; caution in large open wounds/burns and renal impairment (polyethylene glycol base absorption); avoid prolonged or repeated use (resistance)",
+          "moa": "Reversibly inhibits **bacterial isoleucyl-tRNA synthetase** -> blocks incorporation of isoleucine -> inhibits protein synthesis; bacteriostatic (bactericidal at high local concentration); **unique target - no cross-resistance** with other antibiotics",
+          "adverse": "Local burning, stinging, itching; contact dermatitis; resistance (low-level and high-level mupA) with prolonged use",
+          "pregnancy": "Safe (negligible absorption)",
+          "exam": "Inhibits isoleucyl-tRNA synthetase; used for **nasal MRSA decolonisation**; not effective against gram-negative bacilli; not for systemic use (rapidly metabolised to inactive monic acid)"
+        },
+        {
+          "generic": "Fusidic acid",
+          "class_form": "steroid-like (fusidane) antibiotic; 2% cream/ointment; FDC with betamethasone or hydrocortisone",
+          "brands": "Fucidin, Fucibet (with betamethasone)",
+          "dose": "Apply **2–3 times daily for 7 days (max 10–14 days)**; cover lesion with dressing if needed. Oral/IV forms exist for staphylococcal bone infections (cross-ref)",
+          "indications": "Localised impetigo, infected eczema/dermatitis, folliculitis, erythrasma, minor staphylococcal skin infections (including some MRSA)",
+          "contraindications": "Hypersensitivity; avoid prolonged or repeated courses (resistance); steroid combinations contraindicated in primary bacterial, viral, fungal infections, acne and rosacea",
+          "moa": "Binds **elongation factor G (EF-G)** on the ribosome -> prevents its release after translocation -> **inhibits bacterial protein synthesis**; mainly against gram-positive (Staph. aureus)",
+          "adverse": "Local irritation, contact dermatitis; rapid emergence of **resistance** (with monotherapy/prolonged use); systemic: jaundice, hepatotoxicity",
+          "pregnancy": "Topical use acceptable",
+          "exam": "EF-G inhibitor; good staphylococcal activity; **resistance develops quickly** -> limit to 7–10 days; never give oral fusidic acid alone"
+        },
+        {
+          "generic": "Silver sulfadiazine",
+          "class_form": "silver salt of sulfonamide; topical antibacterial; **1% cream**",
+          "brands": "Silverex; many generics",
+          "dose": "After cleaning and debridement, apply 1% cream with sterile gloved hand in a layer about **3–5 mm (1/16 inch) thick once or twice daily**; keep the burn covered with cream at all times; continue until healing or ready for grafting",
+          "indications": "**Prevention and treatment of infection in partial-thickness (2nd degree) and full-thickness burns**; leg ulcers, skin graft donor sites, pressure sores",
+          "contraindications": "**Sulfonamide hypersensitivity**, **pregnancy near term**, **premature and newborn infants < 2 months** (sulfonamides displace bilirubin -> **kernicterus**), G6PD deficiency (haemolysis - caution), severe renal/hepatic impairment; not on face for prolonged use (staining). Inactivates enzymatic debriding agents",
+          "moa": "**Silver ions** bind to bacterial DNA and cell membrane/wall -> membrane damage; sulfadiazine released slowly; broad spectrum including **Pseudomonas aeruginosa**, Staph. aureus, E. coli, Klebsiella, Candida",
+          "adverse": "Burning, rash, itching; **transient leukopenia** (neutropenia, usually recovers), **argyria** (grey-blue skin discoloration), pseudoeschar formation, delayed wound epithelialisation, interstitial nephritis, crystalluria and methaemoglobinaemia with large burns",
+          "pregnancy": "Avoid near term (kernicterus risk); avoid in lactation if infant premature, jaundiced or G6PD deficient",
+          "exam": "Most widely used topical agent for burns; covers **Pseudomonas**; adverse effect: **transient leukopenia**. Mafenide acetate penetrates eschar but causes **metabolic acidosis** (carbonic anhydrase inhibition) and pain"
+        }
+      ],
+      "extra_tables": [],
+      "exam_points": "Mupirocin = isoleucyl-tRNA synthetase inhibitor, nasal MRSA decolonisation. Fusidic acid = EF-G inhibitor, quick resistance. Silver sulfadiazine for burns (covers Pseudomonas), contraindicated in sulfa allergy, neonates and late pregnancy; causes transient leukopenia. Mafenide causes metabolic acidosis. Extensive impetigo needs oral antibiotics."
+    },
+    {
+      "title": "Eye: Glaucoma, Infections, Mydriatics and Lubricants",
+      "disease": "Primary open-angle glaucoma, ocular hypertension, acute angle-closure glaucoma, bacterial conjunctivitis and keratitis, refraction and fundus examination, uveitis/iridocyclitis, dry eye",
+      "intro": "**Instillation tips**: one drop is enough (conjunctival sac holds about 10 microlitres); wait **5 min between different drops**; **punctal occlusion** (press inner canthus 1–2 min) and eye closure reduce systemic absorption (important for timolol). Ointments at bedtime. Glaucoma drugs work by **decreasing aqueous production** (beta-blockers, carbonic anhydrase inhibitors, alpha2 agonists) or **increasing outflow** (prostaglandin analogues - uveoscleral; pilocarpine - trabecular). **Never use steroid eye drops without slit-lamp examination** (they worsen herpes simplex keratitis and fungal keratitis, cause glaucoma and cataract). **Acute angle-closure glaucoma** emergency: IV/oral acetazolamide, topical timolol, brimonidine, pilocarpine 2% (after IOP falls), IV mannitol; definitive laser peripheral iridotomy (both eyes).",
+      "hindi": "काला मोतिया (glaucoma) में **Latanoprost** रात में एक बूँद या **Timolol** दिन में दो बार। Timolol दमा (asthma) के मरीज़ को नहीं। Atropine/Tropicamide से पुतली फैलती है - angle-closure glaucoma में खतरनाक। बिना डॉक्टर की जाँच के steroid eye drops न डालें।",
+      "drugs": [
+        {
+          "generic": "Timolol",
+          "class_form": "non-selective beta-blocker (no intrinsic sympathomimetic or local anaesthetic activity); eye drops 0.25%, 0.5%, gel-forming 0.5%; FDC with dorzolamide/brimonidine/latanoprost",
+          "brands": "Iotim, Glucomol",
+          "dose": "**1 drop of 0.25–0.5% twice daily** in affected eye(s); gel-forming solution once daily (morning). Use punctal occlusion",
+          "indications": "**Primary open-angle glaucoma**, ocular hypertension, secondary glaucoma, adjunct in **acute angle-closure glaucoma**; also infantile haemangioma (topical, off-label)",
+          "contraindications": "**Bronchial asthma, severe COPD**, sinus bradycardia, **2nd/3rd degree heart block**, cardiogenic shock, uncompensated heart failure. Caution: diabetes (masks hypoglycaemia), myasthenia gravis, with oral beta-blockers, verapamil/diltiazem (additive bradycardia)",
+          "moa": "Blocks **beta2 receptors on ciliary epithelium** -> reduces cAMP -> **decreases aqueous humour production** -> lowers IOP (20–25%); no effect on pupil size or accommodation",
+          "adverse": "Ocular: stinging, dry eye, corneal anaesthesia (mild), allergic blepharoconjunctivitis. **Systemic (absorbed via nasolacrimal duct, bypassing first-pass)**: **bronchospasm**, bradycardia, heart block, hypotension, fatigue, depression, masking hypoglycaemia",
+          "pregnancy": "Use lowest dose with punctal occlusion; monitor neonate for bradycardia; excreted in milk",
+          "exam": "Systemic beta-blockade from eye drops can **precipitate fatal asthma** - always ask about asthma. No miosis -> no night-vision problem (unlike pilocarpine). Betaxolol (beta1-selective) safer in asthma"
+        },
+        {
+          "generic": "Latanoprost",
+          "class_form": "prostaglandin F2-alpha analogue (prodrug, isopropyl ester); eye drops 0.005%; FDC with timolol",
+          "brands": "Xalatan, Latoprost",
+          "dose": "**1 drop once daily in the evening (at bedtime)**; more frequent use reduces effect. Store unopened bottle in refrigerator",
+          "indications": "**First-line drug for primary open-angle glaucoma** and ocular hypertension; normal-tension glaucoma",
+          "contraindications": "Hypersensitivity (benzalkonium chloride); caution in **active uveitis**, aphakia/pseudophakia with torn posterior capsule (risk of **cystoid macular oedema**), history of herpes keratitis, pregnancy",
+          "moa": "Agonist at **FP (prostaglandin F) receptor** -> remodels ciliary muscle extracellular matrix (matrix metalloproteinases) -> **increases uveoscleral outflow** -> lowers IOP by 25–35%",
+          "adverse": "Conjunctival hyperaemia, **increased brown pigmentation of iris (irreversible, esp. hazel/mixed eyes)**, **lengthening and darkening of eyelashes (hypertrichosis)**, periorbital skin darkening, prostaglandin-associated periorbitopathy, uveitis, cystoid macular oedema, reactivation of herpes keratitis",
+          "pregnancy": "Avoid if possible (theoretical uterine effect); limited data in lactation",
+          "exam": "Once daily at night, most effective IOP-lowering drops, no systemic side effects -> first-line. **Bimatoprost** used cosmetically for eyelash growth. Iris pigmentation is irreversible"
+        },
+        {
+          "generic": "Acetazolamide (cross-ref: Diuretics chapter)",
+          "class_form": "sulfonamide carbonic anhydrase inhibitor; tablet 250 mg, SR 250 mg, injection 500 mg vial",
+          "brands": "Diamox, Synamox",
+          "dose": "**Acute angle-closure glaucoma: 500 mg IV (or oral) stat, then 250 mg every 6 h**. Chronic glaucoma (short term, pre-operative): 250 mg 1–4 times daily or SR 250 mg BD. Acute mountain sickness prevention: 125 mg BD starting 1 day before ascent",
+          "indications": "**Acute angle-closure glaucoma** (rapid IOP reduction), pre-operative IOP control, refractory glaucoma (short term); **acute mountain sickness**, idiopathic intracranial hypertension, metabolic alkalosis, absence epilepsy/catamenial epilepsy (adjunct), periodic paralysis",
+          "contraindications": "**Sulfonamide allergy**, **hepatic cirrhosis (precipitates hepatic encephalopathy - ammonia)**, hypokalaemia, hyponatraemia, hyperchloraemic acidosis, severe renal impairment, adrenal insufficiency, long-term use in angle-closure. Interacts with aspirin high dose (toxicity), lithium",
+          "moa": "Inhibits **carbonic anhydrase** in ciliary epithelium -> reduced HCO3- formation -> **decreased aqueous humour secretion** (IOP falls 40–60%); in kidney inhibits PCT HCO3- reabsorption -> alkaline diuresis",
+          "adverse": "**Paraesthesia (tingling of fingers, perioral)**, fatigue, anorexia, metallic taste (carbonated drinks taste flat), **hypokalaemia**, **hyperchloraemic metabolic acidosis**, **renal calcium phosphate stones**, polyuria, drowsiness, SJS, bone marrow suppression (rare)",
+          "pregnancy": "Avoid, especially first trimester (teratogenic in animals)",
+          "exam": "Self-limiting diuretic (acidosis reduces effect in 2–3 days). Topical CAIs (dorzolamide, brinzolamide) for chronic glaucoma avoid systemic effects. Contraindicated in cirrhosis"
+        },
+        {
+          "generic": "Moxifloxacin eye drops",
+          "class_form": "fourth-generation fluoroquinolone; ophthalmic solution 0.5% (preservative-free self-preserved); FDC with dexamethasone/prednisolone (post-op)",
+          "brands": "Vigamox, Moxicip",
+          "dose": "**Bacterial conjunctivitis: 1 drop TDS for 7 days**. **Bacterial keratitis/corneal ulcer**: loading every 5–15 min for first hour, then **1 drop hourly** day and night for 24–48 h, then taper per response. Post-cataract surgery prophylaxis: 1 drop QID for 1–2 weeks (often with steroid)",
+          "indications": "Bacterial conjunctivitis, **bacterial keratitis**, blepharitis, prophylaxis before and after cataract/intraocular surgery, intracameral endophthalmitis prophylaxis (special preparation)",
+          "contraindications": "Hypersensitivity to quinolones; not for fungal or viral keratitis; avoid contact lens wear during infection",
+          "moa": "Inhibits bacterial **DNA gyrase (topoisomerase II) and topoisomerase IV** -> bactericidal; broad gram-positive (Staph, Strep, Pneumococcus) and gram-negative cover with good corneal penetration",
+          "adverse": "Transient burning, conjunctival irritation, keratitis, reduced visual acuity briefly; corneal precipitates (more with ciprofloxacin); resistance with overuse",
+          "pregnancy": "Topical ocular use acceptable (minimal systemic absorption)",
+          "exam": "Most bacterial conjunctivitis is self-limiting; antibiotics shorten duration. Keratitis needs scraping for Gram stain/KOH/culture before therapy; fungal keratitis (common in India after vegetative trauma) -> **natamycin 5%**"
+        },
+        {
+          "generic": "Tropicamide",
+          "class_form": "short-acting antimuscarinic mydriatic-cycloplegic; eye drops 0.5%, 1%; FDC with phenylephrine 5% (Tropicamide-Phenylephrine)",
+          "brands": "Tropicacyl, Tropicacyl Plus (with phenylephrine)",
+          "dose": "**1 drop of 0.5–1%**, repeat after 5–10 min if needed; mydriasis in **15–30 min**, lasts **4–6 h**. Cycloplegic refraction: 1% two drops 5 min apart, refract at 20–30 min",
+          "indications": "**Mydriasis for fundus examination** (dilated fundoscopy, diabetic retinopathy screening), pre-operative dilation (cataract surgery), refraction in adults/older children (weak cycloplegia)",
+          "contraindications": "**Narrow anterior chamber angle / angle-closure glaucoma** (can precipitate acute attack), hypersensitivity. Warn patient: blurred near vision and glare - do not drive until effect wears off",
+          "moa": "Blocks **muscarinic (M3) receptors** on sphincter pupillae (-> **mydriasis**) and ciliary muscle (-> **cycloplegia**, loss of accommodation)",
+          "adverse": "Transient stinging, blurred vision, photophobia, raised IOP in predisposed eyes; systemic anticholinergic effects rare (infants)",
+          "pregnancy": "Acceptable for diagnostic use",
+          "exam": "**Shortest-acting mydriatic** (4–6 h) -> drug of choice for fundus examination. Phenylephrine adds mydriasis without cycloplegia. Check anterior chamber depth (torch test/Van Herick) before dilating"
+        },
+        {
+          "generic": "Atropine (ophthalmic)",
+          "class_form": "long-acting antimuscarinic mydriatic-cycloplegic; eye ointment/drops 1%; low-dose drops 0.01% (myopia control)",
+          "brands": "Many generics (atropine sulfate 1% eye ointment/drops)",
+          "dose": "**Cycloplegic refraction in young children**: 1% ointment once or twice daily for **3 days before examination** (not on the day of exam). **Uveitis/iridocyclitis**: 1% 1 drop 1–3 times daily. Mydriasis lasts **7–14 days**. Myopia control: 0.01% 1 drop at night",
+          "indications": "**Cycloplegic refraction in children < 5–7 y and accommodative esotropia/squint**, **iridocyclitis/anterior uveitis** (prevents **posterior synechiae**, relieves ciliary spasm pain), corneal ulcer (reduce pain, prevent synechiae), penalisation therapy in amblyopia, slowing myopia progression (low dose)",
+          "contraindications": "**Angle-closure glaucoma or narrow angles**, Down syndrome children and infants (systemic toxicity), hypersensitivity; caution in elderly (urinary retention, confusion)",
+          "moa": "Competitive **muscarinic antagonist** -> paralyses sphincter pupillae (mydriasis) and ciliary muscle (cycloplegia, complete loss of accommodation); breaks iris-lens adhesions and stabilises blood-aqueous barrier",
+          "adverse": "Photophobia, blurred near vision for 1–2 weeks, allergic contact dermatitis, **raised IOP**; **systemic toxicity** in children: flushing, fever, dry mouth, tachycardia, delirium ('hot as a hare, dry as a bone, red as a beet, mad as a hatter')",
+          "pregnancy": "Use with caution; minimal systemic absorption with punctal occlusion",
+          "exam": "**Longest-acting and most potent cycloplegic** - used in children (strong accommodation). Duration: atropine (7–14 days) > homatropine (1–3 days) > cyclopentolate (24 h) > tropicamide (4–6 h). Ointment preferred in children (less systemic absorption). Antidote for systemic toxicity: physostigmine"
+        },
+        {
+          "generic": "Artificial tears (Carboxymethylcellulose sodium)",
+          "class_form": "ocular lubricant (tear substitute); eye drops 0.5%, 1% gel; others: hydroxypropyl methylcellulose, polyvinyl alcohol, sodium hyaluronate, carbomer gel",
+          "brands": "Refresh Tears (CMC 0.5%), Refresh Liquigel (CMC 1%), Genteal (HPMC)",
+          "dose": "**1–2 drops 3–4 times daily** or as needed; gel/ointment at bedtime. Use **preservative-free** formulations if more than 4–6 times/day or with contact lenses",
+          "indications": "**Dry eye disease** (keratoconjunctivitis sicca, Sjögren syndrome, computer vision syndrome), exposure keratopathy (facial palsy, ICU patients), after refractive/cataract surgery, contact lens discomfort",
+          "contraindications": "Hypersensitivity to preservatives (benzalkonium chloride); remove soft contact lenses before preserved drops",
+          "moa": "Viscous polymers **replace and stabilise the tear film**, lubricate and protect the ocular surface, increase tear retention time; no pharmacological receptor action",
+          "adverse": "Transient blurring (gels), stinging; preservative toxicity (punctate keratopathy) with frequent preserved drops",
+          "pregnancy": "Safe",
+          "exam": "First line in dry eye; **cyclosporine 0.05%** (calcineurin inhibitor) for inflammatory dry eye; Schirmer test < 5 mm in 5 min = severe dry eye"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Conjunctivitis: features and drug treatment",
+          "headers": ["Type", "Key features", "Treatment", "Notes / avoid"],
+          "rows": [
+            ["**Bacterial** (Staph. aureus, Strep. pneumoniae, H. influenzae)", "Acute red eye, **mucopurulent discharge**, lids stuck in morning, usually bilateral, no lymph node", "Moxifloxacin 0.5% 1 drop TDS x 7 days (or ofloxacin/tobramycin/chloramphenicol QID); antibiotic eye ointment at night", "Self-limiting in many; hand hygiene; no eye pad; no steroid"],
+            ["**Viral** (adenovirus - epidemic keratoconjunctivitis, 'eye flu')", "Watery discharge, follicles, **pre-auricular lymphadenopathy**, URTI, highly contagious", "Supportive: cold compresses, artificial tears, topical antihistamine/vasoconstrictor for comfort; antibiotic only if secondary infection", "**Avoid steroid drops** unless supervised (prolong viral shedding; HSV risk). Herpes simplex: acyclovir 3% ointment 5 times/day or ganciclovir gel"],
+            ["**Allergic** (seasonal, perennial, vernal keratoconjunctivitis - VKC)", "**Itching** (hallmark), watery/ropy discharge, chemosis, papillae; VKC in boys with cobblestone papillae, Horner-Trantas dots", "Cold compresses, artificial tears; **olopatadine 0.1% BD** (antihistamine + mast cell stabiliser), ketotifen, sodium cromoglycate; VKC: **cyclosporine/tacrolimus** drops; short pulse of loteprednol/fluorometholone under supervision", "Avoid long-term steroid drops (glaucoma, cataract) - common misuse in VKC"],
+            ["**Chlamydial** - Trachoma (C. trachomatis A–C)", "Follicles on upper tarsus, Herbert's pits, scarring, trichiasis", "**Azithromycin 20 mg/kg (max 1 g) single oral dose**, or tetracycline 1% eye ointment BD x 6 weeks", "WHO **SAFE strategy**: Surgery, Antibiotics, Facial cleanliness, Environmental improvement"],
+            ["**Chlamydial** - Inclusion/adult (C. trachomatis D–K)", "Chronic follicular conjunctivitis, sexually active adults", "Azithromycin 1 g single dose or doxycycline 100 mg BD x 7 days; treat partner", "Systemic therapy needed"],
+            ["**Ophthalmia neonatorum** (gonococcal - day 1–5; chlamydial - day 5–14)", "Hyperacute purulent discharge in newborn (gonococcal) risks corneal perforation", "Gonococcal: **ceftriaxone 25–50 mg/kg IM/IV single dose (max 125 mg)** + saline irrigation; Chlamydial: **oral erythromycin 50 mg/kg/day in 4 doses x 14 days** (or azithromycin 20 mg/kg OD x 3 days)", "Prophylaxis at birth: clean eyes; povidone-iodine 2.5%/erythromycin 0.5% ointment where used"]
+          ]
+        }
+      ],
+      "exam_points": "Timolol reduces aqueous formation; contraindicated in asthma and heart block (systemic absorption). Latanoprost increases uveoscleral outflow; once at night; iris pigmentation and eyelash growth. Acetazolamide for acute angle-closure glaucoma; avoid in sulfa allergy and cirrhosis; causes paraesthesia, hypokalaemia, acidosis, stones. Mydriatic duration: atropine > homatropine > cyclopentolate > tropicamide. Mydriatics contraindicated in narrow-angle glaucoma. Never prescribe steroid eye drops blindly (HSV keratitis, glaucoma, cataract)."
+    },
+    {
+      "title": "ENT: Ear Drops, Wax and Otitis Media",
+      "disease": "Acute otitis externa, otomycosis, chronic suppurative otitis media (CSOM), acute otitis media (AOM), impacted cerumen (ear wax)",
+      "intro": "**Otitis externa**: aural toilet + topical antibiotic ± steroid drops for 7 days; systemic antibiotics only if spreading cellulitis, diabetes/immunocompromised (malignant otitis externa - Pseudomonas, needs IV anti-pseudomonal therapy). **Perforated tympanic membrane or grommets**: use **quinolone drops (ciprofloxacin/ofloxacin)** - **avoid aminoglycoside drops (gentamicin, neomycin, framycetin)** because of **ototoxicity**. **Acute otitis media** is often viral; analgesics (paracetamol/ibuprofen) for all; antibiotics (**amoxicillin first line**) for children < 6 months, < 2 y with bilateral AOM, otorrhoea, severe symptoms (fever >= 39 °C, severe otalgia, > 48 h) or no improvement in 48–72 h of watchful waiting. Ear drops do not treat AOM with intact drum.",
+      "hindi": "कान बहने (CSOM) या परदे में छेद हो तो **Ciprofloxacin ear drops** सुरक्षित हैं; Gentamicin/Neomycin drops से बहरापन हो सकता है। कान का मैल (wax) नरम करने के लिए 3–5 दिन drops डालें, फिर सफ़ाई। बच्चों के कान के संक्रमण (AOM) में Amoxicillin पहली दवा है।",
+      "drugs": [
+        {
+          "generic": "Ciprofloxacin ear drops",
+          "class_form": "fluoroquinolone otic/ophthalmic solution 0.3%; FDC with dexamethasone 0.1% or hydrocortisone 1%",
+          "brands": "Ciplox (eye/ear drops), Ciplox-D (with dexamethasone)",
+          "dose": "Clean ear canal (dry mopping/suction) first; warm bottle in hand; **3–4 drops into affected ear 2–3 times daily for 7 days** (up to 10–14 days in CSOM); lie with affected ear up for 5 min and pump tragus. Use a wick if canal very swollen",
+          "indications": "**Acute otitis externa** (Pseudomonas, Staph. aureus), **CSOM with active discharge (tubotympanic)**, **otorrhoea through grommets/perforation**, post-ear surgery",
+          "contraindications": "Hypersensitivity to quinolones; steroid-containing combinations in fungal (otomycosis) or viral (herpes zoster oticus) infection; prolonged use (> 2 weeks) promotes **otomycosis**",
+          "moa": "Inhibits bacterial **DNA gyrase and topoisomerase IV** -> bactericidal; high local concentration covers **Pseudomonas aeruginosa** and Staph. aureus; steroid reduces canal oedema and pain",
+          "adverse": "Ear discomfort, itching, bad taste (through perforation), **fungal superinfection (otomycosis)**; no ototoxicity",
+          "pregnancy": "Topical use acceptable",
+          "exam": "**Quinolone drops are safe with perforated drum** (non-ototoxic); aminoglycoside drops are ototoxic. Otomycosis (Aspergillus niger - black spores; Candida) -> clean + **clotrimazole 1% ear drops (Candid ear drops)** TDS-QID x 2–3 weeks"
+        },
+        {
+          "generic": "Ear wax softeners (Cerumenolytics)",
+          "class_form": "**Sodium bicarbonate 5%** ear drops, **olive/almond oil**, docusate sodium, hydrogen peroxide; combination drops of **paradichlorobenzene 2% + benzocaine 2.7% + chlorbutol 5% + turpentine oil 15%**",
+          "brands": "Waxolve; Cerumol; Soliwax (docusate); sodium bicarbonate ear drops (generics)",
+          "dose": "Lie with affected ear up, instil **3–5 drops 2–3 times daily for 3–5 days** (combination drops: 4–5 drops, plug with cotton for 15–30 min, then mop); then **syringing/micro-suction** if wax persists. Olive oil may be used regularly to prevent build-up",
+          "indications": "Impacted or hard cerumen causing **deafness, blockage, discomfort or before syringing**; to allow visualisation of tympanic membrane",
+          "contraindications": "**Perforated tympanic membrane** or history of perforation, **grommets**, active otitis externa/media, ear discharge, recent ear surgery; benzocaine allergy (combination drops)",
+          "moa": "Water-based drops (sodium bicarbonate) **hydrate and disintegrate** wax; oil-based drops lubricate and soften; **organic solvents (paradichlorobenzene, turpentine)** dissolve wax; benzocaine is local anaesthetic; chlorbutol mild antiseptic",
+          "adverse": "Transient irritation, dizziness, temporary worsening of hearing as wax swells, otitis externa, contact dermatitis",
+          "pregnancy": "Safe",
+          "exam": "Wax is protective - remove only if symptomatic. Do not use cotton buds. **Syringing contraindicated** with perforation, CSOM, previous ear surgery, only hearing ear"
+        },
+        {
+          "generic": "Amoxicillin (for otitis media; cross-ref: Antimicrobials - Penicillins)",
+          "class_form": "aminopenicillin (beta-lactam); capsule 250/500 mg, dispersible tablet 125/250 mg, dry syrup 125 mg/5 mL and 250 mg/5 mL; with clavulanic acid (Augmentin)",
+          "brands": "Mox, Novamox; Augmentin, Moxclav (with clavulanate)",
+          "dose": "**Child AOM**: **80–90 mg/kg/day in 2 divided doses** (high dose, covers intermediate-resistant pneumococcus) or 40–45 mg/kg/day in 3 doses (standard, low-resistance areas); **duration 10 days if < 2 y or severe, 7 days at 2–5 y, 5–7 days if >= 6 y**. **Adult**: 500 mg TDS (or 875 mg BD) x 5–7 days. No improvement in 48–72 h -> **amoxicillin-clavulanate** (90 mg/kg/day amoxicillin component); severe/vomiting -> ceftriaxone 50 mg/kg IM x 1–3 days",
+          "indications": "**Drug of choice for acute otitis media** (Strep. pneumoniae, H. influenzae, Moraxella catarrhalis), acute bacterial sinusitis, streptococcal pharyngitis/tonsillitis, community-acquired pneumonia, H. pylori regimens, dental infections, endocarditis prophylaxis",
+          "contraindications": "**Penicillin allergy** (use azithromycin 10 mg/kg day 1 then 5 mg/kg days 2–5, or cefuroxime/cefdinir if non-severe allergy), **infectious mononucleosis** (maculopapular rash), CLL; caution renal impairment (adjust dose). Interactions: allopurinol (rash), methotrexate (toxicity), warfarin (INR rise)",
+          "moa": "Binds **penicillin-binding proteins** -> inhibits transpeptidation (cross-linking of peptidoglycan) -> defective cell wall -> bactericidal; destroyed by beta-lactamase (hence clavulanate combination for H. influenzae/Moraxella)",
+          "adverse": "Diarrhoea, rash, hypersensitivity (urticaria to anaphylaxis), **maculopapular rash in EBV infection**, C. difficile colitis; co-amoxiclav: cholestatic hepatitis, more diarrhoea",
+          "pregnancy": "**Safe** in pregnancy and lactation",
+          "exam": "AOM: pain relief for all; amoxicillin high dose first line; amoxicillin-clavulanate if failure at 48–72 h, recent amoxicillin (30 days) or with purulent conjunctivitis (H. influenzae). Ear drops not useful when drum intact. Complications: mastoiditis, meningitis, brain abscess"
+        }
+      ],
+      "extra_tables": [
+        {
+          "caption": "Choosing ear treatment by condition",
+          "headers": ["Condition", "First-line treatment", "Avoid / caution"],
+          "rows": [
+            ["Acute otitis externa (swimmer's ear)", "Aural toilet + ciprofloxacin ± steroid drops 7 days; analgesic", "Systemic antibiotic usually not needed; water exposure"],
+            ["Malignant (necrotising) otitis externa (elderly diabetic)", "IV anti-pseudomonal (ciprofloxacin, ceftazidime, piperacillin-tazobactam) 6–8 weeks + glucose control", "Delay - cranial nerve palsy (VII) and skull base osteomyelitis"],
+            ["Otomycosis", "Aural toilet + clotrimazole 1% drops 2–3 weeks", "Antibiotic-steroid drops (worsen)"],
+            ["Acute otitis media (child)", "Paracetamol/ibuprofen; amoxicillin 80–90 mg/kg/day if criteria met; watchful waiting 48–72 h in mild cases > 2 y", "Ear drops with intact drum; decongestants/antihistamines (no benefit)"],
+            ["CSOM (tubotympanic, active)", "Dry mopping + ciprofloxacin/ofloxacin drops; surgery (tympanoplasty) when dry", "Aminoglycoside drops (ototoxic); water entry"],
+            ["Impacted wax", "Sodium bicarbonate/olive oil or solvent drops 3–5 days -> syringing/micro-suction", "Drops and syringing with perforation or grommets; cotton buds"]
+          ]
+        }
+      ],
+      "exam_points": "Perforated drum: use quinolone drops; aminoglycoside drops ototoxic. Otomycosis: clotrimazole; Aspergillus niger shows black spores. AOM: amoxicillin 80–90 mg/kg/day; co-amoxiclav for failure; azithromycin if penicillin allergic. Amoxicillin rash in infectious mononucleosis. Wax softeners contraindicated with perforation/grommets."
+    }
+  ],
+  "summary": [
+    "**Permethrin 5%** cream is the drug of choice for scabies (safe in pregnancy and infants >= 2 months): apply neck to toes, leave overnight (8–14 h), **repeat after 7 days**, treat all contacts simultaneously.",
+    "**Oral ivermectin 200 mcg/kg** two doses 7–14 days apart; avoid in children < 15 kg and pregnancy; with topical permethrin for **crusted scabies**; also drug of choice for strongyloidiasis.",
+    "Acne: topical **retinoid (adapalene)** for comedones; **benzoyl peroxide** prevents resistance; never topical antibiotic alone; oral **doxycycline** max 3–4 months.",
+    "**Isotretinoin** acts on all four acne mechanisms; **teratogenic** (two contraceptive methods 1 month before to 1 month after); avoid with tetracyclines (**pseudotumour cerebri**); monitor lipids and LFT.",
+    "Topical steroid potency: **clobetasol (very potent) > betamethasone/mometasone (potent) > clobetasone (moderate) > hydrocortisone (mild)**; avoid potent steroids on face, flexures and infants; FTU = 0.5 g.",
+    "**Mupirocin** (isoleucyl-tRNA synthetase) - impetigo and nasal MRSA decolonisation; **fusidic acid** (EF-G) - quick resistance; **silver sulfadiazine** for burns (covers Pseudomonas; avoid in sulfa allergy, neonates, late pregnancy; transient leukopenia).",
+    "Glaucoma: **latanoprost** (increases uveoscleral outflow, once at night; iris pigmentation) is first line; **timolol** (reduces aqueous) contraindicated in **asthma** and heart block; **acetazolamide** for acute angle closure (avoid in sulfa allergy, cirrhosis).",
+    "Mydriatic duration: **atropine (7–14 days) > homatropine > cyclopentolate > tropicamide (4–6 h)**; atropine for refraction in young children and uveitis; all contraindicated in narrow-angle glaucoma.",
+    "Never prescribe steroid eye drops without slit-lamp examination (HSV keratitis, glaucoma, cataract); fungal keratitis -> natamycin; trachoma -> azithromycin 20 mg/kg single dose (SAFE).",
+    "Ear: **ciprofloxacin drops** safe with perforated drum; **aminoglycoside drops ototoxic**; wax softeners contraindicated with perforation/grommets; **amoxicillin 80–90 mg/kg/day** first line for acute otitis media."
+  ]
+}
