@@ -55,3 +55,17 @@ python3 build/build.py 2        # one volume
 All content lives in `content/` as JSON. `docs/CONTENT_SPEC.md` describes the schema and the accuracy rules.
 
 *For education only. Ultrasound findings must always be interpreted with the clinical picture and current guidelines.*
+
+---
+
+# Pharmacology A to Z for MBBS – organ-wise & disease-wise (`pharma/`)
+
+Output: `pharma/output/Pharmacology_A-Z_Organ_and_Disease_wise.pdf` (199 pages, 441 drug tables).
+
+- **Part A – Organ systems:** GI, respiratory & allergy, cardiovascular, blood, kidney & urinary, endocrine & reproductive, CNS & psychiatry, fever/pain/joints, skin/eye/ENT
+- **Part B – Infections:** bacterial (incl. TB, leprosy), viral (chickenpox, smallpox/mpox, influenza, COVID, HIV, hepatitis, dengue, rabies…), fungal, parasitic (malaria, amoebiasis, kala-azar, worms)
+- **Part C – Disease-wise quick index** (112 conditions), then a Generic → Brand index
+
+Every drug: main table (Generic name | Brand names (India) | Dose | Indications | Contraindications | Mechanism of Action) + Extra safety box (Adverse effects | Pregnancy/Lactation | Exam point), with a Hindi note per section.
+
+Content is JSON in `pharma/content/` (schema in `pharma/docs/SPEC.md`). Rebuild: `python3 pharma/build/build.py`
