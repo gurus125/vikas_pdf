@@ -1,0 +1,1095 @@
+{
+ "chapter_no": 10,
+ "part": "B",
+ "title": "Bacterial Diseases & Antibacterial Drugs",
+ "hindi_title": "जीवाणु रोग एवं जीवाणुरोधी दवाएँ (Bacterial diseases and antibiotics)",
+ "classification": [
+  "**Cell wall synthesis inhibitors - Beta-lactams**: Penicillins (Benzathine penicillin, Amoxicillin, Amoxicillin-clavulanate, Cloxacillin, Piperacillin-tazobactam), Cephalosporins (Cefalexin, Cefuroxime, Cefixime, Ceftriaxone, Cefotaxime, Ceftazidime, Cefepime, Cefoperazone-sulbactam), Carbapenems (Meropenem, Imipenem-cilastatin, Ertapenem), Monobactam (Aztreonam)",
+  "**Cell wall synthesis inhibitors - Glycopeptides**: Vancomycin, Teicoplanin",
+  "**Cell membrane disruptors**: Polymyxins (Colistin, Polymyxin B), Daptomycin",
+  "**Protein synthesis inhibitors - 30S**: Aminoglycosides (Gentamicin, Amikacin, Streptomycin), Tetracyclines (Doxycycline, Minocycline), Glycylcycline (Tigecycline)",
+  "**Protein synthesis inhibitors - 50S**: Macrolides (Azithromycin, Clarithromycin, Erythromycin), Lincosamide (Clindamycin), Chloramphenicol, Oxazolidinones (Linezolid)",
+  "**Nucleic acid synthesis inhibitors**: Fluoroquinolones (Ciprofloxacin, Ofloxacin, Levofloxacin, Moxifloxacin), Rifamycins (Rifampicin), Nitroimidazoles (Metronidazole), Nitrofurantoin",
+  "**Folate synthesis inhibitors (antimetabolites)**: Sulfonamides + Trimethoprim (Cotrimoxazole), Dapsone",
+  "**Anti-tubercular**: First-line - Isoniazid, Rifampicin, Pyrazinamide, Ethambutol (Streptomycin older); DR-TB - Bedaquiline, Pretomanid, Delamanid, Linezolid, Levofloxacin/Moxifloxacin, Clofazimine, Cycloserine",
+  "**Anti-leprosy (MDT)**: Rifampicin, Clofazimine, Dapsone; second-line Ofloxacin, Minocycline, Clarithromycin",
+  "**By action**: Bactericidal - beta-lactams, aminoglycosides, FQs, vancomycin, metronidazole, rifampicin, cotrimoxazole, colistin; Bacteriostatic - tetracyclines, macrolides (usually), clindamycin, chloramphenicol, linezolid (staph), sulfonamides alone, ethambutol"
+ ],
+ "sections": [
+  {
+   "title": "Penicillins (beta-lactams)",
+   "disease": "Streptococcal pharyngitis, rheumatic fever prophylaxis, syphilis, otitis/sinusitis, CAP, skin/soft-tissue infections, mixed and nosocomial infections",
+   "intro": "Common mechanism: all beta-lactams bind **penicillin-binding proteins (PBPs, transpeptidases)** → block cross-linking of peptidoglycan → weak cell wall → autolysin-mediated lysis. **Bactericidal, time-dependent** killing (efficacy depends on time above MIC). Resistance: beta-lactamase, altered PBP (PBP2a in **MRSA**), reduced porin entry (Gram-negatives). Mostly renal excretion (blocked by **probenecid**). Main toxicity: **hypersensitivity** (cross-reactivity with cephalosporins ~1-2%).",
+   "hindi": "पेनिसिलिन cell wall बनने से रोकती है (PBP block)। सबसे बड़ा खतरा = एलर्जी/anaphylaxis, इसलिए पहले history पूछें और test dose दें। Benzathine penicillin = रूमेटिक फीवर से बचाव और सिफलिस का इलाज।",
+   "drugs": [
+    {
+     "generic": "Benzathine penicillin G",
+     "class_form": "long-acting depot natural penicillin; deep IM injection 0.6, 1.2, 2.4 MU vials",
+     "brands": "Pencom, Penidure LA",
+     "dose": "Deep IM only (gluteal). **RF prophylaxis**: 1.2 MU every 3 weeks (every 3-4 wk; <30 kg 0.6 MU). **Early syphilis**: 2.4 MU single dose. Late latent syphilis: 2.4 MU weekly x 3. Strep pharyngitis: 1.2 MU single (0.6 MU if <30 kg)",
+     "indications": "Secondary prophylaxis of **rheumatic fever**, primary and secondary/latent syphilis, streptococcal pharyngitis, yaws",
+     "contraindications": "Penicillin allergy (do sensitivity test / keep adrenaline ready). **Never IV** (cardiac arrest, embolism). Not for neurosyphilis (CSF levels too low) or serious acute infections",
+     "moa": "Benzylpenicillin bound to benzathine → very slowly released from IM depot → low but prolonged levels (3-4 weeks); inhibits PBPs/transpeptidation of cell wall",
+     "adverse": "Injection pain, **anaphylaxis**, Jarisch-Herxheimer reaction in syphilis, Hoigne syndrome (accidental intravascular injection of procaine penicillin)",
+     "pregnancy": "Safe; **drug of choice for syphilis in pregnancy** (desensitise if allergic)",
+     "exam": "Only reliable treatment for syphilis in pregnancy; India: 3-weekly BPG for RF prophylaxis. Keep adrenaline 1:1000 ready before every injection"
+    },
+    {
+     "generic": "Amoxicillin",
+     "class_form": "aminopenicillin (extended spectrum); capsules 250, 500 mg, dry syrup 125/250 mg per 5 mL, dispersible tablets",
+     "brands": "Novamox, Mox",
+     "dose": "Adult 500 mg TDS (or 875 mg BD); CAP 1 g TDS. Child 25-50 mg/kg/day in 3 divided doses; high-dose 80-90 mg/kg/day for pneumonia/otitis. H. pylori 1 g BD (with PPI + clarithromycin). Renal: increase interval if CrCl <30",
+     "indications": "Otitis media, sinusitis, strep pharyngitis, CAP (OPD), H. pylori, UTI (if sensitive), dental infections, endocarditis prophylaxis (2 g 1 h before), Lyme disease",
+     "contraindications": "Penicillin allergy, **infectious mononucleosis** (maculopapular rash), CLL. Reduces efficacy of oral typhoid vaccine; allopurinol increases rash; may raise methotrexate levels",
+     "moa": "Inhibits PBPs → blocks peptidoglycan cross-linking; amino group improves entry through Gram-negative porins. Destroyed by beta-lactamase",
+     "adverse": "Diarrhoea (less than ampicillin as better absorbed), rash (EBV, allopurinol), hypersensitivity, rarely C. difficile colitis",
+     "pregnancy": "Safe in pregnancy and lactation",
+     "exam": "Better oral absorption than ampicillin; food does not affect absorption. **Ampicillin/amoxicillin rash in EBV** is not true allergy. First-line for CAP OPD and acute otitis media"
+    },
+    {
+     "generic": "Amoxicillin-clavulanate (co-amoxiclav)",
+     "class_form": "aminopenicillin + beta-lactamase inhibitor; tablets 375, 625, 1000 mg; dry syrup 228/457 per 5 mL; IV 1.2 g",
+     "brands": "Augmentin, Clavam, Moxikind-CV",
+     "dose": "Oral 625 mg TDS or 1 g BD with meals x 5-7 days. Child 25-45 mg/kg/day (amoxicillin component) in 2-3 doses. IV 1.2 g every 8 h. Renal: avoid 1 g tablet if CrCl <30",
+     "indications": "Bites (human/animal), sinusitis, otitis media failure, CAP with comorbidity, lower RTI, dental abscess, diabetic foot (mild), skin infection, UTI (sensitive)",
+     "contraindications": "Penicillin allergy; **history of cholestatic jaundice/hepatic dysfunction with co-amoxiclav**; infectious mononucleosis. Caution: hepatic impairment",
+     "moa": "Clavulanic acid = **suicide (progressive) inhibitor of beta-lactamase** → protects amoxicillin; extends spectrum to beta-lactamase producing H. influenzae, M. catarrhalis, S. aureus (MSSA), anaerobes, E. coli",
+     "adverse": "Diarrhoea (more than amoxicillin; clavulanate), nausea, candidiasis, **cholestatic hepatitis** (older men, prolonged use), rash",
+     "pregnancy": "Generally safe; avoid near term in preterm prelabour rupture of membranes (risk of **necrotising enterocolitis** in neonate)",
+     "exam": "Drug of choice for **animal/human bites**. Clavulanate has weak antibacterial action itself. Other BLIs: sulbactam, tazobactam, avibactam (non-beta-lactam)"
+    },
+    {
+     "generic": "Cloxacillin",
+     "class_form": "penicillinase-resistant (antistaphylococcal) isoxazolyl penicillin; capsules 250, 500 mg; injection 250, 500 mg",
+     "brands": "many generics; Ampiclox (with ampicillin)",
+     "dose": "Oral 250-500 mg every 6 h on **empty stomach** (1 h before food). IV 1-2 g every 4-6 h for serious staphylococcal infection",
+     "indications": "**MSSA** (penicillinase-producing S. aureus) infections: impetigo, cellulitis, furunculosis, osteomyelitis, septic arthritis, staphylococcal pneumonia/endocarditis (IV)",
+     "contraindications": "Penicillin allergy; **not active against MRSA**; poor activity on Gram-negatives. Caution in hepatic disease",
+     "moa": "Bulky side chain sterically hinders staphylococcal beta-lactamase → stable to penicillinase; inhibits PBPs of S. aureus",
+     "adverse": "GI upset, hypersensitivity, hepatitis, interstitial nephritis (class effect, classically methicillin), phlebitis",
+     "pregnancy": "Considered safe",
+     "exam": "Methicillin is no longer used; resistance is still called **MRSA** (mecA → PBP2a) and these strains are resistant to all beta-lactams except ceftaroline. Flucloxacillin is the UK equivalent"
+    },
+    {
+     "generic": "Piperacillin-tazobactam",
+     "class_form": "antipseudomonal ureidopenicillin + beta-lactamase inhibitor; IV 2.25 g, 4.5 g vials",
+     "brands": "Tazact, Zosyn; many generics",
+     "dose": "IV 4.5 g every 6-8 h (extended 4 h infusion improves time > MIC). Febrile neutropenia/Pseudomonas: 4.5 g every 6 h. Renal: 2.25-4.5 g every 8-12 h if CrCl <40",
+     "indications": "**Nosocomial pneumonia (HAP/VAP), febrile neutropenia, intra-abdominal infection, complicated UTI, diabetic foot**, polymicrobial sepsis, Pseudomonas infections",
+     "contraindications": "Penicillin allergy. Caution: renal impairment, hypokalaemia (sodium load), bleeding disorders. With **vancomycin** → higher risk of AKI; prolongs neuromuscular block; methotrexate toxicity",
+     "moa": "Piperacillin inhibits PBPs incl. **Pseudomonas** PBP3; tazobactam inhibits many beta-lactamases (not AmpC, not carbapenemases) → broad Gram-negative, Gram-positive and anaerobic cover",
+     "adverse": "Diarrhoea, C. difficile, rash, thrombocytopenia/bleeding (platelet dysfunction), hypokalaemia, AKI (with vancomycin), seizures at high dose in renal failure",
+     "pregnancy": "Generally considered safe",
+     "exam": "Antipseudomonal penicillins: piperacillin, ticarcillin (carboxypenicillin, withdrawn). Reserve drug: ESBL infection is better treated with carbapenem (MERINO trial)"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "Penicillin generations at a glance",
+     "headers": [
+      "Group",
+      "Examples",
+      "Spectrum",
+      "Key point"
+     ],
+     "rows": [
+      [
+       "Natural",
+       "Penicillin G (crystalline, procaine, benzathine), Penicillin V (oral)",
+       "Gram +ve cocci, spirochaetes (T. pallidum, Leptospira), N. meningitidis, Clostridia, Actinomyces",
+       "DOC: syphilis, RF prophylaxis, actinomycosis"
+      ],
+      [
+       "Penicillinase-resistant",
+       "Cloxacillin, Flucloxacillin, Methicillin, Nafcillin, Oxacillin",
+       "MSSA",
+       "No MRSA, no Gram -ve"
+      ],
+      [
+       "Aminopenicillins",
+       "Ampicillin, Amoxicillin (+ clavulanate; ampicillin + sulbactam)",
+       "Adds H. influenzae, E. coli, Proteus, Salmonella, Listeria, Enterococcus",
+       "Listeria and Enterococcus DOC = ampicillin"
+      ],
+      [
+       "Antipseudomonal",
+       "Piperacillin (+ tazobactam), Ticarcillin, Carbenicillin",
+       "Adds Pseudomonas, Klebsiella, anaerobes",
+       "Nosocomial infections"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "**Probenecid** blocks tubular secretion of penicillin (prolongs action). **Penicillin is DOC** for syphilis, actinomycosis, RF prophylaxis, leptospirosis (severe), anthrax (sensitive). Jarisch-Herxheimer = fever after first dose in syphilis (release of spirochaete antigens). Hoigne syndrome = procaine reaction. Anaphylaxis treatment: **adrenaline 0.5 mg IM (1:1000)**."
+  },
+  {
+   "title": "Cephalosporins",
+   "disease": "Skin and soft-tissue infections, UTI, RTI, typhoid, meningitis, gonorrhoea, sepsis, nosocomial and Pseudomonas infections",
+   "intro": "Beta-lactams with **7-aminocephalosporanic acid** nucleus; same MOA as penicillins (PBP inhibition, bactericidal, time-dependent). Generations: 1st → 4th move from Gram-positive to Gram-negative cover; **5th (ceftaroline) covers MRSA**. **No cephalosporin covers Enterococcus, Listeria, MRSA (except ceftaroline), atypicals.** Cross-allergy with penicillin is low (~1-2%) except in anaphylaxis history.",
+   "hindi": "सेफालोस्पोरिन = पेनिसिलिन जैसी (cell wall block)। पीढ़ी बढ़ने के साथ Gram-negative पर असर बढ़ता है। Ceftriaxone = typhoid, meningitis, gonorrhoea में सबसे ज़्यादा use; Enterococcus और Listeria पर कोई cephalosporin काम नहीं करती।",
+   "drugs": [
+    {
+     "generic": "Cefalexin (cephalexin)",
+     "class_form": "1st-generation oral cephalosporin; capsules 250, 500 mg; dry syrup",
+     "brands": "Sporidex, Phexin",
+     "dose": "Adult 250-500 mg every 6 h (or 500 mg BD-TDS) x 5-10 days; max 4 g/day. Child 25-50 mg/kg/day in divided doses. Renal: extend interval if CrCl <30",
+     "indications": "Streptococcal and **MSSA skin/soft-tissue infections** (cellulitis, impetigo, furunculosis), strep pharyngitis (penicillin-allergic non-anaphylactic), UTI (including pregnancy), bone infections (step-down)",
+     "contraindications": "Cephalosporin allergy; immediate-type (anaphylactic) penicillin allergy. Caution: renal impairment",
+     "moa": "Inhibits PBPs → blocks transpeptidation; good Gram-positive activity, limited Gram-negative (E. coli, Klebsiella, Proteus mirabilis)",
+     "adverse": "Diarrhoea, nausea, rash, positive Coombs test, rare pseudomembranous colitis",
+     "pregnancy": "Safe in pregnancy and lactation",
+     "exam": "Cefazolin = IV 1st-generation; **DOC for surgical prophylaxis** (2 g IV within 60 min before incision). 1st-gen cephalosporins do not cross BBB"
+    },
+    {
+     "generic": "Cefuroxime",
+     "class_form": "2nd-generation cephalosporin; oral axetil tablets 250, 500 mg; IV sodium 750 mg, 1.5 g",
+     "brands": "Ceftum, Zinnat (oral), Supacef (IV)",
+     "dose": "Oral 250-500 mg BD **after food** (food increases absorption) x 5-10 days; Lyme disease 500 mg BD. IV 750 mg-1.5 g every 8 h. Renal: reduce if CrCl <30",
+     "indications": "Sinusitis, otitis media, pharyngitis, acute bronchitis, CAP (OPD), uncomplicated UTI, early Lyme disease, surgical prophylaxis",
+     "contraindications": "Cephalosporin allergy; anaphylactic penicillin allergy. Antacids/H2 blockers/PPIs reduce absorption of oral axetil (prodrug)",
+     "moa": "Ester prodrug hydrolysed to cefuroxime; PBP inhibition; stable to beta-lactamase of H. influenzae and M. catarrhalis",
+     "adverse": "GI upset, rash, transient raised LFTs, C. difficile colitis",
+     "pregnancy": "Safe",
+     "exam": "2nd-gen with **anaerobic (B. fragilis)** cover = cephamycins (cefoxitin, cefotetan). Cefuroxime was used for H. influenzae meningitis earlier (now ceftriaxone)"
+    },
+    {
+     "generic": "Cefixime",
+     "class_form": "3rd-generation oral cephalosporin; tablets 100, 200, 400 mg; dry syrup 50/100 mg per 5 mL",
+     "brands": "Taxim-O, Zifi",
+     "dose": "Adult 200 mg BD or 400 mg OD. **Typhoid (uncomplicated)**: 20 mg/kg/day in 2 doses x 14 days (adult 400 mg BD; ICMR). Gonorrhoea: 400-800 mg single dose. Child 8 mg/kg/day. Renal: halve dose if CrCl <20",
+     "indications": "Uncomplicated **enteric fever** (OPD), uncomplicated gonorrhoea (NACO kit with azithromycin), UTI, otitis media, pharyngitis, step-down after IV ceftriaxone",
+     "contraindications": "Cephalosporin allergy. Poor activity on S. aureus and Pseudomonas → not for staphylococcal infection",
+     "moa": "PBP inhibition; highly stable to many beta-lactamases; strong Gram-negative cover (E. coli, Salmonella, Shigella, H. influenzae, N. gonorrhoeae)",
+     "adverse": "Diarrhoea (common), abdominal pain, rash, C. difficile",
+     "pregnancy": "Safe in pregnancy",
+     "exam": "Typhoid fever with cefixime: **defervescence is slow (5-7 days)**; higher relapse than azithromycin. Rampant OTC misuse promotes **ESBL** resistance in India"
+    },
+    {
+     "generic": "Ceftriaxone",
+     "class_form": "3rd-generation parenteral cephalosporin; IM/IV 250 mg, 500 mg, 1 g, 2 g vials",
+     "brands": "Monocef, Oframax",
+     "dose": "1-2 g IV/IM once daily (long t1/2 ~8 h). **Meningitis**: 2 g IV every 12 h. **Typhoid (complicated)**: 2 g/day (child 75-100 mg/kg/day) x 14 days. Gonorrhoea: 500 mg IM single (1 g if >150 kg). **No renal dose adjustment** (dual biliary + renal excretion)",
+     "indications": "Bacterial meningitis, complicated/IPD enteric fever, CAP (IPD), gonorrhoea, pyelonephritis, sepsis, leptospirosis (severe), Lyme (CNS/cardiac), meningococcal prophylaxis (250 mg IM single), shigellosis",
+     "contraindications": "**Neonates with hyperbilirubinaemia** (displaces bilirubin → kernicterus); **do not co-infuse with calcium** solutions in neonates (fatal ceftriaxone-calcium precipitates in lungs/kidney). Cephalosporin allergy",
+     "moa": "PBP inhibition; stable to most plasma-encoded beta-lactamases (not ESBL/AmpC); excellent **CSF penetration** with inflamed meninges",
+     "adverse": "**Biliary sludge/pseudolithiasis**, diarrhoea, rash, immune haemolytic anaemia, raised LFTs, C. difficile, injection pain (IM given with lignocaine)",
+     "pregnancy": "Safe; avoid near term only if neonate jaundice concern",
+     "exam": "**Once daily, no renal adjustment**, biliary excretion → gall bladder sludge. Neonates: use **cefotaxime** instead. Not active on Pseudomonas, Enterococcus, Listeria, MRSA"
+    },
+    {
+     "generic": "Cefotaxime",
+     "class_form": "3rd-generation parenteral cephalosporin; IV/IM 250 mg, 500 mg, 1 g",
+     "brands": "Taxim",
+     "dose": "1-2 g IV every 8 h (up to 2 g every 4-6 h in meningitis; max 12 g/day). Neonate 50 mg/kg every 8-12 h. Renal: halve dose if CrCl <20",
+     "indications": "**Neonatal sepsis/meningitis** (with ampicillin), bacterial meningitis, gonorrhoea, septicaemia, intra-abdominal infection, spontaneous bacterial peritonitis",
+     "contraindications": "Cephalosporin allergy; caution renal impairment",
+     "moa": "PBP inhibition; desacetyl metabolite also active; good CSF levels",
+     "adverse": "Rash, diarrhoea, phlebitis, arrhythmia with rapid bolus (rare), C. difficile",
+     "pregnancy": "Safe",
+     "exam": "**Preferred 3rd-gen cephalosporin in neonates** (does not displace bilirubin, no calcium precipitation issue). Short t1/2 → given 8-hourly"
+    },
+    {
+     "generic": "Ceftazidime",
+     "class_form": "3rd-generation **antipseudomonal** cephalosporin; IV 1 g, 2 g; also ceftazidime-avibactam 2.5 g",
+     "brands": "Fortum; Zavicefta/Avycaz (with avibactam)",
+     "dose": "1-2 g IV every 8 h. Ceftazidime-avibactam 2.5 g IV every 8 h (2 h infusion). Renal: reduce dose if CrCl <50",
+     "indications": "**Pseudomonas aeruginosa** infections, febrile neutropenia, nosocomial pneumonia, melioidosis (DOC, Burkholderia pseudomallei), complicated UTI. Ceftazidime-avibactam: **KPC/OXA-48 CRE** (reserve drug)",
+     "contraindications": "Cephalosporin allergy; renal impairment (dose). Poor Gram-positive activity",
+     "moa": "PBP3 inhibition; side chain increases stability and penetration in Pseudomonas. Avibactam = non-beta-lactam BLI that inhibits ESBL, AmpC, KPC and OXA-48 (not metallo-beta-lactamases like NDM)",
+     "adverse": "Rash, diarrhoea, phlebitis, neurotoxicity (encephalopathy, seizures) in renal failure",
+     "pregnancy": "Probably safe",
+     "exam": "**Melioidosis**: ceftazidime or meropenem (intensive phase) then cotrimoxazole (eradication). For **NDM** (common in India): ceftazidime-avibactam + aztreonam combination"
+    },
+    {
+     "generic": "Cefepime",
+     "class_form": "4th-generation cephalosporin; IV 500 mg, 1 g, 2 g",
+     "brands": "many generics (Maxipime)",
+     "dose": "1-2 g IV every 8-12 h; febrile neutropenia 2 g every 8 h. Renal: reduce dose (major risk of neurotoxicity)",
+     "indications": "Febrile neutropenia, nosocomial pneumonia, Pseudomonas and **AmpC-producing Enterobacterales** (Enterobacter), complicated UTI, intra-abdominal infection (with metronidazole)",
+     "contraindications": "Cephalosporin allergy. **Renal failure without dose reduction** → neurotoxicity",
+     "moa": "Zwitterion → rapid penetration through Gram-negative porins; resistant to AmpC beta-lactamase; Gram-positive + Gram-negative + Pseudomonas cover",
+     "adverse": "**Neurotoxicity: encephalopathy, myoclonus, non-convulsive status epilepticus** (esp. renal impairment), rash, diarrhoea",
+     "pregnancy": "Probably safe",
+     "exam": "4th-gen = cefepime, cefpirome. 5th-gen = **ceftaroline (anti-MRSA)**, ceftobiprole. Siderophore cephalosporin = cefiderocol (CRE, incl. metallo-beta-lactamase)"
+    },
+    {
+     "generic": "Cefoperazone-sulbactam",
+     "class_form": "3rd-generation antipseudomonal cephalosporin + BLI; IV 1 g, 1.5 g, 2 g (1:1 or 2:1)",
+     "brands": "Magnex; many generics",
+     "dose": "IV 2-4 g/day (combined) in 2 divided doses (every 12 h); severe up to 8 g/day. Mainly **biliary excretion** → no dose change for cefoperazone in renal failure (sulbactam reduced if CrCl <30)",
+     "indications": "Intra-abdominal, biliary and pelvic infections, nosocomial infections, sepsis (widely used in Indian ICUs), Acinetobacter (sulbactam has intrinsic activity)",
+     "contraindications": "Cephalosporin allergy; **alcohol** (disulfiram-like reaction during and 72 h after); bleeding risk with warfarin; severe hepatic + renal disease",
+     "moa": "Cefoperazone inhibits PBPs (incl. Pseudomonas); sulbactam inhibits beta-lactamases and binds PBP of **Acinetobacter baumannii**",
+     "adverse": "**Hypoprothrombinaemia/bleeding** (N-methylthiotetrazole side chain → give vitamin K), **disulfiram-like reaction**, diarrhoea, rash",
+     "pregnancy": "Limited data; use if clearly needed",
+     "exam": "MTT side chain drugs: **cefoperazone, cefotetan, cefamandole, moxalactam** → bleeding + disulfiram reaction. Sulbactam is the only BLI with useful Acinetobacter activity"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "Cephalosporin generations",
+     "headers": [
+      "Generation",
+      "Parenteral",
+      "Oral",
+      "Spectrum / use"
+     ],
+     "rows": [
+      [
+       "1st",
+       "Cefazolin",
+       "Cefalexin, Cefadroxil",
+       "Gram +ve (MSSA, strep); surgical prophylaxis"
+      ],
+      [
+       "2nd",
+       "Cefuroxime, Cefoxitin, Cefotetan",
+       "Cefuroxime axetil, Cefaclor, Cefprozil",
+       "Adds H. influenzae, Moraxella; cephamycins cover anaerobes"
+      ],
+      [
+       "3rd",
+       "Ceftriaxone, Cefotaxime, Ceftazidime, Cefoperazone",
+       "Cefixime, Cefpodoxime, Cefdinir",
+       "Gram -ve, CSF penetration; ceftazidime and cefoperazone cover Pseudomonas"
+      ],
+      [
+       "4th",
+       "Cefepime, Cefpirome",
+       "-",
+       "Gram +ve + Gram -ve + Pseudomonas, AmpC-stable"
+      ],
+      [
+       "5th / newer",
+       "Ceftaroline, Ceftobiprole, Ceftolozane-tazobactam, Ceftazidime-avibactam, Cefiderocol",
+       "-",
+       "MRSA (ceftaroline); MDR Pseudomonas; CRE (reserve)"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "Ceftriaxone: once-daily, biliary sludge, no renal adjustment, avoid with calcium in neonates. Cefotaxime: neonates. Ceftazidime: Pseudomonas, melioidosis. MTT side chain → bleeding + disulfiram reaction. **LAME** = organisms not covered by cephalosporins: Listeria, Atypicals, MRSA, Enterococci."
+  },
+  {
+   "title": "Carbapenems and drugs for resistant (MDR) infections",
+   "disease": "ESBL/AmpC Gram-negative infections, MRSA, VRE, carbapenem-resistant Enterobacterales (CRE), MDR Acinetobacter/Pseudomonas, C. difficile",
+   "intro": "These are **Reserve/Watch** antibiotics (WHO AWaRe; ICMR AMR guidelines). Always send cultures first, use for proven or strongly suspected resistant infection, and **de-escalate** at 48-72 h. India has very high rates of ESBL and **NDM/OXA-48 carbapenemase** producers.",
+   "hindi": "ये 'reserve' antibiotics हैं — सिर्फ़ culture देखकर या गंभीर resistant infection में दें। Meropenem = ESBL; Vancomycin/Linezolid = MRSA; Colistin = CRE/Acinetobacter (किडनी पर असर)।",
+   "drugs": [
+    {
+     "generic": "Meropenem",
+     "class_form": "carbapenem (beta-lactam); IV 500 mg, 1 g, 2 g",
+     "brands": "Meronem, Merotrol",
+     "dose": "IV 1 g every 8 h (extended infusion 3 h for resistant organisms); **meningitis 2 g every 8 h**. Child 20 mg/kg every 8 h (40 mg/kg in meningitis). Renal: reduce if CrCl <50",
+     "indications": "**ESBL** and AmpC producing Gram-negative infections, nosocomial pneumonia, febrile neutropenia, complicated intra-abdominal infection, meningitis (resistant), melioidosis, sepsis in ICU",
+     "contraindications": "Carbapenem allergy; anaphylactic penicillin allergy (low cross-reactivity ~1%). **Valproate** (carbapenems sharply lower valproate levels → seizures; avoid combination)",
+     "moa": "PBP2 binding → cell wall inhibition; very stable to ESBL and AmpC beta-lactamases; broad Gram +ve, Gram -ve, Pseudomonas, anaerobic cover. Hydrolysed by carbapenemases (KPC, NDM, OXA-48)",
+     "adverse": "Diarrhoea, C. difficile, rash, raised LFTs, **seizures** (less than imipenem), phlebitis",
+     "pregnancy": "Use only if benefit outweighs risk",
+     "exam": "**Imipenem** is degraded by renal dehydropeptidase → combined with **cilastatin**; most seizure-prone. **Ertapenem**: once daily, no Pseudomonas/Acinetobacter cover. Meropenem is stable to DHP-1. Gaps: MRSA, E. faecium, Stenotrophomonas, atypicals"
+    },
+    {
+     "generic": "Vancomycin",
+     "class_form": "glycopeptide; IV 500 mg, 1 g vials; oral capsules/solution for C. difficile",
+     "brands": "Vancocin; many generics",
+     "dose": "IV 15-20 mg/kg every 8-12 h (loading 20-35 mg/kg in seriously ill), infuse over at least 60 min (10 mg/min). Target **AUC/MIC 400-600** (or trough 15-20 mg/L older practice). **Oral 125 mg QID x 10 days for C. difficile**. Renal: dose by levels",
+     "indications": "**MRSA** (bacteraemia, pneumonia, osteomyelitis, endocarditis), MRSE prosthetic infections, ampicillin-resistant enterococci, penicillin-resistant pneumococcal meningitis (with ceftriaxone), oral for **C. difficile colitis**",
+     "contraindications": "Hypersensitivity. Caution: renal impairment, **aminoglycosides, pip-taz, loop diuretics, amphotericin, cisplatin** (additive nephro/ototoxicity)",
+     "moa": "Binds **D-Ala-D-Ala** terminus of peptidoglycan precursors → blocks transglycosylation and transpeptidation. **Bactericidal** (slowly) on Gram-positives only; not absorbed orally (acts in gut lumen)",
+     "adverse": "**Vancomycin infusion reaction (red man syndrome)**: flushing, pruritus, hypotension from histamine release with rapid infusion (slow infusion + antihistamine); nephrotoxicity, ototoxicity, thrombophlebitis, neutropenia, DRESS",
+     "pregnancy": "Use if needed; monitor levels",
+     "exam": "VRE resistance: D-Ala-D-Ala → **D-Ala-D-Lactate** (vanA). Teicoplanin = once daily IM/IV glycopeptide, no red man. Other anti-MRSA: linezolid, daptomycin (not for pneumonia - inactivated by surfactant), teicoplanin, ceftaroline, tigecycline"
+    },
+    {
+     "generic": "Linezolid",
+     "class_form": "oxazolidinone; tablets 600 mg; IV 600 mg/300 mL; suspension",
+     "brands": "Lizolid, Linospan",
+     "dose": "600 mg oral/IV every 12 h x 10-14 days (100% oral bioavailability; same dose IV and oral). DR-TB: 600 mg once daily (see TB section). Child <12 y: 10 mg/kg every 8 h. No renal adjustment",
+     "indications": "**MRSA and VRE** infections (pneumonia, skin and soft tissue), nosocomial pneumonia (MRSA), DR-TB (BPaLM, longer regimens), nocardiosis",
+     "contraindications": "**MAO inhibitor**: avoid SSRIs/SNRIs, TCAs, pethidine (serotonin syndrome), sympathomimetics, tyramine-rich foods (hypertensive crisis). Pre-existing myelosuppression. Caution with uncontrolled hypertension, pheochromocytoma",
+     "moa": "Binds **23S rRNA of 50S subunit** → prevents formation of the **70S initiation complex** (unique site, so no cross-resistance). Bacteriostatic against staph/enterococci; bactericidal against streptococci",
+     "adverse": "**Myelosuppression (thrombocytopenia, anaemia)** usually after >2 weeks, **peripheral and optic neuropathy** (long courses, TB), lactic acidosis, serotonin syndrome, diarrhoea, tongue discoloration",
+     "pregnancy": "Avoid unless essential",
+     "exam": "Weekly CBC if >2 weeks. Tedizolid = once-daily newer oxazolidinone. Excellent oral bioavailability → **IV-to-oral switch easy**"
+    },
+    {
+     "generic": "Colistin (polymyxin E)",
+     "class_form": "polymyxin; IV colistimethate sodium (CMS) 1 MIU, 2 MIU, 4.5 MIU vials; also nebulised",
+     "brands": "many generics",
+     "dose": "IV **loading 9 MIU**, then 4.5 MIU every 12 h (normal renal function); renal: reduce maintenance by CrCl. Often combined with a carbapenem or other active drug (ICMR). Inhaled 1-2 MIU every 8-12 h adjunct for VAP. Polymyxin B: 2.5 mg/kg loading then 1.5 mg/kg every 12 h",
+     "indications": "Last-resort therapy for **carbapenem-resistant Gram-negative** infections: CRE (Klebsiella, E. coli), MDR **Acinetobacter baumannii**, MDR Pseudomonas (VAP, bacteraemia). Polymyxin B preferred for bloodstream infections (not CRE-UTI)",
+     "contraindications": "Hypersensitivity; myasthenia gravis; caution with **aminoglycosides, vancomycin, NSAIDs** (nephrotoxicity), neuromuscular blockers (apnoea)",
+     "moa": "Cationic detergent: binds **LPS and phospholipids of outer membrane** → displaces Ca2+/Mg2+ → disrupts membrane permeability → cell death. Rapidly bactericidal; Gram-negatives only",
+     "adverse": "**Nephrotoxicity** (ATN, up to 30-50%), **neurotoxicity** (paraesthesia, vertigo, neuromuscular blockade, respiratory paralysis), bronchospasm (inhaled)",
+     "pregnancy": "Avoid unless life-saving",
+     "exam": "Intrinsically resistant: **Proteus, Providencia, Serratia, Burkholderia**, all Gram-positives. Plasmid **mcr-1** gene = transferable colistin resistance (India banned colistin as poultry growth promoter in 2019)"
+    },
+    {
+     "generic": "Tigecycline",
+     "class_form": "glycylcycline (minocycline derivative); IV 50 mg vial",
+     "brands": "Tygacil; many generics",
+     "dose": "IV **100 mg loading, then 50 mg every 12 h** (high dose 200 mg then 100 mg every 12 h for MDR Acinetobacter/CRE). Severe hepatic impairment (Child-Pugh C): 25 mg every 12 h maintenance",
+     "indications": "Complicated skin and soft-tissue infection, complicated intra-abdominal infection, CAP; used off-label in combination for CRE and MDR Acinetobacter",
+     "contraindications": "Children <8 y, pregnancy (tooth discoloration); tetracycline allergy. **Not for bacteraemia** (low serum levels), UTI (low urine levels), Pseudomonas, Proteus",
+     "moa": "Binds 30S subunit and blocks aminoacyl-tRNA entry to A site; bulky glycyl side chain overcomes **tetracycline efflux pumps and ribosomal protection**. Bacteriostatic",
+     "adverse": "**Nausea and vomiting** (very common), pancreatitis, hepatotoxicity, hypofibrinogenaemia, photosensitivity; **FDA boxed warning: increased all-cause mortality**",
+     "pregnancy": "Avoid (tooth staining, bone growth)",
+     "exam": "Natural gaps of tigecycline: **3 Ps** - Pseudomonas, Proteus, Providencia. Large Vd → low serum levels, so not for bloodstream infection"
+    }
+   ],
+   "exam_points": "Red man syndrome = rate-related histamine release (not allergy) - slow the infusion. Linezolid = MAO inhibitor + thrombocytopenia. Colistin = nephro- and neurotoxic, mcr-1. Carbapenem + valproate interaction. **WHO AWaRe**: Access (amoxicillin, cotrimoxazole, doxycycline), Watch (ceftriaxone, azithromycin, FQ, pip-taz, meropenem, vancomycin), Reserve (colistin, linezolid, tigecycline, ceftazidime-avibactam)."
+  },
+  {
+   "title": "Macrolides and Tetracyclines",
+   "disease": "Atypical pneumonia, enteric fever, pertussis, chlamydia, scrub typhus, leptospirosis, rickettsial infections, acne, cholera, brucellosis",
+   "intro": "**Macrolides** bind 23S rRNA of the **50S** subunit and block translocation (bacteriostatic; bactericidal at high levels). **Tetracyclines** bind **30S** subunit and block attachment of aminoacyl-tRNA to the A site (bacteriostatic). Both concentrate inside cells → good for intracellular/atypical organisms (Mycoplasma, Chlamydia, Legionella, Rickettsia).",
+   "hindi": "Macrolide (azithromycin) = atypical pneumonia, typhoid, pertussis। Doxycycline = scrub typhus और leptospirosis की DOC। Tetracycline 8 साल से छोटे बच्चों और गर्भावस्था में नहीं - दाँत पीले हो जाते हैं।",
+   "drugs": [
+    {
+     "generic": "Azithromycin",
+     "class_form": "azalide macrolide; tablets 250, 500 mg; suspension 100/200 mg per 5 mL; IV 500 mg",
+     "brands": "Azithral, Azee",
+     "dose": "RTI: 500 mg OD x 3 days (or 500 mg day 1, then 250 mg x 4 days). **Enteric fever**: 20 mg/kg/day (adult 1 g OD or 500 mg BD) x 7 days. Chlamydia/chancroid: **1 g single dose**. Cholera: 1 g single. Pertussis: 500 mg day 1, 250 mg day 2-5 (infant 10 mg/kg/day x 5 days). Scrub typhus: 500 mg OD x 3-5 days. Child 10 mg/kg/day",
+     "indications": "CAP (atypical cover), pharyngitis (penicillin-allergic), **uncomplicated enteric fever**, pertussis, chlamydia, chancroid, trachoma (mass drug administration 20 mg/kg single), cholera (children/pregnancy), scrub typhus (pregnancy/children), MAC prophylaxis (1200 mg weekly), shigellosis",
+     "contraindications": "Macrolide allergy, history of cholestatic jaundice with azithromycin. **QT prolongation** risk: avoid with other QT drugs, hypokalaemia, bradycardia. Caution in myasthenia gravis",
+     "moa": "Binds 23S rRNA of 50S subunit → blocks **translocation** (peptidyl-tRNA from A to P site). Very high tissue/intracellular concentration, **t1/2 ~68 h** → short courses",
+     "adverse": "GI upset (less than erythromycin), QT prolongation/torsades (rare), hepatotoxicity, ototoxicity (high dose), infantile hypertrophic pyloric stenosis (neonates)",
+     "pregnancy": "Safe in pregnancy; **DOC for chlamydia in pregnancy**",
+     "exam": "Least CYP3A4 inhibition among macrolides. Long t1/2 + tissue binding. Widely misused for COVID in India → macrolide resistance in pneumococci"
+    },
+    {
+     "generic": "Clarithromycin",
+     "class_form": "macrolide; tablets 250, 500 mg; ER 500 mg; suspension",
+     "brands": "Claribid",
+     "dose": "250-500 mg BD x 7-14 days. **H. pylori**: 500 mg BD + PPI + amoxicillin (or metronidazole) x 14 days. MAC: 500 mg BD (with ethambutol). Renal: halve dose if CrCl <30",
+     "indications": "H. pylori eradication, CAP, sinusitis, pharyngitis, skin infections, **Mycobacterium avium complex** (MAC), leprosy (alternative)",
+     "contraindications": "Macrolide allergy; **strong CYP3A4 inhibitor**: contraindicated with simvastatin/lovastatin (myopathy), ergotamine, colchicine (in renal/hepatic impairment), pimozide, ticagrelor, cisapride. QT prolongation",
+     "moa": "50S inhibitor (23S rRNA) blocking translocation; 14-hydroxy metabolite active (synergy against H. influenzae)",
+     "adverse": "Metallic taste, GI upset, QT prolongation, hepatotoxicity, **drug interactions**",
+     "pregnancy": "Avoid unless no alternative (animal teratogenicity)",
+     "exam": "Clarithromycin resistance >15% → choose bismuth quadruple therapy for H. pylori. Most potent macrolide against H. pylori and MAC"
+    },
+    {
+     "generic": "Erythromycin",
+     "class_form": "natural macrolide; stearate/estolate/ethylsuccinate tablets 250, 500 mg; suspension; topical gel",
+     "brands": "Erythrocin, Althrocin",
+     "dose": "250-500 mg every 6 h (QID) x 7-14 days. Child 30-50 mg/kg/day. **Prokinetic**: 3 mg/kg IV (or 250 mg) before endoscopy for upper GI bleed / gastroparesis. Rheumatic fever prophylaxis (penicillin allergy): 250 mg BD",
+     "indications": "Penicillin-allergic patients (strep pharyngitis, RF prophylaxis), diphtheria (carriers and treatment), pertussis, **gastroparesis/before endoscopy in UGI bleed**, acne (topical), neonatal conjunctivitis (ophthalmic ointment)",
+     "contraindications": "Macrolide allergy, liver disease (estolate). **CYP3A4 inhibitor**: terfenadine, astemizole, cisapride (torsades), theophylline, carbamazepine, warfarin, statins",
+     "moa": "50S (23S rRNA) translocation block. Also a **motilin receptor agonist** → increases gastric motility",
+     "adverse": "**GI intolerance** (epigastric pain, cramps due to motilin agonism), **cholestatic hepatitis (estolate)**, QT prolongation, ototoxicity, **infantile hypertrophic pyloric stenosis** (neonates)",
+     "pregnancy": "Safe (base/stearate); **estolate contraindicated in pregnancy** (hepatotoxic)",
+     "exam": "Erythromycin estolate → cholestatic jaundice. Motilin agonist → prokinetic. Unstable in acid → enteric coated"
+    },
+    {
+     "generic": "Doxycycline",
+     "class_form": "long-acting tetracycline; capsules/tablets 100 mg; dispersible; IV (limited)",
+     "brands": "Doxy-1, Doxt",
+     "dose": "100 mg BD (200 mg loading on day 1) **after food with plenty of water, sitting up**. **Scrub typhus** 100 mg BD x 7 days. **Leptospirosis** 100 mg BD x 7 days; prophylaxis 200 mg once weekly. **Cholera**: 300 mg single dose. Chlamydia 100 mg BD x 7 days. Brucellosis 100 mg BD x 6 weeks (+ rifampicin/aminoglycoside). Malaria prophylaxis 100 mg daily. **No renal adjustment**",
+     "indications": "**Scrub typhus and rickettsial fevers (DOC)**, leptospirosis, cholera, chlamydia, LGV, syphilis (penicillin allergy), brucellosis, Lyme, acne, CAP (OPD), MRSA skin infection, malaria (with quinine/artesunate; prophylaxis), anthrax, plague, filariasis (Wolbachia)",
+     "contraindications": "**Children <8 y** (except short courses for rickettsial disease), pregnancy, lactation (prolonged), severe liver disease. Absorption reduced by **antacids, iron, calcium, milk, zinc** (chelation - separate 2-3 h). Enzyme inducers (phenytoin, carbamazepine, rifampicin) reduce levels",
+     "moa": "Binds **30S** subunit → blocks binding of aminoacyl-tRNA to A site; bacteriostatic; enters cells by active transport. Also inhibits matrix metalloproteinases (anti-inflammatory in acne, periodontitis)",
+     "adverse": "**Oesophageal ulceration** (pill oesophagitis), **photosensitivity**, GI upset, **tooth discoloration and enamel hypoplasia**, depressed bone growth, benign intracranial hypertension, vestibular toxicity (minocycline), hepatotoxicity (high IV dose in pregnancy), superinfection",
+     "pregnancy": "**Contraindicated in pregnancy** (teeth/bone, maternal hepatotoxicity); avoid in lactation beyond short course",
+     "exam": "Doxycycline = safest tetracycline in **renal failure** (excreted in bile/faeces). Outdated tetracyclines → **Fanconi syndrome**. Demeclocycline → nephrogenic DI (used in SIADH)"
+    },
+    {
+     "generic": "Minocycline",
+     "class_form": "long-acting lipophilic tetracycline; capsules/tablets 50, 100 mg",
+     "brands": "many generics (e.g. Cynomycin)",
+     "dose": "100 mg BD (200 mg loading). Acne 50-100 mg OD-BD. Leprosy (alternative): 100 mg daily. No renal adjustment for usual dose",
+     "indications": "Acne vulgaris, MRSA skin infection, **leprosy** (second-line, ROM regimen), meningococcal carrier (older), nocardiosis, Acinetobacter (IV, limited)",
+     "contraindications": "Children <8 y, pregnancy. Same chelation interactions as doxycycline",
+     "moa": "30S inhibitor; most lipophilic tetracycline → good CNS and skin penetration",
+     "adverse": "**Vestibular toxicity** (dizziness, vertigo, ataxia - especially women), **blue-grey skin/nail/sclera pigmentation**, drug-induced lupus, autoimmune hepatitis, DRESS, benign intracranial hypertension",
+     "pregnancy": "Contraindicated",
+     "exam": "Minocycline = **vestibular toxicity + pigmentation**. ROM = rifampicin + ofloxacin + minocycline (single-lesion PB leprosy, historical)"
+    }
+   ],
+   "exam_points": "Tetracyclines are **DOC** for: rickettsia (scrub typhus, RMSF), chlamydia, cholera, brucellosis (with rifampicin/streptomycin), Lyme (early), leptospirosis (mild), plague (alternative), relapsing fever. Macrolides: atypical pneumonia, pertussis, diphtheria, chancroid, MAC, H. pylori (clarithromycin). Erythromycin = motilin agonist. Azithromycin t1/2 68 h."
+  },
+  {
+   "title": "Fluoroquinolones",
+   "disease": "UTI, prostatitis, gonorrhoea (no longer), enteric fever (resistance), bacterial diarrhoea, respiratory infections, DR-TB, anthrax, plague",
+   "intro": "Inhibit **DNA gyrase (topoisomerase II; main target in Gram-negatives)** and **topoisomerase IV (main target in Gram-positives)** → DNA strand breaks → **concentration-dependent bactericidal** action with post-antibiotic effect. Excellent oral bioavailability. India: very high FQ resistance in Salmonella Typhi, Shigella, E. coli and gonococci; ICMR advises **avoiding empirical FQ** in typhoid and in CAP (masks TB).",
+   "hindi": "Fluoroquinolone DNA gyrase को block करती है। भारत में typhoid में resistance बहुत ज़्यादा है, इसलिए empirical use न करें। बच्चों, गर्भावस्था में बचें; tendon rupture, QT बढ़ना और low sugar खतरे हैं।",
+   "drugs": [
+    {
+     "generic": "Ciprofloxacin",
+     "class_form": "2nd-generation fluoroquinolone; tablets 250, 500, 750 mg; IV 200 mg/100 mL; eye/ear drops",
+     "brands": "Ciplox, Cifran",
+     "dose": "Oral 500-750 mg BD; IV 400 mg every 8-12 h. Cystitis 250-500 mg BD x 3 days; pyelonephritis 500 mg BD x 7 days. Shigellosis (if susceptible) 500 mg BD x 3 days. Anthrax PEP 500 mg BD x 60 days. Meningococcal prophylaxis 500 mg single. Renal: halve dose if CrCl <30",
+     "indications": "UTI, prostatitis, Gram-negative bacterial diarrhoea (shigellosis, travellers), Pseudomonas infections (only oral antipseudomonal), bone/joint Gram-negative infections, anthrax, plague, tularaemia, chancroid, meningococcal prophylaxis",
+     "contraindications": "Children/adolescents (relative; arthropathy), pregnancy, **history of FQ tendinopathy**, myasthenia gravis, QT prolongation, epilepsy. **Theophylline** (cipro inhibits CYP1A2 → theophylline toxicity), tizanidine (contraindicated), warfarin. Absorption reduced by **antacids, iron, calcium, zinc, sucralfate** (separate 2 h before/6 h after)",
+     "moa": "Inhibits **DNA gyrase (A subunit)** and topo IV → prevents relaxation of supercoiled DNA → double-strand breaks; concentration-dependent bactericidal; good Gram-negative and Pseudomonas activity, weak on pneumococci",
+     "adverse": "Nausea, diarrhoea, headache, dizziness, insomnia, **seizures** (with NSAIDs, theophylline), **tendinitis/Achilles tendon rupture** (elderly, steroids), peripheral neuropathy, QT prolongation, **dysglycaemia**, photosensitivity, aortic aneurysm/dissection, C. difficile, crystalluria",
+     "pregnancy": "Avoid in pregnancy and lactation (cartilage damage in animals)",
+     "exam": "Only **oral anti-Pseudomonas drug** class. FDA boxed warning: tendinitis, neuropathy, CNS effects, myasthenia exacerbation. Not first-line for typhoid in India (nalidixic acid-resistant S. Typhi)"
+    },
+    {
+     "generic": "Ofloxacin",
+     "class_form": "2nd-generation fluoroquinolone; tablets 200, 400 mg; suspension; eye/ear drops",
+     "brands": "Zanocin, Oflox",
+     "dose": "200-400 mg BD x 5-14 days. Renal: reduce dose if CrCl <50. Leprosy (older ROM): 400 mg single",
+     "indications": "UTI, prostatitis, cervicitis/PID (older), bacterial diarrhoea (with ornidazole in many Indian FDCs - irrational), otitis externa (drops), leprosy (alternative), conjunctivitis",
+     "contraindications": "Children, pregnancy, tendinopathy history, epilepsy, QT drugs. Antacids/iron reduce absorption",
+     "moa": "DNA gyrase/topo IV inhibitor; levofloxacin is its active L-isomer",
+     "adverse": "Similar to ciprofloxacin; fewer drug interactions (does not inhibit CYP1A2 much), CNS effects, tendinopathy, QT prolongation",
+     "pregnancy": "Avoid",
+     "exam": "Levofloxacin = L-isomer of ofloxacin (2x potency). Many ofloxacin + ornidazole FDCs in India - irrational for diarrhoea"
+    },
+    {
+     "generic": "Levofloxacin",
+     "class_form": "3rd-generation **respiratory fluoroquinolone**; tablets 250, 500, 750 mg; IV 500 mg/100 mL",
+     "brands": "Levoflox, Glevo",
+     "dose": "500-750 mg once daily x 5-14 days. **DR-TB**: 15-20 mg/kg/day (adult 750-1000 mg OD) in shorter oral/longer regimens; **TPT for MDR contacts: Lfx x 6 months**. Renal: extend interval if CrCl <50",
+     "indications": "CAP (with comorbidity, penicillin allergy), acute bacterial sinusitis, AECOPD, complicated UTI, pyelonephritis, prostatitis, **MDR/RR-TB (Group A drug)**, anthrax, plague",
+     "contraindications": "Children (except DR-TB), pregnancy, tendinopathy history, myasthenia gravis, QT drugs. Cations (antacids, iron, calcium) reduce absorption. ICMR: avoid empirical FQ in CAP where TB not excluded",
+     "moa": "Inhibits DNA gyrase and topoisomerase IV; better Gram-positive (pneumococcus) + atypical + Gram-negative activity than ciprofloxacin",
+     "adverse": "QT prolongation, tendinopathy, dysglycaemia, CNS effects, photosensitivity, peripheral neuropathy",
+     "pregnancy": "Avoid unless DR-TB (benefit > risk)",
+     "exam": "Respiratory FQs = **levofloxacin, moxifloxacin** (also gemifloxacin). Using FQ for 'cough' before TB is excluded → delayed diagnosis and **FQ-resistant TB**"
+    },
+    {
+     "generic": "Moxifloxacin",
+     "class_form": "4th-generation respiratory fluoroquinolone; tablets 400 mg; IV 400 mg/250 mL; eye drops 0.5%",
+     "brands": "Moxif; many generics",
+     "dose": "400 mg once daily (oral = IV) x 5-14 days. **BPaLM (DR-TB)**: 400 mg OD x 6 months. **No renal dose adjustment** (hepatic metabolism)",
+     "indications": "CAP, acute sinusitis, AECOPD, complicated skin infections, intra-abdominal infection (anaerobic cover), **DR-TB (BPaLM, Group A)**, bacterial conjunctivitis (drops)",
+     "contraindications": "**Not for UTI** (low urinary levels). Strong **QT prolongation**: avoid with other QT drugs (bedaquiline/clofazimine need ECG monitoring), hypokalaemia; severe hepatic impairment; children, pregnancy",
+     "moa": "DNA gyrase + topo IV (dual targeting reduces resistance); activity against pneumococci, atypicals, anaerobes and M. tuberculosis",
+     "adverse": "**QT prolongation (most among FQs)**, hepatotoxicity, nausea, dizziness, tendinopathy, dysglycaemia",
+     "pregnancy": "Avoid",
+     "exam": "Moxifloxacin: no renal adjustment, not for UTI, anaerobic cover, most potent anti-TB FQ. In BPaLM, Mfx is dropped (BPaL) if FQ resistance is detected"
+    }
+   ],
+   "exam_points": "FQ interactions: chelation with Ca/Mg/Al/Fe/Zn; ciprofloxacin inhibits CYP1A2 (theophylline). Adverse: tendon rupture, QT, dysglycaemia, seizures (with NSAIDs), cartilage damage in young animals. Nalidixic acid = first quinolone (urinary antiseptic, now obsolete). **Concentration-dependent** killing (like aminoglycosides) → once-daily dosing."
+  },
+  {
+   "title": "Aminoglycosides and other antibacterials",
+   "disease": "Gram-negative sepsis, endocarditis (synergy), UTI, PCP, anaerobic and amoebic infections, toxoplasmosis, MRSA skin infection, meningitis (alternative)",
+   "intro": "**Aminoglycosides**: bind 30S → misreading of mRNA and blocked initiation; **concentration-dependent, bactericidal**, long post-antibiotic effect → **once-daily dosing**. Need oxygen-dependent transport (no anaerobic activity); synergy with beta-lactams. Toxicity: **nephrotoxicity, ototoxicity, neuromuscular blockade**; not absorbed orally; renal excretion.",
+   "hindi": "Aminoglycoside (gentamicin, amikacin) किडनी और कान (बहरापन) को नुकसान पहुँचाती हैं - दिन में एक बार दें और creatinine देखें। Metronidazole = anaerobes और amoeba; इसके साथ शराब नहीं। Chloramphenicol नवजात में grey baby syndrome करती है।",
+   "drugs": [
+    {
+     "generic": "Gentamicin",
+     "class_form": "aminoglycoside; injection 20, 40, 80 mg/2 mL; eye/ear drops; topical cream",
+     "brands": "Genticyn, Garamycin",
+     "dose": "**Once daily 5-7 mg/kg IV/IM** (or 1.5-2 mg/kg every 8 h). Endocarditis synergy: 1 mg/kg every 8 h (or 3 mg/kg OD). Neonate 4-5 mg/kg every 24-36 h. Renal: extend interval by levels/CrCl. Monitor trough (<1 mg/L) and creatinine",
+     "indications": "Serious Gram-negative infections (sepsis, pyelonephritis), **enterococcal/streptococcal endocarditis (synergy with ampicillin/penicillin)**, neonatal sepsis (with ampicillin), plague, tularaemia, brucellosis (with doxycycline), PID (with clindamycin)",
+     "contraindications": "Myasthenia gravis, pregnancy, pre-existing renal failure or hearing loss. Avoid with **loop diuretics (furosemide), vancomycin, amphotericin B, cisplatin, cyclosporine** (additive toxicity) and neuromuscular blockers",
+     "moa": "Enters bacteria via **oxygen-dependent transport** → binds **30S** subunit → blocks initiation complex, causes **misreading of mRNA** → faulty proteins insert in membrane → cell death. Bactericidal, concentration-dependent, post-antibiotic effect",
+     "adverse": "**Nephrotoxicity** (ATN, non-oliguric, reversible), **ototoxicity** (vestibular > cochlear for gentamicin/streptomycin; irreversible), **neuromuscular blockade** (reversed by calcium/neostigmine), hypomagnesaemia",
+     "pregnancy": "**Avoid in pregnancy** (fetal 8th nerve damage); safe in lactation (poor oral absorption)",
+     "exam": "Ineffective against **anaerobes** and in acidic/abscess environment. Vestibular toxic: streptomycin, gentamicin; cochlear toxic: amikacin, kanamycin, neomycin. Neomycin = oral for hepatic encephalopathy/bowel prep"
+    },
+    {
+     "generic": "Amikacin",
+     "class_form": "semi-synthetic aminoglycoside (kanamycin derivative); injection 100, 250, 500 mg",
+     "brands": "Mikacin, Amicin",
+     "dose": "**15 mg/kg IV/IM once daily** (max 1.5 g/day); renal: extend interval; target peak 56-64 / trough <4 mg/L where monitored. DR-TB (older regimens): 15 mg/kg OD (now replaced by all-oral regimens)",
+     "indications": "Gentamicin-resistant Gram-negative infections, nosocomial sepsis (with beta-lactam), MDR Pseudomonas/Acinetobacter (combination), NTM (M. avium, M. abscessus), nocardiosis, DR-TB (older, injectable)",
+     "contraindications": "Same as gentamicin: myasthenia, pregnancy, renal impairment, ototoxic/nephrotoxic co-drugs",
+     "moa": "Same as gentamicin; side chain makes it **resistant to most aminoglycoside-inactivating enzymes** → broadest spectrum aminoglycoside",
+     "adverse": "**Cochlear ototoxicity (hearing loss)**, nephrotoxicity, neuromuscular blockade",
+     "pregnancy": "Avoid in pregnancy",
+     "exam": "Hearing loss with amikacin/kanamycin was a main reason NTEP moved to **all-oral DR-TB regimens**. Do baseline and monthly audiometry if used"
+    },
+    {
+     "generic": "Cotrimoxazole (trimethoprim + sulfamethoxazole)",
+     "class_form": "sulfonamide + DHFR inhibitor (1:5); SS 80/400 mg, DS 160/800 mg tablets; suspension; IV",
+     "brands": "Septran, Bactrim",
+     "dose": "1 DS (960 mg) BD x 3-14 days. **PCP treatment**: 15-20 mg/kg/day (TMP component) in 3-4 doses x 21 days. **PCP prophylaxis**: 1 DS OD (NACO: CD4 <350/WHO stage 3-4). Child 6-8 mg/kg/day TMP. Renal: halve if CrCl 15-30; avoid <15",
+     "indications": "**Pneumocystis jirovecii pneumonia (DOC)**, toxoplasmosis prophylaxis, UTI (if susceptible), MRSA skin infection, **Nocardia**, Stenotrophomonas maltophilia, melioidosis (eradication), brucellosis (children), Cyclospora/Isospora, shigellosis (if sensitive)",
+     "contraindications": "Sulfa allergy, **G6PD deficiency** (haemolysis), megaloblastic anaemia, severe renal/hepatic failure, **neonates <6 weeks** (kernicterus), late pregnancy. Interactions: **warfarin** (raised INR), methotrexate (marrow toxicity), phenytoin, ACE inhibitors/spironolactone (hyperkalaemia)",
+     "moa": "**Sequential blockade** of folate synthesis: sulfamethoxazole inhibits **dihydropteroate synthase** (competes with PABA); trimethoprim inhibits bacterial **dihydrofolate reductase** → synergistic, bactericidal combination",
+     "adverse": "Rash, **Stevens-Johnson syndrome/TEN**, nausea, **hyperkalaemia** (TMP blocks ENaC like amiloride), bone marrow suppression, megaloblastic anaemia, haemolysis (G6PD), crystalluria, raised creatinine (blocks secretion), hepatitis; high incidence of reactions in HIV",
+     "pregnancy": "Avoid in 1st trimester (folate antagonism; give folic acid) and near term (kernicterus); continue for PCP prophylaxis in HIV if indicated",
+     "exam": "Optimal synergy ratio in plasma = **1:20** (given 1:5). TMP → false rise in creatinine + hyperkalaemia. DOC: PCP, Nocardia, Stenotrophomonas"
+    },
+    {
+     "generic": "Metronidazole",
+     "class_form": "nitroimidazole; tablets 200, 400 mg; suspension (benzoyl); IV 500 mg/100 mL; gel",
+     "brands": "Flagyl, Metrogyl",
+     "dose": "Anaerobic infection: 400-500 mg oral TDS or 500 mg IV every 8 h. **Amoebic liver abscess/colitis**: 800 mg TDS x 5-10 days (then luminal agent). Giardiasis: 400 mg TDS x 5 days or 2 g OD x 3 days. **Trichomoniasis/BV**: 2 g single or 400-500 mg BD x 7 days. **C. difficile (mild, if no vancomycin/fidaxomicin)**: 400-500 mg TDS x 10 days. **Tetanus**: 500 mg IV every 6-8 h x 7-10 days. Severe hepatic impairment: reduce dose",
+     "indications": "**Anaerobic infections** (B. fragilis: intra-abdominal, pelvic, brain abscess, aspiration), amoebiasis, giardiasis, trichomoniasis, bacterial vaginosis, **tetanus (DOC)**, H. pylori (alternative), C. difficile, surgical prophylaxis (colorectal), dental infections",
+     "contraindications": "**Alcohol** during and 48 h after (disulfiram-like reaction); 1st trimester (relative); disulfiram (psychosis). Raises **warfarin** INR, lithium levels. Cimetidine raises levels; phenytoin/phenobarbitone lower them",
+     "moa": "Prodrug: nitro group **reduced by ferredoxin in anaerobes/protozoa** → toxic free radicals → DNA strand breakage → bactericidal. Selectively toxic to anaerobes",
+     "adverse": "**Metallic taste**, nausea, furred tongue, dark urine, disulfiram-like reaction, **peripheral neuropathy** (prolonged), encephalopathy/cerebellar toxicity, seizures, leukopenia; carcinogenic in rodents (not proven in humans)",
+     "pregnancy": "Avoid high single dose in 1st trimester; generally used if needed (BV/trichomonas); single 2 g dose → withhold breastfeeding 12-24 h",
+     "exam": "Tinidazole/ornidazole/secnidazole = longer t1/2 congeners. Metronidazole is not effective against aerobes or luminal amoebic cysts (add diloxanide/paromomycin)"
+    },
+    {
+     "generic": "Clindamycin",
+     "class_form": "lincosamide; capsules 150, 300 mg; IV 300, 600 mg; gel 1%",
+     "brands": "Dalacin C; many generics",
+     "dose": "Oral 150-450 mg every 6-8 h; IV 600-900 mg every 8 h. Toxic shock / necrotising fasciitis: 900 mg IV every 8 h (with beta-lactam). Acne: 1% gel BD. No renal adjustment",
+     "indications": "Anaerobic infections above the diaphragm (**lung abscess, aspiration pneumonia, dental infections**), skin/soft-tissue (incl. CA-MRSA), **toxin suppression in necrotising fasciitis/toxic shock syndrome**, osteomyelitis, BV, PID (with gentamicin), **toxoplasmosis and PCP** (with pyrimethamine/primaquine), malaria (with quinine/artesunate), endocarditis prophylaxis (penicillin allergy), acne",
+     "contraindications": "Hypersensitivity, history of **C. difficile colitis**. Antagonises macrolides/chloramphenicol (same 50S site); enhances neuromuscular blockers",
+     "moa": "Binds **50S** subunit (23S rRNA) at the same site as macrolides → blocks peptide bond formation/translocation → bacteriostatic; **suppresses toxin production** (streptococcal/staphylococcal)",
+     "adverse": "**Pseudomembranous colitis (C. difficile)** - classic, diarrhoea, rash, raised LFTs, metallic taste (IV)",
+     "pregnancy": "Considered safe",
+     "exam": "Most famous cause of **C. difficile colitis** (treat with oral vancomycin or fidaxomicin). **D-test**: inducible clindamycin resistance (erm gene) in erythromycin-resistant staph"
+    },
+    {
+     "generic": "Nitrofurantoin",
+     "class_form": "urinary antiseptic (nitrofuran); macrocrystal/MR capsules 50, 100 mg",
+     "brands": "Martifur, Niftran",
+     "dose": "Acute uncomplicated cystitis: **100 mg MR BD x 5 days** (or 50-100 mg QID macrocrystals) with food. Prophylaxis: 50-100 mg at bedtime. **Avoid if CrCl <45** (BNF; short course may be used down to 30). See Renal/UTI chapter for full details",
+     "indications": "**Uncomplicated lower UTI/cystitis** (first-line including ESBL E. coli), recurrent UTI prophylaxis, UTI in pregnancy (2nd trimester)",
+     "contraindications": "**Renal impairment** (inadequate urine levels + toxicity), **G6PD deficiency**, term pregnancy (38-42 weeks, labour) and neonates <1 month (haemolysis), pyelonephritis/urosepsis (no tissue levels)",
+     "moa": "Reduced by bacterial flavoproteins (nitroreductases) to reactive intermediates → damage ribosomal proteins, DNA and metabolism. Concentrated only in urine",
+     "adverse": "Nausea, brown urine, **acute pulmonary hypersensitivity** (fever, infiltrates), **chronic pulmonary fibrosis**, peripheral neuropathy, hepatitis, haemolysis (G6PD)",
+     "pregnancy": "Safe in 1st-2nd trimester; avoid at term",
+     "exam": "Cross-reference: Renal/urinary chapter. Not for Proteus (alkaline urine) or Pseudomonas. Fosfomycin 3 g single dose = alternative for cystitis"
+    },
+    {
+     "generic": "Chloramphenicol",
+     "class_form": "broad-spectrum (dichloroacetamide) antibiotic; capsules 250, 500 mg; IV succinate 1 g; eye drops 0.5%, ointment 1%, ear drops",
+     "brands": "Enteromycetin, Paraxin",
+     "dose": "50 mg/kg/day (adult 500 mg-1 g every 6 h) oral/IV x 7-14 days; meningitis up to 100 mg/kg/day; neonates max 25 mg/kg/day (avoid). Eye drops 1 drop every 2-6 h. Reduce in hepatic impairment",
+     "indications": "Now limited: **bacterial meningitis** in severe beta-lactam allergy, rickettsial infections/scrub typhus (alternative), typhoid (where susceptible - re-emerging sensitivity in India), brain abscess, plague, **bacterial conjunctivitis (topical)**",
+     "contraindications": "**Neonates/premature infants** (grey baby syndrome), pre-existing bone marrow depression, pregnancy near term, lactation, porphyria. **CYP inhibitor**: raises phenytoin, warfarin, sulfonylureas, tolbutamide",
+     "moa": "Binds **50S** subunit → inhibits **peptidyl transferase** → blocks peptide bond formation. Bacteriostatic (bactericidal to H. influenzae, N. meningitidis, S. pneumoniae). High lipid solubility → excellent CSF penetration",
+     "adverse": "**Bone marrow suppression**: dose-related reversible (common) and idiosyncratic **aplastic anaemia** (rare, irreversible, even after eye drops); **grey baby syndrome** (neonates lack UDP-glucuronyl transferase → vomiting, hypothermia, ashen grey cyanosis, shock), optic neuritis, GI upset",
+     "pregnancy": "Avoid in pregnancy (near term) and lactation",
+     "exam": "Grey baby syndrome = **immature glucuronidation + poor renal excretion**. Aplastic anaemia is not dose-related. Historical DOC for typhoid (Chloramphenicol-resistant S. Typhi emerged 1972)"
+    }
+   ],
+   "exam_points": "Aminoglycosides: once-daily dosing (concentration-dependent killing + PAE + less toxicity); not for anaerobes; pregnancy contraindicated (fetal deafness - streptomycin). Cotrimoxazole: PCP, Nocardia; hyperkalaemia, SJS. Metronidazole: anaerobes, protozoa, disulfiram reaction. Clindamycin: C. difficile, toxin suppression. Chloramphenicol: grey baby, aplastic anaemia."
+  },
+  {
+   "title": "Anti-tubercular drugs (NTEP 2024, India)",
+   "disease": "Pulmonary and extrapulmonary tuberculosis (drug-sensitive and drug-resistant), TB infection (TB preventive therapy)",
+   "intro": "India's **National TB Elimination Programme (NTEP)** uses **daily fixed-dose combinations (FDCs)** by weight band for all ages (thrice-weekly regimens discontinued from 2017). Drug-sensitive TB: **2HRZE / 4HRE** (6 months). Universal drug-susceptibility testing (CBNAAT/Truenat for rifampicin resistance; LPA for H and FQ). Drug-resistant TB: all-oral regimens; **BPaLM (6 months)** introduced under NTEP in 2024. Nikshay Poshan Yojana gives nutritional support (Rs 1000/month from Nov 2024). Pyridoxine 10 mg/day is given with isoniazid in at-risk groups (PLHIV, diabetics, alcoholics, malnourished, pregnancy).",
+   "hindi": "टीबी में 6 महीने की दवा: पहले 2 महीने HRZE, फिर 4 महीने HRE (वज़न के हिसाब से FDC गोलियाँ)। Rifampicin से पेशाब लाल-नारंगी होता है, isoniazid से neuropathy (pyridoxine दें)। DR-TB में अब BPaLM 6 महीने - दवा बीच में बिल्कुल न छोड़ें।",
+   "drugs": [
+    {
+     "generic": "Isoniazid (H, INH)",
+     "class_form": "first-line, hydrazide; tablets 100, 300 mg; part of FDCs; syrup",
+     "brands": "Isokin; in FDCs (Rifinah, AKT-4 kit)",
+     "dose": "**5 mg/kg/day** (4-6; max 300 mg) daily; child **10 mg/kg** (7-15). High dose (Hh) 10-15 mg/kg in DR-TB shorter regimen. TPT: 5 mg/kg (child 10 mg/kg) daily x 6 months (6H) or 15 mg/kg (max 900 mg) weekly in 3HP. Give with **pyridoxine 10 mg/day** (prophylaxis)",
+     "indications": "All forms of drug-sensitive TB (intensive and continuation phase), **TB preventive therapy** (6H, 3HP), DR-TB shorter regimen (high-dose H)",
+     "contraindications": "Acute liver disease, previous INH hepatitis. Caution: chronic liver disease, alcoholism, epilepsy, slow acetylators, HIV, pregnancy (monitor LFT). **Enzyme inhibitor**: raises phenytoin, carbamazepine levels; aluminium antacids reduce absorption",
+     "moa": "Prodrug activated by mycobacterial **catalase-peroxidase (KatG)** → inhibits **InhA** (enoyl-ACP reductase) → blocks **mycolic acid synthesis**. Bactericidal on rapidly dividing bacilli; most potent early bactericidal drug",
+     "adverse": "**Hepatitis** (age >35, alcohol, rifampicin, slow acetylators), **peripheral neuropathy** (pyridoxine deficiency), optic neuritis, seizures, psychosis, **drug-induced lupus**, sideroblastic anaemia, pellagra, gynaecomastia",
+     "pregnancy": "**Safe in pregnancy** (give pyridoxine); safe in breastfeeding",
+     "exam": "Resistance: **katG** mutation (high-level) and **inhA** mutation (low-level; cross-resistance with ethionamide). Acetylation polymorphism: slow acetylators → neuropathy; fast → hepatotoxicity debated. **INH overdose → seizures: treat with IV pyridoxine** (gram for gram)"
+    },
+    {
+     "generic": "Rifampicin (R)",
+     "class_form": "first-line rifamycin; capsules 150, 300, 450, 600 mg; in FDCs; suspension",
+     "brands": "R-Cin, Rimactane; in FDCs",
+     "dose": "**10 mg/kg/day** (8-12; max 600 mg) daily on **empty stomach** (1 h before or 2 h after food); child 15 mg/kg (10-20). Leprosy: 600 mg once monthly (supervised). Meningococcal prophylaxis: 600 mg BD x 2 days. Brucellosis: 600-900 mg/day x 6 weeks (with doxycycline)",
+     "indications": "All forms of TB, **leprosy (MDT)**, meningococcal and H. influenzae prophylaxis, brucellosis, MRSA/prosthetic infections (combination only), legionella, TB preventive therapy (4R; rifapentine in 3HP)",
+     "contraindications": "Jaundice/acute liver disease, hypersensitivity. **Potent CYP3A4/2C9/P-gp inducer**: reduces **oral contraceptives (use non-hormonal method)**, warfarin, steroids, azoles, protease inhibitors and many HIV drugs (dolutegravir needs twice-daily dosing; use rifabutin with PIs), sulfonylureas, methadone, digoxin, bedaquiline, delamanid",
+     "moa": "Binds **beta subunit of bacterial DNA-dependent RNA polymerase (rpoB gene)** → inhibits transcription (RNA synthesis). Bactericidal on intracellular, extracellular and **semi-dormant (spurters)** bacilli → **sterilising** drug",
+     "adverse": "**Orange-red discolouration** of urine, tears, sweat (stains contact lenses), hepatitis (cholestatic), GI upset, **flu-like syndrome**, thrombocytopenia, haemolytic anaemia and AKI (intermittent dosing), cutaneous syndrome",
+     "pregnancy": "**Safe in pregnancy**; give vitamin K to newborn (haemorrhagic disease); safe in lactation",
+     "exam": "**rpoB** mutation (81-bp hot-spot detected by **CBNAAT/Xpert MTB/RIF, Truenat**); RR-TB is managed as MDR-TB. Rifampicin = key sterilising drug; 'flu-like syndrome' with intermittent dosing"
+    },
+    {
+     "generic": "Pyrazinamide (Z)",
+     "class_form": "first-line; tablets 500, 750 mg; in FDCs",
+     "brands": "Pyzina; in FDCs",
+     "dose": "**25 mg/kg/day** (20-30) daily in intensive phase (2 months); child 35 mg/kg (30-40). Renal: 25-35 mg/kg thrice weekly if CrCl <30",
+     "indications": "Intensive phase of drug-sensitive TB; DR-TB regimens (if susceptible); TB meningitis (good CSF penetration)",
+     "contraindications": "Severe hepatic disease, **acute gout**, porphyria. Caution: diabetes (difficult control), hyperuricaemia, alcoholism",
+     "moa": "Prodrug converted by mycobacterial pyrazinamidase (pncA) to **pyrazinoic acid** → active only at **acidic pH** → disrupts membrane energetics, trans-translation (RpsA), PanD. Kills **intracellular bacilli in acidic phagolysosomes** → sterilising; shortens therapy from 9 to 6 months",
+     "adverse": "**Hepatotoxicity (most hepatotoxic first-line drug, dose-related)**, **hyperuricaemia/arthralgia (gout)** (pyrazinoic acid inhibits urate excretion), GI upset, photosensitive rash, flushing",
+     "pregnancy": "WHO/NTEP: used in pregnancy (benefit > risk)",
+     "exam": "Z = most hepatotoxic first-line ATT; non-gouty arthralgia responds to aspirin/NSAID. **M. bovis is naturally resistant** to pyrazinamide"
+    },
+    {
+     "generic": "Ethambutol (E)",
+     "class_form": "first-line, bacteriostatic; tablets 400, 800 mg; in FDCs",
+     "brands": "Myambutol, Combutol",
+     "dose": "**15 mg/kg/day** (15-20) daily; child 20 mg/kg (15-25). Renal: 15-25 mg/kg thrice weekly if CrCl <30. Baseline and periodic visual acuity + red-green colour vision",
+     "indications": "Drug-sensitive TB (whole 6 months in NTEP: 2HRZE/4HRE), MAC (with clarithromycin), DR-TB (if susceptible)",
+     "contraindications": "**Optic neuritis**, children unable to report visual symptoms (relative; WHO allows in children at proper dose), renal failure (dose adjust)",
+     "moa": "Inhibits **arabinosyl transferase (embB)** → blocks **arabinogalactan** synthesis in mycobacterial cell wall. Bacteriostatic; prevents emergence of resistance to other drugs",
+     "adverse": "**Retrobulbar (optic) neuritis**: reduced visual acuity, central scotoma, **red-green colour blindness** (dose-related, usually reversible), hyperuricaemia, rash, peripheral neuropathy",
+     "pregnancy": "Safe in pregnancy",
+     "exam": "Test with Ishihara chart. Only first-line drug that is **bacteriostatic**. Stop if visual complaints"
+    },
+    {
+     "generic": "Streptomycin (S)",
+     "class_form": "aminoglycoside; IM injection 0.75 g, 1 g vials",
+     "brands": "Ambistryn-S",
+     "dose": "**15 mg/kg/day IM** (max 1 g; **0.75 g if >50 y or <50 kg**) 5-7 days/week; total dose not >120 g. Avoid in renal failure. Plague: 1 g IM BD x 10 days. Brucellosis: 1 g IM OD x 2-3 weeks",
+     "indications": "Now **not part of NTEP first-line or DR-TB regimens** (old Category II retreatment regimen discontinued); limited use in DR-TB when susceptible and no oral alternative, **plague, tularaemia, brucellosis**, endocarditis (rare)",
+     "contraindications": "**Pregnancy** (fetal ototoxicity - congenital deafness), myasthenia, renal impairment, hearing loss. Avoid with other nephro/ototoxic drugs",
+     "moa": "Binds 30S ribosomal subunit (S12 protein; rpsL) → misreading of mRNA; bactericidal on **extracellular rapidly multiplying** bacilli (cannot penetrate cells/CSF well)",
+     "adverse": "**Vestibular ototoxicity** (vertigo, ataxia), cochlear damage, nephrotoxicity (less than others), neuromuscular blockade, injection pain, hypersensitivity",
+     "pregnancy": "**Contraindicated** (8th nerve damage in fetus)",
+     "exam": "First anti-TB drug (Waksman 1944). Most **vestibulotoxic** aminoglycoside. Replaced in India by all-oral regimens"
+    },
+    {
+     "generic": "Bedaquiline (Bdq)",
+     "class_form": "diarylquinoline (Group A, DR-TB); tablets 100 mg; 20 mg dispersible",
+     "brands": "Sirturo (via NTEP)",
+     "dose": "**400 mg OD x 2 weeks, then 200 mg three times weekly x 22 weeks** (total 24 weeks) with food. Alternative (WHO 2022): 200 mg OD x 8 weeks then 100 mg OD x 18 weeks. Given free under NTEP only",
+     "indications": "**MDR/RR-TB** and pre-XDR/XDR-TB: BPaLM/BPaL, shorter oral Bdq-containing regimen, longer oral regimen (adults and children)",
+     "contraindications": "Baseline **QTcF >500 ms**, ventricular arrhythmia; caution with other QT drugs (**clofazimine, moxifloxacin, delamanid**). Strong CYP3A4 inducers (rifampicin) - avoid; inhibitors (ketoconazole) raise levels. Electrolytes must be normal",
+     "moa": "Inhibits **mycobacterial ATP synthase (c subunit; atpE gene)** → ATP depletion → bactericidal on replicating and dormant bacilli. Very long terminal t1/2 (~5 months)",
+     "adverse": "**QT prolongation** (monitor ECG at baseline, 2, 4, 8, 12, 24 weeks), hepatotoxicity, nausea, arthralgia, headache; increased mortality signal in early trial (not confirmed later)",
+     "pregnancy": "Limited data; WHO allows in pregnancy when benefit > risk",
+     "exam": "First new TB drug in 40 years (FDA 2012). Mechanism unique = ATP synthase. Clofazimine cross-resistance via **Rv0678** efflux mutation"
+    },
+    {
+     "generic": "Delamanid / Pretomanid",
+     "class_form": "nitroimidazo-oxazole (delamanid) and nitroimidazo-oxazine (pretomanid); tablets 50 mg (Dlm), 200 mg (Pa)",
+     "brands": "Deltyba (delamanid); Pretomanid (via NTEP)",
+     "dose": "**Delamanid**: 100 mg BD x 24 weeks with food (child per weight band). **Pretomanid**: **200 mg OD x 26 weeks** with food in BPaLM/BPaL (with bedaquiline + linezolid ± moxifloxacin); never as monotherapy or outside these regimens",
+     "indications": "Delamanid: longer oral MDR/XDR-TB regimens when other drugs cannot be used, children. Pretomanid: **BPaLM** (MDR/RR-TB, age >=14 y) and **BPaL** (FQ-resistant / pre-XDR TB)",
+     "contraindications": "QT prolongation (additive with Bdq, Cfz, Mfx); hypoalbuminaemia <2.8 g/dL (delamanid). Pretomanid: hepatic impairment; not in children <14 y or pregnancy under NTEP (insufficient data); strong CYP3A4 inducers (rifampicin, efavirenz) reduce levels",
+     "moa": "Prodrugs activated by mycobacterial **deazaflavin-dependent nitroreductase (Ddn)** → inhibit **mycolic acid (methoxy- and keto-) synthesis** and release **nitric oxide** (kills non-replicating bacilli under hypoxia)",
+     "adverse": "QT prolongation, nausea, vomiting, headache, insomnia, paraesthesia, hepatotoxicity (pretomanid, especially with Bdq-Lzd), peripheral neuropathy and anaemia (mostly from linezolid in BPaL)",
+     "pregnancy": "Avoid (insufficient data); BPaLM not used in pregnancy under NTEP",
+     "exam": "Both are **nitroimidazoles** (relatives of metronidazole). Pretomanid was the 3rd drug approved only as part of a regimen (BPaL, FDA 2019; TB Alliance)"
+    },
+    {
+     "generic": "Linezolid (Lzd) - in TB",
+     "class_form": "oxazolidinone (Group A DR-TB drug); see Section 3",
+     "brands": "Lizolid",
+     "dose": "DR-TB: **600 mg once daily** (adults; BPaLM 26 weeks - can reduce to 300 mg or interrupt for toxicity); children 10-15 mg/kg/day. Give pyridoxine. See Section 3 for full details",
+     "indications": "MDR/RR-TB (BPaLM, BPaL, longer oral regimen), XDR-TB, TB meningitis (adjunct, research)",
+     "contraindications": "See Section 3 (MAO inhibition, myelosuppression). Avoid with SSRIs, baseline Hb <8 g/dL, platelets <75,000, neuropathy",
+     "moa": "Binds 23S rRNA (50S) preventing 70S initiation complex; bactericidal against M. tuberculosis",
+     "adverse": "**Peripheral neuropathy, optic neuropathy**, myelosuppression (anaemia, thrombocytopenia), lactic acidosis - toxicity rises after 2 months (dose 600 mg OD is better tolerated than 1200 mg)",
+     "pregnancy": "Avoid unless essential",
+     "exam": "Cross-reference: Section 3. Monthly CBC and vision testing in DR-TB. WHO Group A = **Levofloxacin/Moxifloxacin, Bedaquiline, Linezolid**; Group B = Clofazimine, Cycloserine/Terizidone; Group C = others"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "NTEP weight-band daily FDC dosing - drug-sensitive TB (2HRZE / 4HRE), adults",
+     "headers": [
+      "Weight band",
+      "Intensive phase (2 months): 4FDC HRZE (H75 R150 Z400 E275)",
+      "Continuation phase (4 months): 3FDC HRE (H75 R150 E275)",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "25-34 kg",
+       "2 tablets daily",
+       "2 tablets daily",
+       "Below 25 kg use paediatric dispersible FDC"
+      ],
+      [
+       "35-49 kg",
+       "3 tablets daily",
+       "3 tablets daily",
+       "Take daily on empty stomach, under treatment supporter / 99DOTS / MERM"
+      ],
+      [
+       "50-64 kg",
+       "4 tablets daily",
+       "4 tablets daily",
+       "Re-weigh monthly; change band if weight changes"
+      ],
+      [
+       "65-75 kg",
+       "5 tablets daily",
+       "5 tablets daily",
+       "Pyridoxine 10 mg in at-risk groups"
+      ],
+      [
+       ">75 kg",
+       "6 tablets daily",
+       "6 tablets daily",
+       "Continuation can be extended 3-6 months (total 9-12 months) for CNS, spinal, osteoarticular, disseminated TB"
+      ],
+      [
+       "Children <25 kg",
+       "Dispersible FDC (H50 R75 Z150) + E100 by weight band: 4-7 kg 1 tab, 8-11 kg 2, 12-15 kg 3, 16-24 kg 4 (each)",
+       "Dispersible HRE (H50 R75 E100) same bands",
+       "Child doses: H 10, R 15, Z 35, E 20 mg/kg/day; 4-month regimen (2HRZ(E)/2HR) for non-severe TB in children 3 months-16 y (WHO 2022)"
+      ]
+     ]
+    },
+    {
+     "caption": "Drug-resistant TB regimens - overview (NTEP / WHO 2022-2024)",
+     "headers": [
+      "Regimen",
+      "Drugs and duration",
+      "Eligibility",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "**BPaLM** (preferred)",
+       "Bedaquiline + Pretomanid + Linezolid (600 mg OD) + Moxifloxacin x **6 months (26 weeks)**",
+       "MDR/RR-TB, age >=14 y, not pregnant/lactating, <1 month prior exposure to Bdq/Pa/Lzd, no extensive extrapulmonary TB (CNS, osteoarticular, disseminated)",
+       "Introduced under NTEP 2024. If FQ resistance detected → **BPaL** (drop moxifloxacin). Extend to 9 months if culture positive at month 4"
+      ],
+      [
+       "Shorter oral Bdq-containing regimen (9-11 months)",
+       "4-6 months: Bdq (6 m) + Lfx + Cfz + Z + E + high-dose H + Eto; then 5 months: Lfx + Cfz + Z + E",
+       "MDR/RR-TB with FQ susceptibility, not eligible for BPaLM (e.g. children <14 y, pregnancy), no extensive disease",
+       "Ethionamide can be replaced by 2 months of linezolid (WHO 2022 option)"
+      ],
+      [
+       "Longer oral M/XDR-TB regimen (18-20 months)",
+       "Individualised: all Group A (Lfx/Mfx, Bdq, Lzd) + Group B (Cfz, Cs) ± Group C (Dlm, Z, E, carbapenem + clavulanate, etc.)",
+       "Pre-XDR / XDR-TB not eligible for BPaL, failures, extensive EPTB, intolerance",
+       "Injectables (amikacin, kanamycin, capreomycin) avoided due to hearing loss"
+      ],
+      [
+       "H mono/poly-resistant TB",
+       "6 months: Lfx + R + E + Z (6 (Lfx) REZ)",
+       "Rif-sensitive, INH-resistant TB (LPA)",
+       "Use FDC REZ + levofloxacin"
+      ],
+      [
+       "Monitoring",
+       "ECG (QTcF), CBC, LFT, creatinine, K/Mg, visual acuity/colour vision, neuropathy screen, monthly sputum culture",
+       "All DR-TB",
+       "Free drugs + Nikshay Poshan Yojana support"
+      ]
+     ]
+    },
+    {
+     "caption": "TB preventive treatment (TPT) - NTEP guidelines",
+     "headers": [
+      "Target group",
+      "Regimen",
+      "Dose",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "PLHIV (adults and children); household contacts (all ages) of pulmonary TB; other risk groups (dialysis, anti-TNF, transplant, silicosis)",
+       "**6H** - isoniazid daily x 6 months",
+       "Adult 5 mg/kg (300 mg); child 10 mg/kg; + pyridoxine",
+       "Rule out active TB first (symptom screen ± CXR). TBI testing (IGRA/TST/Cy-TB) where available, mandatory not required for <5 y and PLHIV"
+      ],
+      [
+       "Age >=2 y (contacts, PLHIV not on dolutegravir/interacting ART - check)",
+       "**3HP** - isoniazid + rifapentine **once weekly x 12 doses**",
+       "Adults >30 kg: H 900 mg + rifapentine 900 mg weekly",
+       "Shorter, better completion; flu-like reactions; rifapentine interacts with ART"
+      ],
+      [
+       "Alternatives",
+       "4R (rifampicin daily x 4 months); 3HR (child)",
+       "R 10 mg/kg (child 15 mg/kg)",
+       "When INH not tolerated / INH-resistant index case"
+      ],
+      [
+       "Contacts of MDR/RR-TB patients",
+       "**6Lfx** - levofloxacin daily x 6 months",
+       "Adult 750-1000 mg/day (15-20 mg/kg); child 15-20 mg/kg",
+       "Only if index case is FQ-sensitive; screen for active TB first"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "Mechanisms: H = mycolic acid (InhA, KatG); R = RNA polymerase (rpoB); Z = acidic pH, pyrazinoic acid (pncA); E = arabinogalactan (embB); S = 30S; Bdq = ATP synthase; Pa/Dlm = nitroimidazoles (mycolic acid + NO); Lzd = 50S. Hepatotoxicity: Z > R > H; E is not hepatotoxic. DILI: stop H, R, Z if ALT >3x ULN with symptoms (>5x without) and reintroduce sequentially (R → H → Z per NTEP) once LFT normal; use safe drugs (E, Lfx) meanwhile. **Sterilising**: R, Z. Paradoxical reaction/IRIS in HIV. **Streptomycin and ethambutol** do not require hepatic caution."
+  },
+  {
+   "title": "Anti-leprosy drugs (NLEP)",
+   "disease": "Leprosy (Hansen's disease) - paucibacillary and multibacillary; lepra reactions (type 1 and type 2/ENL)",
+   "intro": "India's **National Leprosy Eradication Programme (NLEP)** provides free WHO multidrug therapy (MDT) in blister packs; first dose of every monthly pack is **supervised**. Classification (WHO/NLEP): **PB** = 1-5 skin lesions, no or one nerve involved, skin smear negative; **MB** = 6 or more lesions, more than one nerve, or skin smear positive. Following WHO 2018, India moved to **uniform 3-drug MDT (rifampicin + clofazimine + dapsone) for both PB and MB** (rolled out nationally in 2025): PB 6 months, MB 12 months. Post-exposure prophylaxis: **single-dose rifampicin (SDR-PEP)** to contacts.",
+   "hindi": "कुष्ठ रोग में MDT = rifampicin (महीने में एक बार) + clofazimine + dapsone। अब PB और MB दोनों में 3 दवाएँ: PB 6 महीने, MB 12 महीने। Clofazimine से त्वचा लाल-भूरी होती है; dapsone से G6PD कमी में haemolysis। Lepra reaction में MDT बंद नहीं करते।",
+   "drugs": [
+    {
+     "generic": "Dapsone (DDS)",
+     "class_form": "sulfone; tablets 25, 50, 100 mg; gel 5%",
+     "brands": "many generics; in MDT blister packs",
+     "dose": "Leprosy (adult): **100 mg daily** (self-administered) x 6 months (PB) / 12 months (MB); child 10-14 y 50 mg daily; <10 y 2 mg/kg (about 25 mg). PCP prophylaxis: 100 mg daily. Dermatitis herpetiformis: 50-200 mg/day",
+     "indications": "Leprosy (MDT component), **dermatitis herpetiformis (DOC)**, PCP prophylaxis/treatment (with TMP) and toxoplasmosis prophylaxis in sulfa-intolerant, bullous pemphigoid, linear IgA disease, urticarial vasculitis, actinomycetoma, acne gel",
+     "contraindications": "Hypersensitivity to sulfones, **severe G6PD deficiency** (haemolysis), severe anaemia, porphyria. Rifampicin reduces dapsone levels (no dose change); trimethoprim raises levels",
+     "moa": "Structural analogue of **PABA** → inhibits **dihydropteroate synthase** → blocks folate synthesis; bacteriostatic against M. leprae. Also inhibits neutrophil myeloperoxidase (anti-inflammatory in dermatoses)",
+     "adverse": "**Haemolytic anaemia (G6PD)**, **methaemoglobinaemia** (cyanosis - treat with methylene blue), agranulocytosis, **dapsone hypersensitivity syndrome** (fever, rash, hepatitis, lymphadenopathy, 4-6 weeks after start), peripheral neuropathy, hepatitis, 'sulfone syndrome'",
+     "pregnancy": "Continue in pregnancy (MDT is safe); compatible with breastfeeding (watch infant haemolysis if G6PD)",
+     "exam": "Dapsone syndrome: may be fatal - stop and give steroids. Monotherapy (1950s-1982) → dapsone resistance → MDT introduced by WHO in 1982"
+    },
+    {
+     "generic": "Rifampicin - in leprosy",
+     "class_form": "rifamycin; capsules 150, 300, 450, 600 mg; in MDT packs (see TB section)",
+     "brands": "in MDT blister packs",
+     "dose": "**600 mg once monthly, supervised** (adult); child 10-14 y 450 mg monthly; <10 y 10 mg/kg monthly. PB x 6 monthly doses (within 9 months); MB x 12 monthly doses (within 18 months). **SDR-PEP**: single 600 mg (adult) to contacts >2 years. See TB section for full drug profile",
+     "indications": "Leprosy (PB and MB) - most important drug of MDT; single-dose post-exposure prophylaxis for contacts; rifampicin-resistant leprosy needs alternative regimen",
+     "contraindications": "Liver disease; enzyme inducer - oral contraceptives fail, steroids (lepra reaction doses may need increase); HIV drugs",
+     "moa": "Inhibits bacterial DNA-dependent RNA polymerase (rpoB); **rapidly bactericidal against M. leprae** - a single 600 mg dose kills >99.9% of viable bacilli",
+     "adverse": "Red-orange urine/body fluids, hepatitis; once-monthly dosing rarely causes flu-like syndrome; few toxicities at monthly dose",
+     "pregnancy": "Safe in pregnancy",
+     "exam": "Rifampicin is the only **bactericidal** drug in MDT (clofazimine weakly bactericidal, dapsone bacteriostatic). Second-line for R-resistant leprosy: ofloxacin, minocycline, clarithromycin + clofazimine"
+    },
+    {
+     "generic": "Clofazimine (Cfz)",
+     "class_form": "riminophenazine dye; soft gelatin capsules 50, 100 mg; in MDT packs",
+     "brands": "Lampren; in MDT blister packs",
+     "dose": "Leprosy adult: **300 mg once monthly (supervised) + 50 mg daily** (self-administered); child 10-14 y: 150 mg monthly + 50 mg alternate days; <10 y: 100 mg monthly + 50 mg twice weekly. **ENL**: 100 mg TDS (max 300 mg/day) for up to 12 weeks, then taper. DR-TB: 100 mg daily",
+     "indications": "PB and MB leprosy (MDT), **type 2 lepra reaction (ENL) - steroid-sparing**, MDR-TB (Group B drug: shorter and longer regimens), M. avium (alternative)",
+     "contraindications": "Caution in pre-existing **QT prolongation** (additive with bedaquiline, moxifloxacin, delamanid), severe GI symptoms, hepatic/renal impairment; take with food (better absorption)",
+     "moa": "Binds guanine bases of mycobacterial DNA → inhibits replication; generates reactive oxygen species; membrane-destabilising. Weakly bactericidal; **anti-inflammatory** (inhibits neutrophil and lymphocyte function) → useful in ENL. Very long t1/2 (~70 days, deposited in fat/macrophages)",
+     "adverse": "**Reddish-brown to black skin pigmentation** (reversible over months to years; social stigma), discoloured sweat/urine/tears, **ichthyosis/dry skin**, conjunctival pigmentation, crystal deposition enteropathy (high doses: abdominal pain, obstruction), QT prolongation, depression",
+     "pregnancy": "Can be continued in pregnancy (MDT safe); infant skin discolouration in breastfeeding",
+     "exam": "Clofazimine = red-brown pigmentation + ichthyosis + anti-inflammatory (ENL). Cross-resistance with bedaquiline via Rv0678 efflux pump mutation"
+    }
+   ],
+   "extra_tables": [
+    {
+     "caption": "WHO/NLEP Multidrug therapy (MDT) - adult doses (uniform 3-drug MDT for PB and MB, NLEP 2025)",
+     "headers": [
+      "Type",
+      "Monthly supervised (Day 1)",
+      "Daily self-administered (Day 2-28)",
+      "Duration"
+     ],
+     "rows": [
+      [
+       "PB leprosy (1-5 lesions, smear negative)",
+       "Rifampicin 600 mg + Clofazimine 300 mg",
+       "Dapsone 100 mg + Clofazimine 50 mg",
+       "**6 monthly packs** (complete within 9 months). Earlier NLEP PB regimen was 2 drugs (R + D) - clofazimine added as per WHO 2018 / NLEP 2025"
+      ],
+      [
+       "MB leprosy (>=6 lesions or smear positive or >1 nerve)",
+       "Rifampicin 600 mg + Clofazimine 300 mg",
+       "Dapsone 100 mg + Clofazimine 50 mg",
+       "**12 monthly packs** (complete within 18 months)"
+      ],
+      [
+       "Child 10-14 y",
+       "Rifampicin 450 mg + Clofazimine 150 mg",
+       "Dapsone 50 mg daily + Clofazimine 50 mg alternate days",
+       "As per PB/MB"
+      ],
+      [
+       "Child <10 y / <40 kg (weight-based)",
+       "Rifampicin 10 mg/kg + Clofazimine 100 mg (6 mg/kg)",
+       "Dapsone 2 mg/kg daily + Clofazimine 50 mg twice weekly (1 mg/kg/day)",
+       "As per PB/MB"
+      ],
+      [
+       "Contacts (PEP)",
+       "Single-dose rifampicin (SDR) 600 mg adult; 450 mg 10-14 y (15-34 kg); 300 mg 6-9 y",
+       "-",
+       "Contacts >=2 years after excluding leprosy and TB"
+      ]
+     ]
+    },
+    {
+     "caption": "Treatment of lepra reactions (continue MDT throughout)",
+     "headers": [
+      "Reaction",
+      "Features",
+      "Treatment",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "**Type 1 (reversal reaction)** - delayed hypersensitivity (cell-mediated), BT/BB/BL",
+       "Existing lesions red, swollen, tender; new lesions; **acute neuritis** (nerve pain, new weakness/anaesthesia)",
+       "Mild: rest, NSAIDs (aspirin/paracetamol). Severe/neuritis: **prednisolone 40-60 mg/day (0.5-1 mg/kg)** tapered over 12-20 weeks (WHO standard 12-week course: 40 mg → 30 → 20 → 15 → 10 → 5 mg, 2 weeks each); nerve rest/splint",
+       "Main cause of nerve damage and deformity; start steroids early"
+      ],
+      [
+       "**Type 2 (ENL)** - immune-complex (type III), LL/BL",
+       "Crops of tender red nodules, fever, malaise, neuritis, iritis, orchitis, arthritis, lymphadenitis, nephritis",
+       "Mild: NSAIDs/aspirin, rest. Severe: **prednisolone 40-60 mg/day** tapered; **clofazimine 100 mg TDS** (max 12 weeks, then taper) for recurrent/chronic ENL (steroid-sparing); **thalidomide 100-400 mg/day** (very effective; restricted use, strict contraception)",
+       "Thalidomide = TNF-alpha inhibitor; **teratogenic (phocomelia)** - not in women of child-bearing age without strict contraception. Iritis: topical steroid + atropine"
+      ],
+      [
+       "Lucio phenomenon",
+       "Necrotising vasculitis in diffuse lepromatous leprosy (Mexico)",
+       "MDT + steroids, wound care",
+       "Thalidomide not effective"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "MDT drug actions: rifampicin (bactericidal, monthly), clofazimine (weakly bactericidal + anti-inflammatory), dapsone (bacteriostatic, PABA antagonist). **Never stop MDT during reactions.** Dapsone: haemolysis (G6PD), methaemoglobinaemia, DHS. Clofazimine: pigmentation, ichthyosis. Thalidomide: ENL (DOC in severe ENL where available), teratogen. ROM (rifampicin + ofloxacin + minocycline) single dose for single-lesion PB - historical."
+  },
+  {
+   "title": "Disease-wise antibacterial therapy (India)",
+   "disease": "Common bacterial diseases in India - drug of choice and alternatives",
+   "intro": "Quick reference based on **ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019; typhoid 2022)**, NACO STI guidelines, NCDC, WHO and CDC. Always send cultures before starting antibiotics in serious infections, prefer narrow-spectrum (WHO **Access**) drugs when possible, and de-escalate.",
+   "hindi": "बीमारी के हिसाब से पहली पसंद की दवा: typhoid = azithromycin/cefixime/ceftriaxone (ciprofloxacin नहीं), scrub typhus और leptospirosis = doxycycline, syphilis = benzathine penicillin, tetanus = metronidazole + HTIG। Culture भेजें और 48-72 घंटे में antibiotic narrow करें।",
+   "drugs": [],
+   "extra_tables": [
+    {
+     "caption": "Disease-wise bacterial infections: drug of choice",
+     "headers": [
+      "Disease",
+      "Organism",
+      "Drug of choice",
+      "Alternatives",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Enteric fever (typhoid/paratyphoid) - ICMR 2022",
+       "Salmonella Typhi / Paratyphi A",
+       "Uncomplicated (OPD): **Azithromycin** 20 mg/kg/day (adult 1 g OD) x 7 days **or Cefixime** 20 mg/kg/day in 2 doses (adult 400 mg BD) x 14 days. Complicated/IPD: **Ceftriaxone** 2 g/day IV (child 75-100 mg/kg/day, max 4 g) x 14 days",
+       "Ceftriaxone + azithromycin if poor response; **meropenem + azithromycin for XDR typhoid** (Pakistan strains); chloramphenicol, cotrimoxazole, ampicillin only if susceptible",
+       "**Do not use fluoroquinolones empirically** - >90% decreased ciprofloxacin susceptibility (NARST) in India. Fever takes 5-7 days to settle. Dexamethasone for severe typhoid with encephalopathy/shock. Typhoid conjugate vaccine (Typbar-TCV)"
+      ],
+      [
+       "Cholera",
+       "Vibrio cholerae O1/O139",
+       "**ORS / IV Ringer lactate (mainstay)** + single-dose **doxycycline 300 mg** (adults)",
+       "**Azithromycin 1 g single** (children 20 mg/kg; pregnancy); ciprofloxacin 1 g single; tetracycline 500 mg QID x 3 days",
+       "Antibiotic reduces duration and stool volume, but rehydration saves lives. Zinc 20 mg x 10-14 days in children. Oral cholera vaccine"
+      ],
+      [
+       "Bacillary dysentery (shigellosis)",
+       "Shigella flexneri, S. dysenteriae, S. sonnei",
+       "**Azithromycin** 500 mg OD x 3 days (child 10-12 mg/kg/day) **or ceftriaxone** 1-2 g/day x 3-5 days (severe); cefixime orally",
+       "Ciprofloxacin 500 mg BD x 3 days only if known susceptible (WHO first-line but resistance high in India)",
+       "Avoid antimotility drugs (loperamide). Zinc + ORS in children. S. dysenteriae type 1 → HUS"
+      ],
+      [
+       "Community-acquired pneumonia - OPD",
+       "S. pneumoniae, H. influenzae, atypicals (Mycoplasma, Chlamydophila)",
+       "No comorbidity: **amoxicillin 1 g TDS** x 5 days (ICMR) or doxycycline 100 mg BD; with comorbidity: **amoxicillin-clavulanate + azithromycin/doxycycline**",
+       "Cefuroxime/cefpodoxime + macrolide; respiratory FQ only if beta-lactam allergy and TB excluded",
+       "CURB-65 for severity. **ICMR: avoid FQ for empirical CAP** (masks TB and selects FQ-resistant TB). 5 days total if clinically stable"
+      ],
+      [
+       "Community-acquired pneumonia - IPD / ICU",
+       "As above + S. aureus, Gram-negatives, Legionella",
+       "**Ceftriaxone 2 g OD or amoxicillin-clavulanate 1.2 g IV TDS + azithromycin 500 mg** (or doxycycline)",
+       "ICU with Pseudomonas risk: pip-taz/cefepime/meropenem + azithromycin; MRSA risk: add vancomycin or linezolid",
+       "Send blood/sputum cultures, sputum for CBNAAT; de-escalate at 48-72 h. Influenza: oseltamivir"
+      ],
+      [
+       "Acute bacterial meningitis (adult, empirical)",
+       "S. pneumoniae, N. meningitidis, H. influenzae b; Listeria (>50 y, immunocompromised, neonates)",
+       "**Ceftriaxone 2 g IV every 12 h** (or cefotaxime 2 g every 4-6 h) **+ vancomycin** (where penicillin-resistant pneumococci) + **ampicillin 2 g every 4 h if Listeria risk**",
+       "Beta-lactam allergy: chloramphenicol or meropenem; moxifloxacin; neonates: ampicillin + cefotaxime/gentamicin",
+       "**Dexamethasone 0.15 mg/kg every 6 h x 4 days, first dose before/with antibiotic** (pneumococcal). Do not delay antibiotics for LP/CT. Meningococcal contacts: rifampicin 600 mg BD x 2 days / ciprofloxacin 500 mg single / ceftriaxone 250 mg IM single"
+      ],
+      [
+       "Tetanus",
+       "Clostridium tetani (tetanospasmin)",
+       "**Metronidazole 500 mg IV every 6-8 h x 7-10 days** + **human tetanus immunoglobulin (HTIG)** 3000-6000 IU IM (WHO: 500 IU may suffice) + wound debridement",
+       "Penicillin G 2-4 MU IV every 4-6 h (GABA antagonist - less preferred), doxycycline, macrolides",
+       "Spasm control: **diazepam**, midazolam, **magnesium sulphate**; airway (tracheostomy), NMB + ventilation for severe cases; labetalol/MgSO4 for autonomic instability. Start Td/TT immunisation (disease does not confer immunity)"
+      ],
+      [
+       "Diphtheria",
+       "Corynebacterium diphtheriae (exotoxin)",
+       "**Diphtheria antitoxin (ADS)** 20,000-100,000 IU IV/IM based on severity (after sensitivity test) + **erythromycin** 500 mg QID (40-50 mg/kg/day) or **procaine/aqueous penicillin** x 14 days",
+       "Azithromycin 500 mg OD; penicillin G",
+       "Antitoxin is life-saving (neutralises unbound toxin) - give early on clinical suspicion. Carriers/contacts: erythromycin x 7-10 days or single benzathine penicillin + booster vaccine. Myocarditis, neuritis complications"
+      ],
+      [
+       "Pertussis (whooping cough)",
+       "Bordetella pertussis",
+       "**Azithromycin** 500 mg day 1, then 250 mg x 4 days (infant <6 months 10 mg/kg/day x 5 days)",
+       "Clarithromycin x 7 days; erythromycin x 14 days (avoid <1 month - pyloric stenosis); **cotrimoxazole** x 14 days (age >2 months)",
+       "Antibiotic in catarrhal stage shortens illness; later reduces spread. Same regimen for close contacts (chemoprophylaxis). DTwP/DTaP vaccine"
+      ],
+      [
+       "Syphilis",
+       "Treponema pallidum",
+       "Primary/secondary/early latent: **benzathine penicillin G 2.4 MU IM single dose**. Late latent/unknown duration/tertiary: 2.4 MU weekly x 3. **Neurosyphilis**: aqueous crystalline penicillin G 18-24 MU/day IV (3-4 MU every 4 h) x 10-14 days",
+       "Doxycycline 100 mg BD x 14 days (28 days for late); ceftriaxone 1-2 g/day x 10-14 days; azithromycin (resistance)",
+       "**Pregnancy: only penicillin** (desensitise if allergic) - prevents congenital syphilis. **Jarisch-Herxheimer reaction** within 24 h (fever, myalgia) - not allergy. Follow-up with VDRL/RPR titres"
+      ],
+      [
+       "Gonorrhoea (uncomplicated urethritis/cervicitis)",
+       "Neisseria gonorrhoeae",
+       "**Ceftriaxone 500 mg IM single** (1 g if >150 kg; CDC 2020/WHO 2024: 1 g). NACO syndromic kit 1 (grey) for urethral/cervical discharge: **cefixime 400 mg oral + azithromycin 1 g single**",
+       "Gentamicin 240 mg IM + azithromycin 2 g single; spectinomycin (not available widely)",
+       "Treat chlamydia co-infection if not excluded (doxycycline 100 mg BD x 7 days). Treat partners; test for HIV/syphilis. FQ, penicillin, tetracycline resistance very high"
+      ],
+      [
+       "Chlamydia (urethritis, cervicitis, LGV)",
+       "Chlamydia trachomatis",
+       "**Doxycycline 100 mg BD x 7 days** (preferred, CDC 2021); LGV: doxycycline x 21 days",
+       "**Azithromycin 1 g single** (pregnancy DOC), amoxicillin 500 mg TDS x 7 days (pregnancy), erythromycin",
+       "Treat partners; abstain 7 days. Neonatal conjunctivitis/pneumonia: oral erythromycin/azithromycin. Trachoma: azithromycin (SAFE strategy)"
+      ],
+      [
+       "Leptospirosis",
+       "Leptospira interrogans",
+       "Mild: **doxycycline 100 mg BD x 7 days** (or amoxicillin/azithromycin). Severe (Weil's disease): **IV penicillin G 1.5 MU every 6 h or ceftriaxone 1 g OD** x 7 days",
+       "Azithromycin 500 mg OD x 3 days (pregnancy, children); cefotaxime",
+       "Prophylaxis in high-risk exposure (floods, rice fields): **doxycycline 200 mg once weekly**. Dialysis for AKI, ventilator for pulmonary haemorrhage. Jarisch-Herxheimer may occur"
+      ],
+      [
+       "Scrub typhus",
+       "Orientia tsutsugamushi (chigger mite)",
+       "**Doxycycline 100 mg BD x 7 days** (child 4.5 mg/kg/day; short course safe <8 y)",
+       "**Azithromycin** 500 mg OD x 3-5 days (pregnancy, children); chloramphenicol; rifampicin. **Severe: IV doxycycline + IV azithromycin combination** (INTREST trial, NEJM 2025)",
+       "Eschar (black, painless) is diagnostic clue; IgM ELISA. Common cause of acute undifferentiated fever and AES in India. Response within 48 h usually"
+      ],
+      [
+       "Plague",
+       "Yersinia pestis",
+       "**Gentamicin 5 mg/kg/day IV/IM** or **streptomycin 1 g IM BD** x 10 days",
+       "**Doxycycline** 100 mg BD; ciprofloxacin/levofloxacin; chloramphenicol (plague meningitis)",
+       "Pneumonic plague: strict isolation; contacts - doxycycline or ciprofloxacin x 7 days (cotrimoxazole for children). Notifiable"
+      ],
+      [
+       "Anthrax",
+       "Bacillus anthracis",
+       "Cutaneous: **ciprofloxacin 500 mg BD or doxycycline 100 mg BD** x 7-10 days (60 days if inhalational/bioterror exposure)",
+       "Systemic/inhalational: IV ciprofloxacin + meropenem + **linezolid** (meningitis cover) ± anti-toxin (raxibacumab/obiltoxaximab); penicillin/amoxicillin if susceptible",
+       "Do not incise cutaneous eschar. PEP 60 days. Protein synthesis inhibitor (linezolid/clindamycin) reduces toxin production"
+      ],
+      [
+       "Brucellosis",
+       "Brucella melitensis, B. abortus",
+       "**Doxycycline 100 mg BD x 6 weeks + streptomycin 1 g IM OD x 2-3 weeks** (or **gentamicin 5 mg/kg OD x 7 days**)",
+       "**Doxycycline + rifampicin 600-900 mg OD x 6 weeks**; children <8 y and pregnancy: cotrimoxazole + rifampicin",
+       "Spondylitis/neurobrucellosis/endocarditis: triple therapy for >=3 months. Relapse common with monotherapy. Occupational (dairy, abattoir, unpasteurised milk)"
+      ],
+      [
+       "Cellulitis / erysipelas",
+       "Streptococcus pyogenes (non-purulent), S. aureus (purulent, MRSA)",
+       "Non-purulent (mild): **cefalexin 500 mg QID or cloxacillin 500 mg QID or amoxicillin-clavulanate** x 5 days; moderate/severe: IV cefazolin/ceftriaxone",
+       "Purulent/MRSA: incision and drainage + **cotrimoxazole DS BD, doxycycline or clindamycin**; severe MRSA: vancomycin/linezolid; penicillin allergy: clindamycin",
+       "**Necrotising fasciitis**: urgent surgery + pip-taz/meropenem + vancomycin/linezolid + **clindamycin** (toxin suppression). Elevate limb; treat tinea pedis"
+      ],
+      [
+       "UTI (cross-reference: Renal chapter)",
+       "E. coli (>80%), Klebsiella, Proteus, Enterococcus, S. saprophyticus",
+       "Uncomplicated cystitis: **nitrofurantoin 100 mg MR BD x 5 days** or **fosfomycin 3 g single**. Pyelonephritis: ceftriaxone 1-2 g IV OD or aminoglycoside (amikacin 15 mg/kg OD) x 7-14 days",
+       "Cotrimoxazole/cefixime only if susceptible; ESBL pyelonephritis: carbapenem (ertapenem/meropenem) or amikacin; pregnancy: cefalexin, amoxicillin-clavulanate, nitrofurantoin (not term)",
+       "Treat **asymptomatic bacteriuria only in pregnancy** and before urological procedures. Send urine culture in complicated UTI. Avoid empirical FQ (high E. coli resistance in India)"
+      ],
+      [
+       "Sepsis / septic shock - empirical (ICMR AMR 2019)",
+       "Variable: Enterobacterales (often ESBL), S. aureus, Pseudomonas, Acinetobacter",
+       "**Within 1 hour** after blood cultures. Community-acquired, no recent antibiotic: **ceftriaxone** ± source-based cover; with risk factors/health-care associated: **pip-taz or cefoperazone-sulbactam**; high ESBL/ICU/shock: **meropenem**",
+       "Add **vancomycin/teicoplanin** if MRSA risk (catheter, skin source); CRE: **colistin/polymyxin B or ceftazidime-avibactam ± aztreonam** (by culture); add doxycycline/azithromycin where scrub typhus/leptospira suspected",
+       "30 mL/kg crystalloid, noradrenaline for MAP >=65; source control. **De-escalate at 48-72 h** based on cultures; procalcitonin-guided stopping. Avoid double anaerobic cover (meropenem/pip-taz + metronidazole)"
+      ],
+      [
+       "Rheumatic fever - secondary prophylaxis (and primary treatment of strep pharyngitis)",
+       "Group A beta-haemolytic Streptococcus (S. pyogenes)",
+       "**Benzathine penicillin G 1.2 MU deep IM every 3 weeks** (India/high-risk; 0.6 MU if <30 kg; every 4 weeks acceptable in low-risk). Primary (pharyngitis): BPG 1.2 MU single or **amoxicillin 50 mg/kg OD (max 1 g) x 10 days**",
+       "Oral penicillin V 250 mg BD; penicillin allergy: **erythromycin 250 mg BD** or azithromycin",
+       "Duration: RF without carditis - 5 years after last attack or till age 21 (whichever longer); carditis without residual valve disease - 10 years or till 21; **residual RHD - 10 years or till age 40, sometimes lifelong**. Acute RF: aspirin/naproxen for arthritis; steroids for severe carditis"
+      ]
+     ]
+    }
+   ],
+   "exam_points": "High-yield DOC list: Syphilis - benzathine penicillin; Typhoid (India) - ceftriaxone/azithromycin; Cholera - doxycycline single dose; Scrub typhus - doxycycline; Leptospirosis (severe) - penicillin G/ceftriaxone; Tetanus - metronidazole; Pertussis - azithromycin; Diphtheria - antitoxin + erythromycin; Brucellosis - doxycycline + streptomycin/rifampicin; Plague - streptomycin/gentamicin; Anthrax - ciprofloxacin/doxycycline; Chlamydia - doxycycline (azithromycin in pregnancy); Gonorrhoea - ceftriaxone; Meningitis - ceftriaxone ± vancomycin + dexamethasone; Melioidosis - ceftazidime/meropenem; PCP - cotrimoxazole."
+  }
+ ],
+ "summary": [
+  "Beta-lactams inhibit **PBPs** (time-dependent killing); aminoglycosides and FQs show **concentration-dependent** killing with post-antibiotic effect (once-daily dosing).",
+  "**Benzathine penicillin** = DOC for syphilis (only drug in pregnancy) and rheumatic fever prophylaxis (1.2 MU every 3 weeks in India).",
+  "Clavulanate, sulbactam, tazobactam = suicide beta-lactamase inhibitors; avibactam = non-beta-lactam BLI active against KPC/OXA-48 (not NDM).",
+  "**Ceftriaxone**: once daily, no renal adjustment, biliary sludge; avoid in neonates with jaundice or with IV calcium → use cefotaxime. **LAME** organisms are not covered by cephalosporins.",
+  "Cefoperazone (MTT side chain) → hypoprothrombinaemia and disulfiram-like reaction; metronidazole also causes disulfiram reaction.",
+  "MRSA: vancomycin, linezolid, teicoplanin, daptomycin, ceftaroline. Red man syndrome = rapid vancomycin infusion. Linezolid = MAO inhibitor + thrombocytopenia.",
+  "Colistin = last resort for CRE/Acinetobacter; nephro- and neurotoxic; mcr-1 plasmid resistance. Tigecycline: not for bacteraemia/UTI; 3 Ps resistant.",
+  "Doxycycline = DOC for scrub typhus, rickettsia, chlamydia, cholera, brucellosis; safe in renal failure; avoid <8 y and pregnancy; chelation with cations.",
+  "Azithromycin: t1/2 ~68 h; DOC for uncomplicated typhoid (ICMR), pertussis, chlamydia in pregnancy, trachoma. Erythromycin = motilin agonist; estolate → cholestatic jaundice.",
+  "FQs: tendon rupture, QT prolongation, dysglycaemia, seizures; avoid empirically in typhoid and CAP in India (resistance, masks TB). Moxifloxacin not for UTI.",
+  "Aminoglycosides: nephrotoxicity, ototoxicity (streptomycin/gentamicin vestibular; amikacin cochlear), neuromuscular blockade; contraindicated in pregnancy.",
+  "Cotrimoxazole: sequential folate blockade; DOC for PCP, Nocardia, Stenotrophomonas; hyperkalaemia, SJS. Chloramphenicol: grey baby syndrome, aplastic anaemia. Clindamycin: C. difficile colitis.",
+  "NTEP: daily FDC by weight band, **2HRZE/4HRE**; 4FDC = H75 R150 Z400 E275. DR-TB: **BPaLM 6 months** (>=14 y), shorter oral Bdq regimen 9-11 months, longer 18-20 months. TPT: 6H, 3HP, 6Lfx for MDR contacts.",
+  "ATT toxicities: H - neuropathy (pyridoxine), hepatitis, lupus; R - orange secretions, enzyme induction (OCP failure); Z - hepatotoxicity, gout; E - optic neuritis (red-green); Bdq/Cfz/Mfx/Dlm - QT prolongation.",
+  "Leprosy (NLEP 2025): uniform 3-drug MDT (rifampicin 600 mg + clofazimine 300 mg monthly; dapsone 100 mg + clofazimine 50 mg daily) - PB 6 months, MB 12 months; SDR-PEP for contacts. Continue MDT during reactions; type 1 → prednisolone; ENL → prednisolone, clofazimine, thalidomide."
+ ]
+}
